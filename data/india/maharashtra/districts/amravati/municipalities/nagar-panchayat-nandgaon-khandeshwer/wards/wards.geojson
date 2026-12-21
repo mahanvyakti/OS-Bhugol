@@ -1,0 +1,2693 @@
+{
+  "type": "FeatureCollection",
+  "name": "Nagar Panchayat Nandgaon Khandeshwer Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Kumbhar Pura",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Nagar Panchayat Nandgaon Khandeshwer",
+        "parent_municipality_local": "Nagar Panchayat Nandgaon Khandeshwer",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 3.5513,
+        "perimeter_km": 9.455,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900260",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Nagar Panchayat Nandgaon Khandeshwer",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.808484,
+              20.703349
+            ],
+            [
+              77.809244,
+              20.701194
+            ],
+            [
+              77.81014,
+              20.697832
+            ],
+            [
+              77.810911,
+              20.695721
+            ],
+            [
+              77.811682,
+              20.693682
+            ],
+            [
+              77.811368,
+              20.692388
+            ],
+            [
+              77.811446,
+              20.690351
+            ],
+            [
+              77.810948,
+              20.689411
+            ],
+            [
+              77.810297,
+              20.687481
+            ],
+            [
+              77.810086,
+              20.68711
+            ],
+            [
+              77.809801,
+              20.686164
+            ],
+            [
+              77.809316,
+              20.685119
+            ],
+            [
+              77.808987,
+              20.684342
+            ],
+            [
+              77.808567,
+              20.682551
+            ],
+            [
+              77.80829,
+              20.681595
+            ],
+            [
+              77.808111,
+              20.68003
+            ],
+            [
+              77.807723,
+              20.679002
+            ],
+            [
+              77.808323,
+              20.67892
+            ],
+            [
+              77.809186,
+              20.678792
+            ],
+            [
+              77.810255,
+              20.678771
+            ],
+            [
+              77.812538,
+              20.678383
+            ],
+            [
+              77.813581,
+              20.678317
+            ],
+            [
+              77.814011,
+              20.678355
+            ],
+            [
+              77.814003,
+              20.678184
+            ],
+            [
+              77.814715,
+              20.678417
+            ],
+            [
+              77.818787,
+              20.679828
+            ],
+            [
+              77.826553,
+              20.682548
+            ],
+            [
+              77.829429,
+              20.682764
+            ],
+            [
+              77.830347,
+              20.683641
+            ],
+            [
+              77.830723,
+              20.683874
+            ],
+            [
+              77.831037,
+              20.684025
+            ],
+            [
+              77.831187,
+              20.684054
+            ],
+            [
+              77.831256,
+              20.683982
+            ],
+            [
+              77.831258,
+              20.683858
+            ],
+            [
+              77.831223,
+              20.683617
+            ],
+            [
+              77.831227,
+              20.683408
+            ],
+            [
+              77.831231,
+              20.683248
+            ],
+            [
+              77.83125,
+              20.683081
+            ],
+            [
+              77.831417,
+              20.683035
+            ],
+            [
+              77.831638,
+              20.682997
+            ],
+            [
+              77.831839,
+              20.682966
+            ],
+            [
+              77.83196,
+              20.682985
+            ],
+            [
+              77.831928,
+              20.683229
+            ],
+            [
+              77.83189,
+              20.683435
+            ],
+            [
+              77.831865,
+              20.683564
+            ],
+            [
+              77.831891,
+              20.683747
+            ],
+            [
+              77.831939,
+              20.683917
+            ],
+            [
+              77.831979,
+              20.684034
+            ],
+            [
+              77.831936,
+              20.684124
+            ],
+            [
+              77.831754,
+              20.684172
+            ],
+            [
+              77.831587,
+              20.684143
+            ],
+            [
+              77.831356,
+              20.684157
+            ],
+            [
+              77.831131,
+              20.684179
+            ],
+            [
+              77.829322,
+              20.68456
+            ],
+            [
+              77.828055,
+              20.684876
+            ],
+            [
+              77.828123,
+              20.685064
+            ],
+            [
+              77.828143,
+              20.685263
+            ],
+            [
+              77.82817,
+              20.685392
+            ],
+            [
+              77.827978,
+              20.685483
+            ],
+            [
+              77.827472,
+              20.685571
+            ],
+            [
+              77.82686,
+              20.685732
+            ],
+            [
+              77.826546,
+              20.685853
+            ],
+            [
+              77.82677,
+              20.687775
+            ],
+            [
+              77.827939,
+              20.690887
+            ],
+            [
+              77.823373,
+              20.694003
+            ],
+            [
+              77.819699,
+              20.696565
+            ],
+            [
+              77.811432,
+              20.70235
+            ],
+            [
+              77.809775,
+              20.703411
+            ],
+            [
+              77.808484,
+              20.703349
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Mantang Pura",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Nagar Panchayat Nandgaon Khandeshwer",
+        "parent_municipality_local": "Nagar Panchayat Nandgaon Khandeshwer",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3215,
+        "perimeter_km": 2.5623,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900260",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Nagar Panchayat Nandgaon Khandeshwer",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.828114,
+              20.690891
+            ],
+            [
+              77.827223,
+              20.68865
+            ],
+            [
+              77.826927,
+              20.687889
+            ],
+            [
+              77.826623,
+              20.685893
+            ],
+            [
+              77.828289,
+              20.6855
+            ],
+            [
+              77.828234,
+              20.684934
+            ],
+            [
+              77.831208,
+              20.684249
+            ],
+            [
+              77.831929,
+              20.684275
+            ],
+            [
+              77.832089,
+              20.68412
+            ],
+            [
+              77.832065,
+              20.683882
+            ],
+            [
+              77.831991,
+              20.683731
+            ],
+            [
+              77.832322,
+              20.683665
+            ],
+            [
+              77.832733,
+              20.68362
+            ],
+            [
+              77.83309,
+              20.683564
+            ],
+            [
+              77.833263,
+              20.683773
+            ],
+            [
+              77.833423,
+              20.68407
+            ],
+            [
+              77.833486,
+              20.684345
+            ],
+            [
+              77.833042,
+              20.684748
+            ],
+            [
+              77.832904,
+              20.685455
+            ],
+            [
+              77.832336,
+              20.685604
+            ],
+            [
+              77.83238,
+              20.686593
+            ],
+            [
+              77.832464,
+              20.686807
+            ],
+            [
+              77.832405,
+              20.687069
+            ],
+            [
+              77.832508,
+              20.687408
+            ],
+            [
+              77.83231,
+              20.688714
+            ],
+            [
+              77.830422,
+              20.689144
+            ],
+            [
+              77.829522,
+              20.689918
+            ],
+            [
+              77.828114,
+              20.690891
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Indira Awas",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Nagar Panchayat Nandgaon Khandeshwer",
+        "parent_municipality_local": "Nagar Panchayat Nandgaon Khandeshwer",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 7.1142,
+        "perimeter_km": 12.2276,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900260",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Nagar Panchayat Nandgaon Khandeshwer",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.828112,
+              20.691094
+            ],
+            [
+              77.830526,
+              20.689336
+            ],
+            [
+              77.832304,
+              20.68882
+            ],
+            [
+              77.832707,
+              20.689484
+            ],
+            [
+              77.833651,
+              20.689423
+            ],
+            [
+              77.833801,
+              20.689129
+            ],
+            [
+              77.835695,
+              20.688722
+            ],
+            [
+              77.835656,
+              20.688433
+            ],
+            [
+              77.836999,
+              20.689404
+            ],
+            [
+              77.837706,
+              20.690578
+            ],
+            [
+              77.837256,
+              20.691544
+            ],
+            [
+              77.837538,
+              20.691938
+            ],
+            [
+              77.838121,
+              20.692562
+            ],
+            [
+              77.839539,
+              20.694063
+            ],
+            [
+              77.840772,
+              20.697202
+            ],
+            [
+              77.843397,
+              20.703898
+            ],
+            [
+              77.848978,
+              20.717615
+            ],
+            [
+              77.841546,
+              20.718686
+            ],
+            [
+              77.836408,
+              20.721304
+            ],
+            [
+              77.835992,
+              20.719591
+            ],
+            [
+              77.832531,
+              20.719322
+            ],
+            [
+              77.83053,
+              20.716766
+            ],
+            [
+              77.829429,
+              20.71678
+            ],
+            [
+              77.829211,
+              20.715391
+            ],
+            [
+              77.828722,
+              20.715499
+            ],
+            [
+              77.828239,
+              20.713155
+            ],
+            [
+              77.828106,
+              20.713095
+            ],
+            [
+              77.826089,
+              20.713084
+            ],
+            [
+              77.826075,
+              20.71265
+            ],
+            [
+              77.825909,
+              20.712616
+            ],
+            [
+              77.825752,
+              20.712188
+            ],
+            [
+              77.824739,
+              20.712109
+            ],
+            [
+              77.824458,
+              20.710936
+            ],
+            [
+              77.824066,
+              20.710828
+            ],
+            [
+              77.824267,
+              20.710522
+            ],
+            [
+              77.824002,
+              20.710358
+            ],
+            [
+              77.823882,
+              20.709218
+            ],
+            [
+              77.822272,
+              20.708275
+            ],
+            [
+              77.821914,
+              20.707406
+            ],
+            [
+              77.820288,
+              20.706456
+            ],
+            [
+              77.817993,
+              20.705441
+            ],
+            [
+              77.815173,
+              20.70323
+            ],
+            [
+              77.810304,
+              20.703408
+            ],
+            [
+              77.828112,
+              20.691094
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Pardhi Beda",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Nagar Panchayat Nandgaon Khandeshwer",
+        "parent_municipality_local": "Nagar Panchayat Nandgaon Khandeshwer",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 3.9384,
+        "perimeter_km": 9.7123,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900260",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Nagar Panchayat Nandgaon Khandeshwer",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.849087,
+              20.717366
+            ],
+            [
+              77.843831,
+              20.70366
+            ],
+            [
+              77.839894,
+              20.69398
+            ],
+            [
+              77.838077,
+              20.691855
+            ],
+            [
+              77.837672,
+              20.691616
+            ],
+            [
+              77.838072,
+              20.690789
+            ],
+            [
+              77.837225,
+              20.689383
+            ],
+            [
+              77.838156,
+              20.689514
+            ],
+            [
+              77.838709,
+              20.68943
+            ],
+            [
+              77.839128,
+              20.689193
+            ],
+            [
+              77.84015,
+              20.688494
+            ],
+            [
+              77.842095,
+              20.686939
+            ],
+            [
+              77.843185,
+              20.686058
+            ],
+            [
+              77.853278,
+              20.686762
+            ],
+            [
+              77.855944,
+              20.686899
+            ],
+            [
+              77.857408,
+              20.686947
+            ],
+            [
+              77.857501,
+              20.694576
+            ],
+            [
+              77.85472,
+              20.69377
+            ],
+            [
+              77.8541,
+              20.697916
+            ],
+            [
+              77.854333,
+              20.701666
+            ],
+            [
+              77.85457,
+              20.703825
+            ],
+            [
+              77.856111,
+              20.706394
+            ],
+            [
+              77.850686,
+              20.713691
+            ],
+            [
+              77.849688,
+              20.714334
+            ],
+            [
+              77.848981,
+              20.715008
+            ],
+            [
+              77.84873,
+              20.715611
+            ],
+            [
+              77.849087,
+              20.717366
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Datta Tekdi",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Nagar Panchayat Nandgaon Khandeshwer",
+        "parent_municipality_local": "Nagar Panchayat Nandgaon Khandeshwer",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.3626,
+        "perimeter_km": 6.1955,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900260",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Nagar Panchayat Nandgaon Khandeshwer",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.838578,
+              20.683383
+            ],
+            [
+              77.83929,
+              20.683075
+            ],
+            [
+              77.840394,
+              20.682882
+            ],
+            [
+              77.840266,
+              20.682085
+            ],
+            [
+              77.842382,
+              20.681368
+            ],
+            [
+              77.844408,
+              20.680831
+            ],
+            [
+              77.845782,
+              20.680625
+            ],
+            [
+              77.847286,
+              20.680477
+            ],
+            [
+              77.856858,
+              20.678891
+            ],
+            [
+              77.857197,
+              20.6817
+            ],
+            [
+              77.857657,
+              20.684366
+            ],
+            [
+              77.857207,
+              20.686404
+            ],
+            [
+              77.844121,
+              20.685656
+            ],
+            [
+              77.843113,
+              20.685726
+            ],
+            [
+              77.84012,
+              20.688099
+            ],
+            [
+              77.839549,
+              20.688555
+            ],
+            [
+              77.839017,
+              20.689068
+            ],
+            [
+              77.838438,
+              20.689284
+            ],
+            [
+              77.837634,
+              20.689262
+            ],
+            [
+              77.83639,
+              20.688611
+            ],
+            [
+              77.83573,
+              20.688285
+            ],
+            [
+              77.835981,
+              20.688197
+            ],
+            [
+              77.83626,
+              20.688066
+            ],
+            [
+              77.836494,
+              20.68798
+            ],
+            [
+              77.836452,
+              20.687856
+            ],
+            [
+              77.836369,
+              20.6876
+            ],
+            [
+              77.836164,
+              20.6874
+            ],
+            [
+              77.835949,
+              20.687068
+            ],
+            [
+              77.83577,
+              20.686756
+            ],
+            [
+              77.835786,
+              20.686605
+            ],
+            [
+              77.835845,
+              20.686412
+            ],
+            [
+              77.835902,
+              20.686087
+            ],
+            [
+              77.836001,
+              20.686094
+            ],
+            [
+              77.836106,
+              20.68619
+            ],
+            [
+              77.836471,
+              20.686162
+            ],
+            [
+              77.836815,
+              20.686206
+            ],
+            [
+              77.837053,
+              20.686394
+            ],
+            [
+              77.8372,
+              20.686468
+            ],
+            [
+              77.837546,
+              20.686469
+            ],
+            [
+              77.837853,
+              20.685578
+            ],
+            [
+              77.838136,
+              20.68543
+            ],
+            [
+              77.837945,
+              20.684779
+            ],
+            [
+              77.838578,
+              20.683383
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Bari Pura",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Nagar Panchayat Nandgaon Khandeshwer",
+        "parent_municipality_local": "Nagar Panchayat Nandgaon Khandeshwer",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0284,
+        "perimeter_km": 0.8765,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900260",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Nagar Panchayat Nandgaon Khandeshwer",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.833999,
+              20.688328
+            ],
+            [
+              77.834696,
+              20.688236
+            ],
+            [
+              77.834766,
+              20.688197
+            ],
+            [
+              77.834756,
+              20.688055
+            ],
+            [
+              77.834724,
+              20.687936
+            ],
+            [
+              77.83466,
+              20.687904
+            ],
+            [
+              77.834231,
+              20.687853
+            ],
+            [
+              77.83435,
+              20.687783
+            ],
+            [
+              77.834729,
+              20.687595
+            ],
+            [
+              77.835036,
+              20.687095
+            ],
+            [
+              77.835327,
+              20.686926
+            ],
+            [
+              77.835683,
+              20.686843
+            ],
+            [
+              77.835934,
+              20.687332
+            ],
+            [
+              77.836154,
+              20.687534
+            ],
+            [
+              77.836364,
+              20.687927
+            ],
+            [
+              77.836274,
+              20.687946
+            ],
+            [
+              77.836047,
+              20.688015
+            ],
+            [
+              77.835761,
+              20.688104
+            ],
+            [
+              77.835474,
+              20.688287
+            ],
+            [
+              77.835592,
+              20.688673
+            ],
+            [
+              77.834119,
+              20.688964
+            ],
+            [
+              77.833999,
+              20.688328
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Vadakadil Parisar",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Nagar Panchayat Nandgaon Khandeshwer",
+        "parent_municipality_local": "Nagar Panchayat Nandgaon Khandeshwer",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0309,
+        "perimeter_km": 0.7949,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900260",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Nagar Panchayat Nandgaon Khandeshwer",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.83277,
+              20.689375
+            ],
+            [
+              77.832365,
+              20.688727
+            ],
+            [
+              77.832578,
+              20.687441
+            ],
+            [
+              77.832894,
+              20.687434
+            ],
+            [
+              77.83382,
+              20.687841
+            ],
+            [
+              77.833912,
+              20.687878
+            ],
+            [
+              77.834652,
+              20.687969
+            ],
+            [
+              77.834708,
+              20.688172
+            ],
+            [
+              77.833955,
+              20.688269
+            ],
+            [
+              77.833941,
+              20.688367
+            ],
+            [
+              77.834048,
+              20.688956
+            ],
+            [
+              77.833674,
+              20.689049
+            ],
+            [
+              77.833611,
+              20.689336
+            ],
+            [
+              77.83277,
+              20.689375
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Navyuvak Chowk Pariasr",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Nagar Panchayat Nandgaon Khandeshwer",
+        "parent_municipality_local": "Nagar Panchayat Nandgaon Khandeshwer",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0492,
+        "perimeter_km": 0.9499,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900260",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Nagar Panchayat Nandgaon Khandeshwer",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.832461,
+              20.687099
+            ],
+            [
+              77.832543,
+              20.686777
+            ],
+            [
+              77.832439,
+              20.686599
+            ],
+            [
+              77.832385,
+              20.685636
+            ],
+            [
+              77.832966,
+              20.685504
+            ],
+            [
+              77.834125,
+              20.685625
+            ],
+            [
+              77.834171,
+              20.686425
+            ],
+            [
+              77.834195,
+              20.68645
+            ],
+            [
+              77.834656,
+              20.686445
+            ],
+            [
+              77.834858,
+              20.686785
+            ],
+            [
+              77.834873,
+              20.686837
+            ],
+            [
+              77.834916,
+              20.686847
+            ],
+            [
+              77.835272,
+              20.686905
+            ],
+            [
+              77.835211,
+              20.68694
+            ],
+            [
+              77.835086,
+              20.687005
+            ],
+            [
+              77.834997,
+              20.687072
+            ],
+            [
+              77.834682,
+              20.687567
+            ],
+            [
+              77.834352,
+              20.687669
+            ],
+            [
+              77.834133,
+              20.687827
+            ],
+            [
+              77.834008,
+              20.68782
+            ],
+            [
+              77.833634,
+              20.687709
+            ],
+            [
+              77.83292,
+              20.687385
+            ],
+            [
+              77.832581,
+              20.687378
+            ],
+            [
+              77.832461,
+              20.687099
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Deshmukh Purar",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Nagar Panchayat Nandgaon Khandeshwer",
+        "parent_municipality_local": "Nagar Panchayat Nandgaon Khandeshwer",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0445,
+        "perimeter_km": 0.979,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900260",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Nagar Panchayat Nandgaon Khandeshwer",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.833095,
+              20.68479
+            ],
+            [
+              77.833511,
+              20.684369
+            ],
+            [
+              77.83379,
+              20.684438
+            ],
+            [
+              77.834336,
+              20.684444
+            ],
+            [
+              77.834653,
+              20.68457
+            ],
+            [
+              77.834858,
+              20.684694
+            ],
+            [
+              77.8353,
+              20.685326
+            ],
+            [
+              77.835401,
+              20.685433
+            ],
+            [
+              77.835624,
+              20.68545
+            ],
+            [
+              77.835695,
+              20.685646
+            ],
+            [
+              77.835728,
+              20.685666
+            ],
+            [
+              77.835886,
+              20.685659
+            ],
+            [
+              77.835983,
+              20.685947
+            ],
+            [
+              77.835722,
+              20.686038
+            ],
+            [
+              77.835746,
+              20.686534
+            ],
+            [
+              77.835328,
+              20.68687
+            ],
+            [
+              77.834923,
+              20.686797
+            ],
+            [
+              77.834658,
+              20.6864
+            ],
+            [
+              77.83422,
+              20.686397
+            ],
+            [
+              77.834183,
+              20.685613
+            ],
+            [
+              77.834157,
+              20.68559
+            ],
+            [
+              77.833001,
+              20.68545
+            ],
+            [
+              77.833095,
+              20.68479
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Muslim Pura",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Nagar Panchayat Nandgaon Khandeshwer",
+        "parent_municipality_local": "Nagar Panchayat Nandgaon Khandeshwer",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0157,
+        "perimeter_km": 0.5881,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900260",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Nagar Panchayat Nandgaon Khandeshwer",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.83567,
+              20.685436
+            ],
+            [
+              77.835819,
+              20.685318
+            ],
+            [
+              77.836157,
+              20.685329
+            ],
+            [
+              77.836352,
+              20.685377
+            ],
+            [
+              77.83647,
+              20.685458
+            ],
+            [
+              77.83652,
+              20.685487
+            ],
+            [
+              77.836713,
+              20.685492
+            ],
+            [
+              77.836737,
+              20.685478
+            ],
+            [
+              77.836779,
+              20.685411
+            ],
+            [
+              77.836795,
+              20.68535
+            ],
+            [
+              77.83716,
+              20.685299
+            ],
+            [
+              77.837205,
+              20.685307
+            ],
+            [
+              77.837234,
+              20.685349
+            ],
+            [
+              77.837248,
+              20.685371
+            ],
+            [
+              77.837412,
+              20.68542
+            ],
+            [
+              77.837582,
+              20.685434
+            ],
+            [
+              77.837704,
+              20.685518
+            ],
+            [
+              77.83743,
+              20.686423
+            ],
+            [
+              77.837054,
+              20.686282
+            ],
+            [
+              77.836877,
+              20.686151
+            ],
+            [
+              77.836628,
+              20.686061
+            ],
+            [
+              77.83615,
+              20.686078
+            ],
+            [
+              77.836062,
+              20.686042
+            ],
+            [
+              77.836028,
+              20.685954
+            ],
+            [
+              77.836,
+              20.685859
+            ],
+            [
+              77.83592,
+              20.685625
+            ],
+            [
+              77.835727,
+              20.685631
+            ],
+            [
+              77.83567,
+              20.685436
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Muslim Pura",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Nagar Panchayat Nandgaon Khandeshwer",
+        "parent_municipality_local": "Nagar Panchayat Nandgaon Khandeshwer",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.008,
+        "perimeter_km": 0.4363,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900260",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Nagar Panchayat Nandgaon Khandeshwer",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.837102,
+              20.684887
+            ],
+            [
+              77.837549,
+              20.684951
+            ],
+            [
+              77.837589,
+              20.684947
+            ],
+            [
+              77.837795,
+              20.684838
+            ],
+            [
+              77.837973,
+              20.685048
+            ],
+            [
+              77.837977,
+              20.685412
+            ],
+            [
+              77.837717,
+              20.685505
+            ],
+            [
+              77.837583,
+              20.685415
+            ],
+            [
+              77.837562,
+              20.685399
+            ],
+            [
+              77.837442,
+              20.685407
+            ],
+            [
+              77.837263,
+              20.685338
+            ],
+            [
+              77.837227,
+              20.685286
+            ],
+            [
+              77.837156,
+              20.685269
+            ],
+            [
+              77.836779,
+              20.685319
+            ],
+            [
+              77.836586,
+              20.685273
+            ],
+            [
+              77.836402,
+              20.68515
+            ],
+            [
+              77.836334,
+              20.68504
+            ],
+            [
+              77.836315,
+              20.684915
+            ],
+            [
+              77.837102,
+              20.684887
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Khatik Pura",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Nagar Panchayat Nandgaon Khandeshwer",
+        "parent_municipality_local": "Nagar Panchayat Nandgaon Khandeshwer",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0126,
+        "perimeter_km": 0.5876,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900260",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Nagar Panchayat Nandgaon Khandeshwer",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.835069,
+              20.684133
+            ],
+            [
+              77.835306,
+              20.684148
+            ],
+            [
+              77.835493,
+              20.684334
+            ],
+            [
+              77.835666,
+              20.684618
+            ],
+            [
+              77.835851,
+              20.684869
+            ],
+            [
+              77.835988,
+              20.684902
+            ],
+            [
+              77.836278,
+              20.684922
+            ],
+            [
+              77.836293,
+              20.685043
+            ],
+            [
+              77.836373,
+              20.685171
+            ],
+            [
+              77.836589,
+              20.685315
+            ],
+            [
+              77.836766,
+              20.685353
+            ],
+            [
+              77.836707,
+              20.685474
+            ],
+            [
+              77.83654,
+              20.685457
+            ],
+            [
+              77.836371,
+              20.685365
+            ],
+            [
+              77.836136,
+              20.685288
+            ],
+            [
+              77.835789,
+              20.685303
+            ],
+            [
+              77.835628,
+              20.685414
+            ],
+            [
+              77.83541,
+              20.685401
+            ],
+            [
+              77.834894,
+              20.684665
+            ],
+            [
+              77.83468,
+              20.68455
+            ],
+            [
+              77.835069,
+              20.684133
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Jiri Pura",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Nagar Panchayat Nandgaon Khandeshwer",
+        "parent_municipality_local": "Nagar Panchayat Nandgaon Khandeshwer",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0377,
+        "perimeter_km": 1.1786,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900260",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Nagar Panchayat Nandgaon Khandeshwer",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.833626,
+              20.684077
+            ],
+            [
+              77.833776,
+              20.684018
+            ],
+            [
+              77.833802,
+              20.683102
+            ],
+            [
+              77.834595,
+              20.68363
+            ],
+            [
+              77.834786,
+              20.683701
+            ],
+            [
+              77.834982,
+              20.683318
+            ],
+            [
+              77.835393,
+              20.683496
+            ],
+            [
+              77.836901,
+              20.684159
+            ],
+            [
+              77.836965,
+              20.684217
+            ],
+            [
+              77.837769,
+              20.68482
+            ],
+            [
+              77.837561,
+              20.684919
+            ],
+            [
+              77.837072,
+              20.684859
+            ],
+            [
+              77.836282,
+              20.684888
+            ],
+            [
+              77.83587,
+              20.684842
+            ],
+            [
+              77.835682,
+              20.684586
+            ],
+            [
+              77.835521,
+              20.684307
+            ],
+            [
+              77.8353,
+              20.684118
+            ],
+            [
+              77.835039,
+              20.684112
+            ],
+            [
+              77.834859,
+              20.684273
+            ],
+            [
+              77.834636,
+              20.684535
+            ],
+            [
+              77.834324,
+              20.684416
+            ],
+            [
+              77.833769,
+              20.684393
+            ],
+            [
+              77.833534,
+              20.684332
+            ],
+            [
+              77.833472,
+              20.684098
+            ],
+            [
+              77.833626,
+              20.684077
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Jiri Pura",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Nagar Panchayat Nandgaon Khandeshwer",
+        "parent_municipality_local": "Nagar Panchayat Nandgaon Khandeshwer",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0276,
+        "perimeter_km": 0.9612,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900260",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Nagar Panchayat Nandgaon Khandeshwer",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.83197,
+              20.683682
+            ],
+            [
+              77.83196,
+              20.683568
+            ],
+            [
+              77.832053,
+              20.682913
+            ],
+            [
+              77.832123,
+              20.682475
+            ],
+            [
+              77.832445,
+              20.682542
+            ],
+            [
+              77.83282,
+              20.682575
+            ],
+            [
+              77.833045,
+              20.682484
+            ],
+            [
+              77.833144,
+              20.682358
+            ],
+            [
+              77.833321,
+              20.682433
+            ],
+            [
+              77.83348,
+              20.682587
+            ],
+            [
+              77.833521,
+              20.682752
+            ],
+            [
+              77.83357,
+              20.682822
+            ],
+            [
+              77.833714,
+              20.682858
+            ],
+            [
+              77.833827,
+              20.68284
+            ],
+            [
+              77.834914,
+              20.683291
+            ],
+            [
+              77.834771,
+              20.683665
+            ],
+            [
+              77.83459,
+              20.683593
+            ],
+            [
+              77.833793,
+              20.683067
+            ],
+            [
+              77.833775,
+              20.683092
+            ],
+            [
+              77.833722,
+              20.683996
+            ],
+            [
+              77.833449,
+              20.684069
+            ],
+            [
+              77.833296,
+              20.68378
+            ],
+            [
+              77.833095,
+              20.683544
+            ],
+            [
+              77.83197,
+              20.683682
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Baudha Pura",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Nagar Panchayat Nandgaon Khandeshwer",
+        "parent_municipality_local": "Nagar Panchayat Nandgaon Khandeshwer",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0509,
+        "perimeter_km": 1.1551,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900260",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Nagar Panchayat Nandgaon Khandeshwer",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.830098,
+              20.682623
+            ],
+            [
+              77.830784,
+              20.681703
+            ],
+            [
+              77.831756,
+              20.680463
+            ],
+            [
+              77.832309,
+              20.679987
+            ],
+            [
+              77.832271,
+              20.681181
+            ],
+            [
+              77.832091,
+              20.682398
+            ],
+            [
+              77.832003,
+              20.682881
+            ],
+            [
+              77.831287,
+              20.682958
+            ],
+            [
+              77.831186,
+              20.683008
+            ],
+            [
+              77.831141,
+              20.683063
+            ],
+            [
+              77.831115,
+              20.683954
+            ],
+            [
+              77.830458,
+              20.683599
+            ],
+            [
+              77.829581,
+              20.682745
+            ],
+            [
+              77.830098,
+              20.682623
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Bus Stand Parisar",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Nagar Panchayat Nandgaon Khandeshwer",
+        "parent_municipality_local": "Nagar Panchayat Nandgaon Khandeshwer",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 2.8381,
+        "perimeter_km": 10.0167,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900260",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Nagar Panchayat Nandgaon Khandeshwer",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.816407,
+              20.678782
+            ],
+            [
+              77.816081,
+              20.676814
+            ],
+            [
+              77.820455,
+              20.676181
+            ],
+            [
+              77.823088,
+              20.675451
+            ],
+            [
+              77.822775,
+              20.674594
+            ],
+            [
+              77.82482,
+              20.674414
+            ],
+            [
+              77.824805,
+              20.673849
+            ],
+            [
+              77.824672,
+              20.67379
+            ],
+            [
+              77.824352,
+              20.67198
+            ],
+            [
+              77.824353,
+              20.67132
+            ],
+            [
+              77.824469,
+              20.670969
+            ],
+            [
+              77.825493,
+              20.669381
+            ],
+            [
+              77.826028,
+              20.669578
+            ],
+            [
+              77.82609,
+              20.669772
+            ],
+            [
+              77.826551,
+              20.669958
+            ],
+            [
+              77.826657,
+              20.669955
+            ],
+            [
+              77.827379,
+              20.667959
+            ],
+            [
+              77.828061,
+              20.666723
+            ],
+            [
+              77.828537,
+              20.666332
+            ],
+            [
+              77.828552,
+              20.666257
+            ],
+            [
+              77.827384,
+              20.66223
+            ],
+            [
+              77.826876,
+              20.660526
+            ],
+            [
+              77.82902,
+              20.659901
+            ],
+            [
+              77.831058,
+              20.658913
+            ],
+            [
+              77.833151,
+              20.656648
+            ],
+            [
+              77.836498,
+              20.655768
+            ],
+            [
+              77.833204,
+              20.677788
+            ],
+            [
+              77.833279,
+              20.677979
+            ],
+            [
+              77.833559,
+              20.677842
+            ],
+            [
+              77.834128,
+              20.677473
+            ],
+            [
+              77.835074,
+              20.676818
+            ],
+            [
+              77.836625,
+              20.676482
+            ],
+            [
+              77.837141,
+              20.678309
+            ],
+            [
+              77.837178,
+              20.67977
+            ],
+            [
+              77.835232,
+              20.680396
+            ],
+            [
+              77.833248,
+              20.680761
+            ],
+            [
+              77.832793,
+              20.67982
+            ],
+            [
+              77.832369,
+              20.679779
+            ],
+            [
+              77.831935,
+              20.680066
+            ],
+            [
+              77.829919,
+              20.682439
+            ],
+            [
+              77.826853,
+              20.682353
+            ],
+            [
+              77.816407,
+              20.678782
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "Chandur Railway Road",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Nagar Panchayat Nandgaon Khandeshwer",
+        "parent_municipality_local": "Nagar Panchayat Nandgaon Khandeshwer",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 5.7942,
+        "perimeter_km": 12.6853,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900260",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Nagar Panchayat Nandgaon Khandeshwer",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.834757,
+              20.680729
+            ],
+            [
+              77.836876,
+              20.680213
+            ],
+            [
+              77.837386,
+              20.679903
+            ],
+            [
+              77.83746,
+              20.678959
+            ],
+            [
+              77.837506,
+              20.678502
+            ],
+            [
+              77.837362,
+              20.677923
+            ],
+            [
+              77.837127,
+              20.677387
+            ],
+            [
+              77.836927,
+              20.676726
+            ],
+            [
+              77.83672,
+              20.676286
+            ],
+            [
+              77.836388,
+              20.676276
+            ],
+            [
+              77.835533,
+              20.676491
+            ],
+            [
+              77.834393,
+              20.67681
+            ],
+            [
+              77.833458,
+              20.677581
+            ],
+            [
+              77.836847,
+              20.65581
+            ],
+            [
+              77.841607,
+              20.653495
+            ],
+            [
+              77.842741,
+              20.65092
+            ],
+            [
+              77.842896,
+              20.648189
+            ],
+            [
+              77.844228,
+              20.645975
+            ],
+            [
+              77.845683,
+              20.646035
+            ],
+            [
+              77.847766,
+              20.646222
+            ],
+            [
+              77.848148,
+              20.650284
+            ],
+            [
+              77.848073,
+              20.651825
+            ],
+            [
+              77.852171,
+              20.66459
+            ],
+            [
+              77.851511,
+              20.665539
+            ],
+            [
+              77.851311,
+              20.666177
+            ],
+            [
+              77.851106,
+              20.666617
+            ],
+            [
+              77.856697,
+              20.677981
+            ],
+            [
+              77.856775,
+              20.678528
+            ],
+            [
+              77.848994,
+              20.679899
+            ],
+            [
+              77.845689,
+              20.68041
+            ],
+            [
+              77.844593,
+              20.680554
+            ],
+            [
+              77.84365,
+              20.680759
+            ],
+            [
+              77.840052,
+              20.681697
+            ],
+            [
+              77.839895,
+              20.681796
+            ],
+            [
+              77.840143,
+              20.682708
+            ],
+            [
+              77.838343,
+              20.683003
+            ],
+            [
+              77.838177,
+              20.683125
+            ],
+            [
+              77.837807,
+              20.684357
+            ],
+            [
+              77.837749,
+              20.684749
+            ],
+            [
+              77.836926,
+              20.68409
+            ],
+            [
+              77.836425,
+              20.68387
+            ],
+            [
+              77.834384,
+              20.682986
+            ],
+            [
+              77.833805,
+              20.682765
+            ],
+            [
+              77.833686,
+              20.682759
+            ],
+            [
+              77.833605,
+              20.68271
+            ],
+            [
+              77.833521,
+              20.682515
+            ],
+            [
+              77.833343,
+              20.682351
+            ],
+            [
+              77.833192,
+              20.682278
+            ],
+            [
+              77.833056,
+              20.682331
+            ],
+            [
+              77.832836,
+              20.682419
+            ],
+            [
+              77.832215,
+              20.682378
+            ],
+            [
+              77.832378,
+              20.681243
+            ],
+            [
+              77.832408,
+              20.679988
+            ],
+            [
+              77.832689,
+              20.680006
+            ],
+            [
+              77.83313,
+              20.680931
+            ],
+            [
+              77.834757,
+              20.680729
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

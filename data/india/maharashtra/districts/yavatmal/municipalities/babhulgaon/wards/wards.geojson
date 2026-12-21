@@ -1,0 +1,2117 @@
+{
+  "type": "FeatureCollection",
+  "name": "Babhulgaon Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Ward 1",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Babhulgaon",
+        "parent_municipality_local": "Babhulgaon",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3731,
+        "perimeter_km": 2.7728,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900358",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Babhulgaon",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.166238,
+              20.557313
+            ],
+            [
+              78.166533,
+              20.558583
+            ],
+            [
+              78.167018,
+              20.558529
+            ],
+            [
+              78.167262,
+              20.559773
+            ],
+            [
+              78.167399,
+              20.560297
+            ],
+            [
+              78.167747,
+              20.560724
+            ],
+            [
+              78.167887,
+              20.560783
+            ],
+            [
+              78.169052,
+              20.562097
+            ],
+            [
+              78.169113,
+              20.563141
+            ],
+            [
+              78.168144,
+              20.564434
+            ],
+            [
+              78.166957,
+              20.565057
+            ],
+            [
+              78.165117,
+              20.564922
+            ],
+            [
+              78.164394,
+              20.563622
+            ],
+            [
+              78.164111,
+              20.562245
+            ],
+            [
+              78.163605,
+              20.561421
+            ],
+            [
+              78.163167,
+              20.559983
+            ],
+            [
+              78.162948,
+              20.559302
+            ],
+            [
+              78.16151,
+              20.558865
+            ],
+            [
+              78.161442,
+              20.558508
+            ],
+            [
+              78.161365,
+              20.558072
+            ],
+            [
+              78.161524,
+              20.557699
+            ],
+            [
+              78.16161,
+              20.55752
+            ],
+            [
+              78.163357,
+              20.558125
+            ],
+            [
+              78.166238,
+              20.557313
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Ward 2",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Babhulgaon",
+        "parent_municipality_local": "Babhulgaon",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1287,
+        "perimeter_km": 1.9384,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900358",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Babhulgaon",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.167765,
+              20.559985
+            ],
+            [
+              78.168273,
+              20.55988
+            ],
+            [
+              78.168229,
+              20.559705
+            ],
+            [
+              78.168211,
+              20.559629
+            ],
+            [
+              78.168818,
+              20.559485
+            ],
+            [
+              78.16927,
+              20.559399
+            ],
+            [
+              78.169905,
+              20.559277
+            ],
+            [
+              78.170842,
+              20.559123
+            ],
+            [
+              78.172239,
+              20.558868
+            ],
+            [
+              78.173219,
+              20.558693
+            ],
+            [
+              78.17429,
+              20.558525
+            ],
+            [
+              78.174811,
+              20.55843
+            ],
+            [
+              78.175324,
+              20.558415
+            ],
+            [
+              78.17573,
+              20.55935
+            ],
+            [
+              78.174346,
+              20.560062
+            ],
+            [
+              78.173042,
+              20.560232
+            ],
+            [
+              78.171476,
+              20.560468
+            ],
+            [
+              78.170258,
+              20.560753
+            ],
+            [
+              78.169262,
+              20.560911
+            ],
+            [
+              78.167902,
+              20.56073
+            ],
+            [
+              78.167772,
+              20.560707
+            ],
+            [
+              78.167417,
+              20.56028
+            ],
+            [
+              78.167361,
+              20.560047
+            ],
+            [
+              78.167765,
+              20.559985
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Ward 3",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Babhulgaon",
+        "parent_municipality_local": "Babhulgaon",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0621,
+        "perimeter_km": 1.9342,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900358",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Babhulgaon",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.167235,
+              20.559569
+            ],
+            [
+              78.167139,
+              20.559078
+            ],
+            [
+              78.167378,
+              20.559034
+            ],
+            [
+              78.167711,
+              20.558973
+            ],
+            [
+              78.167986,
+              20.558926
+            ],
+            [
+              78.168055,
+              20.558923
+            ],
+            [
+              78.168142,
+              20.559456
+            ],
+            [
+              78.168159,
+              20.559468
+            ],
+            [
+              78.168421,
+              20.559419
+            ],
+            [
+              78.168368,
+              20.559037
+            ],
+            [
+              78.168348,
+              20.55885
+            ],
+            [
+              78.169498,
+              20.558649
+            ],
+            [
+              78.170954,
+              20.558393
+            ],
+            [
+              78.171558,
+              20.558283
+            ],
+            [
+              78.172122,
+              20.558186
+            ],
+            [
+              78.172503,
+              20.558108
+            ],
+            [
+              78.172882,
+              20.558045
+            ],
+            [
+              78.173292,
+              20.557968
+            ],
+            [
+              78.173913,
+              20.557858
+            ],
+            [
+              78.173998,
+              20.557834
+            ],
+            [
+              78.174247,
+              20.557746
+            ],
+            [
+              78.174516,
+              20.557636
+            ],
+            [
+              78.174719,
+              20.558304
+            ],
+            [
+              78.174801,
+              20.558416
+            ],
+            [
+              78.174574,
+              20.558461
+            ],
+            [
+              78.173165,
+              20.558688
+            ],
+            [
+              78.172483,
+              20.558817
+            ],
+            [
+              78.17201,
+              20.5589
+            ],
+            [
+              78.170844,
+              20.559114
+            ],
+            [
+              78.169795,
+              20.559285
+            ],
+            [
+              78.168817,
+              20.559475
+            ],
+            [
+              78.168198,
+              20.559617
+            ],
+            [
+              78.16826,
+              20.559871
+            ],
+            [
+              78.167748,
+              20.559975
+            ],
+            [
+              78.167435,
+              20.560021
+            ],
+            [
+              78.167355,
+              20.560027
+            ],
+            [
+              78.167235,
+              20.559569
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Ward 4",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Babhulgaon",
+        "parent_municipality_local": "Babhulgaon",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0401,
+        "perimeter_km": 1.8199,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900358",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Babhulgaon",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.167068,
+              20.558695
+            ],
+            [
+              78.167035,
+              20.558526
+            ],
+            [
+              78.167523,
+              20.558471
+            ],
+            [
+              78.168433,
+              20.558362
+            ],
+            [
+              78.169572,
+              20.558227
+            ],
+            [
+              78.170565,
+              20.55801
+            ],
+            [
+              78.171788,
+              20.557784
+            ],
+            [
+              78.173496,
+              20.557477
+            ],
+            [
+              78.174016,
+              20.557319
+            ],
+            [
+              78.174434,
+              20.557106
+            ],
+            [
+              78.1745,
+              20.557423
+            ],
+            [
+              78.174515,
+              20.557627
+            ],
+            [
+              78.173927,
+              20.55784
+            ],
+            [
+              78.170942,
+              20.558366
+            ],
+            [
+              78.168333,
+              20.558839
+            ],
+            [
+              78.168403,
+              20.559408
+            ],
+            [
+              78.168151,
+              20.559453
+            ],
+            [
+              78.168069,
+              20.558905
+            ],
+            [
+              78.167494,
+              20.558999
+            ],
+            [
+              78.167137,
+              20.559069
+            ],
+            [
+              78.167068,
+              20.558695
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Ward 5",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Babhulgaon",
+        "parent_municipality_local": "Babhulgaon",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1499,
+        "perimeter_km": 2.0632,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900358",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Babhulgaon",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.166546,
+              20.558567
+            ],
+            [
+              78.166252,
+              20.557295
+            ],
+            [
+              78.166427,
+              20.556816
+            ],
+            [
+              78.167096,
+              20.556116
+            ],
+            [
+              78.167195,
+              20.556167
+            ],
+            [
+              78.167869,
+              20.55604
+            ],
+            [
+              78.16804,
+              20.556716
+            ],
+            [
+              78.16859,
+              20.556665
+            ],
+            [
+              78.169252,
+              20.556574
+            ],
+            [
+              78.170213,
+              20.55648
+            ],
+            [
+              78.171276,
+              20.556358
+            ],
+            [
+              78.172651,
+              20.556206
+            ],
+            [
+              78.174098,
+              20.556036
+            ],
+            [
+              78.17434,
+              20.556716
+            ],
+            [
+              78.174418,
+              20.557092
+            ],
+            [
+              78.174095,
+              20.557263
+            ],
+            [
+              78.174018,
+              20.557301
+            ],
+            [
+              78.173425,
+              20.557463
+            ],
+            [
+              78.170879,
+              20.557922
+            ],
+            [
+              78.169563,
+              20.558207
+            ],
+            [
+              78.166546,
+              20.558567
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Ward 6",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Babhulgaon",
+        "parent_municipality_local": "Babhulgaon",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0615,
+        "perimeter_km": 1.4633,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900358",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Babhulgaon",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.169226,
+              20.555774
+            ],
+            [
+              78.17004,
+              20.555625
+            ],
+            [
+              78.171159,
+              20.555494
+            ],
+            [
+              78.172623,
+              20.55524
+            ],
+            [
+              78.173825,
+              20.554985
+            ],
+            [
+              78.173877,
+              20.555157
+            ],
+            [
+              78.174089,
+              20.555421
+            ],
+            [
+              78.174131,
+              20.555768
+            ],
+            [
+              78.174086,
+              20.556015
+            ],
+            [
+              78.17253,
+              20.55621
+            ],
+            [
+              78.172366,
+              20.556224
+            ],
+            [
+              78.170209,
+              20.556464
+            ],
+            [
+              78.169288,
+              20.55655
+            ],
+            [
+              78.168056,
+              20.556701
+            ],
+            [
+              78.168006,
+              20.556495
+            ],
+            [
+              78.167883,
+              20.55603
+            ],
+            [
+              78.169226,
+              20.555774
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Ward 7",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Babhulgaon",
+        "parent_municipality_local": "Babhulgaon",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0786,
+        "perimeter_km": 1.6528,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900358",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Babhulgaon",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.167196,
+              20.55615
+            ],
+            [
+              78.167105,
+              20.556096
+            ],
+            [
+              78.167339,
+              20.5558
+            ],
+            [
+              78.168846,
+              20.55515
+            ],
+            [
+              78.170467,
+              20.554514
+            ],
+            [
+              78.171787,
+              20.553979
+            ],
+            [
+              78.172426,
+              20.553681
+            ],
+            [
+              78.173407,
+              20.553231
+            ],
+            [
+              78.173886,
+              20.554946
+            ],
+            [
+              78.172833,
+              20.555174
+            ],
+            [
+              78.171198,
+              20.555461
+            ],
+            [
+              78.170145,
+              20.555577
+            ],
+            [
+              78.167196,
+              20.55615
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Ward 8",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Babhulgaon",
+        "parent_municipality_local": "Babhulgaon",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1379,
+        "perimeter_km": 1.9171,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900358",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Babhulgaon",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.167002,
+              20.556169
+            ],
+            [
+              78.166761,
+              20.555796
+            ],
+            [
+              78.166513,
+              20.555809
+            ],
+            [
+              78.166392,
+              20.555484
+            ],
+            [
+              78.166,
+              20.554303
+            ],
+            [
+              78.166044,
+              20.554222
+            ],
+            [
+              78.166296,
+              20.554217
+            ],
+            [
+              78.16665,
+              20.554117
+            ],
+            [
+              78.167153,
+              20.553984
+            ],
+            [
+              78.167554,
+              20.553807
+            ],
+            [
+              78.168023,
+              20.553634
+            ],
+            [
+              78.168705,
+              20.553393
+            ],
+            [
+              78.169539,
+              20.553101
+            ],
+            [
+              78.170579,
+              20.552749
+            ],
+            [
+              78.171431,
+              20.552403
+            ],
+            [
+              78.171877,
+              20.552315
+            ],
+            [
+              78.172459,
+              20.552176
+            ],
+            [
+              78.172886,
+              20.552101
+            ],
+            [
+              78.173155,
+              20.552088
+            ],
+            [
+              78.173198,
+              20.55232
+            ],
+            [
+              78.173407,
+              20.553192
+            ],
+            [
+              78.172894,
+              20.553426
+            ],
+            [
+              78.17201,
+              20.553859
+            ],
+            [
+              78.170897,
+              20.554318
+            ],
+            [
+              78.169891,
+              20.554711
+            ],
+            [
+              78.168931,
+              20.55509
+            ],
+            [
+              78.168179,
+              20.555411
+            ],
+            [
+              78.167648,
+              20.555651
+            ],
+            [
+              78.167334,
+              20.555787
+            ],
+            [
+              78.167002,
+              20.556169
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Ward 9",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Babhulgaon",
+        "parent_municipality_local": "Babhulgaon",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0112,
+        "perimeter_km": 0.4844,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900358",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Babhulgaon",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.16697,
+              20.556227
+            ],
+            [
+              78.166412,
+              20.556807
+            ],
+            [
+              78.166222,
+              20.557306
+            ],
+            [
+              78.16567,
+              20.557457
+            ],
+            [
+              78.165397,
+              20.556469
+            ],
+            [
+              78.16697,
+              20.556227
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Ward 10",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Babhulgaon",
+        "parent_municipality_local": "Babhulgaon",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0153,
+        "perimeter_km": 0.4922,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900358",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Babhulgaon",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.164574,
+              20.557768
+            ],
+            [
+              78.164322,
+              20.557145
+            ],
+            [
+              78.164176,
+              20.556636
+            ],
+            [
+              78.164978,
+              20.556516
+            ],
+            [
+              78.165386,
+              20.556459
+            ],
+            [
+              78.165654,
+              20.557464
+            ],
+            [
+              78.164574,
+              20.557768
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Ward 11",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Babhulgaon",
+        "parent_municipality_local": "Babhulgaon",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0097,
+        "perimeter_km": 0.4488,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900358",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Babhulgaon",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.163372,
+              20.558104
+            ],
+            [
+              78.163301,
+              20.557578
+            ],
+            [
+              78.163258,
+              20.5572
+            ],
+            [
+              78.163439,
+              20.556984
+            ],
+            [
+              78.163833,
+              20.557407
+            ],
+            [
+              78.164331,
+              20.557193
+            ],
+            [
+              78.164563,
+              20.557775
+            ],
+            [
+              78.163372,
+              20.558104
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Ward 12",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Babhulgaon",
+        "parent_municipality_local": "Babhulgaon",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.2937,
+        "perimeter_km": 5.7811,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900358",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Babhulgaon",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.149991,
+              20.557612
+            ],
+            [
+              78.149806,
+              20.555079
+            ],
+            [
+              78.149755,
+              20.554505
+            ],
+            [
+              78.150991,
+              20.55438
+            ],
+            [
+              78.153163,
+              20.554113
+            ],
+            [
+              78.154405,
+              20.55387
+            ],
+            [
+              78.154527,
+              20.552951
+            ],
+            [
+              78.158049,
+              20.553801
+            ],
+            [
+              78.159185,
+              20.554245
+            ],
+            [
+              78.161081,
+              20.554655
+            ],
+            [
+              78.161453,
+              20.556748
+            ],
+            [
+              78.161524,
+              20.557484
+            ],
+            [
+              78.161322,
+              20.558051
+            ],
+            [
+              78.161469,
+              20.558894
+            ],
+            [
+              78.16292,
+              20.559327
+            ],
+            [
+              78.163577,
+              20.561426
+            ],
+            [
+              78.164081,
+              20.562253
+            ],
+            [
+              78.16437,
+              20.563638
+            ],
+            [
+              78.165076,
+              20.56491
+            ],
+            [
+              78.1641,
+              20.564646
+            ],
+            [
+              78.163115,
+              20.565338
+            ],
+            [
+              78.162392,
+              20.564345
+            ],
+            [
+              78.162436,
+              20.563409
+            ],
+            [
+              78.161658,
+              20.563375
+            ],
+            [
+              78.161089,
+              20.562792
+            ],
+            [
+              78.160658,
+              20.562757
+            ],
+            [
+              78.160162,
+              20.562992
+            ],
+            [
+              78.159227,
+              20.563053
+            ],
+            [
+              78.158575,
+              20.562573
+            ],
+            [
+              78.158607,
+              20.562096
+            ],
+            [
+              78.158346,
+              20.561947
+            ],
+            [
+              78.157817,
+              20.561391
+            ],
+            [
+              78.157249,
+              20.561073
+            ],
+            [
+              78.156641,
+              20.561128
+            ],
+            [
+              78.156113,
+              20.561014
+            ],
+            [
+              78.155503,
+              20.560925
+            ],
+            [
+              78.155006,
+              20.560838
+            ],
+            [
+              78.154251,
+              20.561968
+            ],
+            [
+              78.152988,
+              20.561971
+            ],
+            [
+              78.152264,
+              20.56262
+            ],
+            [
+              78.151646,
+              20.562526
+            ],
+            [
+              78.151009,
+              20.562314
+            ],
+            [
+              78.150315,
+              20.562162
+            ],
+            [
+              78.14935,
+              20.561951
+            ],
+            [
+              78.149089,
+              20.561719
+            ],
+            [
+              78.148612,
+              20.561452
+            ],
+            [
+              78.147995,
+              20.559939
+            ],
+            [
+              78.147519,
+              20.559803
+            ],
+            [
+              78.147482,
+              20.55893
+            ],
+            [
+              78.148435,
+              20.558502
+            ],
+            [
+              78.148573,
+              20.558159
+            ],
+            [
+              78.149135,
+              20.557817
+            ],
+            [
+              78.149621,
+              20.557638
+            ],
+            [
+              78.149991,
+              20.557612
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Ward 13",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Babhulgaon",
+        "parent_municipality_local": "Babhulgaon",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.5497,
+        "perimeter_km": 9.1321,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900358",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Babhulgaon",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.149633,
+              20.55247
+            ],
+            [
+              78.1512,
+              20.552582
+            ],
+            [
+              78.151291,
+              20.551919
+            ],
+            [
+              78.151566,
+              20.551958
+            ],
+            [
+              78.151791,
+              20.550938
+            ],
+            [
+              78.152686,
+              20.55094
+            ],
+            [
+              78.154276,
+              20.551454
+            ],
+            [
+              78.155245,
+              20.551428
+            ],
+            [
+              78.156086,
+              20.551182
+            ],
+            [
+              78.15576,
+              20.549798
+            ],
+            [
+              78.15549,
+              20.548931
+            ],
+            [
+              78.155334,
+              20.548508
+            ],
+            [
+              78.155081,
+              20.548027
+            ],
+            [
+              78.154913,
+              20.54747
+            ],
+            [
+              78.15411,
+              20.547118
+            ],
+            [
+              78.152735,
+              20.547233
+            ],
+            [
+              78.151919,
+              20.547701
+            ],
+            [
+              78.150629,
+              20.547692
+            ],
+            [
+              78.149152,
+              20.547536
+            ],
+            [
+              78.147843,
+              20.547338
+            ],
+            [
+              78.147321,
+              20.547443
+            ],
+            [
+              78.146643,
+              20.547077
+            ],
+            [
+              78.146008,
+              20.545362
+            ],
+            [
+              78.145802,
+              20.543815
+            ],
+            [
+              78.14548,
+              20.541028
+            ],
+            [
+              78.14798,
+              20.540068
+            ],
+            [
+              78.147894,
+              20.538657
+            ],
+            [
+              78.148366,
+              20.538294
+            ],
+            [
+              78.149377,
+              20.538228
+            ],
+            [
+              78.150368,
+              20.538595
+            ],
+            [
+              78.150969,
+              20.539359
+            ],
+            [
+              78.151065,
+              20.539673
+            ],
+            [
+              78.151567,
+              20.539951
+            ],
+            [
+              78.152065,
+              20.5405
+            ],
+            [
+              78.153064,
+              20.540696
+            ],
+            [
+              78.154238,
+              20.540986
+            ],
+            [
+              78.154449,
+              20.5409
+            ],
+            [
+              78.15473,
+              20.540752
+            ],
+            [
+              78.155321,
+              20.540422
+            ],
+            [
+              78.155658,
+              20.541013
+            ],
+            [
+              78.156254,
+              20.542502
+            ],
+            [
+              78.157004,
+              20.543587
+            ],
+            [
+              78.157047,
+              20.54462
+            ],
+            [
+              78.156094,
+              20.544586
+            ],
+            [
+              78.155633,
+              20.54549
+            ],
+            [
+              78.155825,
+              20.54727
+            ],
+            [
+              78.156611,
+              20.547152
+            ],
+            [
+              78.156592,
+              20.546606
+            ],
+            [
+              78.15862,
+              20.546323
+            ],
+            [
+              78.159445,
+              20.55001
+            ],
+            [
+              78.160828,
+              20.549993
+            ],
+            [
+              78.161353,
+              20.550498
+            ],
+            [
+              78.161892,
+              20.551669
+            ],
+            [
+              78.161953,
+              20.55216
+            ],
+            [
+              78.162186,
+              20.553336
+            ],
+            [
+              78.162835,
+              20.554303
+            ],
+            [
+              78.163404,
+              20.554536
+            ],
+            [
+              78.163451,
+              20.555121
+            ],
+            [
+              78.163605,
+              20.555655
+            ],
+            [
+              78.163279,
+              20.556735
+            ],
+            [
+              78.163421,
+              20.556956
+            ],
+            [
+              78.163242,
+              20.557198
+            ],
+            [
+              78.163354,
+              20.558095
+            ],
+            [
+              78.161575,
+              20.557465
+            ],
+            [
+              78.161481,
+              20.556709
+            ],
+            [
+              78.161101,
+              20.55464
+            ],
+            [
+              78.159136,
+              20.554207
+            ],
+            [
+              78.158103,
+              20.553758
+            ],
+            [
+              78.156463,
+              20.553351
+            ],
+            [
+              78.154486,
+              20.552897
+            ],
+            [
+              78.154381,
+              20.553836
+            ],
+            [
+              78.153207,
+              20.554073
+            ],
+            [
+              78.151494,
+              20.554284
+            ],
+            [
+              78.149611,
+              20.554496
+            ],
+            [
+              78.149633,
+              20.55247
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Ward 14",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Babhulgaon",
+        "parent_municipality_local": "Babhulgaon",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0183,
+        "perimeter_km": 0.5853,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900358",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Babhulgaon",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.1633,
+              20.556735
+            ],
+            [
+              78.163619,
+              20.555655
+            ],
+            [
+              78.164204,
+              20.555608
+            ],
+            [
+              78.16435,
+              20.555599
+            ],
+            [
+              78.164458,
+              20.555589
+            ],
+            [
+              78.164477,
+              20.555877
+            ],
+            [
+              78.164609,
+              20.556259
+            ],
+            [
+              78.164667,
+              20.556556
+            ],
+            [
+              78.164164,
+              20.556627
+            ],
+            [
+              78.164318,
+              20.557185
+            ],
+            [
+              78.163836,
+              20.557388
+            ],
+            [
+              78.16346,
+              20.556978
+            ],
+            [
+              78.1633,
+              20.556735
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Ward 15",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Babhulgaon",
+        "parent_municipality_local": "Babhulgaon",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0171,
+        "perimeter_km": 0.6768,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900358",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Babhulgaon",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.164677,
+              20.55655
+            ],
+            [
+              78.164617,
+              20.55625
+            ],
+            [
+              78.164484,
+              20.555875
+            ],
+            [
+              78.164475,
+              20.555578
+            ],
+            [
+              78.164372,
+              20.555584
+            ],
+            [
+              78.163626,
+              20.55564
+            ],
+            [
+              78.163471,
+              20.55513
+            ],
+            [
+              78.163747,
+              20.555186
+            ],
+            [
+              78.164323,
+              20.555107
+            ],
+            [
+              78.164945,
+              20.554857
+            ],
+            [
+              78.16501,
+              20.55493
+            ],
+            [
+              78.165167,
+              20.555707
+            ],
+            [
+              78.165209,
+              20.555726
+            ],
+            [
+              78.165378,
+              20.556441
+            ],
+            [
+              78.164677,
+              20.55655
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Ward 16",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Babhulgaon",
+        "parent_municipality_local": "Babhulgaon",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0095,
+        "perimeter_km": 0.4605,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900358",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Babhulgaon",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.165397,
+              20.556459
+            ],
+            [
+              78.165228,
+              20.555734
+            ],
+            [
+              78.165769,
+              20.555786
+            ],
+            [
+              78.166515,
+              20.555878
+            ],
+            [
+              78.166539,
+              20.555832
+            ],
+            [
+              78.166752,
+              20.555813
+            ],
+            [
+              78.166974,
+              20.556193
+            ],
+            [
+              78.165397,
+              20.556459
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "Ward 17",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Babhulgaon",
+        "parent_municipality_local": "Babhulgaon",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0159,
+        "perimeter_km": 0.5223,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900358",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Babhulgaon",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.165187,
+              20.555703
+            ],
+            [
+              78.165018,
+              20.554917
+            ],
+            [
+              78.164962,
+              20.55485
+            ],
+            [
+              78.165991,
+              20.554424
+            ],
+            [
+              78.166511,
+              20.555858
+            ],
+            [
+              78.165187,
+              20.555703
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

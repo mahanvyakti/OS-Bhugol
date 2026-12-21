@@ -1,0 +1,2723 @@
+{
+  "type": "FeatureCollection",
+  "name": "Tumsar Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Ward 1",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Tumsar",
+        "parent_municipality_local": "Tumsar",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1401,
+        "perimeter_km": 1.5322,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802712",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Tumsar",
+        "district_mr": "भंडारा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.742095,
+              21.390037
+            ],
+            [
+              79.743031,
+              21.389528
+            ],
+            [
+              79.743783,
+              21.389424
+            ],
+            [
+              79.744103,
+              21.390861
+            ],
+            [
+              79.744968,
+              21.392603
+            ],
+            [
+              79.742954,
+              21.393169
+            ],
+            [
+              79.741522,
+              21.393409
+            ],
+            [
+              79.739577,
+              21.392237
+            ],
+            [
+              79.742095,
+              21.390037
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Ward 2",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Tumsar",
+        "parent_municipality_local": "Tumsar",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0765,
+        "perimeter_km": 1.377,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802712",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Tumsar",
+        "district_mr": "भंडारा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.744065,
+              21.390773
+            ],
+            [
+              79.743817,
+              21.389422
+            ],
+            [
+              79.744162,
+              21.389277
+            ],
+            [
+              79.745263,
+              21.38941
+            ],
+            [
+              79.747153,
+              21.389423
+            ],
+            [
+              79.747677,
+              21.389398
+            ],
+            [
+              79.747838,
+              21.389895
+            ],
+            [
+              79.747392,
+              21.390491
+            ],
+            [
+              79.745236,
+              21.391385
+            ],
+            [
+              79.745156,
+              21.392938
+            ],
+            [
+              79.745036,
+              21.392547
+            ],
+            [
+              79.744065,
+              21.390773
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Ward 3",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Tumsar",
+        "parent_municipality_local": "Tumsar",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1602,
+        "perimeter_km": 2.3401,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802712",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Tumsar",
+        "district_mr": "भंडारा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.745269,
+              21.392898
+            ],
+            [
+              79.745312,
+              21.391414
+            ],
+            [
+              79.747373,
+              21.390417
+            ],
+            [
+              79.747818,
+              21.389905
+            ],
+            [
+              79.74776,
+              21.389341
+            ],
+            [
+              79.748288,
+              21.389158
+            ],
+            [
+              79.748853,
+              21.388634
+            ],
+            [
+              79.749512,
+              21.388101
+            ],
+            [
+              79.750129,
+              21.387039
+            ],
+            [
+              79.750474,
+              21.386786
+            ],
+            [
+              79.750855,
+              21.386772
+            ],
+            [
+              79.751482,
+              21.386638
+            ],
+            [
+              79.751798,
+              21.386521
+            ],
+            [
+              79.75217,
+              21.386291
+            ],
+            [
+              79.75274,
+              21.388688
+            ],
+            [
+              79.750071,
+              21.389347
+            ],
+            [
+              79.748155,
+              21.391368
+            ],
+            [
+              79.745269,
+              21.392898
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Ward 4",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Tumsar",
+        "parent_municipality_local": "Tumsar",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1118,
+        "perimeter_km": 1.5005,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802712",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Tumsar",
+        "district_mr": "भंडारा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.75284,
+              21.388684
+            ],
+            [
+              79.752185,
+              21.386294
+            ],
+            [
+              79.752662,
+              21.38657
+            ],
+            [
+              79.753651,
+              21.386427
+            ],
+            [
+              79.753986,
+              21.386325
+            ],
+            [
+              79.754331,
+              21.386238
+            ],
+            [
+              79.754752,
+              21.386319
+            ],
+            [
+              79.75573,
+              21.386461
+            ],
+            [
+              79.756505,
+              21.386765
+            ],
+            [
+              79.757086,
+              21.387103
+            ],
+            [
+              79.757385,
+              21.387447
+            ],
+            [
+              79.75782,
+              21.388449
+            ],
+            [
+              79.755919,
+              21.388434
+            ],
+            [
+              79.755101,
+              21.388458
+            ],
+            [
+              79.75383,
+              21.388564
+            ],
+            [
+              79.75284,
+              21.388684
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Ward 5",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Tumsar",
+        "parent_municipality_local": "Tumsar",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0633,
+        "perimeter_km": 1.1023,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802712",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Tumsar",
+        "district_mr": "भंडारा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.748946,
+              21.385972
+            ],
+            [
+              79.749053,
+              21.384933
+            ],
+            [
+              79.74953,
+              21.384972
+            ],
+            [
+              79.74996,
+              21.384839
+            ],
+            [
+              79.75018,
+              21.385
+            ],
+            [
+              79.750456,
+              21.385057
+            ],
+            [
+              79.750754,
+              21.384502
+            ],
+            [
+              79.751433,
+              21.384082
+            ],
+            [
+              79.751775,
+              21.38477
+            ],
+            [
+              79.751819,
+              21.385833
+            ],
+            [
+              79.752128,
+              21.386339
+            ],
+            [
+              79.751813,
+              21.386555
+            ],
+            [
+              79.75121,
+              21.386657
+            ],
+            [
+              79.750603,
+              21.386774
+            ],
+            [
+              79.750101,
+              21.387012
+            ],
+            [
+              79.749773,
+              21.386952
+            ],
+            [
+              79.749588,
+              21.386468
+            ],
+            [
+              79.749354,
+              21.38607
+            ],
+            [
+              79.748946,
+              21.385972
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Ward 6",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Tumsar",
+        "parent_municipality_local": "Tumsar",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0892,
+        "perimeter_km": 1.7898,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802712",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Tumsar",
+        "district_mr": "भंडारा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.752138,
+              21.38629
+            ],
+            [
+              79.751841,
+              21.385831
+            ],
+            [
+              79.751791,
+              21.384765
+            ],
+            [
+              79.751437,
+              21.384086
+            ],
+            [
+              79.751495,
+              21.383584
+            ],
+            [
+              79.751467,
+              21.383307
+            ],
+            [
+              79.751317,
+              21.3821
+            ],
+            [
+              79.752854,
+              21.382271
+            ],
+            [
+              79.753016,
+              21.382711
+            ],
+            [
+              79.752902,
+              21.382972
+            ],
+            [
+              79.751494,
+              21.383307
+            ],
+            [
+              79.751757,
+              21.383446
+            ],
+            [
+              79.752038,
+              21.38327
+            ],
+            [
+              79.75274,
+              21.383136
+            ],
+            [
+              79.752812,
+              21.383635
+            ],
+            [
+              79.75343,
+              21.38355
+            ],
+            [
+              79.75437,
+              21.384361
+            ],
+            [
+              79.753874,
+              21.384861
+            ],
+            [
+              79.753326,
+              21.385229
+            ],
+            [
+              79.753807,
+              21.386015
+            ],
+            [
+              79.754224,
+              21.386226
+            ],
+            [
+              79.753564,
+              21.3864
+            ],
+            [
+              79.752692,
+              21.386508
+            ],
+            [
+              79.752138,
+              21.38629
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Ward 7",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Tumsar",
+        "parent_municipality_local": "Tumsar",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2125,
+        "perimeter_km": 1.9165,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802712",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Tumsar",
+        "district_mr": "भंडारा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.753819,
+              21.384952
+            ],
+            [
+              79.754126,
+              21.384745
+            ],
+            [
+              79.754467,
+              21.384437
+            ],
+            [
+              79.754565,
+              21.384353
+            ],
+            [
+              79.754863,
+              21.384205
+            ],
+            [
+              79.755132,
+              21.384105
+            ],
+            [
+              79.755405,
+              21.383897
+            ],
+            [
+              79.75567,
+              21.383457
+            ],
+            [
+              79.755828,
+              21.383051
+            ],
+            [
+              79.756162,
+              21.382716
+            ],
+            [
+              79.75631,
+              21.382665
+            ],
+            [
+              79.757017,
+              21.382449
+            ],
+            [
+              79.757263,
+              21.38234
+            ],
+            [
+              79.757594,
+              21.382362
+            ],
+            [
+              79.758581,
+              21.382592
+            ],
+            [
+              79.758843,
+              21.382615
+            ],
+            [
+              79.759321,
+              21.387408
+            ],
+            [
+              79.757734,
+              21.38696
+            ],
+            [
+              79.75708,
+              21.386927
+            ],
+            [
+              79.756411,
+              21.386671
+            ],
+            [
+              79.756015,
+              21.386563
+            ],
+            [
+              79.755493,
+              21.386317
+            ],
+            [
+              79.755077,
+              21.386257
+            ],
+            [
+              79.754643,
+              21.386197
+            ],
+            [
+              79.75422,
+              21.386174
+            ],
+            [
+              79.753857,
+              21.38596
+            ],
+            [
+              79.753633,
+              21.385646
+            ],
+            [
+              79.753459,
+              21.385194
+            ],
+            [
+              79.753819,
+              21.384952
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Ward 8",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Tumsar",
+        "parent_municipality_local": "Tumsar",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2359,
+        "perimeter_km": 2.5638,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802712",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Tumsar",
+        "district_mr": "भंडारा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.754494,
+              21.384331
+            ],
+            [
+              79.754179,
+              21.384229
+            ],
+            [
+              79.753423,
+              21.38353
+            ],
+            [
+              79.752827,
+              21.383607
+            ],
+            [
+              79.752702,
+              21.383183
+            ],
+            [
+              79.752968,
+              21.383062
+            ],
+            [
+              79.753007,
+              21.38273
+            ],
+            [
+              79.752878,
+              21.382321
+            ],
+            [
+              79.754028,
+              21.382203
+            ],
+            [
+              79.75394,
+              21.381565
+            ],
+            [
+              79.753975,
+              21.381037
+            ],
+            [
+              79.75413,
+              21.380961
+            ],
+            [
+              79.754145,
+              21.380712
+            ],
+            [
+              79.754627,
+              21.38042
+            ],
+            [
+              79.755017,
+              21.380129
+            ],
+            [
+              79.755749,
+              21.379682
+            ],
+            [
+              79.756567,
+              21.379511
+            ],
+            [
+              79.757186,
+              21.380209
+            ],
+            [
+              79.759228,
+              21.379368
+            ],
+            [
+              79.759718,
+              21.379367
+            ],
+            [
+              79.760172,
+              21.379424
+            ],
+            [
+              79.760516,
+              21.379034
+            ],
+            [
+              79.760884,
+              21.380671
+            ],
+            [
+              79.76016,
+              21.380803
+            ],
+            [
+              79.75943,
+              21.380912
+            ],
+            [
+              79.759521,
+              21.38229
+            ],
+            [
+              79.758822,
+              21.38255
+            ],
+            [
+              79.758601,
+              21.382608
+            ],
+            [
+              79.757262,
+              21.382298
+            ],
+            [
+              79.757025,
+              21.382443
+            ],
+            [
+              79.756317,
+              21.382661
+            ],
+            [
+              79.756159,
+              21.382679
+            ],
+            [
+              79.755823,
+              21.383025
+            ],
+            [
+              79.755657,
+              21.383475
+            ],
+            [
+              79.7554,
+              21.383887
+            ],
+            [
+              79.755116,
+              21.384066
+            ],
+            [
+              79.75454,
+              21.384312
+            ],
+            [
+              79.754494,
+              21.384331
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Ward 9",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Tumsar",
+        "parent_municipality_local": "Tumsar",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1377,
+        "perimeter_km": 1.7428,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802712",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Tumsar",
+        "district_mr": "भंडारा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.751347,
+              21.382105
+            ],
+            [
+              79.751227,
+              21.381365
+            ],
+            [
+              79.751034,
+              21.380391
+            ],
+            [
+              79.751028,
+              21.380102
+            ],
+            [
+              79.750939,
+              21.379552
+            ],
+            [
+              79.750899,
+              21.379268
+            ],
+            [
+              79.751506,
+              21.37926
+            ],
+            [
+              79.751997,
+              21.379098
+            ],
+            [
+              79.752276,
+              21.379125
+            ],
+            [
+              79.752474,
+              21.379115
+            ],
+            [
+              79.752866,
+              21.379116
+            ],
+            [
+              79.753375,
+              21.37913
+            ],
+            [
+              79.753805,
+              21.37912
+            ],
+            [
+              79.754171,
+              21.379108
+            ],
+            [
+              79.754188,
+              21.378782
+            ],
+            [
+              79.754457,
+              21.378732
+            ],
+            [
+              79.754764,
+              21.37867
+            ],
+            [
+              79.755155,
+              21.378574
+            ],
+            [
+              79.755417,
+              21.378573
+            ],
+            [
+              79.755786,
+              21.378557
+            ],
+            [
+              79.756032,
+              21.378566
+            ],
+            [
+              79.756195,
+              21.378635
+            ],
+            [
+              79.756431,
+              21.378982
+            ],
+            [
+              79.756538,
+              21.379406
+            ],
+            [
+              79.755727,
+              21.379657
+            ],
+            [
+              79.754144,
+              21.380652
+            ],
+            [
+              79.754074,
+              21.38096
+            ],
+            [
+              79.753925,
+              21.38109
+            ],
+            [
+              79.75392,
+              21.381543
+            ],
+            [
+              79.754008,
+              21.382172
+            ],
+            [
+              79.753362,
+              21.382223
+            ],
+            [
+              79.752943,
+              21.382241
+            ],
+            [
+              79.752199,
+              21.382202
+            ],
+            [
+              79.751705,
+              21.382117
+            ],
+            [
+              79.751347,
+              21.382105
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Ward 10",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Tumsar",
+        "parent_municipality_local": "Tumsar",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1889,
+        "perimeter_km": 1.8273,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802712",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Tumsar",
+        "district_mr": "भंडारा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.752017,
+              21.37908
+            ],
+            [
+              79.751998,
+              21.37771
+            ],
+            [
+              79.751857,
+              21.377704
+            ],
+            [
+              79.751831,
+              21.376382
+            ],
+            [
+              79.751878,
+              21.376116
+            ],
+            [
+              79.751951,
+              21.375401
+            ],
+            [
+              79.752857,
+              21.37307
+            ],
+            [
+              79.755145,
+              21.375269
+            ],
+            [
+              79.755723,
+              21.37797
+            ],
+            [
+              79.755784,
+              21.378306
+            ],
+            [
+              79.755687,
+              21.37854
+            ],
+            [
+              79.755146,
+              21.378564
+            ],
+            [
+              79.754762,
+              21.378625
+            ],
+            [
+              79.754473,
+              21.378699
+            ],
+            [
+              79.754133,
+              21.378756
+            ],
+            [
+              79.75416,
+              21.379064
+            ],
+            [
+              79.752905,
+              21.379085
+            ],
+            [
+              79.752487,
+              21.379101
+            ],
+            [
+              79.752236,
+              21.379085
+            ],
+            [
+              79.752017,
+              21.37908
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Ward 11",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Tumsar",
+        "parent_municipality_local": "Tumsar",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2391,
+        "perimeter_km": 2.5454,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802712",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Tumsar",
+        "district_mr": "भंडारा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.751393,
+              21.38291
+            ],
+            [
+              79.750084,
+              21.382647
+            ],
+            [
+              79.749258,
+              21.382284
+            ],
+            [
+              79.748322,
+              21.381866
+            ],
+            [
+              79.746394,
+              21.380967
+            ],
+            [
+              79.745504,
+              21.380536
+            ],
+            [
+              79.749074,
+              21.378022
+            ],
+            [
+              79.750317,
+              21.37717
+            ],
+            [
+              79.751187,
+              21.376332
+            ],
+            [
+              79.751813,
+              21.375273
+            ],
+            [
+              79.751841,
+              21.377728
+            ],
+            [
+              79.751999,
+              21.3777
+            ],
+            [
+              79.752009,
+              21.379076
+            ],
+            [
+              79.750795,
+              21.379121
+            ],
+            [
+              79.750934,
+              21.380083
+            ],
+            [
+              79.751066,
+              21.380734
+            ],
+            [
+              79.751268,
+              21.382034
+            ],
+            [
+              79.751393,
+              21.38291
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Ward 12",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Tumsar",
+        "parent_municipality_local": "Tumsar",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.4405,
+        "perimeter_km": 3.0982,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802712",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Tumsar",
+        "district_mr": "भंडारा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.749239,
+              21.377752
+            ],
+            [
+              79.749251,
+              21.374868
+            ],
+            [
+              79.748923,
+              21.374492
+            ],
+            [
+              79.748471,
+              21.374417
+            ],
+            [
+              79.746582,
+              21.372993
+            ],
+            [
+              79.745563,
+              21.372111
+            ],
+            [
+              79.745206,
+              21.371778
+            ],
+            [
+              79.744618,
+              21.371433
+            ],
+            [
+              79.742765,
+              21.370053
+            ],
+            [
+              79.744481,
+              21.369092
+            ],
+            [
+              79.749128,
+              21.369166
+            ],
+            [
+              79.752588,
+              21.372183
+            ],
+            [
+              79.751773,
+              21.375148
+            ],
+            [
+              79.750978,
+              21.376281
+            ],
+            [
+              79.75015,
+              21.377092
+            ],
+            [
+              79.749239,
+              21.377752
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Ward 13",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Tumsar",
+        "parent_municipality_local": "Tumsar",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1009,
+        "perimeter_km": 1.6339,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802712",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Tumsar",
+        "district_mr": "भंडारा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.748987,
+              21.383695
+            ],
+            [
+              79.749079,
+              21.382992
+            ],
+            [
+              79.74909,
+              21.382713
+            ],
+            [
+              79.749232,
+              21.382448
+            ],
+            [
+              79.751324,
+              21.383036
+            ],
+            [
+              79.75154,
+              21.383302
+            ],
+            [
+              79.751362,
+              21.384009
+            ],
+            [
+              79.750824,
+              21.384448
+            ],
+            [
+              79.750485,
+              21.384942
+            ],
+            [
+              79.750259,
+              21.385089
+            ],
+            [
+              79.750116,
+              21.38499
+            ],
+            [
+              79.747059,
+              21.384911
+            ],
+            [
+              79.745705,
+              21.385226
+            ],
+            [
+              79.745527,
+              21.383975
+            ],
+            [
+              79.748987,
+              21.383695
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Ward 14",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Tumsar",
+        "parent_municipality_local": "Tumsar",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1881,
+        "perimeter_km": 2.0229,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802712",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Tumsar",
+        "district_mr": "भंडारा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.745399,
+              21.380639
+            ],
+            [
+              79.749183,
+              21.382428
+            ],
+            [
+              79.748971,
+              21.382662
+            ],
+            [
+              79.749073,
+              21.382993
+            ],
+            [
+              79.749037,
+              21.383623
+            ],
+            [
+              79.745536,
+              21.383934
+            ],
+            [
+              79.745517,
+              21.383904
+            ],
+            [
+              79.743185,
+              21.384096
+            ],
+            [
+              79.74303,
+              21.383895
+            ],
+            [
+              79.741723,
+              21.384314
+            ],
+            [
+              79.741062,
+              21.383719
+            ],
+            [
+              79.745399,
+              21.380639
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Ward 15",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Tumsar",
+        "parent_municipality_local": "Tumsar",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3926,
+        "perimeter_km": 2.6883,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802712",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Tumsar",
+        "district_mr": "भंडारा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.744403,
+              21.389183
+            ],
+            [
+              79.743248,
+              21.389241
+            ],
+            [
+              79.741709,
+              21.390283
+            ],
+            [
+              79.740352,
+              21.391303
+            ],
+            [
+              79.740196,
+              21.390258
+            ],
+            [
+              79.738136,
+              21.385548
+            ],
+            [
+              79.740939,
+              21.383732
+            ],
+            [
+              79.741632,
+              21.384445
+            ],
+            [
+              79.742995,
+              21.38393
+            ],
+            [
+              79.743193,
+              21.384092
+            ],
+            [
+              79.744207,
+              21.384096
+            ],
+            [
+              79.74463,
+              21.385794
+            ],
+            [
+              79.745131,
+              21.385587
+            ],
+            [
+              79.745204,
+              21.38664
+            ],
+            [
+              79.745276,
+              21.387069
+            ],
+            [
+              79.74541,
+              21.388087
+            ],
+            [
+              79.745453,
+              21.388813
+            ],
+            [
+              79.74544,
+              21.389254
+            ],
+            [
+              79.744403,
+              21.389183
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Ward 16",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Tumsar",
+        "parent_municipality_local": "Tumsar",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.209,
+        "perimeter_km": 2.1257,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802712",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Tumsar",
+        "district_mr": "भंडारा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.744332,
+              21.384121
+            ],
+            [
+              79.745467,
+              21.38399
+            ],
+            [
+              79.74572,
+              21.385215
+            ],
+            [
+              79.747306,
+              21.384879
+            ],
+            [
+              79.749023,
+              21.384942
+            ],
+            [
+              79.748957,
+              21.38596
+            ],
+            [
+              79.749324,
+              21.386118
+            ],
+            [
+              79.749854,
+              21.386995
+            ],
+            [
+              79.750116,
+              21.387103
+            ],
+            [
+              79.749786,
+              21.387677
+            ],
+            [
+              79.748114,
+              21.389171
+            ],
+            [
+              79.747469,
+              21.389309
+            ],
+            [
+              79.74554,
+              21.389202
+            ],
+            [
+              79.745329,
+              21.387188
+            ],
+            [
+              79.745181,
+              21.385558
+            ],
+            [
+              79.744631,
+              21.385725
+            ],
+            [
+              79.744332,
+              21.384121
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "Ward 17",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Tumsar",
+        "parent_municipality_local": "Tumsar",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.5736,
+        "perimeter_km": 3.6932,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802712",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Tumsar",
+        "district_mr": "भंडारा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.735384,
+              21.387473
+            ],
+            [
+              79.73224,
+              21.382338
+            ],
+            [
+              79.732229,
+              21.381544
+            ],
+            [
+              79.73352,
+              21.38132
+            ],
+            [
+              79.735293,
+              21.381242
+            ],
+            [
+              79.736194,
+              21.381059
+            ],
+            [
+              79.736946,
+              21.380906
+            ],
+            [
+              79.737486,
+              21.380823
+            ],
+            [
+              79.738231,
+              21.381039
+            ],
+            [
+              79.739186,
+              21.381158
+            ],
+            [
+              79.739756,
+              21.381225
+            ],
+            [
+              79.73981,
+              21.381266
+            ],
+            [
+              79.741046,
+              21.378427
+            ],
+            [
+              79.741084,
+              21.378428
+            ],
+            [
+              79.741812,
+              21.378516
+            ],
+            [
+              79.742649,
+              21.378818
+            ],
+            [
+              79.743436,
+              21.37939
+            ],
+            [
+              79.74378,
+              21.379727
+            ],
+            [
+              79.744646,
+              21.38027
+            ],
+            [
+              79.7454,
+              21.380584
+            ],
+            [
+              79.735384,
+              21.387473
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 18,
+        "ward_name_en": "Ward 18",
+        "ward_name_mr": "प्रभाग १८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Tumsar",
+        "parent_municipality_local": "Tumsar",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3209,
+        "perimeter_km": 2.471,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802712",
+        "sbm_ward_code": "18",
+        "name": "Ward18",
+        "parent_municipality_mr": "Tumsar",
+        "district_mr": "भंडारा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.732249,
+              21.381356
+            ],
+            [
+              79.732218,
+              21.378705
+            ],
+            [
+              79.734145,
+              21.378358
+            ],
+            [
+              79.734302,
+              21.378191
+            ],
+            [
+              79.736538,
+              21.37755
+            ],
+            [
+              79.738408,
+              21.37662
+            ],
+            [
+              79.739604,
+              21.37763
+            ],
+            [
+              79.740994,
+              21.378364
+            ],
+            [
+              79.741072,
+              21.378371
+            ],
+            [
+              79.740385,
+              21.380028
+            ],
+            [
+              79.739895,
+              21.381255
+            ],
+            [
+              79.738231,
+              21.381047
+            ],
+            [
+              79.737438,
+              21.380784
+            ],
+            [
+              79.73692,
+              21.380902
+            ],
+            [
+              79.736252,
+              21.380977
+            ],
+            [
+              79.73541,
+              21.381159
+            ],
+            [
+              79.733723,
+              21.381226
+            ],
+            [
+              79.732249,
+              21.381356
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 19,
+        "ward_name_en": "Ward 19",
+        "ward_name_mr": "प्रभाग १९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Tumsar",
+        "parent_municipality_local": "Tumsar",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2353,
+        "perimeter_km": 1.9357,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802712",
+        "sbm_ward_code": "19",
+        "name": "Ward19",
+        "parent_municipality_mr": "Tumsar",
+        "district_mr": "भंडारा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.745388,
+              21.380579
+            ],
+            [
+              79.744715,
+              21.380294
+            ],
+            [
+              79.743963,
+              21.379783
+            ],
+            [
+              79.744089,
+              21.379403
+            ],
+            [
+              79.744154,
+              21.379094
+            ],
+            [
+              79.744208,
+              21.378433
+            ],
+            [
+              79.744236,
+              21.377649
+            ],
+            [
+              79.744222,
+              21.376917
+            ],
+            [
+              79.744219,
+              21.376611
+            ],
+            [
+              79.74422,
+              21.376301
+            ],
+            [
+              79.74422,
+              21.376033
+            ],
+            [
+              79.744557,
+              21.375913
+            ],
+            [
+              79.747581,
+              21.374924
+            ],
+            [
+              79.748367,
+              21.374651
+            ],
+            [
+              79.748843,
+              21.374702
+            ],
+            [
+              79.749039,
+              21.375
+            ],
+            [
+              79.749018,
+              21.376814
+            ],
+            [
+              79.749009,
+              21.3779
+            ],
+            [
+              79.745388,
+              21.380579
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 20,
+        "ward_name_en": "Ward 20",
+        "ward_name_mr": "प्रभाग २०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Tumsar",
+        "parent_municipality_local": "Tumsar",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0932,
+        "perimeter_km": 1.4239,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802712",
+        "sbm_ward_code": "20",
+        "name": "Ward20",
+        "parent_municipality_mr": "Tumsar",
+        "district_mr": "भंडारा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.743933,
+              21.379681
+            ],
+            [
+              79.743654,
+              21.37953
+            ],
+            [
+              79.74266,
+              21.378727
+            ],
+            [
+              79.741838,
+              21.3785
+            ],
+            [
+              79.741032,
+              21.378289
+            ],
+            [
+              79.740302,
+              21.378019
+            ],
+            [
+              79.739625,
+              21.377569
+            ],
+            [
+              79.741514,
+              21.37694
+            ],
+            [
+              79.743062,
+              21.376419
+            ],
+            [
+              79.744219,
+              21.376051
+            ],
+            [
+              79.744206,
+              21.376411
+            ],
+            [
+              79.744178,
+              21.377719
+            ],
+            [
+              79.744133,
+              21.379029
+            ],
+            [
+              79.744085,
+              21.379391
+            ],
+            [
+              79.743933,
+              21.379681
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 21,
+        "ward_name_en": "Ward 21",
+        "ward_name_mr": "प्रभाग २१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Tumsar",
+        "parent_municipality_local": "Tumsar",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3848,
+        "perimeter_km": 2.6532,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802712",
+        "sbm_ward_code": "21",
+        "name": "Ward21",
+        "parent_municipality_mr": "Tumsar",
+        "district_mr": "भंडारा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.736941,
+              21.377326
+            ],
+            [
+              79.736594,
+              21.377434
+            ],
+            [
+              79.73429,
+              21.37811
+            ],
+            [
+              79.734067,
+              21.378267
+            ],
+            [
+              79.732221,
+              21.378591
+            ],
+            [
+              79.732174,
+              21.377365
+            ],
+            [
+              79.729692,
+              21.372419
+            ],
+            [
+              79.730412,
+              21.37092
+            ],
+            [
+              79.732061,
+              21.371594
+            ],
+            [
+              79.733368,
+              21.372113
+            ],
+            [
+              79.7344,
+              21.372798
+            ],
+            [
+              79.738356,
+              21.376518
+            ],
+            [
+              79.736941,
+              21.377326
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 22,
+        "ward_name_en": "Ward 22",
+        "ward_name_mr": "प्रभाग २२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Tumsar",
+        "parent_municipality_local": "Tumsar",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.4098,
+        "perimeter_km": 2.9317,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802712",
+        "sbm_ward_code": "22",
+        "name": "Ward22",
+        "parent_municipality_mr": "Tumsar",
+        "district_mr": "भंडारा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.738722,
+              21.376677
+            ],
+            [
+              79.738492,
+              21.376455
+            ],
+            [
+              79.737482,
+              21.375518
+            ],
+            [
+              79.734448,
+              21.372741
+            ],
+            [
+              79.733481,
+              21.372098
+            ],
+            [
+              79.732178,
+              21.371568
+            ],
+            [
+              79.732419,
+              21.370046
+            ],
+            [
+              79.735415,
+              21.369161
+            ],
+            [
+              79.737489,
+              21.368827
+            ],
+            [
+              79.738115,
+              21.368724
+            ],
+            [
+              79.739002,
+              21.368957
+            ],
+            [
+              79.739296,
+              21.370105
+            ],
+            [
+              79.738991,
+              21.370566
+            ],
+            [
+              79.739179,
+              21.371311
+            ],
+            [
+              79.739047,
+              21.371397
+            ],
+            [
+              79.739086,
+              21.37216
+            ],
+            [
+              79.739277,
+              21.372905
+            ],
+            [
+              79.739364,
+              21.373283
+            ],
+            [
+              79.739415,
+              21.373542
+            ],
+            [
+              79.739594,
+              21.374097
+            ],
+            [
+              79.739722,
+              21.374459
+            ],
+            [
+              79.74015,
+              21.37476
+            ],
+            [
+              79.740758,
+              21.375022
+            ],
+            [
+              79.741061,
+              21.3752
+            ],
+            [
+              79.741154,
+              21.375333
+            ],
+            [
+              79.741208,
+              21.375645
+            ],
+            [
+              79.740692,
+              21.375814
+            ],
+            [
+              79.740339,
+              21.375878
+            ],
+            [
+              79.739927,
+              21.375973
+            ],
+            [
+              79.739988,
+              21.376244
+            ],
+            [
+              79.739641,
+              21.376394
+            ],
+            [
+              79.739211,
+              21.376483
+            ],
+            [
+              79.738884,
+              21.376605
+            ],
+            [
+              79.738854,
+              21.37661
+            ],
+            [
+              79.738722,
+              21.376677
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 23,
+        "ward_name_en": "Ward 23",
+        "ward_name_mr": "प्रभाग २३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Tumsar",
+        "parent_municipality_local": "Tumsar",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.4813,
+        "perimeter_km": 3.4283,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802712",
+        "sbm_ward_code": "23",
+        "name": "Ward23",
+        "parent_municipality_mr": "Tumsar",
+        "district_mr": "भंडारा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.738888,
+              21.376617
+            ],
+            [
+              79.739234,
+              21.376515
+            ],
+            [
+              79.739647,
+              21.376411
+            ],
+            [
+              79.740006,
+              21.376244
+            ],
+            [
+              79.74002,
+              21.375967
+            ],
+            [
+              79.740378,
+              21.375893
+            ],
+            [
+              79.740696,
+              21.375834
+            ],
+            [
+              79.74126,
+              21.375626
+            ],
+            [
+              79.741213,
+              21.375295
+            ],
+            [
+              79.741104,
+              21.375193
+            ],
+            [
+              79.740761,
+              21.375005
+            ],
+            [
+              79.740204,
+              21.37468
+            ],
+            [
+              79.739771,
+              21.374451
+            ],
+            [
+              79.739635,
+              21.374084
+            ],
+            [
+              79.739451,
+              21.373504
+            ],
+            [
+              79.739404,
+              21.373284
+            ],
+            [
+              79.739303,
+              21.37294
+            ],
+            [
+              79.739094,
+              21.37215
+            ],
+            [
+              79.739059,
+              21.371408
+            ],
+            [
+              79.739185,
+              21.371309
+            ],
+            [
+              79.739013,
+              21.370572
+            ],
+            [
+              79.739333,
+              21.370121
+            ],
+            [
+              79.739076,
+              21.369047
+            ],
+            [
+              79.742203,
+              21.369899
+            ],
+            [
+              79.742566,
+              21.370071
+            ],
+            [
+              79.743003,
+              21.370439
+            ],
+            [
+              79.744047,
+              21.371187
+            ],
+            [
+              79.745281,
+              21.372021
+            ],
+            [
+              79.745586,
+              21.372284
+            ],
+            [
+              79.746087,
+              21.37271
+            ],
+            [
+              79.746195,
+              21.372823
+            ],
+            [
+              79.746414,
+              21.373015
+            ],
+            [
+              79.746897,
+              21.373415
+            ],
+            [
+              79.748438,
+              21.374641
+            ],
+            [
+              79.744549,
+              21.375911
+            ],
+            [
+              79.741421,
+              21.376926
+            ],
+            [
+              79.740682,
+              21.377172
+            ],
+            [
+              79.739554,
+              21.37758
+            ],
+            [
+              79.738741,
+              21.376701
+            ],
+            [
+              79.738888,
+              21.376617
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

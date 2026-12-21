@@ -1,0 +1,2347 @@
+{
+  "type": "FeatureCollection",
+  "name": "Bhiwapur Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Ward 1",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Bhiwapur",
+        "parent_municipality_local": "Bhiwapur",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 2.0331,
+        "perimeter_km": 7.3935,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900253",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Bhiwapur",
+        "district_mr": "नागपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                79.497053,
+                20.777745
+              ],
+              [
+                79.508276,
+                20.770175
+              ],
+              [
+                79.509082,
+                20.77078
+              ],
+              [
+                79.511915,
+                20.769742
+              ],
+              [
+                79.512992,
+                20.769817
+              ],
+              [
+                79.514998,
+                20.768913
+              ],
+              [
+                79.515585,
+                20.768948
+              ],
+              [
+                79.517364,
+                20.768713
+              ],
+              [
+                79.518365,
+                20.768817
+              ],
+              [
+                79.518764,
+                20.769306
+              ],
+              [
+                79.520612,
+                20.769381
+              ],
+              [
+                79.520891,
+                20.770732
+              ],
+              [
+                79.522155,
+                20.770911
+              ],
+              [
+                79.524175,
+                20.771387
+              ],
+              [
+                79.52423,
+                20.772454
+              ],
+              [
+                79.524975,
+                20.773817
+              ],
+              [
+                79.5257,
+                20.77485
+              ],
+              [
+                79.525662,
+                20.77485
+              ],
+              [
+                79.524494,
+                20.77618
+              ],
+              [
+                79.523581,
+                20.77642
+              ],
+              [
+                79.52206,
+                20.777627
+              ],
+              [
+                79.520709,
+                20.779068
+              ],
+              [
+                79.518839,
+                20.781516
+              ],
+              [
+                79.516252,
+                20.777924
+              ],
+              [
+                79.514802,
+                20.777514
+              ],
+              [
+                79.512287,
+                20.777586
+              ],
+              [
+                79.511318,
+                20.77774
+              ],
+              [
+                79.508176,
+                20.777677
+              ],
+              [
+                79.505189,
+                20.777327
+              ],
+              [
+                79.501612,
+                20.77732
+              ],
+              [
+                79.500588,
+                20.777437
+              ],
+              [
+                79.498788,
+                20.777619
+              ],
+              [
+                79.498248,
+                20.777768
+              ],
+              [
+                79.497793,
+                20.777916
+              ],
+              [
+                79.497256,
+                20.777889
+              ],
+              [
+                79.497053,
+                20.777745
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                79.497256,
+                20.777889
+              ],
+              [
+                79.497432,
+                20.778014
+              ],
+              [
+                79.497004,
+                20.777876
+              ],
+              [
+                79.497256,
+                20.777889
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Ward 2",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Bhiwapur",
+        "parent_municipality_local": "Bhiwapur",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.4469,
+        "perimeter_km": 4.4343,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900253",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Bhiwapur",
+        "district_mr": "नागपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.511472,
+              20.767842
+            ],
+            [
+              79.511489,
+              20.76781
+            ],
+            [
+              79.51206,
+              20.76755
+            ],
+            [
+              79.513148,
+              20.767013
+            ],
+            [
+              79.51887,
+              20.766374
+            ],
+            [
+              79.519019,
+              20.766716
+            ],
+            [
+              79.519161,
+              20.767034
+            ],
+            [
+              79.524039,
+              20.766222
+            ],
+            [
+              79.524401,
+              20.768246
+            ],
+            [
+              79.524736,
+              20.768856
+            ],
+            [
+              79.524766,
+              20.771211
+            ],
+            [
+              79.524593,
+              20.771405
+            ],
+            [
+              79.524204,
+              20.770926
+            ],
+            [
+              79.521698,
+              20.770471
+            ],
+            [
+              79.521069,
+              20.77056
+            ],
+            [
+              79.520797,
+              20.769125
+            ],
+            [
+              79.518816,
+              20.769163
+            ],
+            [
+              79.518636,
+              20.768534
+            ],
+            [
+              79.517499,
+              20.768586
+            ],
+            [
+              79.516961,
+              20.768452
+            ],
+            [
+              79.515668,
+              20.768722
+            ],
+            [
+              79.514875,
+              20.768662
+            ],
+            [
+              79.512781,
+              20.769749
+            ],
+            [
+              79.512022,
+              20.769603
+            ],
+            [
+              79.512028,
+              20.769221
+            ],
+            [
+              79.51174,
+              20.769227
+            ],
+            [
+              79.508884,
+              20.770572
+            ],
+            [
+              79.508425,
+              20.769904
+            ],
+            [
+              79.511472,
+              20.767842
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Ward 3",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Bhiwapur",
+        "parent_municipality_local": "Bhiwapur",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 2.4649,
+        "perimeter_km": 10.1622,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900253",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Bhiwapur",
+        "district_mr": "नागपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.519239,
+              20.766341
+            ],
+            [
+              79.531093,
+              20.76115
+            ],
+            [
+              79.531507,
+              20.762775
+            ],
+            [
+              79.528396,
+              20.782454
+            ],
+            [
+              79.528822,
+              20.789605
+            ],
+            [
+              79.529535,
+              20.793208
+            ],
+            [
+              79.526256,
+              20.796222
+            ],
+            [
+              79.524249,
+              20.797112
+            ],
+            [
+              79.522438,
+              20.794657
+            ],
+            [
+              79.522282,
+              20.787674
+            ],
+            [
+              79.520856,
+              20.784316
+            ],
+            [
+              79.519637,
+              20.782742
+            ],
+            [
+              79.522632,
+              20.778401
+            ],
+            [
+              79.523462,
+              20.777661
+            ],
+            [
+              79.526458,
+              20.775243
+            ],
+            [
+              79.525343,
+              20.772232
+            ],
+            [
+              79.524525,
+              20.765836
+            ],
+            [
+              79.519291,
+              20.766792
+            ],
+            [
+              79.519155,
+              20.766337
+            ],
+            [
+              79.519239,
+              20.766341
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Ward 4",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Bhiwapur",
+        "parent_municipality_local": "Bhiwapur",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0351,
+        "perimeter_km": 0.8483,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900253",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Bhiwapur",
+        "district_mr": "नागपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.521036,
+              20.763688
+            ],
+            [
+              79.520878,
+              20.763386
+            ],
+            [
+              79.521485,
+              20.763163
+            ],
+            [
+              79.522701,
+              20.763042
+            ],
+            [
+              79.522761,
+              20.763159
+            ],
+            [
+              79.523443,
+              20.763569
+            ],
+            [
+              79.523841,
+              20.763752
+            ],
+            [
+              79.524199,
+              20.764069
+            ],
+            [
+              79.522936,
+              20.764632
+            ],
+            [
+              79.522547,
+              20.764274
+            ],
+            [
+              79.521738,
+              20.764243
+            ],
+            [
+              79.5212,
+              20.764063
+            ],
+            [
+              79.521002,
+              20.764149
+            ],
+            [
+              79.521036,
+              20.763688
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Ward 5",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Bhiwapur",
+        "parent_municipality_local": "Bhiwapur",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.036,
+        "perimeter_km": 1.0918,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900253",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Bhiwapur",
+        "district_mr": "नागपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.519099,
+              20.765332
+            ],
+            [
+              79.519589,
+              20.765284
+            ],
+            [
+              79.5202,
+              20.765158
+            ],
+            [
+              79.520273,
+              20.765104
+            ],
+            [
+              79.521037,
+              20.764808
+            ],
+            [
+              79.520921,
+              20.764328
+            ],
+            [
+              79.520935,
+              20.764192
+            ],
+            [
+              79.521121,
+              20.764195
+            ],
+            [
+              79.52119,
+              20.764153
+            ],
+            [
+              79.521711,
+              20.764299
+            ],
+            [
+              79.522256,
+              20.764295
+            ],
+            [
+              79.522536,
+              20.764388
+            ],
+            [
+              79.522854,
+              20.764674
+            ],
+            [
+              79.521719,
+              20.765197
+            ],
+            [
+              79.520955,
+              20.765551
+            ],
+            [
+              79.520217,
+              20.765882
+            ],
+            [
+              79.519453,
+              20.766146
+            ],
+            [
+              79.518647,
+              20.766262
+            ],
+            [
+              79.518724,
+              20.766108
+            ],
+            [
+              79.518912,
+              20.765932
+            ],
+            [
+              79.518998,
+              20.765504
+            ],
+            [
+              79.519084,
+              20.765336
+            ],
+            [
+              79.519099,
+              20.765332
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Ward 6",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Bhiwapur",
+        "parent_municipality_local": "Bhiwapur",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0224,
+        "perimeter_km": 0.6975,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900253",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Bhiwapur",
+        "district_mr": "नागपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.519756,
+              20.764312
+            ],
+            [
+              79.519841,
+              20.764169
+            ],
+            [
+              79.519966,
+              20.764086
+            ],
+            [
+              79.519992,
+              20.764074
+            ],
+            [
+              79.520169,
+              20.764004
+            ],
+            [
+              79.520136,
+              20.763277
+            ],
+            [
+              79.520785,
+              20.76338
+            ],
+            [
+              79.520919,
+              20.763698
+            ],
+            [
+              79.520924,
+              20.764139
+            ],
+            [
+              79.520878,
+              20.764148
+            ],
+            [
+              79.520868,
+              20.764298
+            ],
+            [
+              79.520974,
+              20.764771
+            ],
+            [
+              79.520272,
+              20.765014
+            ],
+            [
+              79.520154,
+              20.765094
+            ],
+            [
+              79.519147,
+              20.765269
+            ],
+            [
+              79.519211,
+              20.765186
+            ],
+            [
+              79.519306,
+              20.764689
+            ],
+            [
+              79.519756,
+              20.764312
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Ward 7",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Bhiwapur",
+        "parent_municipality_local": "Bhiwapur",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0285,
+        "perimeter_km": 0.7385,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900253",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Bhiwapur",
+        "district_mr": "नागपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.517648,
+              20.765978
+            ],
+            [
+              79.517516,
+              20.764949
+            ],
+            [
+              79.517913,
+              20.764807
+            ],
+            [
+              79.518236,
+              20.764584
+            ],
+            [
+              79.518318,
+              20.764478
+            ],
+            [
+              79.518332,
+              20.764284
+            ],
+            [
+              79.518434,
+              20.764217
+            ],
+            [
+              79.518554,
+              20.764202
+            ],
+            [
+              79.518812,
+              20.764197
+            ],
+            [
+              79.518919,
+              20.764352
+            ],
+            [
+              79.51897,
+              20.764377
+            ],
+            [
+              79.518983,
+              20.764458
+            ],
+            [
+              79.518929,
+              20.764504
+            ],
+            [
+              79.51896,
+              20.764643
+            ],
+            [
+              79.519269,
+              20.764592
+            ],
+            [
+              79.519115,
+              20.765168
+            ],
+            [
+              79.518915,
+              20.765506
+            ],
+            [
+              79.518844,
+              20.765923
+            ],
+            [
+              79.518574,
+              20.766131
+            ],
+            [
+              79.518545,
+              20.766269
+            ],
+            [
+              79.51757,
+              20.766404
+            ],
+            [
+              79.517648,
+              20.765978
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Ward 8",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Bhiwapur",
+        "parent_municipality_local": "Bhiwapur",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1669,
+        "perimeter_km": 1.957,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900253",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Bhiwapur",
+        "district_mr": "नागपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.513598,
+              20.761711
+            ],
+            [
+              79.514105,
+              20.761595
+            ],
+            [
+              79.514287,
+              20.761695
+            ],
+            [
+              79.514253,
+              20.762344
+            ],
+            [
+              79.515508,
+              20.762429
+            ],
+            [
+              79.516109,
+              20.763513
+            ],
+            [
+              79.517575,
+              20.763121
+            ],
+            [
+              79.517755,
+              20.763784
+            ],
+            [
+              79.517418,
+              20.764022
+            ],
+            [
+              79.517476,
+              20.764323
+            ],
+            [
+              79.517395,
+              20.764352
+            ],
+            [
+              79.517479,
+              20.764694
+            ],
+            [
+              79.517485,
+              20.764838
+            ],
+            [
+              79.517411,
+              20.764957
+            ],
+            [
+              79.517559,
+              20.765991
+            ],
+            [
+              79.517421,
+              20.766363
+            ],
+            [
+              79.515043,
+              20.766661
+            ],
+            [
+              79.514152,
+              20.765538
+            ],
+            [
+              79.513356,
+              20.763298
+            ],
+            [
+              79.513126,
+              20.762857
+            ],
+            [
+              79.513216,
+              20.761694
+            ],
+            [
+              79.513266,
+              20.761644
+            ],
+            [
+              79.513334,
+              20.761097
+            ],
+            [
+              79.513598,
+              20.761711
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Ward 9",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Bhiwapur",
+        "parent_municipality_local": "Bhiwapur",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1199,
+        "perimeter_km": 1.515,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900253",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Bhiwapur",
+        "district_mr": "नागपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.511071,
+              20.765283
+            ],
+            [
+              79.511885,
+              20.764142
+            ],
+            [
+              79.512208,
+              20.763868
+            ],
+            [
+              79.512393,
+              20.763306
+            ],
+            [
+              79.512925,
+              20.762962
+            ],
+            [
+              79.513188,
+              20.763363
+            ],
+            [
+              79.513469,
+              20.763859
+            ],
+            [
+              79.513602,
+              20.764491
+            ],
+            [
+              79.5138,
+              20.764946
+            ],
+            [
+              79.514021,
+              20.765496
+            ],
+            [
+              79.514233,
+              20.7658
+            ],
+            [
+              79.514875,
+              20.766657
+            ],
+            [
+              79.513069,
+              20.766849
+            ],
+            [
+              79.51145,
+              20.767667
+            ],
+            [
+              79.510225,
+              20.765982
+            ],
+            [
+              79.511071,
+              20.765283
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Ward 10",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Bhiwapur",
+        "parent_municipality_local": "Bhiwapur",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.8744,
+        "perimeter_km": 5.0068,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900253",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Bhiwapur",
+        "district_mr": "नागपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.497324,
+              20.776851
+            ],
+            [
+              79.500859,
+              20.771315
+            ],
+            [
+              79.502525,
+              20.768466
+            ],
+            [
+              79.503718,
+              20.765681
+            ],
+            [
+              79.508026,
+              20.760536
+            ],
+            [
+              79.508377,
+              20.760383
+            ],
+            [
+              79.509526,
+              20.761991
+            ],
+            [
+              79.509976,
+              20.762204
+            ],
+            [
+              79.510183,
+              20.762544
+            ],
+            [
+              79.510286,
+              20.763332
+            ],
+            [
+              79.510796,
+              20.764014
+            ],
+            [
+              79.511041,
+              20.764927
+            ],
+            [
+              79.510009,
+              20.766019
+            ],
+            [
+              79.511252,
+              20.767736
+            ],
+            [
+              79.504717,
+              20.772153
+            ],
+            [
+              79.497143,
+              20.7772
+            ],
+            [
+              79.497324,
+              20.776851
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Ward 11",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Bhiwapur",
+        "parent_municipality_local": "Bhiwapur",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0417,
+        "perimeter_km": 0.9282,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900253",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Bhiwapur",
+        "district_mr": "नागपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.510381,
+              20.762394
+            ],
+            [
+              79.51071,
+              20.762458
+            ],
+            [
+              79.510742,
+              20.76241
+            ],
+            [
+              79.511083,
+              20.762472
+            ],
+            [
+              79.511353,
+              20.762307
+            ],
+            [
+              79.511454,
+              20.762339
+            ],
+            [
+              79.511591,
+              20.762264
+            ],
+            [
+              79.511919,
+              20.762244
+            ],
+            [
+              79.512115,
+              20.762194
+            ],
+            [
+              79.512632,
+              20.76228
+            ],
+            [
+              79.512985,
+              20.762298
+            ],
+            [
+              79.512974,
+              20.762789
+            ],
+            [
+              79.512247,
+              20.763294
+            ],
+            [
+              79.512266,
+              20.763396
+            ],
+            [
+              79.512055,
+              20.76388
+            ],
+            [
+              79.511775,
+              20.764148
+            ],
+            [
+              79.511244,
+              20.764834
+            ],
+            [
+              79.511049,
+              20.764146
+            ],
+            [
+              79.510861,
+              20.763738
+            ],
+            [
+              79.510522,
+              20.76329
+            ],
+            [
+              79.510381,
+              20.762394
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Ward 12",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Bhiwapur",
+        "parent_municipality_local": "Bhiwapur",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0998,
+        "perimeter_km": 2.0367,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900253",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Bhiwapur",
+        "district_mr": "नागपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.513961,
+              20.760832
+            ],
+            [
+              79.514668,
+              20.761119
+            ],
+            [
+              79.51487,
+              20.76127
+            ],
+            [
+              79.515032,
+              20.761278
+            ],
+            [
+              79.515591,
+              20.761442
+            ],
+            [
+              79.516647,
+              20.761568
+            ],
+            [
+              79.517318,
+              20.761745
+            ],
+            [
+              79.518831,
+              20.76173
+            ],
+            [
+              79.519281,
+              20.761323
+            ],
+            [
+              79.519203,
+              20.762235
+            ],
+            [
+              79.519414,
+              20.762587
+            ],
+            [
+              79.519285,
+              20.76268
+            ],
+            [
+              79.519119,
+              20.762923
+            ],
+            [
+              79.519049,
+              20.763209
+            ],
+            [
+              79.518998,
+              20.763288
+            ],
+            [
+              79.518989,
+              20.763425
+            ],
+            [
+              79.518873,
+              20.763728
+            ],
+            [
+              79.518803,
+              20.764082
+            ],
+            [
+              79.518518,
+              20.764145
+            ],
+            [
+              79.518394,
+              20.764137
+            ],
+            [
+              79.518236,
+              20.764293
+            ],
+            [
+              79.518203,
+              20.764505
+            ],
+            [
+              79.517963,
+              20.764684
+            ],
+            [
+              79.517872,
+              20.76476
+            ],
+            [
+              79.517586,
+              20.764845
+            ],
+            [
+              79.517613,
+              20.764689
+            ],
+            [
+              79.517549,
+              20.764599
+            ],
+            [
+              79.51752,
+              20.764433
+            ],
+            [
+              79.51761,
+              20.764407
+            ],
+            [
+              79.517541,
+              20.764073
+            ],
+            [
+              79.517881,
+              20.763857
+            ],
+            [
+              79.517679,
+              20.762994
+            ],
+            [
+              79.516211,
+              20.763305
+            ],
+            [
+              79.51552,
+              20.762274
+            ],
+            [
+              79.514445,
+              20.762185
+            ],
+            [
+              79.514417,
+              20.76165
+            ],
+            [
+              79.514071,
+              20.761481
+            ],
+            [
+              79.513643,
+              20.761582
+            ],
+            [
+              79.51337,
+              20.760833
+            ],
+            [
+              79.513605,
+              20.760623
+            ],
+            [
+              79.513961,
+              20.760832
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Ward 13",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Bhiwapur",
+        "parent_municipality_local": "Bhiwapur",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0374,
+        "perimeter_km": 1.0133,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900253",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Bhiwapur",
+        "district_mr": "नागपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.51937,
+              20.761133
+            ],
+            [
+              79.520712,
+              20.761306
+            ],
+            [
+              79.520788,
+              20.761497
+            ],
+            [
+              79.520615,
+              20.761789
+            ],
+            [
+              79.520515,
+              20.761825
+            ],
+            [
+              79.520387,
+              20.762143
+            ],
+            [
+              79.520318,
+              20.762142
+            ],
+            [
+              79.52019,
+              20.76241
+            ],
+            [
+              79.520109,
+              20.762746
+            ],
+            [
+              79.520009,
+              20.762981
+            ],
+            [
+              79.520016,
+              20.763234
+            ],
+            [
+              79.520064,
+              20.763256
+            ],
+            [
+              79.520043,
+              20.763464
+            ],
+            [
+              79.520087,
+              20.763962
+            ],
+            [
+              79.519948,
+              20.764027
+            ],
+            [
+              79.519811,
+              20.764122
+            ],
+            [
+              79.519704,
+              20.764277
+            ],
+            [
+              79.519367,
+              20.764532
+            ],
+            [
+              79.519054,
+              20.764565
+            ],
+            [
+              79.519026,
+              20.764529
+            ],
+            [
+              79.519067,
+              20.764473
+            ],
+            [
+              79.519048,
+              20.764327
+            ],
+            [
+              79.518972,
+              20.764276
+            ],
+            [
+              79.518904,
+              20.764127
+            ],
+            [
+              79.51897,
+              20.763855
+            ],
+            [
+              79.518963,
+              20.763707
+            ],
+            [
+              79.519099,
+              20.763427
+            ],
+            [
+              79.519086,
+              20.763313
+            ],
+            [
+              79.519142,
+              20.763263
+            ],
+            [
+              79.519208,
+              20.762959
+            ],
+            [
+              79.519365,
+              20.762733
+            ],
+            [
+              79.51951,
+              20.762643
+            ],
+            [
+              79.519289,
+              20.762213
+            ],
+            [
+              79.519374,
+              20.761154
+            ],
+            [
+              79.51937,
+              20.761133
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Ward 14",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Bhiwapur",
+        "parent_municipality_local": "Bhiwapur",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0332,
+        "perimeter_km": 0.7684,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900253",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Bhiwapur",
+        "district_mr": "नागपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.520112,
+              20.762988
+            ],
+            [
+              79.52021,
+              20.762723
+            ],
+            [
+              79.520373,
+              20.762289
+            ],
+            [
+              79.520485,
+              20.762173
+            ],
+            [
+              79.520628,
+              20.761923
+            ],
+            [
+              79.520793,
+              20.761775
+            ],
+            [
+              79.520957,
+              20.76185
+            ],
+            [
+              79.52119,
+              20.761885
+            ],
+            [
+              79.521602,
+              20.761905
+            ],
+            [
+              79.521968,
+              20.761844
+            ],
+            [
+              79.522293,
+              20.761775
+            ],
+            [
+              79.522658,
+              20.761797
+            ],
+            [
+              79.522687,
+              20.76198
+            ],
+            [
+              79.522571,
+              20.762222
+            ],
+            [
+              79.522542,
+              20.762581
+            ],
+            [
+              79.52262,
+              20.762949
+            ],
+            [
+              79.522403,
+              20.762961
+            ],
+            [
+              79.521449,
+              20.76308
+            ],
+            [
+              79.520822,
+              20.763289
+            ],
+            [
+              79.520139,
+              20.763169
+            ],
+            [
+              79.520112,
+              20.762988
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Ward 15",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Bhiwapur",
+        "parent_municipality_local": "Bhiwapur",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.4078,
+        "perimeter_km": 2.9357,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900253",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Bhiwapur",
+        "district_mr": "नागपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.520839,
+              20.761273
+            ],
+            [
+              79.522133,
+              20.760729
+            ],
+            [
+              79.522748,
+              20.760372
+            ],
+            [
+              79.523101,
+              20.760282
+            ],
+            [
+              79.523794,
+              20.759747
+            ],
+            [
+              79.524455,
+              20.759771
+            ],
+            [
+              79.524975,
+              20.759412
+            ],
+            [
+              79.525092,
+              20.758782
+            ],
+            [
+              79.525424,
+              20.758476
+            ],
+            [
+              79.525447,
+              20.758188
+            ],
+            [
+              79.525815,
+              20.757555
+            ],
+            [
+              79.526188,
+              20.757864
+            ],
+            [
+              79.527052,
+              20.758025
+            ],
+            [
+              79.529213,
+              20.757327
+            ],
+            [
+              79.530115,
+              20.757593
+            ],
+            [
+              79.530947,
+              20.760877
+            ],
+            [
+              79.524321,
+              20.763975
+            ],
+            [
+              79.522768,
+              20.76294
+            ],
+            [
+              79.522701,
+              20.762587
+            ],
+            [
+              79.522719,
+              20.762273
+            ],
+            [
+              79.522801,
+              20.761927
+            ],
+            [
+              79.522739,
+              20.76167
+            ],
+            [
+              79.522217,
+              20.76167
+            ],
+            [
+              79.521809,
+              20.761775
+            ],
+            [
+              79.521537,
+              20.761798
+            ],
+            [
+              79.521198,
+              20.761738
+            ],
+            [
+              79.521172,
+              20.761721
+            ],
+            [
+              79.520922,
+              20.761743
+            ],
+            [
+              79.520831,
+              20.761616
+            ],
+            [
+              79.520871,
+              20.761464
+            ],
+            [
+              79.520825,
+              20.761282
+            ],
+            [
+              79.520839,
+              20.761273
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Ward 16",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Bhiwapur",
+        "parent_municipality_local": "Bhiwapur",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2604,
+        "perimeter_km": 3.0329,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900253",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Bhiwapur",
+        "district_mr": "नागपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.519475,
+              20.761039
+            ],
+            [
+              79.51957,
+              20.760738
+            ],
+            [
+              79.519903,
+              20.760346
+            ],
+            [
+              79.52034,
+              20.759939
+            ],
+            [
+              79.521908,
+              20.758975
+            ],
+            [
+              79.522695,
+              20.758844
+            ],
+            [
+              79.523856,
+              20.757344
+            ],
+            [
+              79.524288,
+              20.75647
+            ],
+            [
+              79.524583,
+              20.756153
+            ],
+            [
+              79.524659,
+              20.755933
+            ],
+            [
+              79.525475,
+              20.755438
+            ],
+            [
+              79.525802,
+              20.755286
+            ],
+            [
+              79.526325,
+              20.755046
+            ],
+            [
+              79.527044,
+              20.754845
+            ],
+            [
+              79.528807,
+              20.754856
+            ],
+            [
+              79.529363,
+              20.754761
+            ],
+            [
+              79.52973,
+              20.7551
+            ],
+            [
+              79.530035,
+              20.756009
+            ],
+            [
+              79.530029,
+              20.75648
+            ],
+            [
+              79.530197,
+              20.757018
+            ],
+            [
+              79.530224,
+              20.757342
+            ],
+            [
+              79.529093,
+              20.757105
+            ],
+            [
+              79.526936,
+              20.757799
+            ],
+            [
+              79.526298,
+              20.75773
+            ],
+            [
+              79.525808,
+              20.75713
+            ],
+            [
+              79.525246,
+              20.758384
+            ],
+            [
+              79.524964,
+              20.758694
+            ],
+            [
+              79.524738,
+              20.759372
+            ],
+            [
+              79.524312,
+              20.759585
+            ],
+            [
+              79.523871,
+              20.759602
+            ],
+            [
+              79.523308,
+              20.759928
+            ],
+            [
+              79.522936,
+              20.760219
+            ],
+            [
+              79.522723,
+              20.760302
+            ],
+            [
+              79.522093,
+              20.760647
+            ],
+            [
+              79.52104,
+              20.761049
+            ],
+            [
+              79.520765,
+              20.761209
+            ],
+            [
+              79.519476,
+              20.761038
+            ],
+            [
+              79.519475,
+              20.761039
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "Ward 17",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Bhiwapur",
+        "parent_municipality_local": "Bhiwapur",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0998,
+        "perimeter_km": 1.324,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900253",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Bhiwapur",
+        "district_mr": "नागपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.50855,
+              20.760271
+            ],
+            [
+              79.509479,
+              20.759919
+            ],
+            [
+              79.511476,
+              20.759959
+            ],
+            [
+              79.5124,
+              20.760221
+            ],
+            [
+              79.512608,
+              20.760201
+            ],
+            [
+              79.513279,
+              20.760427
+            ],
+            [
+              79.513511,
+              20.760578
+            ],
+            [
+              79.51329,
+              20.760804
+            ],
+            [
+              79.513203,
+              20.761526
+            ],
+            [
+              79.513097,
+              20.76163
+            ],
+            [
+              79.512978,
+              20.762195
+            ],
+            [
+              79.512521,
+              20.762183
+            ],
+            [
+              79.512146,
+              20.762092
+            ],
+            [
+              79.511542,
+              20.762184
+            ],
+            [
+              79.511439,
+              20.762233
+            ],
+            [
+              79.511348,
+              20.762218
+            ],
+            [
+              79.511048,
+              20.762365
+            ],
+            [
+              79.510715,
+              20.762323
+            ],
+            [
+              79.51063,
+              20.762392
+            ],
+            [
+              79.510261,
+              20.7623
+            ],
+            [
+              79.510094,
+              20.762004
+            ],
+            [
+              79.50972,
+              20.76191
+            ],
+            [
+              79.508546,
+              20.760271
+            ],
+            [
+              79.50855,
+              20.760271
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

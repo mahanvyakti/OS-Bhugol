@@ -1,0 +1,2893 @@
+{
+  "type": "FeatureCollection",
+  "name": "Kalwan Nagarpanchayat Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Shanimandir",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kalwan Nagarpanchayat",
+        "parent_municipality_local": "Kalwan Nagarpanchayat",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2393,
+        "perimeter_km": 2.345,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900339",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Kalwan Nagarpanchayat",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.020687,
+              20.497463
+            ],
+            [
+              74.020815,
+              20.496697
+            ],
+            [
+              74.02091,
+              20.496328
+            ],
+            [
+              74.02091,
+              20.495793
+            ],
+            [
+              74.021056,
+              20.495159
+            ],
+            [
+              74.02097,
+              20.494812
+            ],
+            [
+              74.021016,
+              20.494269
+            ],
+            [
+              74.020922,
+              20.493822
+            ],
+            [
+              74.020958,
+              20.493129
+            ],
+            [
+              74.020953,
+              20.492363
+            ],
+            [
+              74.021067,
+              20.492404
+            ],
+            [
+              74.021281,
+              20.492485
+            ],
+            [
+              74.021845,
+              20.49254
+            ],
+            [
+              74.022268,
+              20.492705
+            ],
+            [
+              74.022876,
+              20.492915
+            ],
+            [
+              74.023072,
+              20.493014
+            ],
+            [
+              74.023491,
+              20.493099
+            ],
+            [
+              74.023616,
+              20.493389
+            ],
+            [
+              74.023785,
+              20.49364
+            ],
+            [
+              74.024095,
+              20.493715
+            ],
+            [
+              74.024049,
+              20.493882
+            ],
+            [
+              74.024188,
+              20.494065
+            ],
+            [
+              74.02419,
+              20.494252
+            ],
+            [
+              74.024049,
+              20.494601
+            ],
+            [
+              74.023903,
+              20.495125
+            ],
+            [
+              74.023751,
+              20.495687
+            ],
+            [
+              74.024074,
+              20.495844
+            ],
+            [
+              74.024535,
+              20.496021
+            ],
+            [
+              74.025121,
+              20.496236
+            ],
+            [
+              74.025233,
+              20.496473
+            ],
+            [
+              74.025128,
+              20.496864
+            ],
+            [
+              74.024965,
+              20.497246
+            ],
+            [
+              74.024943,
+              20.497679
+            ],
+            [
+              74.025784,
+              20.497698
+            ],
+            [
+              74.025686,
+              20.498022
+            ],
+            [
+              74.025327,
+              20.498268
+            ],
+            [
+              74.025289,
+              20.498248
+            ],
+            [
+              74.024808,
+              20.498248
+            ],
+            [
+              74.024307,
+              20.498436
+            ],
+            [
+              74.023993,
+              20.498311
+            ],
+            [
+              74.02357,
+              20.498394
+            ],
+            [
+              74.022893,
+              20.498457
+            ],
+            [
+              74.022602,
+              20.49897
+            ],
+            [
+              74.02026,
+              20.498044
+            ],
+            [
+              74.020687,
+              20.497463
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Ward 5",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kalwan Nagarpanchayat",
+        "parent_municipality_local": "Kalwan Nagarpanchayat",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1272,
+        "perimeter_km": 1.7548,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900339",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Kalwan Nagarpanchayat",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.027327,
+              20.493834
+            ],
+            [
+              74.027927,
+              20.493919
+            ],
+            [
+              74.028448,
+              20.492686
+            ],
+            [
+              74.029136,
+              20.490738
+            ],
+            [
+              74.029449,
+              20.490221
+            ],
+            [
+              74.031131,
+              20.49042
+            ],
+            [
+              74.030926,
+              20.492697
+            ],
+            [
+              74.030116,
+              20.492733
+            ],
+            [
+              74.030478,
+              20.495016
+            ],
+            [
+              74.028602,
+              20.494926
+            ],
+            [
+              74.028546,
+              20.495059
+            ],
+            [
+              74.027255,
+              20.495051
+            ],
+            [
+              74.027327,
+              20.493834
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Ward 3",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kalwan Nagarpanchayat",
+        "parent_municipality_local": "Kalwan Nagarpanchayat",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.2061,
+        "perimeter_km": 6.7304,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900339",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Kalwan Nagarpanchayat",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.027749,
+              20.500055
+            ],
+            [
+              74.027508,
+              20.499108
+            ],
+            [
+              74.027353,
+              20.498617
+            ],
+            [
+              74.027218,
+              20.498594
+            ],
+            [
+              74.027041,
+              20.497113
+            ],
+            [
+              74.026908,
+              20.497034
+            ],
+            [
+              74.026954,
+              20.495402
+            ],
+            [
+              74.02747,
+              20.495416
+            ],
+            [
+              74.027515,
+              20.495129
+            ],
+            [
+              74.028611,
+              20.495182
+            ],
+            [
+              74.028652,
+              20.495035
+            ],
+            [
+              74.030605,
+              20.49515
+            ],
+            [
+              74.03032,
+              20.492852
+            ],
+            [
+              74.033101,
+              20.492987
+            ],
+            [
+              74.03315,
+              20.495472
+            ],
+            [
+              74.035609,
+              20.495565
+            ],
+            [
+              74.03532,
+              20.498147
+            ],
+            [
+              74.036102,
+              20.498692
+            ],
+            [
+              74.036419,
+              20.500161
+            ],
+            [
+              74.039992,
+              20.500343
+            ],
+            [
+              74.040121,
+              20.502396
+            ],
+            [
+              74.041006,
+              20.502954
+            ],
+            [
+              74.041406,
+              20.503365
+            ],
+            [
+              74.04462,
+              20.504519
+            ],
+            [
+              74.044481,
+              20.509538
+            ],
+            [
+              74.043445,
+              20.510709
+            ],
+            [
+              74.042474,
+              20.509458
+            ],
+            [
+              74.042263,
+              20.507283
+            ],
+            [
+              74.041627,
+              20.505828
+            ],
+            [
+              74.040763,
+              20.505257
+            ],
+            [
+              74.039452,
+              20.504878
+            ],
+            [
+              74.034942,
+              20.504902
+            ],
+            [
+              74.033187,
+              20.503956
+            ],
+            [
+              74.030886,
+              20.501096
+            ],
+            [
+              74.02954,
+              20.500228
+            ],
+            [
+              74.027749,
+              20.500055
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Ward 4",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kalwan Nagarpanchayat",
+        "parent_municipality_local": "Kalwan Nagarpanchayat",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.4952,
+        "perimeter_km": 6.7979,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900339",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Kalwan Nagarpanchayat",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.031233,
+              20.492575
+            ],
+            [
+              74.031337,
+              20.490316
+            ],
+            [
+              74.029584,
+              20.490139
+            ],
+            [
+              74.029839,
+              20.489825
+            ],
+            [
+              74.031432,
+              20.488589
+            ],
+            [
+              74.032393,
+              20.488617
+            ],
+            [
+              74.032896,
+              20.48862
+            ],
+            [
+              74.034666,
+              20.488499
+            ],
+            [
+              74.035901,
+              20.488312
+            ],
+            [
+              74.03829,
+              20.488054
+            ],
+            [
+              74.038599,
+              20.493135
+            ],
+            [
+              74.040087,
+              20.493155
+            ],
+            [
+              74.041844,
+              20.492586
+            ],
+            [
+              74.042577,
+              20.492333
+            ],
+            [
+              74.044251,
+              20.492412
+            ],
+            [
+              74.046082,
+              20.492106
+            ],
+            [
+              74.047902,
+              20.491512
+            ],
+            [
+              74.04718,
+              20.493704
+            ],
+            [
+              74.046761,
+              20.49527
+            ],
+            [
+              74.046288,
+              20.496665
+            ],
+            [
+              74.046038,
+              20.498004
+            ],
+            [
+              74.044516,
+              20.504006
+            ],
+            [
+              74.041812,
+              20.502886
+            ],
+            [
+              74.04068,
+              20.502258
+            ],
+            [
+              74.040386,
+              20.499969
+            ],
+            [
+              74.03675,
+              20.499712
+            ],
+            [
+              74.036537,
+              20.498462
+            ],
+            [
+              74.035794,
+              20.497824
+            ],
+            [
+              74.036099,
+              20.495281
+            ],
+            [
+              74.033514,
+              20.495113
+            ],
+            [
+              74.033477,
+              20.492591
+            ],
+            [
+              74.031233,
+              20.492575
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Ward 5",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kalwan Nagarpanchayat",
+        "parent_municipality_local": "Kalwan Nagarpanchayat",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1272,
+        "perimeter_km": 1.7548,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900339",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Kalwan Nagarpanchayat",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.027327,
+              20.493834
+            ],
+            [
+              74.027927,
+              20.493919
+            ],
+            [
+              74.028448,
+              20.492686
+            ],
+            [
+              74.029136,
+              20.490738
+            ],
+            [
+              74.029449,
+              20.490221
+            ],
+            [
+              74.031131,
+              20.49042
+            ],
+            [
+              74.030926,
+              20.492697
+            ],
+            [
+              74.030116,
+              20.492733
+            ],
+            [
+              74.030478,
+              20.495016
+            ],
+            [
+              74.028602,
+              20.494926
+            ],
+            [
+              74.028546,
+              20.495059
+            ],
+            [
+              74.027255,
+              20.495051
+            ],
+            [
+              74.027327,
+              20.493834
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Ward 6",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kalwan Nagarpanchayat",
+        "parent_municipality_local": "Kalwan Nagarpanchayat",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.053,
+        "perimeter_km": 1.855,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900339",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Kalwan Nagarpanchayat",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.025912,
+              20.497533
+            ],
+            [
+              74.024987,
+              20.497537
+            ],
+            [
+              74.025128,
+              20.497395
+            ],
+            [
+              74.025227,
+              20.497107
+            ],
+            [
+              74.025344,
+              20.496733
+            ],
+            [
+              74.025409,
+              20.496496
+            ],
+            [
+              74.025355,
+              20.496231
+            ],
+            [
+              74.025155,
+              20.496115
+            ],
+            [
+              74.025208,
+              20.495981
+            ],
+            [
+              74.025438,
+              20.495743
+            ],
+            [
+              74.025743,
+              20.495765
+            ],
+            [
+              74.026158,
+              20.495448
+            ],
+            [
+              74.026355,
+              20.4952
+            ],
+            [
+              74.026297,
+              20.494486
+            ],
+            [
+              74.026716,
+              20.4941
+            ],
+            [
+              74.026719,
+              20.49408
+            ],
+            [
+              74.0268,
+              20.493655
+            ],
+            [
+              74.026911,
+              20.49364
+            ],
+            [
+              74.027014,
+              20.493306
+            ],
+            [
+              74.027039,
+              20.493153
+            ],
+            [
+              74.026985,
+              20.492873
+            ],
+            [
+              74.026904,
+              20.492696
+            ],
+            [
+              74.026803,
+              20.492593
+            ],
+            [
+              74.026825,
+              20.492462
+            ],
+            [
+              74.028269,
+              20.49271
+            ],
+            [
+              74.028043,
+              20.493443
+            ],
+            [
+              74.027951,
+              20.49357
+            ],
+            [
+              74.027878,
+              20.493717
+            ],
+            [
+              74.027777,
+              20.493772
+            ],
+            [
+              74.027685,
+              20.49378
+            ],
+            [
+              74.02716,
+              20.493656
+            ],
+            [
+              74.027177,
+              20.495073
+            ],
+            [
+              74.026757,
+              20.495045
+            ],
+            [
+              74.026614,
+              20.495269
+            ],
+            [
+              74.026473,
+              20.495497
+            ],
+            [
+              74.026418,
+              20.495776
+            ],
+            [
+              74.026438,
+              20.496049
+            ],
+            [
+              74.026263,
+              20.496045
+            ],
+            [
+              74.026229,
+              20.496408
+            ],
+            [
+              74.026239,
+              20.496662
+            ],
+            [
+              74.026224,
+              20.496785
+            ],
+            [
+              74.026217,
+              20.49691
+            ],
+            [
+              74.026207,
+              20.497006
+            ],
+            [
+              74.026205,
+              20.49709
+            ],
+            [
+              74.026204,
+              20.497165
+            ],
+            [
+              74.026333,
+              20.49717
+            ],
+            [
+              74.026392,
+              20.49718
+            ],
+            [
+              74.026376,
+              20.497472
+            ],
+            [
+              74.026381,
+              20.497711
+            ],
+            [
+              74.026385,
+              20.497875
+            ],
+            [
+              74.026416,
+              20.498027
+            ],
+            [
+              74.026081,
+              20.498029
+            ],
+            [
+              74.026075,
+              20.498136
+            ],
+            [
+              74.025889,
+              20.498164
+            ],
+            [
+              74.025912,
+              20.497533
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Ward 7",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kalwan Nagarpanchayat",
+        "parent_municipality_local": "Kalwan Nagarpanchayat",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0346,
+        "perimeter_km": 0.8062,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900339",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Kalwan Nagarpanchayat",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.023887,
+              20.495578
+            ],
+            [
+              74.024143,
+              20.494957
+            ],
+            [
+              74.024269,
+              20.494473
+            ],
+            [
+              74.024365,
+              20.493928
+            ],
+            [
+              74.024194,
+              20.493887
+            ],
+            [
+              74.024218,
+              20.493656
+            ],
+            [
+              74.024834,
+              20.493775
+            ],
+            [
+              74.025154,
+              20.49381
+            ],
+            [
+              74.02552,
+              20.493743
+            ],
+            [
+              74.025537,
+              20.493999
+            ],
+            [
+              74.025576,
+              20.494221
+            ],
+            [
+              74.025591,
+              20.494533
+            ],
+            [
+              74.025627,
+              20.494888
+            ],
+            [
+              74.025702,
+              20.495009
+            ],
+            [
+              74.025708,
+              20.495154
+            ],
+            [
+              74.025666,
+              20.495336
+            ],
+            [
+              74.025663,
+              20.495641
+            ],
+            [
+              74.025317,
+              20.49567
+            ],
+            [
+              74.025226,
+              20.495753
+            ],
+            [
+              74.02509,
+              20.496046
+            ],
+            [
+              74.023887,
+              20.495578
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Ward 8",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kalwan Nagarpanchayat",
+        "parent_municipality_local": "Kalwan Nagarpanchayat",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0244,
+        "perimeter_km": 1.0947,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900339",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Kalwan Nagarpanchayat",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.025831,
+              20.494971
+            ],
+            [
+              74.025723,
+              20.494798
+            ],
+            [
+              74.025673,
+              20.494458
+            ],
+            [
+              74.025669,
+              20.494246
+            ],
+            [
+              74.025588,
+              20.493693
+            ],
+            [
+              74.025152,
+              20.493708
+            ],
+            [
+              74.024564,
+              20.493639
+            ],
+            [
+              74.023868,
+              20.493456
+            ],
+            [
+              74.023732,
+              20.493264
+            ],
+            [
+              74.024341,
+              20.493326
+            ],
+            [
+              74.025369,
+              20.493304
+            ],
+            [
+              74.025444,
+              20.493375
+            ],
+            [
+              74.026432,
+              20.493393
+            ],
+            [
+              74.026436,
+              20.493309
+            ],
+            [
+              74.026938,
+              20.493291
+            ],
+            [
+              74.026862,
+              20.493537
+            ],
+            [
+              74.026742,
+              20.493544
+            ],
+            [
+              74.0267,
+              20.493663
+            ],
+            [
+              74.026619,
+              20.494039
+            ],
+            [
+              74.026539,
+              20.494143
+            ],
+            [
+              74.026368,
+              20.494297
+            ],
+            [
+              74.02624,
+              20.494414
+            ],
+            [
+              74.026187,
+              20.494577
+            ],
+            [
+              74.026199,
+              20.494637
+            ],
+            [
+              74.026248,
+              20.494955
+            ],
+            [
+              74.026256,
+              20.495236
+            ],
+            [
+              74.025812,
+              20.49561
+            ],
+            [
+              74.025731,
+              20.495643
+            ],
+            [
+              74.025831,
+              20.494971
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Ward 9",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kalwan Nagarpanchayat",
+        "parent_municipality_local": "Kalwan Nagarpanchayat",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0279,
+        "perimeter_km": 0.8745,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900339",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Kalwan Nagarpanchayat",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.026768,
+              20.49244
+            ],
+            [
+              74.026753,
+              20.492613
+            ],
+            [
+              74.026776,
+              20.492653
+            ],
+            [
+              74.026842,
+              20.492728
+            ],
+            [
+              74.026862,
+              20.492787
+            ],
+            [
+              74.026919,
+              20.492885
+            ],
+            [
+              74.02694,
+              20.493103
+            ],
+            [
+              74.026972,
+              20.493181
+            ],
+            [
+              74.026975,
+              20.49325
+            ],
+            [
+              74.026704,
+              20.493271
+            ],
+            [
+              74.026386,
+              20.49328
+            ],
+            [
+              74.026383,
+              20.493334
+            ],
+            [
+              74.025704,
+              20.493298
+            ],
+            [
+              74.025415,
+              20.493213
+            ],
+            [
+              74.024725,
+              20.493233
+            ],
+            [
+              74.024308,
+              20.493225
+            ],
+            [
+              74.02369,
+              20.493185
+            ],
+            [
+              74.023584,
+              20.493037
+            ],
+            [
+              74.023647,
+              20.493041
+            ],
+            [
+              74.023726,
+              20.493026
+            ],
+            [
+              74.023845,
+              20.492965
+            ],
+            [
+              74.023921,
+              20.492938
+            ],
+            [
+              74.024141,
+              20.492933
+            ],
+            [
+              74.024137,
+              20.492594
+            ],
+            [
+              74.024412,
+              20.492573
+            ],
+            [
+              74.02453,
+              20.492595
+            ],
+            [
+              74.024581,
+              20.492624
+            ],
+            [
+              74.02463,
+              20.492653
+            ],
+            [
+              74.024788,
+              20.492537
+            ],
+            [
+              74.024956,
+              20.492469
+            ],
+            [
+              74.025306,
+              20.492461
+            ],
+            [
+              74.025318,
+              20.492215
+            ],
+            [
+              74.025776,
+              20.492248
+            ],
+            [
+              74.026283,
+              20.49237
+            ],
+            [
+              74.026768,
+              20.49244
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Ward 2",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kalwan Nagarpanchayat",
+        "parent_municipality_local": "Kalwan Nagarpanchayat",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0393,
+        "perimeter_km": 1.4451,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900339",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Kalwan Nagarpanchayat",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.020904,
+              20.491928
+            ],
+            [
+              74.020912,
+              20.491919
+            ],
+            [
+              74.020908,
+              20.491868
+            ],
+            [
+              74.020499,
+              20.491826
+            ],
+            [
+              74.020475,
+              20.491069
+            ],
+            [
+              74.020688,
+              20.491017
+            ],
+            [
+              74.020595,
+              20.490583
+            ],
+            [
+              74.020444,
+              20.490576
+            ],
+            [
+              74.020418,
+              20.49024
+            ],
+            [
+              74.020845,
+              20.490245
+            ],
+            [
+              74.02101,
+              20.490695
+            ],
+            [
+              74.021095,
+              20.490909
+            ],
+            [
+              74.021205,
+              20.491031
+            ],
+            [
+              74.021682,
+              20.491419
+            ],
+            [
+              74.021906,
+              20.491591
+            ],
+            [
+              74.022214,
+              20.491769
+            ],
+            [
+              74.022459,
+              20.491971
+            ],
+            [
+              74.022668,
+              20.492214
+            ],
+            [
+              74.022849,
+              20.492305
+            ],
+            [
+              74.023626,
+              20.492291
+            ],
+            [
+              74.024696,
+              20.492225
+            ],
+            [
+              74.025276,
+              20.492203
+            ],
+            [
+              74.025271,
+              20.492419
+            ],
+            [
+              74.024958,
+              20.492399
+            ],
+            [
+              74.024775,
+              20.49245
+            ],
+            [
+              74.024615,
+              20.492569
+            ],
+            [
+              74.024436,
+              20.4925
+            ],
+            [
+              74.02409,
+              20.492533
+            ],
+            [
+              74.024064,
+              20.492855
+            ],
+            [
+              74.023932,
+              20.492841
+            ],
+            [
+              74.023761,
+              20.492902
+            ],
+            [
+              74.023574,
+              20.492969
+            ],
+            [
+              74.023336,
+              20.492865
+            ],
+            [
+              74.02294,
+              20.492755
+            ],
+            [
+              74.022723,
+              20.492707
+            ],
+            [
+              74.021647,
+              20.492364
+            ],
+            [
+              74.020873,
+              20.492199
+            ],
+            [
+              74.020904,
+              20.491928
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Ward 11",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kalwan Nagarpanchayat",
+        "parent_municipality_local": "Kalwan Nagarpanchayat",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0376,
+        "perimeter_km": 0.898,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900339",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Kalwan Nagarpanchayat",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.018603,
+              20.490218
+            ],
+            [
+              74.018602,
+              20.490223
+            ],
+            [
+              74.018577,
+              20.489623
+            ],
+            [
+              74.019512,
+              20.489711
+            ],
+            [
+              74.019706,
+              20.489722
+            ],
+            [
+              74.019747,
+              20.489888
+            ],
+            [
+              74.019733,
+              20.489928
+            ],
+            [
+              74.019689,
+              20.489952
+            ],
+            [
+              74.019619,
+              20.490042
+            ],
+            [
+              74.019566,
+              20.490247
+            ],
+            [
+              74.019561,
+              20.490393
+            ],
+            [
+              74.020393,
+              20.490402
+            ],
+            [
+              74.02041,
+              20.490613
+            ],
+            [
+              74.020563,
+              20.490602
+            ],
+            [
+              74.020587,
+              20.490983
+            ],
+            [
+              74.020372,
+              20.491002
+            ],
+            [
+              74.020406,
+              20.491897
+            ],
+            [
+              74.018977,
+              20.491754
+            ],
+            [
+              74.018715,
+              20.491694
+            ],
+            [
+              74.018603,
+              20.490218
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Ward 12",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kalwan Nagarpanchayat",
+        "parent_municipality_local": "Kalwan Nagarpanchayat",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3123,
+        "perimeter_km": 4.0917,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900339",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Kalwan Nagarpanchayat",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.022475,
+              20.491904
+            ],
+            [
+              74.022318,
+              20.491756
+            ],
+            [
+              74.022062,
+              20.491594
+            ],
+            [
+              74.021695,
+              20.491346
+            ],
+            [
+              74.021239,
+              20.490971
+            ],
+            [
+              74.02113,
+              20.490834
+            ],
+            [
+              74.020893,
+              20.490185
+            ],
+            [
+              74.02036,
+              20.490183
+            ],
+            [
+              74.020373,
+              20.490356
+            ],
+            [
+              74.01961,
+              20.490338
+            ],
+            [
+              74.019623,
+              20.490243
+            ],
+            [
+              74.019672,
+              20.490047
+            ],
+            [
+              74.019761,
+              20.489966
+            ],
+            [
+              74.019798,
+              20.489896
+            ],
+            [
+              74.019849,
+              20.489767
+            ],
+            [
+              74.020704,
+              20.489695
+            ],
+            [
+              74.020321,
+              20.488618
+            ],
+            [
+              74.020573,
+              20.488629
+            ],
+            [
+              74.020828,
+              20.488575
+            ],
+            [
+              74.021718,
+              20.487902
+            ],
+            [
+              74.021787,
+              20.487522
+            ],
+            [
+              74.021852,
+              20.487239
+            ],
+            [
+              74.021906,
+              20.487019
+            ],
+            [
+              74.021614,
+              20.486007
+            ],
+            [
+              74.022169,
+              20.485836
+            ],
+            [
+              74.022857,
+              20.485692
+            ],
+            [
+              74.022132,
+              20.483501
+            ],
+            [
+              74.021967,
+              20.483013
+            ],
+            [
+              74.020531,
+              20.481489
+            ],
+            [
+              74.020538,
+              20.481304
+            ],
+            [
+              74.020588,
+              20.48084
+            ],
+            [
+              74.020571,
+              20.480519
+            ],
+            [
+              74.02053,
+              20.47991
+            ],
+            [
+              74.020518,
+              20.47958
+            ],
+            [
+              74.021623,
+              20.479432
+            ],
+            [
+              74.02232,
+              20.479377
+            ],
+            [
+              74.024118,
+              20.479165
+            ],
+            [
+              74.024197,
+              20.480057
+            ],
+            [
+              74.024238,
+              20.482067
+            ],
+            [
+              74.024068,
+              20.482778
+            ],
+            [
+              74.023796,
+              20.483352
+            ],
+            [
+              74.023567,
+              20.484021
+            ],
+            [
+              74.023448,
+              20.484711
+            ],
+            [
+              74.02358,
+              20.48532
+            ],
+            [
+              74.023692,
+              20.485664
+            ],
+            [
+              74.023708,
+              20.486076
+            ],
+            [
+              74.023677,
+              20.486401
+            ],
+            [
+              74.024658,
+              20.48639
+            ],
+            [
+              74.024764,
+              20.487636
+            ],
+            [
+              74.024299,
+              20.487744
+            ],
+            [
+              74.024276,
+              20.487935
+            ],
+            [
+              74.022914,
+              20.487888
+            ],
+            [
+              74.022711,
+              20.488965
+            ],
+            [
+              74.022591,
+              20.489455
+            ],
+            [
+              74.022167,
+              20.489852
+            ],
+            [
+              74.022168,
+              20.490755
+            ],
+            [
+              74.022475,
+              20.491904
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Ward 13",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kalwan Nagarpanchayat",
+        "parent_municipality_local": "Kalwan Nagarpanchayat",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0983,
+        "perimeter_km": 1.3776,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900339",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Kalwan Nagarpanchayat",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.025979,
+              20.490508
+            ],
+            [
+              74.025955,
+              20.491637
+            ],
+            [
+              74.02595,
+              20.49222
+            ],
+            [
+              74.025281,
+              20.49217
+            ],
+            [
+              74.024771,
+              20.492182
+            ],
+            [
+              74.02317,
+              20.492235
+            ],
+            [
+              74.022786,
+              20.492206
+            ],
+            [
+              74.022655,
+              20.492119
+            ],
+            [
+              74.022528,
+              20.49196
+            ],
+            [
+              74.022388,
+              20.491294
+            ],
+            [
+              74.02229,
+              20.490531
+            ],
+            [
+              74.022326,
+              20.490139
+            ],
+            [
+              74.022458,
+              20.489857
+            ],
+            [
+              74.022806,
+              20.489534
+            ],
+            [
+              74.022841,
+              20.488969
+            ],
+            [
+              74.023282,
+              20.489012
+            ],
+            [
+              74.023961,
+              20.489143
+            ],
+            [
+              74.024228,
+              20.489179
+            ],
+            [
+              74.024199,
+              20.489727
+            ],
+            [
+              74.024172,
+              20.490002
+            ],
+            [
+              74.024296,
+              20.490007
+            ],
+            [
+              74.024306,
+              20.490378
+            ],
+            [
+              74.025979,
+              20.490508
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Ward 14",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kalwan Nagarpanchayat",
+        "parent_municipality_local": "Kalwan Nagarpanchayat",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 3.492,
+        "perimeter_km": 9.7271,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900339",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Kalwan Nagarpanchayat",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.02639,
+              20.490723
+            ],
+            [
+              74.026633,
+              20.490817
+            ],
+            [
+              74.026852,
+              20.49061
+            ],
+            [
+              74.026871,
+              20.490109
+            ],
+            [
+              74.026917,
+              20.489753
+            ],
+            [
+              74.028368,
+              20.48978
+            ],
+            [
+              74.028349,
+              20.488937
+            ],
+            [
+              74.028968,
+              20.488937
+            ],
+            [
+              74.028972,
+              20.488735
+            ],
+            [
+              74.029706,
+              20.488749
+            ],
+            [
+              74.029605,
+              20.488467
+            ],
+            [
+              74.029442,
+              20.487739
+            ],
+            [
+              74.029348,
+              20.487095
+            ],
+            [
+              74.029135,
+              20.486418
+            ],
+            [
+              74.028512,
+              20.48151
+            ],
+            [
+              74.0283,
+              20.478716
+            ],
+            [
+              74.029377,
+              20.478694
+            ],
+            [
+              74.030547,
+              20.478297
+            ],
+            [
+              74.031981,
+              20.478023
+            ],
+            [
+              74.03375,
+              20.477681
+            ],
+            [
+              74.038814,
+              20.477283
+            ],
+            [
+              74.044424,
+              20.476744
+            ],
+            [
+              74.046634,
+              20.473761
+            ],
+            [
+              74.04751,
+              20.473111
+            ],
+            [
+              74.048638,
+              20.472159
+            ],
+            [
+              74.052141,
+              20.474375
+            ],
+            [
+              74.051679,
+              20.475539
+            ],
+            [
+              74.051093,
+              20.478944
+            ],
+            [
+              74.050982,
+              20.480404
+            ],
+            [
+              74.050805,
+              20.481752
+            ],
+            [
+              74.050572,
+              20.48247
+            ],
+            [
+              74.050154,
+              20.483372
+            ],
+            [
+              74.049759,
+              20.484058
+            ],
+            [
+              74.049756,
+              20.484464
+            ],
+            [
+              74.049664,
+              20.484991
+            ],
+            [
+              74.049483,
+              20.485879
+            ],
+            [
+              74.049341,
+              20.486433
+            ],
+            [
+              74.049177,
+              20.48734
+            ],
+            [
+              74.048202,
+              20.491062
+            ],
+            [
+              74.046502,
+              20.491404
+            ],
+            [
+              74.044483,
+              20.491788
+            ],
+            [
+              74.042624,
+              20.491785
+            ],
+            [
+              74.041823,
+              20.492082
+            ],
+            [
+              74.038901,
+              20.492835
+            ],
+            [
+              74.038826,
+              20.491343
+            ],
+            [
+              74.038547,
+              20.487808
+            ],
+            [
+              74.034648,
+              20.48834
+            ],
+            [
+              74.032871,
+              20.48848
+            ],
+            [
+              74.031383,
+              20.488511
+            ],
+            [
+              74.030584,
+              20.48907
+            ],
+            [
+              74.029737,
+              20.489746
+            ],
+            [
+              74.029354,
+              20.490287
+            ],
+            [
+              74.029084,
+              20.490686
+            ],
+            [
+              74.028783,
+              20.491376
+            ],
+            [
+              74.028496,
+              20.492275
+            ],
+            [
+              74.028309,
+              20.492619
+            ],
+            [
+              74.027847,
+              20.492485
+            ],
+            [
+              74.027402,
+              20.492441
+            ],
+            [
+              74.026022,
+              20.492194
+            ],
+            [
+              74.026064,
+              20.490737
+            ],
+            [
+              74.02639,
+              20.490723
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Ward 15",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kalwan Nagarpanchayat",
+        "parent_municipality_local": "Kalwan Nagarpanchayat",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0676,
+        "perimeter_km": 1.3409,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900339",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Kalwan Nagarpanchayat",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.02605,
+              20.490441
+            ],
+            [
+              74.026065,
+              20.487763
+            ],
+            [
+              74.026846,
+              20.487776
+            ],
+            [
+              74.027589,
+              20.487851
+            ],
+            [
+              74.028671,
+              20.487879
+            ],
+            [
+              74.028679,
+              20.487883
+            ],
+            [
+              74.028674,
+              20.488038
+            ],
+            [
+              74.028737,
+              20.488116
+            ],
+            [
+              74.028954,
+              20.488169
+            ],
+            [
+              74.029371,
+              20.488144
+            ],
+            [
+              74.029387,
+              20.488228
+            ],
+            [
+              74.029464,
+              20.488496
+            ],
+            [
+              74.029573,
+              20.488705
+            ],
+            [
+              74.028907,
+              20.488686
+            ],
+            [
+              74.028914,
+              20.488897
+            ],
+            [
+              74.028289,
+              20.488876
+            ],
+            [
+              74.028318,
+              20.489727
+            ],
+            [
+              74.027226,
+              20.489719
+            ],
+            [
+              74.026877,
+              20.489707
+            ],
+            [
+              74.026798,
+              20.490107
+            ],
+            [
+              74.026774,
+              20.490587
+            ],
+            [
+              74.026615,
+              20.49074
+            ],
+            [
+              74.026498,
+              20.490682
+            ],
+            [
+              74.026058,
+              20.490674
+            ],
+            [
+              74.02605,
+              20.490441
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Ward 16",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kalwan Nagarpanchayat",
+        "parent_municipality_local": "Kalwan Nagarpanchayat",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0772,
+        "perimeter_km": 1.3534,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900339",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Kalwan Nagarpanchayat",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.023005,
+              20.487979
+            ],
+            [
+              74.02322,
+              20.488006
+            ],
+            [
+              74.024391,
+              20.48799
+            ],
+            [
+              74.024393,
+              20.487785
+            ],
+            [
+              74.024864,
+              20.487699
+            ],
+            [
+              74.024834,
+              20.487137
+            ],
+            [
+              74.026016,
+              20.487093
+            ],
+            [
+              74.026009,
+              20.487953
+            ],
+            [
+              74.026004,
+              20.4885
+            ],
+            [
+              74.025969,
+              20.489726
+            ],
+            [
+              74.025959,
+              20.489877
+            ],
+            [
+              74.025984,
+              20.490336
+            ],
+            [
+              74.025993,
+              20.490424
+            ],
+            [
+              74.024329,
+              20.490362
+            ],
+            [
+              74.024318,
+              20.489988
+            ],
+            [
+              74.024209,
+              20.489985
+            ],
+            [
+              74.024242,
+              20.489707
+            ],
+            [
+              74.024252,
+              20.489563
+            ],
+            [
+              74.024272,
+              20.489154
+            ],
+            [
+              74.023961,
+              20.489107
+            ],
+            [
+              74.023383,
+              20.488991
+            ],
+            [
+              74.023105,
+              20.488951
+            ],
+            [
+              74.02282,
+              20.488939
+            ],
+            [
+              74.022921,
+              20.48818
+            ],
+            [
+              74.023005,
+              20.487979
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "Ward 17",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kalwan Nagarpanchayat",
+        "parent_municipality_local": "Kalwan Nagarpanchayat",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.4425,
+        "perimeter_km": 3.0369,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900339",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Kalwan Nagarpanchayat",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.023777,
+              20.486142
+            ],
+            [
+              74.023773,
+              20.486047
+            ],
+            [
+              74.0238,
+              20.485612
+            ],
+            [
+              74.023626,
+              20.485027
+            ],
+            [
+              74.02359,
+              20.484861
+            ],
+            [
+              74.023639,
+              20.484553
+            ],
+            [
+              74.023763,
+              20.483926
+            ],
+            [
+              74.024031,
+              20.483224
+            ],
+            [
+              74.02427,
+              20.482695
+            ],
+            [
+              74.024393,
+              20.482137
+            ],
+            [
+              74.024408,
+              20.481491
+            ],
+            [
+              74.024314,
+              20.480236
+            ],
+            [
+              74.02419,
+              20.479224
+            ],
+            [
+              74.024379,
+              20.479167
+            ],
+            [
+              74.024609,
+              20.479135
+            ],
+            [
+              74.024777,
+              20.479102
+            ],
+            [
+              74.02501,
+              20.479022
+            ],
+            [
+              74.025344,
+              20.478958
+            ],
+            [
+              74.025556,
+              20.478895
+            ],
+            [
+              74.026908,
+              20.478816
+            ],
+            [
+              74.027867,
+              20.478569
+            ],
+            [
+              74.028115,
+              20.480284
+            ],
+            [
+              74.028279,
+              20.481781
+            ],
+            [
+              74.02853,
+              20.482867
+            ],
+            [
+              74.028621,
+              20.483364
+            ],
+            [
+              74.028815,
+              20.484927
+            ],
+            [
+              74.028981,
+              20.485865
+            ],
+            [
+              74.028977,
+              20.4862
+            ],
+            [
+              74.028983,
+              20.486463
+            ],
+            [
+              74.029169,
+              20.487163
+            ],
+            [
+              74.029225,
+              20.487481
+            ],
+            [
+              74.029306,
+              20.487817
+            ],
+            [
+              74.029367,
+              20.488126
+            ],
+            [
+              74.028951,
+              20.488152
+            ],
+            [
+              74.028756,
+              20.488098
+            ],
+            [
+              74.028698,
+              20.487863
+            ],
+            [
+              74.027569,
+              20.487815
+            ],
+            [
+              74.026758,
+              20.487744
+            ],
+            [
+              74.02606,
+              20.487731
+            ],
+            [
+              74.026061,
+              20.487063
+            ],
+            [
+              74.024812,
+              20.487098
+            ],
+            [
+              74.0248,
+              20.486266
+            ],
+            [
+              74.024249,
+              20.486304
+            ],
+            [
+              74.023757,
+              20.486299
+            ],
+            [
+              74.023777,
+              20.486142
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

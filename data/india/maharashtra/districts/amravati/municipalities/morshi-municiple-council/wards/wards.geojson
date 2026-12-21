@@ -1,0 +1,1632 @@
+{
+  "type": "FeatureCollection",
+  "name": "Morshi Municiple Council Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Ramjibaba Nagar,Ayodhya Nagar",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Morshi Municiple Council",
+        "parent_municipality_local": "Morshi Municiple Council",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.378,
+        "perimeter_km": 3.2366,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802687",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Morshi Municiple Council",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.008875,
+              21.344827
+            ],
+            [
+              78.008683,
+              21.342189
+            ],
+            [
+              78.008611,
+              21.341102
+            ],
+            [
+              78.008799,
+              21.340897
+            ],
+            [
+              78.008418,
+              21.340791
+            ],
+            [
+              78.008259,
+              21.339182
+            ],
+            [
+              78.009272,
+              21.339043
+            ],
+            [
+              78.009551,
+              21.339372
+            ],
+            [
+              78.010608,
+              21.340005
+            ],
+            [
+              78.01075,
+              21.34021
+            ],
+            [
+              78.011717,
+              21.341597
+            ],
+            [
+              78.012319,
+              21.342387
+            ],
+            [
+              78.012625,
+              21.342713
+            ],
+            [
+              78.013033,
+              21.342858
+            ],
+            [
+              78.013728,
+              21.342964
+            ],
+            [
+              78.014988,
+              21.343071
+            ],
+            [
+              78.015833,
+              21.343571
+            ],
+            [
+              78.018084,
+              21.344879
+            ],
+            [
+              78.017803,
+              21.344998
+            ],
+            [
+              78.017178,
+              21.345168
+            ],
+            [
+              78.016642,
+              21.345355
+            ],
+            [
+              78.016247,
+              21.345514
+            ],
+            [
+              78.015983,
+              21.345514
+            ],
+            [
+              78.015624,
+              21.34552
+            ],
+            [
+              78.015059,
+              21.34577
+            ],
+            [
+              78.014721,
+              21.345904
+            ],
+            [
+              78.014637,
+              21.345996
+            ],
+            [
+              78.01442,
+              21.346163
+            ],
+            [
+              78.013861,
+              21.346314
+            ],
+            [
+              78.013414,
+              21.346411
+            ],
+            [
+              78.013014,
+              21.346428
+            ],
+            [
+              78.012474,
+              21.346259
+            ],
+            [
+              78.01191,
+              21.34593
+            ],
+            [
+              78.011127,
+              21.345478
+            ],
+            [
+              78.010452,
+              21.345049
+            ],
+            [
+              78.010242,
+              21.34508
+            ],
+            [
+              78.00981,
+              21.345146
+            ],
+            [
+              78.009474,
+              21.345293
+            ],
+            [
+              78.008775,
+              21.345817
+            ],
+            [
+              78.008281,
+              21.345811
+            ],
+            [
+              78.008159,
+              21.344911
+            ],
+            [
+              78.008875,
+              21.344827
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Malipura, Sultanpura",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Morshi Municiple Council",
+        "parent_municipality_local": "Morshi Municiple Council",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0956,
+        "perimeter_km": 1.5737,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802687",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Morshi Municiple Council",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.014977,
+              21.343072
+            ],
+            [
+              78.014201,
+              21.342994
+            ],
+            [
+              78.013697,
+              21.342963
+            ],
+            [
+              78.012993,
+              21.34284
+            ],
+            [
+              78.013846,
+              21.341803
+            ],
+            [
+              78.014693,
+              21.341724
+            ],
+            [
+              78.015694,
+              21.341646
+            ],
+            [
+              78.015588,
+              21.342183
+            ],
+            [
+              78.016716,
+              21.342262
+            ],
+            [
+              78.017634,
+              21.342368
+            ],
+            [
+              78.018056,
+              21.342625
+            ],
+            [
+              78.018393,
+              21.342686
+            ],
+            [
+              78.018667,
+              21.342641
+            ],
+            [
+              78.018558,
+              21.343288
+            ],
+            [
+              78.01837,
+              21.344172
+            ],
+            [
+              78.018085,
+              21.344895
+            ],
+            [
+              78.014977,
+              21.343072
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Gedampura, Gujaribazar, Kazipura",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Morshi Municiple Council",
+        "parent_municipality_local": "Morshi Municiple Council",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2093,
+        "perimeter_km": 2.267,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802687",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Morshi Municiple Council",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.018674,
+              21.34264
+            ],
+            [
+              78.018396,
+              21.342675
+            ],
+            [
+              78.018066,
+              21.342633
+            ],
+            [
+              78.017626,
+              21.34238
+            ],
+            [
+              78.016728,
+              21.342255
+            ],
+            [
+              78.0156,
+              21.342213
+            ],
+            [
+              78.015668,
+              21.341923
+            ],
+            [
+              78.015682,
+              21.341656
+            ],
+            [
+              78.01427,
+              21.341753
+            ],
+            [
+              78.014044,
+              21.340837
+            ],
+            [
+              78.013804,
+              21.340603
+            ],
+            [
+              78.013754,
+              21.340402
+            ],
+            [
+              78.013114,
+              21.339795
+            ],
+            [
+              78.012735,
+              21.339342
+            ],
+            [
+              78.012119,
+              21.338555
+            ],
+            [
+              78.012236,
+              21.338305
+            ],
+            [
+              78.012462,
+              21.338445
+            ],
+            [
+              78.013166,
+              21.338228
+            ],
+            [
+              78.013707,
+              21.338147
+            ],
+            [
+              78.014149,
+              21.338305
+            ],
+            [
+              78.014155,
+              21.338308
+            ],
+            [
+              78.014356,
+              21.338613
+            ],
+            [
+              78.014394,
+              21.338714
+            ],
+            [
+              78.014467,
+              21.33893
+            ],
+            [
+              78.014464,
+              21.33893
+            ],
+            [
+              78.014843,
+              21.339039
+            ],
+            [
+              78.01519,
+              21.338959
+            ],
+            [
+              78.015325,
+              21.33895
+            ],
+            [
+              78.016123,
+              21.338877
+            ],
+            [
+              78.017043,
+              21.339072
+            ],
+            [
+              78.019635,
+              21.33957
+            ],
+            [
+              78.019876,
+              21.340286
+            ],
+            [
+              78.018324,
+              21.341269
+            ],
+            [
+              78.018674,
+              21.34264
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Pethpura,Mitrachouk,Tarhanipura",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Morshi Municiple Council",
+        "parent_municipality_local": "Morshi Municiple Council",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1963,
+        "perimeter_km": 2.2915,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802687",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Morshi Municiple Council",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.019636,
+              21.339581
+            ],
+            [
+              78.01613,
+              21.338875
+            ],
+            [
+              78.015181,
+              21.338951
+            ],
+            [
+              78.014844,
+              21.339037
+            ],
+            [
+              78.014457,
+              21.338932
+            ],
+            [
+              78.014467,
+              21.338913
+            ],
+            [
+              78.014345,
+              21.33859
+            ],
+            [
+              78.014151,
+              21.338296
+            ],
+            [
+              78.013712,
+              21.338144
+            ],
+            [
+              78.013222,
+              21.33822
+            ],
+            [
+              78.012467,
+              21.338438
+            ],
+            [
+              78.012232,
+              21.338305
+            ],
+            [
+              78.012436,
+              21.337754
+            ],
+            [
+              78.012732,
+              21.337288
+            ],
+            [
+              78.013304,
+              21.336699
+            ],
+            [
+              78.013355,
+              21.336328
+            ],
+            [
+              78.014212,
+              21.335948
+            ],
+            [
+              78.014324,
+              21.33647
+            ],
+            [
+              78.015436,
+              21.336508
+            ],
+            [
+              78.016345,
+              21.335786
+            ],
+            [
+              78.016692,
+              21.335757
+            ],
+            [
+              78.017814,
+              21.335929
+            ],
+            [
+              78.019518,
+              21.336128
+            ],
+            [
+              78.018285,
+              21.337734
+            ],
+            [
+              78.019347,
+              21.338859
+            ],
+            [
+              78.019636,
+              21.339581
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Tajcolony,Faridcolony",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Morshi Municiple Council",
+        "parent_municipality_local": "Morshi Municiple Council",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2647,
+        "perimeter_km": 2.6554,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802687",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Morshi Municiple Council",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.016704,
+              21.335773
+            ],
+            [
+              78.016704,
+              21.335763
+            ],
+            [
+              78.016328,
+              21.335793
+            ],
+            [
+              78.015447,
+              21.336523
+            ],
+            [
+              78.015437,
+              21.336513
+            ],
+            [
+              78.014337,
+              21.336464
+            ],
+            [
+              78.014216,
+              21.33597
+            ],
+            [
+              78.013333,
+              21.336316
+            ],
+            [
+              78.012731,
+              21.335469
+            ],
+            [
+              78.013946,
+              21.334924
+            ],
+            [
+              78.013352,
+              21.333945
+            ],
+            [
+              78.012458,
+              21.33351
+            ],
+            [
+              78.012948,
+              21.332165
+            ],
+            [
+              78.013033,
+              21.331472
+            ],
+            [
+              78.014909,
+              21.331854
+            ],
+            [
+              78.014775,
+              21.332432
+            ],
+            [
+              78.01573,
+              21.332525
+            ],
+            [
+              78.015897,
+              21.332084
+            ],
+            [
+              78.015974,
+              21.332089
+            ],
+            [
+              78.016041,
+              21.332118
+            ],
+            [
+              78.016063,
+              21.332154
+            ],
+            [
+              78.016072,
+              21.332148
+            ],
+            [
+              78.016084,
+              21.332138
+            ],
+            [
+              78.016093,
+              21.332132
+            ],
+            [
+              78.016108,
+              21.332129
+            ],
+            [
+              78.01645,
+              21.332223
+            ],
+            [
+              78.018271,
+              21.332749
+            ],
+            [
+              78.018271,
+              21.332729
+            ],
+            [
+              78.018866,
+              21.333402
+            ],
+            [
+              78.018984,
+              21.334139
+            ],
+            [
+              78.018375,
+              21.334759
+            ],
+            [
+              78.019486,
+              21.334776
+            ],
+            [
+              78.019512,
+              21.336092
+            ],
+            [
+              78.018335,
+              21.336
+            ],
+            [
+              78.016704,
+              21.335773
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Jaystambh Chouk,Swipper Colony",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Morshi Municiple Council",
+        "parent_municipality_local": "Morshi Municiple Council",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2697,
+        "perimeter_km": 2.4786,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802687",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Morshi Municiple Council",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.009215,
+              21.334618
+            ],
+            [
+              78.009811,
+              21.334577
+            ],
+            [
+              78.012033,
+              21.335107
+            ],
+            [
+              78.012742,
+              21.335455
+            ],
+            [
+              78.013329,
+              21.336335
+            ],
+            [
+              78.013311,
+              21.336693
+            ],
+            [
+              78.01276,
+              21.337269
+            ],
+            [
+              78.012464,
+              21.337698
+            ],
+            [
+              78.012249,
+              21.338309
+            ],
+            [
+              78.012106,
+              21.338542
+            ],
+            [
+              78.013095,
+              21.339772
+            ],
+            [
+              78.01376,
+              21.340397
+            ],
+            [
+              78.013811,
+              21.340619
+            ],
+            [
+              78.014038,
+              21.340814
+            ],
+            [
+              78.014275,
+              21.34176
+            ],
+            [
+              78.013838,
+              21.341785
+            ],
+            [
+              78.012995,
+              21.342837
+            ],
+            [
+              78.012617,
+              21.342718
+            ],
+            [
+              78.012209,
+              21.34226
+            ],
+            [
+              78.011734,
+              21.341624
+            ],
+            [
+              78.011336,
+              21.341064
+            ],
+            [
+              78.010751,
+              21.340205
+            ],
+            [
+              78.010606,
+              21.340004
+            ],
+            [
+              78.01006,
+              21.339668
+            ],
+            [
+              78.009554,
+              21.339373
+            ],
+            [
+              78.009271,
+              21.339046
+            ],
+            [
+              78.009262,
+              21.33827
+            ],
+            [
+              78.009215,
+              21.334618
+            ]
+          ],
+          [
+            [
+              78.009262,
+              21.33827
+            ],
+            [
+              78.009272,
+              21.33904
+            ],
+            [
+              78.00926,
+              21.338103
+            ],
+            [
+              78.009262,
+              21.33827
+            ]
+          ],
+          [
+            [
+              78.00926,
+              21.338103
+            ],
+            [
+              78.009221,
+              21.334645
+            ],
+            [
+              78.009217,
+              21.334645
+            ],
+            [
+              78.00926,
+              21.338103
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Shrikrushna Peth,Gadheghatpura",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Morshi Municiple Council",
+        "parent_municipality_local": "Morshi Municiple Council",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.0238,
+        "perimeter_km": 4.879,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802687",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Morshi Municiple Council",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.00837,
+              21.345978
+            ],
+            [
+              78.006723,
+              21.346036
+            ],
+            [
+              78.006568,
+              21.34596
+            ],
+            [
+              78.00387,
+              21.345356
+            ],
+            [
+              78.002465,
+              21.34363
+            ],
+            [
+              78.002239,
+              21.343014
+            ],
+            [
+              78.002193,
+              21.342262
+            ],
+            [
+              78.002397,
+              21.341606
+            ],
+            [
+              78.002603,
+              21.34136
+            ],
+            [
+              78.002913,
+              21.340114
+            ],
+            [
+              78.002429,
+              21.340068
+            ],
+            [
+              78.002354,
+              21.337885
+            ],
+            [
+              78.001904,
+              21.336804
+            ],
+            [
+              77.999173,
+              21.336501
+            ],
+            [
+              77.999103,
+              21.335124
+            ],
+            [
+              78.000265,
+              21.334049
+            ],
+            [
+              77.999725,
+              21.333929
+            ],
+            [
+              77.999797,
+              21.333885
+            ],
+            [
+              78.000276,
+              21.333359
+            ],
+            [
+              78.001841,
+              21.333421
+            ],
+            [
+              78.002689,
+              21.333481
+            ],
+            [
+              78.003694,
+              21.332795
+            ],
+            [
+              78.004637,
+              21.332854
+            ],
+            [
+              78.005485,
+              21.332616
+            ],
+            [
+              78.006054,
+              21.332276
+            ],
+            [
+              78.006931,
+              21.332394
+            ],
+            [
+              78.007439,
+              21.333302
+            ],
+            [
+              78.007839,
+              21.334475
+            ],
+            [
+              78.008628,
+              21.334672
+            ],
+            [
+              78.009217,
+              21.334602
+            ],
+            [
+              78.009243,
+              21.337503
+            ],
+            [
+              78.009268,
+              21.33904
+            ],
+            [
+              78.008258,
+              21.339187
+            ],
+            [
+              78.008421,
+              21.340788
+            ],
+            [
+              78.008805,
+              21.340896
+            ],
+            [
+              78.008607,
+              21.341114
+            ],
+            [
+              78.008868,
+              21.344827
+            ],
+            [
+              78.008157,
+              21.344908
+            ],
+            [
+              78.00837,
+              21.345978
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Panyachitaki Area,Jawahar Colony",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Morshi Municiple Council",
+        "parent_municipality_local": "Morshi Municiple Council",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.6643,
+        "perimeter_km": 4.1349,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802687",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Morshi Municiple Council",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.017698,
+              21.326695
+            ],
+            [
+              78.017699,
+              21.326695
+            ],
+            [
+              78.017723,
+              21.3267
+            ],
+            [
+              78.017714,
+              21.326722
+            ],
+            [
+              78.016936,
+              21.328809
+            ],
+            [
+              78.016635,
+              21.329611
+            ],
+            [
+              78.016317,
+              21.330639
+            ],
+            [
+              78.015735,
+              21.332511
+            ],
+            [
+              78.014794,
+              21.332437
+            ],
+            [
+              78.014912,
+              21.331846
+            ],
+            [
+              78.013022,
+              21.33148
+            ],
+            [
+              78.012938,
+              21.332198
+            ],
+            [
+              78.012431,
+              21.333485
+            ],
+            [
+              78.013373,
+              21.333959
+            ],
+            [
+              78.013928,
+              21.334912
+            ],
+            [
+              78.012744,
+              21.335461
+            ],
+            [
+              78.012461,
+              21.335325
+            ],
+            [
+              78.012026,
+              21.335097
+            ],
+            [
+              78.011089,
+              21.33487
+            ],
+            [
+              78.009799,
+              21.334578
+            ],
+            [
+              78.009233,
+              21.334628
+            ],
+            [
+              78.009298,
+              21.330943
+            ],
+            [
+              78.00685,
+              21.327815
+            ],
+            [
+              78.006841,
+              21.327815
+            ],
+            [
+              78.010059,
+              21.326614
+            ],
+            [
+              78.011648,
+              21.327117
+            ],
+            [
+              78.011842,
+              21.326003
+            ],
+            [
+              78.014731,
+              21.326217
+            ],
+            [
+              78.017698,
+              21.326695
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Hanuman Nagar,Malviy Garden,Radhakrushna Colony,Punarvasan Colony",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Morshi Municiple Council",
+        "parent_municipality_local": "Morshi Municiple Council",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.7664,
+        "perimeter_km": 7.0788,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802687",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Morshi Municiple Council",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.007759,
+              21.324869
+            ],
+            [
+              78.005925,
+              21.326628
+            ],
+            [
+              78.006799,
+              21.327838
+            ],
+            [
+              78.009284,
+              21.33095
+            ],
+            [
+              78.009204,
+              21.334505
+            ],
+            [
+              78.008606,
+              21.334634
+            ],
+            [
+              78.007863,
+              21.334457
+            ],
+            [
+              78.007486,
+              21.333356
+            ],
+            [
+              78.006943,
+              21.332383
+            ],
+            [
+              78.006047,
+              21.332262
+            ],
+            [
+              78.005448,
+              21.332604
+            ],
+            [
+              78.004632,
+              21.332812
+            ],
+            [
+              78.003677,
+              21.332754
+            ],
+            [
+              78.002679,
+              21.333464
+            ],
+            [
+              78.001341,
+              21.333362
+            ],
+            [
+              78.001244,
+              21.333354
+            ],
+            [
+              78.000242,
+              21.333311
+            ],
+            [
+              77.999851,
+              21.333116
+            ],
+            [
+              77.999826,
+              21.332716
+            ],
+            [
+              78.000225,
+              21.331602
+            ],
+            [
+              78.000956,
+              21.331732
+            ],
+            [
+              78.000718,
+              21.32776
+            ],
+            [
+              78.000243,
+              21.327058
+            ],
+            [
+              77.999485,
+              21.325944
+            ],
+            [
+              77.998986,
+              21.324836
+            ],
+            [
+              77.999171,
+              21.324388
+            ],
+            [
+              77.998123,
+              21.321415
+            ],
+            [
+              77.998157,
+              21.320061
+            ],
+            [
+              77.998419,
+              21.319513
+            ],
+            [
+              77.999613,
+              21.318451
+            ],
+            [
+              78.000599,
+              21.31756
+            ],
+            [
+              78.000824,
+              21.317937
+            ],
+            [
+              78.004215,
+              21.317675
+            ],
+            [
+              78.006083,
+              21.317707
+            ],
+            [
+              78.006155,
+              21.317675
+            ],
+            [
+              78.006155,
+              21.317699
+            ],
+            [
+              78.006154,
+              21.317712
+            ],
+            [
+              78.006162,
+              21.317732
+            ],
+            [
+              78.00654,
+              21.317718
+            ],
+            [
+              78.00928,
+              21.317757
+            ],
+            [
+              78.012935,
+              21.317383
+            ],
+            [
+              78.013095,
+              21.31804
+            ],
+            [
+              78.014933,
+              21.317902
+            ],
+            [
+              78.007759,
+              21.324869
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Gurudev Nagar,Gedam Layout,Durga Nagar",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Morshi Municiple Council",
+        "parent_municipality_local": "Morshi Municiple Council",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.6635,
+        "perimeter_km": 4.0744,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802687",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Morshi Municiple Council",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.005992,
+              21.326657
+            ],
+            [
+              78.005994,
+              21.326626
+            ],
+            [
+              78.009597,
+              21.323101
+            ],
+            [
+              78.014983,
+              21.31788
+            ],
+            [
+              78.015693,
+              21.319127
+            ],
+            [
+              78.016352,
+              21.319135
+            ],
+            [
+              78.015954,
+              21.320825
+            ],
+            [
+              78.017222,
+              21.323289
+            ],
+            [
+              78.018961,
+              21.323249
+            ],
+            [
+              78.017711,
+              21.326638
+            ],
+            [
+              78.014775,
+              21.326226
+            ],
+            [
+              78.011822,
+              21.326015
+            ],
+            [
+              78.011656,
+              21.327111
+            ],
+            [
+              78.010024,
+              21.326629
+            ],
+            [
+              78.006819,
+              21.327834
+            ],
+            [
+              78.005992,
+              21.326657
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

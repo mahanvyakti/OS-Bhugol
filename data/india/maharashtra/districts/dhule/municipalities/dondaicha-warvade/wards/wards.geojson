@@ -1,0 +1,1582 @@
+{
+  "type": "FeatureCollection",
+  "name": "Dondaicha-Warvade Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Ward 1",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Dondaicha-Warvade",
+        "parent_municipality_local": "Dondaicha-Warvade",
+        "district": "Dhule",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 8.364,
+        "perimeter_km": 12.3546,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802645",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Dondaicha-Warvade",
+        "district_mr": "धुळे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.533254,
+              21.343067
+            ],
+            [
+              74.55463,
+              21.334671
+            ],
+            [
+              74.570072,
+              21.328635
+            ],
+            [
+              74.576735,
+              21.334944
+            ],
+            [
+              74.5771,
+              21.340672
+            ],
+            [
+              74.578929,
+              21.346236
+            ],
+            [
+              74.580102,
+              21.352786
+            ],
+            [
+              74.550166,
+              21.353653
+            ],
+            [
+              74.533254,
+              21.343067
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Ward 2",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Dondaicha-Warvade",
+        "parent_municipality_local": "Dondaicha-Warvade",
+        "district": "Dhule",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.721,
+        "perimeter_km": 5.5982,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802645",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Dondaicha-Warvade",
+        "district_mr": "धुळे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.570829,
+              21.322613
+            ],
+            [
+              74.570981,
+              21.322255
+            ],
+            [
+              74.571573,
+              21.322098
+            ],
+            [
+              74.572096,
+              21.321925
+            ],
+            [
+              74.572202,
+              21.322346
+            ],
+            [
+              74.572818,
+              21.321769
+            ],
+            [
+              74.577583,
+              21.317332
+            ],
+            [
+              74.579254,
+              21.319182
+            ],
+            [
+              74.582014,
+              21.323969
+            ],
+            [
+              74.5844,
+              21.332776
+            ],
+            [
+              74.577019,
+              21.334541
+            ],
+            [
+              74.571405,
+              21.328639
+            ],
+            [
+              74.569619,
+              21.326503
+            ],
+            [
+              74.569514,
+              21.32471
+            ],
+            [
+              74.569554,
+              21.324413
+            ],
+            [
+              74.569843,
+              21.324421
+            ],
+            [
+              74.570048,
+              21.324641
+            ],
+            [
+              74.57055,
+              21.324809
+            ],
+            [
+              74.57099,
+              21.324682
+            ],
+            [
+              74.571395,
+              21.324263
+            ],
+            [
+              74.571399,
+              21.323912
+            ],
+            [
+              74.571276,
+              21.323513
+            ],
+            [
+              74.570996,
+              21.323396
+            ],
+            [
+              74.570585,
+              21.323515
+            ],
+            [
+              74.570506,
+              21.323437
+            ],
+            [
+              74.571042,
+              21.323045
+            ],
+            [
+              74.570829,
+              21.322613
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Ward 3",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Dondaicha-Warvade",
+        "parent_municipality_local": "Dondaicha-Warvade",
+        "district": "Dhule",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3694,
+        "perimeter_km": 3.8345,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802645",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Dondaicha-Warvade",
+        "district_mr": "धुळे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.575077,
+              21.319417
+            ],
+            [
+              74.572188,
+              21.321795
+            ],
+            [
+              74.570828,
+              21.32217
+            ],
+            [
+              74.570618,
+              21.322559
+            ],
+            [
+              74.570915,
+              21.323021
+            ],
+            [
+              74.570342,
+              21.323368
+            ],
+            [
+              74.570118,
+              21.323602
+            ],
+            [
+              74.569962,
+              21.323589
+            ],
+            [
+              74.57012,
+              21.322785
+            ],
+            [
+              74.570192,
+              21.321866
+            ],
+            [
+              74.570002,
+              21.321035
+            ],
+            [
+              74.570699,
+              21.32062
+            ],
+            [
+              74.570982,
+              21.3206
+            ],
+            [
+              74.570992,
+              21.320491
+            ],
+            [
+              74.571104,
+              21.320366
+            ],
+            [
+              74.572314,
+              21.318066
+            ],
+            [
+              74.572217,
+              21.315759
+            ],
+            [
+              74.572029,
+              21.314585
+            ],
+            [
+              74.571554,
+              21.309799
+            ],
+            [
+              74.574773,
+              21.315566
+            ],
+            [
+              74.576462,
+              21.315876
+            ],
+            [
+              74.577445,
+              21.316992
+            ],
+            [
+              74.575077,
+              21.319417
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Ward 4",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Dondaicha-Warvade",
+        "parent_municipality_local": "Dondaicha-Warvade",
+        "district": "Dhule",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1056,
+        "perimeter_km": 1.7003,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802645",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Dondaicha-Warvade",
+        "district_mr": "धुळे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.56682,
+              21.32391
+            ],
+            [
+              74.567425,
+              21.323219
+            ],
+            [
+              74.568116,
+              21.32313
+            ],
+            [
+              74.568635,
+              21.323113
+            ],
+            [
+              74.568602,
+              21.322429
+            ],
+            [
+              74.569174,
+              21.322834
+            ],
+            [
+              74.569527,
+              21.32281
+            ],
+            [
+              74.569579,
+              21.323159
+            ],
+            [
+              74.569562,
+              21.323458
+            ],
+            [
+              74.569967,
+              21.323632
+            ],
+            [
+              74.570135,
+              21.323652
+            ],
+            [
+              74.570352,
+              21.323489
+            ],
+            [
+              74.570468,
+              21.323656
+            ],
+            [
+              74.570858,
+              21.323576
+            ],
+            [
+              74.571132,
+              21.323617
+            ],
+            [
+              74.571271,
+              21.323918
+            ],
+            [
+              74.571266,
+              21.324182
+            ],
+            [
+              74.570964,
+              21.324526
+            ],
+            [
+              74.570562,
+              21.32465
+            ],
+            [
+              74.570109,
+              21.324487
+            ],
+            [
+              74.569878,
+              21.324297
+            ],
+            [
+              74.569448,
+              21.324275
+            ],
+            [
+              74.569349,
+              21.324724
+            ],
+            [
+              74.569456,
+              21.326483
+            ],
+            [
+              74.568797,
+              21.326445
+            ],
+            [
+              74.567941,
+              21.32571
+            ],
+            [
+              74.567095,
+              21.325275
+            ],
+            [
+              74.566381,
+              21.324634
+            ],
+            [
+              74.566283,
+              21.324321
+            ],
+            [
+              74.56682,
+              21.32391
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Ward 5",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Dondaicha-Warvade",
+        "parent_municipality_local": "Dondaicha-Warvade",
+        "district": "Dhule",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2152,
+        "perimeter_km": 2.2179,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802645",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Dondaicha-Warvade",
+        "district_mr": "धुळे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.566912,
+              21.329667
+            ],
+            [
+              74.566499,
+              21.328617
+            ],
+            [
+              74.56311,
+              21.329993
+            ],
+            [
+              74.562513,
+              21.328491
+            ],
+            [
+              74.563118,
+              21.328295
+            ],
+            [
+              74.562566,
+              21.326553
+            ],
+            [
+              74.563108,
+              21.326384
+            ],
+            [
+              74.563321,
+              21.326315
+            ],
+            [
+              74.564263,
+              21.325984
+            ],
+            [
+              74.564914,
+              21.325806
+            ],
+            [
+              74.565184,
+              21.325709
+            ],
+            [
+              74.565274,
+              21.325801
+            ],
+            [
+              74.565549,
+              21.325513
+            ],
+            [
+              74.566348,
+              21.326009
+            ],
+            [
+              74.566557,
+              21.326132
+            ],
+            [
+              74.566918,
+              21.326177
+            ],
+            [
+              74.567338,
+              21.326618
+            ],
+            [
+              74.567463,
+              21.326657
+            ],
+            [
+              74.568493,
+              21.327445
+            ],
+            [
+              74.568426,
+              21.327553
+            ],
+            [
+              74.569932,
+              21.328547
+            ],
+            [
+              74.566912,
+              21.329667
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Ward 6",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Dondaicha-Warvade",
+        "parent_municipality_local": "Dondaicha-Warvade",
+        "district": "Dhule",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.6685,
+        "perimeter_km": 9.4182,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802645",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Dondaicha-Warvade",
+        "district_mr": "धुळे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.533465,
+              21.342493
+            ],
+            [
+              74.532504,
+              21.336395
+            ],
+            [
+              74.549587,
+              21.333155
+            ],
+            [
+              74.552,
+              21.331999
+            ],
+            [
+              74.553015,
+              21.330943
+            ],
+            [
+              74.554215,
+              21.330994
+            ],
+            [
+              74.554092,
+              21.330063
+            ],
+            [
+              74.555337,
+              21.330094
+            ],
+            [
+              74.557564,
+              21.325526
+            ],
+            [
+              74.558654,
+              21.323623
+            ],
+            [
+              74.559224,
+              21.325347
+            ],
+            [
+              74.559479,
+              21.326933
+            ],
+            [
+              74.560818,
+              21.326834
+            ],
+            [
+              74.562384,
+              21.326584
+            ],
+            [
+              74.562817,
+              21.328024
+            ],
+            [
+              74.562141,
+              21.328185
+            ],
+            [
+              74.562953,
+              21.330281
+            ],
+            [
+              74.566286,
+              21.329023
+            ],
+            [
+              74.566623,
+              21.329601
+            ],
+            [
+              74.533465,
+              21.342493
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Ward 7",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Dondaicha-Warvade",
+        "parent_municipality_local": "Dondaicha-Warvade",
+        "district": "Dhule",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 2.6773,
+        "perimeter_km": 7.5081,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802645",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Dondaicha-Warvade",
+        "district_mr": "धुळे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.533893,
+              21.324225
+            ],
+            [
+              74.54395,
+              21.323839
+            ],
+            [
+              74.553224,
+              21.323483
+            ],
+            [
+              74.553741,
+              21.323655
+            ],
+            [
+              74.554054,
+              21.323546
+            ],
+            [
+              74.554606,
+              21.323811
+            ],
+            [
+              74.557811,
+              21.32299
+            ],
+            [
+              74.558249,
+              21.323557
+            ],
+            [
+              74.557148,
+              21.325355
+            ],
+            [
+              74.555093,
+              21.32938
+            ],
+            [
+              74.553702,
+              21.329462
+            ],
+            [
+              74.553834,
+              21.330455
+            ],
+            [
+              74.552741,
+              21.330538
+            ],
+            [
+              74.551932,
+              21.331544
+            ],
+            [
+              74.549933,
+              21.332381
+            ],
+            [
+              74.549344,
+              21.332526
+            ],
+            [
+              74.532571,
+              21.335841
+            ],
+            [
+              74.531678,
+              21.32878
+            ],
+            [
+              74.530912,
+              21.324093
+            ],
+            [
+              74.533893,
+              21.324225
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Ward 8",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Dondaicha-Warvade",
+        "parent_municipality_local": "Dondaicha-Warvade",
+        "district": "Dhule",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 2.7358,
+        "perimeter_km": 8.1487,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802645",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Dondaicha-Warvade",
+        "district_mr": "धुळे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.531312,
+              21.323479
+            ],
+            [
+              74.53249,
+              21.320878
+            ],
+            [
+              74.534265,
+              21.317494
+            ],
+            [
+              74.5353,
+              21.314117
+            ],
+            [
+              74.539244,
+              21.309816
+            ],
+            [
+              74.541228,
+              21.312323
+            ],
+            [
+              74.546406,
+              21.314104
+            ],
+            [
+              74.548207,
+              21.315123
+            ],
+            [
+              74.550406,
+              21.315233
+            ],
+            [
+              74.55223,
+              21.31479
+            ],
+            [
+              74.554765,
+              21.316351
+            ],
+            [
+              74.557691,
+              21.317757
+            ],
+            [
+              74.560256,
+              21.319923
+            ],
+            [
+              74.560616,
+              21.320349
+            ],
+            [
+              74.561162,
+              21.320865
+            ],
+            [
+              74.561538,
+              21.321628
+            ],
+            [
+              74.562081,
+              21.322552
+            ],
+            [
+              74.561761,
+              21.322717
+            ],
+            [
+              74.561566,
+              21.322745
+            ],
+            [
+              74.561483,
+              21.323169
+            ],
+            [
+              74.561562,
+              21.323517
+            ],
+            [
+              74.561373,
+              21.323571
+            ],
+            [
+              74.561434,
+              21.323681
+            ],
+            [
+              74.560762,
+              21.323865
+            ],
+            [
+              74.559971,
+              21.322619
+            ],
+            [
+              74.558747,
+              21.323386
+            ],
+            [
+              74.558452,
+              21.323375
+            ],
+            [
+              74.55803,
+              21.322792
+            ],
+            [
+              74.557423,
+              21.322774
+            ],
+            [
+              74.555721,
+              21.323287
+            ],
+            [
+              74.554628,
+              21.323488
+            ],
+            [
+              74.554121,
+              21.323224
+            ],
+            [
+              74.553768,
+              21.323377
+            ],
+            [
+              74.553239,
+              21.323102
+            ],
+            [
+              74.531312,
+              21.323479
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Ward 9",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Dondaicha-Warvade",
+        "parent_municipality_local": "Dondaicha-Warvade",
+        "district": "Dhule",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1681,
+        "perimeter_km": 1.9403,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802645",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Dondaicha-Warvade",
+        "district_mr": "धुळे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.559951,
+              21.322898
+            ],
+            [
+              74.560698,
+              21.324064
+            ],
+            [
+              74.561506,
+              21.32392
+            ],
+            [
+              74.561498,
+              21.323685
+            ],
+            [
+              74.561709,
+              21.323488
+            ],
+            [
+              74.561605,
+              21.323163
+            ],
+            [
+              74.561657,
+              21.32291
+            ],
+            [
+              74.561808,
+              21.322851
+            ],
+            [
+              74.561987,
+              21.322735
+            ],
+            [
+              74.562184,
+              21.322708
+            ],
+            [
+              74.562397,
+              21.322988
+            ],
+            [
+              74.562911,
+              21.323541
+            ],
+            [
+              74.564155,
+              21.324499
+            ],
+            [
+              74.565257,
+              21.325319
+            ],
+            [
+              74.565067,
+              21.32555
+            ],
+            [
+              74.56474,
+              21.32564
+            ],
+            [
+              74.564162,
+              21.325784
+            ],
+            [
+              74.563058,
+              21.326201
+            ],
+            [
+              74.56257,
+              21.326369
+            ],
+            [
+              74.561189,
+              21.326544
+            ],
+            [
+              74.559742,
+              21.326669
+            ],
+            [
+              74.559462,
+              21.325447
+            ],
+            [
+              74.558886,
+              21.3236
+            ],
+            [
+              74.559951,
+              21.322898
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Ward 10",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Dondaicha-Warvade",
+        "parent_municipality_local": "Dondaicha-Warvade",
+        "district": "Dhule",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1584,
+        "perimeter_km": 2.1771,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802645",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Dondaicha-Warvade",
+        "district_mr": "धुळे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.564068,
+              21.320537
+            ],
+            [
+              74.564962,
+              21.321341
+            ],
+            [
+              74.565946,
+              21.321746
+            ],
+            [
+              74.565965,
+              21.320973
+            ],
+            [
+              74.565912,
+              21.320526
+            ],
+            [
+              74.56567,
+              21.320333
+            ],
+            [
+              74.566129,
+              21.320192
+            ],
+            [
+              74.566445,
+              21.32021
+            ],
+            [
+              74.566905,
+              21.320107
+            ],
+            [
+              74.567373,
+              21.320001
+            ],
+            [
+              74.567525,
+              21.320204
+            ],
+            [
+              74.567292,
+              21.320308
+            ],
+            [
+              74.56732,
+              21.320851
+            ],
+            [
+              74.567352,
+              21.321151
+            ],
+            [
+              74.567403,
+              21.32199
+            ],
+            [
+              74.568168,
+              21.32204
+            ],
+            [
+              74.568575,
+              21.322295
+            ],
+            [
+              74.568482,
+              21.322415
+            ],
+            [
+              74.568546,
+              21.322994
+            ],
+            [
+              74.568068,
+              21.323034
+            ],
+            [
+              74.567358,
+              21.323086
+            ],
+            [
+              74.566774,
+              21.323776
+            ],
+            [
+              74.566195,
+              21.3242
+            ],
+            [
+              74.566064,
+              21.324621
+            ],
+            [
+              74.564603,
+              21.323884
+            ],
+            [
+              74.564658,
+              21.323351
+            ],
+            [
+              74.564166,
+              21.323397
+            ],
+            [
+              74.563466,
+              21.322459
+            ],
+            [
+              74.562267,
+              21.32148
+            ],
+            [
+              74.564068,
+              21.320537
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Ward 11",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Dondaicha-Warvade",
+        "parent_municipality_local": "Dondaicha-Warvade",
+        "district": "Dhule",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1074,
+        "perimeter_km": 2.0274,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802645",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Dondaicha-Warvade",
+        "district_mr": "धुळे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.564153,
+              21.320459
+            ],
+            [
+              74.565155,
+              21.319867
+            ],
+            [
+              74.565961,
+              21.319422
+            ],
+            [
+              74.566982,
+              21.319244
+            ],
+            [
+              74.567707,
+              21.319058
+            ],
+            [
+              74.568926,
+              21.318799
+            ],
+            [
+              74.569615,
+              21.321271
+            ],
+            [
+              74.569465,
+              21.322666
+            ],
+            [
+              74.569197,
+              21.322701
+            ],
+            [
+              74.568707,
+              21.322411
+            ],
+            [
+              74.568687,
+              21.322236
+            ],
+            [
+              74.568141,
+              21.3219
+            ],
+            [
+              74.567496,
+              21.321886
+            ],
+            [
+              74.567469,
+              21.321243
+            ],
+            [
+              74.567431,
+              21.320867
+            ],
+            [
+              74.567383,
+              21.320373
+            ],
+            [
+              74.567649,
+              21.320237
+            ],
+            [
+              74.567409,
+              21.319918
+            ],
+            [
+              74.566414,
+              21.320114
+            ],
+            [
+              74.566101,
+              21.320106
+            ],
+            [
+              74.565559,
+              21.320299
+            ],
+            [
+              74.565811,
+              21.320545
+            ],
+            [
+              74.56589,
+              21.320943
+            ],
+            [
+              74.565836,
+              21.321584
+            ],
+            [
+              74.56502,
+              21.321222
+            ],
+            [
+              74.564153,
+              21.320459
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Ward 12",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Dondaicha-Warvade",
+        "parent_municipality_local": "Dondaicha-Warvade",
+        "district": "Dhule",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 3.3013,
+        "perimeter_km": 8.1097,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802645",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Dondaicha-Warvade",
+        "district_mr": "धुळे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.540979,
+              21.307808
+            ],
+            [
+              74.542392,
+              21.306098
+            ],
+            [
+              74.549863,
+              21.301878
+            ],
+            [
+              74.556145,
+              21.298253
+            ],
+            [
+              74.560712,
+              21.304556
+            ],
+            [
+              74.56545,
+              21.311377
+            ],
+            [
+              74.565865,
+              21.313223
+            ],
+            [
+              74.56722,
+              21.314576
+            ],
+            [
+              74.567343,
+              21.315022
+            ],
+            [
+              74.568876,
+              21.318455
+            ],
+            [
+              74.568294,
+              21.318669
+            ],
+            [
+              74.566799,
+              21.318924
+            ],
+            [
+              74.565972,
+              21.319055
+            ],
+            [
+              74.565091,
+              21.31946
+            ],
+            [
+              74.562104,
+              21.321093
+            ],
+            [
+              74.561092,
+              21.318501
+            ],
+            [
+              74.553692,
+              21.314137
+            ],
+            [
+              74.55053,
+              21.313278
+            ],
+            [
+              74.5478,
+              21.312575
+            ],
+            [
+              74.547748,
+              21.312659
+            ],
+            [
+              74.547698,
+              21.31256
+            ],
+            [
+              74.54755,
+              21.312964
+            ],
+            [
+              74.540979,
+              21.307808
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

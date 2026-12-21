@@ -1,0 +1,2409 @@
+{
+  "type": "FeatureCollection",
+  "name": "Chimur Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Prabhag No.1",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chimur",
+        "parent_municipality_local": "Chimur",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.9894,
+        "perimeter_km": 5.1821,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900178",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Chimur",
+        "district_mr": "चंद्रपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.376231,
+              20.510077
+            ],
+            [
+              79.376014,
+              20.508878
+            ],
+            [
+              79.375801,
+              20.507699
+            ],
+            [
+              79.372914,
+              20.498179
+            ],
+            [
+              79.373477,
+              20.497926
+            ],
+            [
+              79.37371,
+              20.497896
+            ],
+            [
+              79.373927,
+              20.497946
+            ],
+            [
+              79.374219,
+              20.498179
+            ],
+            [
+              79.374668,
+              20.49863
+            ],
+            [
+              79.375254,
+              20.497639
+            ],
+            [
+              79.375398,
+              20.497192
+            ],
+            [
+              79.376176,
+              20.497657
+            ],
+            [
+              79.377268,
+              20.498167
+            ],
+            [
+              79.378119,
+              20.49877
+            ],
+            [
+              79.37838,
+              20.499692
+            ],
+            [
+              79.378718,
+              20.500281
+            ],
+            [
+              79.378995,
+              20.500804
+            ],
+            [
+              79.379005,
+              20.50097
+            ],
+            [
+              79.379143,
+              20.501864
+            ],
+            [
+              79.379245,
+              20.502492
+            ],
+            [
+              79.379484,
+              20.503136
+            ],
+            [
+              79.379671,
+              20.503504
+            ],
+            [
+              79.380087,
+              20.503505
+            ],
+            [
+              79.380449,
+              20.50337
+            ],
+            [
+              79.38091,
+              20.503319
+            ],
+            [
+              79.381408,
+              20.503353
+            ],
+            [
+              79.381805,
+              20.503849
+            ],
+            [
+              79.382193,
+              20.504219
+            ],
+            [
+              79.382637,
+              20.504545
+            ],
+            [
+              79.383054,
+              20.504898
+            ],
+            [
+              79.383505,
+              20.505376
+            ],
+            [
+              79.385248,
+              20.508312
+            ],
+            [
+              79.385566,
+              20.509162
+            ],
+            [
+              79.38615,
+              20.510111
+            ],
+            [
+              79.385291,
+              20.510458
+            ],
+            [
+              79.38442,
+              20.510757
+            ],
+            [
+              79.384191,
+              20.510894
+            ],
+            [
+              79.381664,
+              20.510839
+            ],
+            [
+              79.38087,
+              20.510756
+            ],
+            [
+              79.381302,
+              20.508864
+            ],
+            [
+              79.381518,
+              20.508646
+            ],
+            [
+              79.381402,
+              20.508478
+            ],
+            [
+              79.380303,
+              20.50867
+            ],
+            [
+              79.379984,
+              20.508913
+            ],
+            [
+              79.379871,
+              20.509386
+            ],
+            [
+              79.376231,
+              20.510077
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Prabhag No.2",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chimur",
+        "parent_municipality_local": "Chimur",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1927,
+        "perimeter_km": 2.0998,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900178",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Chimur",
+        "district_mr": "चंद्रपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.379716,
+              20.503328
+            ],
+            [
+              79.379253,
+              20.501978
+            ],
+            [
+              79.379162,
+              20.501066
+            ],
+            [
+              79.378574,
+              20.499724
+            ],
+            [
+              79.378242,
+              20.498749
+            ],
+            [
+              79.382879,
+              20.50054
+            ],
+            [
+              79.383101,
+              20.500655
+            ],
+            [
+              79.383528,
+              20.500626
+            ],
+            [
+              79.383568,
+              20.501788
+            ],
+            [
+              79.383482,
+              20.502586
+            ],
+            [
+              79.383371,
+              20.505044
+            ],
+            [
+              79.381823,
+              20.503651
+            ],
+            [
+              79.38158,
+              20.503117
+            ],
+            [
+              79.380878,
+              20.503169
+            ],
+            [
+              79.379716,
+              20.503328
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Prabhag No.3",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chimur",
+        "parent_municipality_local": "Chimur",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.7617,
+        "perimeter_km": 10.1938,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900178",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Chimur",
+        "district_mr": "चंद्रपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.391771,
+              20.520872
+            ],
+            [
+              79.385793,
+              20.508831
+            ],
+            [
+              79.384341,
+              20.506139
+            ],
+            [
+              79.383665,
+              20.504904
+            ],
+            [
+              79.383815,
+              20.50073
+            ],
+            [
+              79.387723,
+              20.502149
+            ],
+            [
+              79.393601,
+              20.505738
+            ],
+            [
+              79.394123,
+              20.499516
+            ],
+            [
+              79.403151,
+              20.508689
+            ],
+            [
+              79.403841,
+              20.509313
+            ],
+            [
+              79.404395,
+              20.508881
+            ],
+            [
+              79.404214,
+              20.508166
+            ],
+            [
+              79.405586,
+              20.508213
+            ],
+            [
+              79.406146,
+              20.509179
+            ],
+            [
+              79.407928,
+              20.510187
+            ],
+            [
+              79.408805,
+              20.510188
+            ],
+            [
+              79.408901,
+              20.511008
+            ],
+            [
+              79.408331,
+              20.511175
+            ],
+            [
+              79.408202,
+              20.511944
+            ],
+            [
+              79.405727,
+              20.510353
+            ],
+            [
+              79.392992,
+              20.507138
+            ],
+            [
+              79.391729,
+              20.508832
+            ],
+            [
+              79.39318,
+              20.516082
+            ],
+            [
+              79.39399,
+              20.520426
+            ],
+            [
+              79.391771,
+              20.520872
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Prabhag No.4",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chimur",
+        "parent_municipality_local": "Chimur",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2028,
+        "perimeter_km": 2.3073,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900178",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Chimur",
+        "district_mr": "चंद्रपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.394614,
+              20.529291
+            ],
+            [
+              79.392262,
+              20.52192
+            ],
+            [
+              79.391865,
+              20.521145
+            ],
+            [
+              79.392148,
+              20.52124
+            ],
+            [
+              79.392528,
+              20.521292
+            ],
+            [
+              79.393737,
+              20.520918
+            ],
+            [
+              79.394075,
+              20.520785
+            ],
+            [
+              79.394113,
+              20.521145
+            ],
+            [
+              79.393874,
+              20.521791
+            ],
+            [
+              79.396649,
+              20.526506
+            ],
+            [
+              79.396473,
+              20.527469
+            ],
+            [
+              79.396241,
+              20.528005
+            ],
+            [
+              79.395939,
+              20.528632
+            ],
+            [
+              79.394614,
+              20.529291
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Prabhag No.5",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chimur",
+        "parent_municipality_local": "Chimur",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.7049,
+        "perimeter_km": 5.7243,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900178",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Chimur",
+        "district_mr": "चंद्रपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.377623,
+              20.498025
+            ],
+            [
+              79.377674,
+              20.497405
+            ],
+            [
+              79.377419,
+              20.496743
+            ],
+            [
+              79.378193,
+              20.495881
+            ],
+            [
+              79.377745,
+              20.495533
+            ],
+            [
+              79.377342,
+              20.495101
+            ],
+            [
+              79.377327,
+              20.493702
+            ],
+            [
+              79.377681,
+              20.491657
+            ],
+            [
+              79.378663,
+              20.491689
+            ],
+            [
+              79.378985,
+              20.492367
+            ],
+            [
+              79.37967,
+              20.493171
+            ],
+            [
+              79.380137,
+              20.494103
+            ],
+            [
+              79.378355,
+              20.494569
+            ],
+            [
+              79.37821,
+              20.495237
+            ],
+            [
+              79.378888,
+              20.496193
+            ],
+            [
+              79.380794,
+              20.496349
+            ],
+            [
+              79.380835,
+              20.497405
+            ],
+            [
+              79.382601,
+              20.497375
+            ],
+            [
+              79.387521,
+              20.498116
+            ],
+            [
+              79.393554,
+              20.499259
+            ],
+            [
+              79.393276,
+              20.50506
+            ],
+            [
+              79.390574,
+              20.50347
+            ],
+            [
+              79.38786,
+              20.501768
+            ],
+            [
+              79.384243,
+              20.500229
+            ],
+            [
+              79.383146,
+              20.500303
+            ],
+            [
+              79.377623,
+              20.498025
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Prabhag No.6",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chimur",
+        "parent_municipality_local": "Chimur",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0702,
+        "perimeter_km": 1.8295,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900178",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Chimur",
+        "district_mr": "चंद्रपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.376063,
+              20.497297
+            ],
+            [
+              79.376408,
+              20.496514
+            ],
+            [
+              79.376678,
+              20.495887
+            ],
+            [
+              79.37669,
+              20.495315
+            ],
+            [
+              79.37635,
+              20.494935
+            ],
+            [
+              79.376064,
+              20.494368
+            ],
+            [
+              79.375825,
+              20.493697
+            ],
+            [
+              79.375697,
+              20.493296
+            ],
+            [
+              79.375682,
+              20.492555
+            ],
+            [
+              79.375619,
+              20.492254
+            ],
+            [
+              79.375342,
+              20.49201
+            ],
+            [
+              79.375484,
+              20.491851
+            ],
+            [
+              79.375824,
+              20.491831
+            ],
+            [
+              79.376413,
+              20.491655
+            ],
+            [
+              79.377392,
+              20.491481
+            ],
+            [
+              79.37711,
+              20.492704
+            ],
+            [
+              79.376743,
+              20.494718
+            ],
+            [
+              79.376898,
+              20.495144
+            ],
+            [
+              79.377481,
+              20.495612
+            ],
+            [
+              79.377724,
+              20.495873
+            ],
+            [
+              79.377328,
+              20.496013
+            ],
+            [
+              79.377084,
+              20.496297
+            ],
+            [
+              79.376965,
+              20.496632
+            ],
+            [
+              79.377148,
+              20.497097
+            ],
+            [
+              79.377283,
+              20.497468
+            ],
+            [
+              79.377256,
+              20.498029
+            ],
+            [
+              79.376063,
+              20.497297
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Prabhag No.7",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chimur",
+        "parent_municipality_local": "Chimur",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0821,
+        "perimeter_km": 1.2925,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900178",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Chimur",
+        "district_mr": "चंद्रपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.373621,
+              20.49776
+            ],
+            [
+              79.373715,
+              20.496456
+            ],
+            [
+              79.373676,
+              20.495886
+            ],
+            [
+              79.373968,
+              20.49534
+            ],
+            [
+              79.374605,
+              20.495387
+            ],
+            [
+              79.374871,
+              20.495155
+            ],
+            [
+              79.37497,
+              20.494601
+            ],
+            [
+              79.374962,
+              20.49441
+            ],
+            [
+              79.375281,
+              20.494177
+            ],
+            [
+              79.375669,
+              20.493968
+            ],
+            [
+              79.376095,
+              20.494804
+            ],
+            [
+              79.376481,
+              20.495414
+            ],
+            [
+              79.376394,
+              20.495994
+            ],
+            [
+              79.376176,
+              20.496486
+            ],
+            [
+              79.375731,
+              20.497259
+            ],
+            [
+              79.375356,
+              20.497034
+            ],
+            [
+              79.374644,
+              20.498348
+            ],
+            [
+              79.374193,
+              20.49794
+            ],
+            [
+              79.373621,
+              20.49776
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Prabhag No.8",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chimur",
+        "parent_municipality_local": "Chimur",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3686,
+        "perimeter_km": 2.8576,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900178",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Chimur",
+        "district_mr": "चंद्रपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.366888,
+              20.497546
+            ],
+            [
+              79.366132,
+              20.494238
+            ],
+            [
+              79.367351,
+              20.49354
+            ],
+            [
+              79.368214,
+              20.493393
+            ],
+            [
+              79.36858,
+              20.493451
+            ],
+            [
+              79.369163,
+              20.493639
+            ],
+            [
+              79.370012,
+              20.494062
+            ],
+            [
+              79.371363,
+              20.494479
+            ],
+            [
+              79.372244,
+              20.494974
+            ],
+            [
+              79.372837,
+              20.495601
+            ],
+            [
+              79.372931,
+              20.494875
+            ],
+            [
+              79.372725,
+              20.494585
+            ],
+            [
+              79.372849,
+              20.494134
+            ],
+            [
+              79.372934,
+              20.493889
+            ],
+            [
+              79.373134,
+              20.493659
+            ],
+            [
+              79.373279,
+              20.493839
+            ],
+            [
+              79.373535,
+              20.494217
+            ],
+            [
+              79.373822,
+              20.494342
+            ],
+            [
+              79.374208,
+              20.494468
+            ],
+            [
+              79.374738,
+              20.494489
+            ],
+            [
+              79.374704,
+              20.494996
+            ],
+            [
+              79.374488,
+              20.49515
+            ],
+            [
+              79.373944,
+              20.495117
+            ],
+            [
+              79.373683,
+              20.49534
+            ],
+            [
+              79.373534,
+              20.495624
+            ],
+            [
+              79.37334,
+              20.495995
+            ],
+            [
+              79.373478,
+              20.496221
+            ],
+            [
+              79.373372,
+              20.49777
+            ],
+            [
+              79.372692,
+              20.498051
+            ],
+            [
+              79.371701,
+              20.499083
+            ],
+            [
+              79.370528,
+              20.499433
+            ],
+            [
+              79.366888,
+              20.497546
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Prabhag No.9",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chimur",
+        "parent_municipality_local": "Chimur",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0454,
+        "perimeter_km": 0.9401,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900178",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Chimur",
+        "district_mr": "चंद्रपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.337132,
+              20.511325
+            ],
+            [
+              79.337079,
+              20.511052
+            ],
+            [
+              79.337043,
+              20.509879
+            ],
+            [
+              79.336796,
+              20.509913
+            ],
+            [
+              79.336522,
+              20.509943
+            ],
+            [
+              79.336427,
+              20.509903
+            ],
+            [
+              79.336402,
+              20.509759
+            ],
+            [
+              79.336462,
+              20.509605
+            ],
+            [
+              79.337052,
+              20.509387
+            ],
+            [
+              79.337694,
+              20.509245
+            ],
+            [
+              79.338008,
+              20.509245
+            ],
+            [
+              79.338423,
+              20.509129
+            ],
+            [
+              79.339075,
+              20.509016
+            ],
+            [
+              79.339289,
+              20.509391
+            ],
+            [
+              79.338815,
+              20.510518
+            ],
+            [
+              79.338265,
+              20.510924
+            ],
+            [
+              79.338132,
+              20.51125
+            ],
+            [
+              79.337132,
+              20.511325
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Prabhag No.10",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chimur",
+        "parent_municipality_local": "Chimur",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 4.7837,
+        "perimeter_km": 11.4111,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900178",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Chimur",
+        "district_mr": "चंद्रपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.328136,
+              20.508812
+            ],
+            [
+              79.324976,
+              20.508079
+            ],
+            [
+              79.323681,
+              20.507898
+            ],
+            [
+              79.32345,
+              20.507124
+            ],
+            [
+              79.324274,
+              20.506481
+            ],
+            [
+              79.325151,
+              20.506539
+            ],
+            [
+              79.328675,
+              20.505963
+            ],
+            [
+              79.32892,
+              20.50089
+            ],
+            [
+              79.331812,
+              20.499924
+            ],
+            [
+              79.335244,
+              20.498575
+            ],
+            [
+              79.343897,
+              20.495054
+            ],
+            [
+              79.352052,
+              20.491912
+            ],
+            [
+              79.357434,
+              20.489818
+            ],
+            [
+              79.358182,
+              20.489353
+            ],
+            [
+              79.357578,
+              20.488128
+            ],
+            [
+              79.358524,
+              20.48883
+            ],
+            [
+              79.359532,
+              20.489353
+            ],
+            [
+              79.360736,
+              20.489254
+            ],
+            [
+              79.3648,
+              20.490396
+            ],
+            [
+              79.36676,
+              20.491056
+            ],
+            [
+              79.367655,
+              20.491021
+            ],
+            [
+              79.368362,
+              20.491268
+            ],
+            [
+              79.367651,
+              20.492798
+            ],
+            [
+              79.366304,
+              20.493479
+            ],
+            [
+              79.365382,
+              20.494021
+            ],
+            [
+              79.365801,
+              20.495919
+            ],
+            [
+              79.366047,
+              20.496254
+            ],
+            [
+              79.359424,
+              20.4995
+            ],
+            [
+              79.357184,
+              20.502087
+            ],
+            [
+              79.351868,
+              20.504076
+            ],
+            [
+              79.348358,
+              20.505452
+            ],
+            [
+              79.340562,
+              20.508503
+            ],
+            [
+              79.336599,
+              20.509183
+            ],
+            [
+              79.328136,
+              20.508812
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Prabhag No.11",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chimur",
+        "parent_municipality_local": "Chimur",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3817,
+        "perimeter_km": 2.9439,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900178",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Chimur",
+        "district_mr": "चंद्रपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.360485,
+              20.488869
+            ],
+            [
+              79.358934,
+              20.488705
+            ],
+            [
+              79.357439,
+              20.487625
+            ],
+            [
+              79.359514,
+              20.487092
+            ],
+            [
+              79.360764,
+              20.485304
+            ],
+            [
+              79.361581,
+              20.485582
+            ],
+            [
+              79.362347,
+              20.485763
+            ],
+            [
+              79.364942,
+              20.485259
+            ],
+            [
+              79.366574,
+              20.484963
+            ],
+            [
+              79.367277,
+              20.489563
+            ],
+            [
+              79.368152,
+              20.49073
+            ],
+            [
+              79.367485,
+              20.490704
+            ],
+            [
+              79.360485,
+              20.488869
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Prabhag No.12",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chimur",
+        "parent_municipality_local": "Chimur",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.079,
+        "perimeter_km": 1.7805,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900178",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Chimur",
+        "district_mr": "चंद्रपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.367501,
+              20.493145
+            ],
+            [
+              79.368141,
+              20.492918
+            ],
+            [
+              79.368356,
+              20.492228
+            ],
+            [
+              79.368517,
+              20.49183
+            ],
+            [
+              79.368585,
+              20.491564
+            ],
+            [
+              79.368638,
+              20.49146
+            ],
+            [
+              79.368883,
+              20.491414
+            ],
+            [
+              79.369157,
+              20.491324
+            ],
+            [
+              79.369308,
+              20.491337
+            ],
+            [
+              79.369406,
+              20.491498
+            ],
+            [
+              79.369564,
+              20.491796
+            ],
+            [
+              79.369586,
+              20.492048
+            ],
+            [
+              79.370295,
+              20.492348
+            ],
+            [
+              79.370787,
+              20.492556
+            ],
+            [
+              79.370891,
+              20.492836
+            ],
+            [
+              79.37112,
+              20.493024
+            ],
+            [
+              79.371186,
+              20.493169
+            ],
+            [
+              79.371167,
+              20.493561
+            ],
+            [
+              79.371558,
+              20.493561
+            ],
+            [
+              79.371733,
+              20.493706
+            ],
+            [
+              79.372014,
+              20.493836
+            ],
+            [
+              79.372238,
+              20.493714
+            ],
+            [
+              79.372155,
+              20.493138
+            ],
+            [
+              79.373081,
+              20.493131
+            ],
+            [
+              79.37305,
+              20.493489
+            ],
+            [
+              79.372712,
+              20.493968
+            ],
+            [
+              79.372603,
+              20.494339
+            ],
+            [
+              79.372446,
+              20.494512
+            ],
+            [
+              79.37244,
+              20.494653
+            ],
+            [
+              79.372621,
+              20.495021
+            ],
+            [
+              79.372268,
+              20.494768
+            ],
+            [
+              79.37144,
+              20.494356
+            ],
+            [
+              79.370347,
+              20.494026
+            ],
+            [
+              79.369218,
+              20.493473
+            ],
+            [
+              79.368399,
+              20.493199
+            ],
+            [
+              79.368039,
+              20.49323
+            ],
+            [
+              79.3675,
+              20.493323
+            ],
+            [
+              79.367501,
+              20.493145
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Prabhag No.13",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chimur",
+        "parent_municipality_local": "Chimur",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0395,
+        "perimeter_km": 1.5877,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900178",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Chimur",
+        "district_mr": "चंद्रपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.368334,
+              20.490457
+            ],
+            [
+              79.368955,
+              20.490462
+            ],
+            [
+              79.369247,
+              20.490334
+            ],
+            [
+              79.369226,
+              20.490496
+            ],
+            [
+              79.369354,
+              20.490946
+            ],
+            [
+              79.369735,
+              20.491344
+            ],
+            [
+              79.369925,
+              20.491838
+            ],
+            [
+              79.370083,
+              20.491795
+            ],
+            [
+              79.370273,
+              20.491637
+            ],
+            [
+              79.370534,
+              20.491489
+            ],
+            [
+              79.37097,
+              20.491584
+            ],
+            [
+              79.371134,
+              20.491795
+            ],
+            [
+              79.371417,
+              20.491734
+            ],
+            [
+              79.371774,
+              20.491344
+            ],
+            [
+              79.372262,
+              20.491241
+            ],
+            [
+              79.372688,
+              20.491438
+            ],
+            [
+              79.372853,
+              20.491427
+            ],
+            [
+              79.372584,
+              20.49188
+            ],
+            [
+              79.371949,
+              20.492006
+            ],
+            [
+              79.37165,
+              20.492088
+            ],
+            [
+              79.37172,
+              20.492492
+            ],
+            [
+              79.371639,
+              20.492723
+            ],
+            [
+              79.371946,
+              20.493053
+            ],
+            [
+              79.372065,
+              20.493389
+            ],
+            [
+              79.372067,
+              20.493641
+            ],
+            [
+              79.371682,
+              20.493411
+            ],
+            [
+              79.371304,
+              20.49344
+            ],
+            [
+              79.371332,
+              20.493151
+            ],
+            [
+              79.371048,
+              20.492764
+            ],
+            [
+              79.370925,
+              20.49244
+            ],
+            [
+              79.370202,
+              20.492145
+            ],
+            [
+              79.370076,
+              20.492133
+            ],
+            [
+              79.369771,
+              20.491893
+            ],
+            [
+              79.369325,
+              20.491177
+            ],
+            [
+              79.369193,
+              20.491194
+            ],
+            [
+              79.36884,
+              20.491292
+            ],
+            [
+              79.368423,
+              20.490807
+            ],
+            [
+              79.368334,
+              20.490457
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Prabhag No.14",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chimur",
+        "parent_municipality_local": "Chimur",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0467,
+        "perimeter_km": 0.8253,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900178",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Chimur",
+        "district_mr": "चंद्रपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.374325,
+              20.491868
+            ],
+            [
+              79.374661,
+              20.491702
+            ],
+            [
+              79.375461,
+              20.492367
+            ],
+            [
+              79.375448,
+              20.492788
+            ],
+            [
+              79.375629,
+              20.493807
+            ],
+            [
+              79.374904,
+              20.49428
+            ],
+            [
+              79.374109,
+              20.494124
+            ],
+            [
+              79.373622,
+              20.493909
+            ],
+            [
+              79.373177,
+              20.493392
+            ],
+            [
+              79.374325,
+              20.491868
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Prabhag No.15",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chimur",
+        "parent_municipality_local": "Chimur",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.034,
+        "perimeter_km": 0.8113,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900178",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Chimur",
+        "district_mr": "चंद्रपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.371976,
+              20.492099
+            ],
+            [
+              79.3724,
+              20.492086
+            ],
+            [
+              79.372729,
+              20.491895
+            ],
+            [
+              79.372954,
+              20.491424
+            ],
+            [
+              79.373374,
+              20.491082
+            ],
+            [
+              79.373745,
+              20.491079
+            ],
+            [
+              79.374364,
+              20.491258
+            ],
+            [
+              79.374561,
+              20.491564
+            ],
+            [
+              79.374519,
+              20.491702
+            ],
+            [
+              79.374079,
+              20.491918
+            ],
+            [
+              79.373899,
+              20.492192
+            ],
+            [
+              79.373638,
+              20.492504
+            ],
+            [
+              79.373481,
+              20.492761
+            ],
+            [
+              79.373227,
+              20.49304
+            ],
+            [
+              79.372968,
+              20.492911
+            ],
+            [
+              79.372392,
+              20.492955
+            ],
+            [
+              79.371932,
+              20.492891
+            ],
+            [
+              79.37186,
+              20.492726
+            ],
+            [
+              79.371831,
+              20.492648
+            ],
+            [
+              79.371838,
+              20.492558
+            ],
+            [
+              79.371822,
+              20.492466
+            ],
+            [
+              79.371754,
+              20.492192
+            ],
+            [
+              79.371976,
+              20.492099
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Prabhag No.16",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chimur",
+        "parent_municipality_local": "Chimur",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1757,
+        "perimeter_km": 2.6579,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900178",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Chimur",
+        "district_mr": "चंद्रपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.375385,
+              20.491573
+            ],
+            [
+              79.375136,
+              20.491743
+            ],
+            [
+              79.374715,
+              20.491428
+            ],
+            [
+              79.37437,
+              20.490976
+            ],
+            [
+              79.37417,
+              20.490298
+            ],
+            [
+              79.374128,
+              20.489592
+            ],
+            [
+              79.374669,
+              20.489592
+            ],
+            [
+              79.375384,
+              20.489547
+            ],
+            [
+              79.375862,
+              20.488947
+            ],
+            [
+              79.377459,
+              20.488641
+            ],
+            [
+              79.379991,
+              20.488339
+            ],
+            [
+              79.381235,
+              20.488948
+            ],
+            [
+              79.383404,
+              20.488686
+            ],
+            [
+              79.383889,
+              20.490001
+            ],
+            [
+              79.380655,
+              20.489683
+            ],
+            [
+              79.380562,
+              20.490138
+            ],
+            [
+              79.378917,
+              20.490461
+            ],
+            [
+              79.378696,
+              20.489548
+            ],
+            [
+              79.378089,
+              20.489525
+            ],
+            [
+              79.377369,
+              20.490161
+            ],
+            [
+              79.377331,
+              20.491309
+            ],
+            [
+              79.376348,
+              20.491357
+            ],
+            [
+              79.375721,
+              20.491621
+            ],
+            [
+              79.375385,
+              20.491573
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "Prabhag No.17",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chimur",
+        "parent_municipality_local": "Chimur",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 4.0092,
+        "perimeter_km": 10.8679,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900178",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Chimur",
+        "district_mr": "चंद्रपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.384041,
+              20.467983
+            ],
+            [
+              79.383403,
+              20.466789
+            ],
+            [
+              79.384034,
+              20.465912
+            ],
+            [
+              79.384974,
+              20.466422
+            ],
+            [
+              79.385241,
+              20.467382
+            ],
+            [
+              79.386469,
+              20.467495
+            ],
+            [
+              79.386778,
+              20.46863
+            ],
+            [
+              79.404203,
+              20.468546
+            ],
+            [
+              79.404643,
+              20.470729
+            ],
+            [
+              79.408185,
+              20.473903
+            ],
+            [
+              79.408318,
+              20.474044
+            ],
+            [
+              79.40851,
+              20.473929
+            ],
+            [
+              79.408931,
+              20.473651
+            ],
+            [
+              79.409736,
+              20.473477
+            ],
+            [
+              79.409918,
+              20.473281
+            ],
+            [
+              79.410089,
+              20.473403
+            ],
+            [
+              79.410523,
+              20.473391
+            ],
+            [
+              79.410754,
+              20.473502
+            ],
+            [
+              79.41081,
+              20.473677
+            ],
+            [
+              79.41085,
+              20.474032
+            ],
+            [
+              79.41082,
+              20.474265
+            ],
+            [
+              79.410813,
+              20.474567
+            ],
+            [
+              79.410626,
+              20.474835
+            ],
+            [
+              79.410451,
+              20.47497
+            ],
+            [
+              79.410344,
+              20.474997
+            ],
+            [
+              79.410296,
+              20.4747
+            ],
+            [
+              79.410213,
+              20.474408
+            ],
+            [
+              79.410174,
+              20.47416
+            ],
+            [
+              79.410102,
+              20.474083
+            ],
+            [
+              79.409864,
+              20.474019
+            ],
+            [
+              79.409737,
+              20.474225
+            ],
+            [
+              79.409626,
+              20.474382
+            ],
+            [
+              79.409501,
+              20.47462
+            ],
+            [
+              79.409202,
+              20.474673
+            ],
+            [
+              79.408897,
+              20.474794
+            ],
+            [
+              79.408495,
+              20.474713
+            ],
+            [
+              79.408204,
+              20.474487
+            ],
+            [
+              79.407915,
+              20.474238
+            ],
+            [
+              79.407039,
+              20.474355
+            ],
+            [
+              79.406843,
+              20.474082
+            ],
+            [
+              79.406187,
+              20.473489
+            ],
+            [
+              79.405275,
+              20.472818
+            ],
+            [
+              79.383134,
+              20.488029
+            ],
+            [
+              79.381085,
+              20.48832
+            ],
+            [
+              79.379916,
+              20.487679
+            ],
+            [
+              79.378909,
+              20.487736
+            ],
+            [
+              79.376736,
+              20.488142
+            ],
+            [
+              79.375226,
+              20.488728
+            ],
+            [
+              79.37446,
+              20.488728
+            ],
+            [
+              79.384041,
+              20.467983
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

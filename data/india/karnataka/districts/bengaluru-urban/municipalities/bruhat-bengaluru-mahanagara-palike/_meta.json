@@ -1,0 +1,51 @@
+{
+  "name": "Bruhat Bengaluru Mahanagara Palike",
+  "name_local": "Bruhat Bengaluru Mahanagara Palike",
+  "type": "municipal_corporation",
+  "parent": {
+    "district": "Bengaluru Urban",
+    "state": "Karnataka",
+    "country": "India"
+  },
+  "location": {
+    "lat": 12.97623,
+    "lng": 77.60295
+  },
+  "units": {
+    "wards": 198
+  },
+  "sources": [
+    {
+      "title": "Esri India Living Atlas — Bengaluru Ward Boundary",
+      "type": "official_gis_archive",
+      "url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+      "accessed": "2026-12-22",
+      "department": "Bruhat Bengaluru Mahanagara Palike / Esri India Living Atlas"
+    }
+  ],
+  "data_files": {
+    "wards": {
+      "geojson": "wards/wards.geojson",
+      "kml": "wards/wards.kml",
+      "topojson": "wards/wards.topojson"
+    }
+  },
+  "contributors": [
+    "@mahanvyakti",
+    "BhugolForge"
+  ],
+  "created": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "quality_metrics": {
+    "wards": {
+      "ward_count": 198,
+      "area_sq_km": 709.6224,
+      "overlap_ratio_pct": 0.0015,
+      "invalid_geometries": 0,
+      "ward_system": "electoral",
+      "data_year": 2015
+    }
+  },
+  "notes": "Official geographic ward & municipal boundary data for Bruhat Bengaluru Mahanagara Palike, topology-validated for OS-Bhugol.",
+  "known_issues": []
+}

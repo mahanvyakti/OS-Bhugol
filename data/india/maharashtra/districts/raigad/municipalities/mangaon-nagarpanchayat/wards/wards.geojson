@@ -1,0 +1,2441 @@
+{
+  "type": "FeatureCollection",
+  "name": "Mangaon Nagarpanchayat Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Utekhol",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mangaon Nagarpanchayat",
+        "parent_municipality_local": "Mangaon Nagarpanchayat",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3821,
+        "perimeter_km": 3.5514,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900278",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Mangaon Nagarpanchayat",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.284279,
+              18.245462
+            ],
+            [
+              73.284914,
+              18.245072
+            ],
+            [
+              73.285332,
+              18.245577
+            ],
+            [
+              73.28558,
+              18.245983
+            ],
+            [
+              73.286174,
+              18.2468
+            ],
+            [
+              73.286141,
+              18.246807
+            ],
+            [
+              73.286246,
+              18.246819
+            ],
+            [
+              73.286336,
+              18.247152
+            ],
+            [
+              73.286583,
+              18.247478
+            ],
+            [
+              73.286903,
+              18.247964
+            ],
+            [
+              73.287849,
+              18.248154
+            ],
+            [
+              73.288612,
+              18.248289
+            ],
+            [
+              73.289201,
+              18.248373
+            ],
+            [
+              73.29012,
+              18.248455
+            ],
+            [
+              73.290581,
+              18.248457
+            ],
+            [
+              73.290795,
+              18.247335
+            ],
+            [
+              73.293069,
+              18.246048
+            ],
+            [
+              73.29523,
+              18.247161
+            ],
+            [
+              73.295528,
+              18.248
+            ],
+            [
+              73.295632,
+              18.249463
+            ],
+            [
+              73.293003,
+              18.250605
+            ],
+            [
+              73.290705,
+              18.251873
+            ],
+            [
+              73.28809,
+              18.251398
+            ],
+            [
+              73.287729,
+              18.249789
+            ],
+            [
+              73.2871,
+              18.249574
+            ],
+            [
+              73.286944,
+              18.249136
+            ],
+            [
+              73.28683,
+              18.248265
+            ],
+            [
+              73.286445,
+              18.247935
+            ],
+            [
+              73.285697,
+              18.247326
+            ],
+            [
+              73.283766,
+              18.245821
+            ],
+            [
+              73.284279,
+              18.245462
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Uttekhol",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mangaon Nagarpanchayat",
+        "parent_municipality_local": "Mangaon Nagarpanchayat",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.171,
+        "perimeter_km": 1.8521,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900278",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Mangaon Nagarpanchayat",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.285142,
+              18.245025
+            ],
+            [
+              73.285427,
+              18.244871
+            ],
+            [
+              73.285793,
+              18.244753
+            ],
+            [
+              73.286427,
+              18.244374
+            ],
+            [
+              73.286672,
+              18.244531
+            ],
+            [
+              73.287047,
+              18.244552
+            ],
+            [
+              73.287283,
+              18.24467
+            ],
+            [
+              73.287449,
+              18.244712
+            ],
+            [
+              73.287606,
+              18.244755
+            ],
+            [
+              73.287699,
+              18.244844
+            ],
+            [
+              73.287802,
+              18.244871
+            ],
+            [
+              73.287861,
+              18.245028
+            ],
+            [
+              73.288006,
+              18.245067
+            ],
+            [
+              73.288082,
+              18.245209
+            ],
+            [
+              73.288096,
+              18.245431
+            ],
+            [
+              73.288474,
+              18.245805
+            ],
+            [
+              73.288979,
+              18.245377
+            ],
+            [
+              73.289271,
+              18.245137
+            ],
+            [
+              73.289584,
+              18.244943
+            ],
+            [
+              73.289939,
+              18.244759
+            ],
+            [
+              73.290143,
+              18.24465
+            ],
+            [
+              73.290759,
+              18.244978
+            ],
+            [
+              73.290701,
+              18.247339
+            ],
+            [
+              73.290492,
+              18.24831
+            ],
+            [
+              73.289061,
+              18.248182
+            ],
+            [
+              73.288092,
+              18.248109
+            ],
+            [
+              73.287829,
+              18.24804
+            ],
+            [
+              73.287347,
+              18.247895
+            ],
+            [
+              73.287005,
+              18.247783
+            ],
+            [
+              73.285888,
+              18.246107
+            ],
+            [
+              73.285504,
+              18.245501
+            ],
+            [
+              73.285142,
+              18.245025
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Uttekhol",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mangaon Nagarpanchayat",
+        "parent_municipality_local": "Mangaon Nagarpanchayat",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0761,
+        "perimeter_km": 1.2095,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900278",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Mangaon Nagarpanchayat",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.286511,
+              18.244267
+            ],
+            [
+              73.287156,
+              18.243499
+            ],
+            [
+              73.287857,
+              18.242489
+            ],
+            [
+              73.28815,
+              18.241969
+            ],
+            [
+              73.28855,
+              18.24222
+            ],
+            [
+              73.288516,
+              18.242404
+            ],
+            [
+              73.288483,
+              18.242673
+            ],
+            [
+              73.288682,
+              18.242716
+            ],
+            [
+              73.288828,
+              18.242816
+            ],
+            [
+              73.28915,
+              18.242917
+            ],
+            [
+              73.289563,
+              18.243004
+            ],
+            [
+              73.29003,
+              18.244563
+            ],
+            [
+              73.289021,
+              18.245204
+            ],
+            [
+              73.288447,
+              18.245672
+            ],
+            [
+              73.288143,
+              18.245388
+            ],
+            [
+              73.288175,
+              18.245129
+            ],
+            [
+              73.287897,
+              18.244968
+            ],
+            [
+              73.287928,
+              18.244806
+            ],
+            [
+              73.287696,
+              18.244758
+            ],
+            [
+              73.287422,
+              18.244624
+            ],
+            [
+              73.287049,
+              18.244478
+            ],
+            [
+              73.286719,
+              18.244442
+            ],
+            [
+              73.286511,
+              18.244267
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Uttekhol 4",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mangaon Nagarpanchayat",
+        "parent_municipality_local": "Mangaon Nagarpanchayat",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.6589,
+        "perimeter_km": 4.3173,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900278",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Mangaon Nagarpanchayat",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.292879,
+              18.238806
+            ],
+            [
+              73.293722,
+              18.240087
+            ],
+            [
+              73.295739,
+              18.241134
+            ],
+            [
+              73.301115,
+              18.244933
+            ],
+            [
+              73.302629,
+              18.245702
+            ],
+            [
+              73.303973,
+              18.24637
+            ],
+            [
+              73.302389,
+              18.247839
+            ],
+            [
+              73.298546,
+              18.246381
+            ],
+            [
+              73.293085,
+              18.244058
+            ],
+            [
+              73.29015,
+              18.244537
+            ],
+            [
+              73.289678,
+              18.242904
+            ],
+            [
+              73.289036,
+              18.24275
+            ],
+            [
+              73.288625,
+              18.242598
+            ],
+            [
+              73.288638,
+              18.242182
+            ],
+            [
+              73.288242,
+              18.241851
+            ],
+            [
+              73.288529,
+              18.241421
+            ],
+            [
+              73.289084,
+              18.240904
+            ],
+            [
+              73.289574,
+              18.239956
+            ],
+            [
+              73.290152,
+              18.238561
+            ],
+            [
+              73.290363,
+              18.23802
+            ],
+            [
+              73.290811,
+              18.237417
+            ],
+            [
+              73.292879,
+              18.238806
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Uttekhol",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mangaon Nagarpanchayat",
+        "parent_municipality_local": "Mangaon Nagarpanchayat",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1414,
+        "perimeter_km": 1.6944,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900278",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Mangaon Nagarpanchayat",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.285617,
+              18.235932
+            ],
+            [
+              73.285839,
+              18.235682
+            ],
+            [
+              73.28598,
+              18.235206
+            ],
+            [
+              73.286079,
+              18.234721
+            ],
+            [
+              73.286332,
+              18.234418
+            ],
+            [
+              73.286939,
+              18.234816
+            ],
+            [
+              73.287159,
+              18.234952
+            ],
+            [
+              73.287419,
+              18.235164
+            ],
+            [
+              73.287628,
+              18.23528
+            ],
+            [
+              73.287848,
+              18.235402
+            ],
+            [
+              73.288122,
+              18.235485
+            ],
+            [
+              73.2884,
+              18.23563
+            ],
+            [
+              73.288749,
+              18.235861
+            ],
+            [
+              73.289034,
+              18.236051
+            ],
+            [
+              73.28937,
+              18.236282
+            ],
+            [
+              73.289737,
+              18.236519
+            ],
+            [
+              73.29011,
+              18.236785
+            ],
+            [
+              73.29031,
+              18.237033
+            ],
+            [
+              73.2906,
+              18.237338
+            ],
+            [
+              73.290594,
+              18.237512
+            ],
+            [
+              73.290426,
+              18.237707
+            ],
+            [
+              73.290217,
+              18.237951
+            ],
+            [
+              73.290156,
+              18.238219
+            ],
+            [
+              73.289991,
+              18.238583
+            ],
+            [
+              73.289694,
+              18.239186
+            ],
+            [
+              73.289279,
+              18.239042
+            ],
+            [
+              73.28896,
+              18.239049
+            ],
+            [
+              73.288542,
+              18.239006
+            ],
+            [
+              73.288291,
+              18.239007
+            ],
+            [
+              73.288182,
+              18.238652
+            ],
+            [
+              73.288192,
+              18.238278
+            ],
+            [
+              73.288008,
+              18.238081
+            ],
+            [
+              73.287482,
+              18.23781
+            ],
+            [
+              73.287049,
+              18.237479
+            ],
+            [
+              73.286471,
+              18.237115
+            ],
+            [
+              73.285808,
+              18.236721
+            ],
+            [
+              73.285054,
+              18.23659
+            ],
+            [
+              73.285617,
+              18.235932
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Uttekhol 4",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mangaon Nagarpanchayat",
+        "parent_municipality_local": "Mangaon Nagarpanchayat",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.109,
+        "perimeter_km": 1.7011,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900278",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Mangaon Nagarpanchayat",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.285921,
+              18.234723
+            ],
+            [
+              73.28568,
+              18.235715
+            ],
+            [
+              73.285457,
+              18.235792
+            ],
+            [
+              73.285039,
+              18.236205
+            ],
+            [
+              73.284871,
+              18.236698
+            ],
+            [
+              73.285795,
+              18.236823
+            ],
+            [
+              73.286333,
+              18.237202
+            ],
+            [
+              73.285988,
+              18.237611
+            ],
+            [
+              73.285514,
+              18.238105
+            ],
+            [
+              73.284492,
+              18.237887
+            ],
+            [
+              73.284524,
+              18.237381
+            ],
+            [
+              73.284527,
+              18.237099
+            ],
+            [
+              73.284005,
+              18.237069
+            ],
+            [
+              73.283937,
+              18.236948
+            ],
+            [
+              73.283922,
+              18.236701
+            ],
+            [
+              73.283615,
+              18.236607
+            ],
+            [
+              73.283325,
+              18.236645
+            ],
+            [
+              73.283117,
+              18.236755
+            ],
+            [
+              73.282816,
+              18.236666
+            ],
+            [
+              73.282779,
+              18.236436
+            ],
+            [
+              73.282958,
+              18.236064
+            ],
+            [
+              73.283274,
+              18.235468
+            ],
+            [
+              73.283521,
+              18.234651
+            ],
+            [
+              73.283879,
+              18.233951
+            ],
+            [
+              73.284511,
+              18.233208
+            ],
+            [
+              73.285698,
+              18.233816
+            ],
+            [
+              73.286305,
+              18.234221
+            ],
+            [
+              73.285921,
+              18.234723
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Uttekhol",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mangaon Nagarpanchayat",
+        "parent_municipality_local": "Mangaon Nagarpanchayat",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1163,
+        "perimeter_km": 1.5078,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900278",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Mangaon Nagarpanchayat",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.282783,
+              18.236813
+            ],
+            [
+              73.283223,
+              18.236763
+            ],
+            [
+              73.283868,
+              18.236769
+            ],
+            [
+              73.283842,
+              18.237002
+            ],
+            [
+              73.283906,
+              18.237143
+            ],
+            [
+              73.284478,
+              18.237173
+            ],
+            [
+              73.284419,
+              18.238008
+            ],
+            [
+              73.285435,
+              18.238163
+            ],
+            [
+              73.284489,
+              18.239099
+            ],
+            [
+              73.284007,
+              18.23954
+            ],
+            [
+              73.283473,
+              18.239977
+            ],
+            [
+              73.282915,
+              18.240489
+            ],
+            [
+              73.282633,
+              18.240801
+            ],
+            [
+              73.28223,
+              18.241281
+            ],
+            [
+              73.282033,
+              18.24107
+            ],
+            [
+              73.28164,
+              18.240634
+            ],
+            [
+              73.281273,
+              18.240231
+            ],
+            [
+              73.281041,
+              18.239908
+            ],
+            [
+              73.281644,
+              18.238675
+            ],
+            [
+              73.28191,
+              18.238211
+            ],
+            [
+              73.282234,
+              18.237485
+            ],
+            [
+              73.282587,
+              18.236767
+            ],
+            [
+              73.282783,
+              18.236813
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Uttekhol",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mangaon Nagarpanchayat",
+        "parent_municipality_local": "Mangaon Nagarpanchayat",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1083,
+        "perimeter_km": 1.6767,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900278",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Mangaon Nagarpanchayat",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.287155,
+              18.237689
+            ],
+            [
+              73.287328,
+              18.237922
+            ],
+            [
+              73.288033,
+              18.238233
+            ],
+            [
+              73.288005,
+              18.238714
+            ],
+            [
+              73.288242,
+              18.239132
+            ],
+            [
+              73.2888,
+              18.239177
+            ],
+            [
+              73.289243,
+              18.239195
+            ],
+            [
+              73.289647,
+              18.2393
+            ],
+            [
+              73.289708,
+              18.239442
+            ],
+            [
+              73.289423,
+              18.240113
+            ],
+            [
+              73.288986,
+              18.240769
+            ],
+            [
+              73.288418,
+              18.24147
+            ],
+            [
+              73.28825,
+              18.241367
+            ],
+            [
+              73.288051,
+              18.241129
+            ],
+            [
+              73.287933,
+              18.240819
+            ],
+            [
+              73.287774,
+              18.240466
+            ],
+            [
+              73.28764,
+              18.240204
+            ],
+            [
+              73.28735,
+              18.240315
+            ],
+            [
+              73.287143,
+              18.240235
+            ],
+            [
+              73.286756,
+              18.240005
+            ],
+            [
+              73.286448,
+              18.239987
+            ],
+            [
+              73.286362,
+              18.239865
+            ],
+            [
+              73.286268,
+              18.239791
+            ],
+            [
+              73.286165,
+              18.23975
+            ],
+            [
+              73.286127,
+              18.239516
+            ],
+            [
+              73.285873,
+              18.239369
+            ],
+            [
+              73.285437,
+              18.239526
+            ],
+            [
+              73.285083,
+              18.239758
+            ],
+            [
+              73.28423,
+              18.239505
+            ],
+            [
+              73.284673,
+              18.239098
+            ],
+            [
+              73.285531,
+              18.238226
+            ],
+            [
+              73.285816,
+              18.237939
+            ],
+            [
+              73.286446,
+              18.237236
+            ],
+            [
+              73.287155,
+              18.237689
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Uttekhol",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mangaon Nagarpanchayat",
+        "parent_municipality_local": "Mangaon Nagarpanchayat",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1372,
+        "perimeter_km": 1.6686,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900278",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Mangaon Nagarpanchayat",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.283152,
+              18.240545
+            ],
+            [
+              73.284149,
+              18.239624
+            ],
+            [
+              73.285034,
+              18.239907
+            ],
+            [
+              73.28543,
+              18.239624
+            ],
+            [
+              73.285818,
+              18.239527
+            ],
+            [
+              73.286045,
+              18.239602
+            ],
+            [
+              73.286042,
+              18.239819
+            ],
+            [
+              73.286489,
+              18.240054
+            ],
+            [
+              73.286741,
+              18.24013
+            ],
+            [
+              73.287252,
+              18.240464
+            ],
+            [
+              73.287554,
+              18.240312
+            ],
+            [
+              73.287986,
+              18.241221
+            ],
+            [
+              73.288318,
+              18.241582
+            ],
+            [
+              73.288013,
+              18.24166
+            ],
+            [
+              73.287597,
+              18.24159
+            ],
+            [
+              73.287171,
+              18.241608
+            ],
+            [
+              73.287025,
+              18.241726
+            ],
+            [
+              73.286872,
+              18.241738
+            ],
+            [
+              73.286641,
+              18.241778
+            ],
+            [
+              73.286415,
+              18.241792
+            ],
+            [
+              73.286301,
+              18.241809
+            ],
+            [
+              73.286152,
+              18.241764
+            ],
+            [
+              73.285842,
+              18.241758
+            ],
+            [
+              73.285716,
+              18.241969
+            ],
+            [
+              73.285654,
+              18.24217
+            ],
+            [
+              73.285567,
+              18.242477
+            ],
+            [
+              73.285464,
+              18.242644
+            ],
+            [
+              73.285166,
+              18.242656
+            ],
+            [
+              73.284791,
+              18.24284
+            ],
+            [
+              73.284019,
+              18.242789
+            ],
+            [
+              73.283378,
+              18.242804
+            ],
+            [
+              73.282691,
+              18.241974
+            ],
+            [
+              73.282257,
+              18.241402
+            ],
+            [
+              73.283152,
+              18.240545
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Uttekhol",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mangaon Nagarpanchayat",
+        "parent_municipality_local": "Mangaon Nagarpanchayat",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0768,
+        "perimeter_km": 1.3163,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900278",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Mangaon Nagarpanchayat",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.284052,
+              18.242843
+            ],
+            [
+              73.284773,
+              18.242939
+            ],
+            [
+              73.285194,
+              18.242779
+            ],
+            [
+              73.285506,
+              18.242801
+            ],
+            [
+              73.285672,
+              18.242426
+            ],
+            [
+              73.285849,
+              18.241843
+            ],
+            [
+              73.286234,
+              18.241892
+            ],
+            [
+              73.287036,
+              18.241844
+            ],
+            [
+              73.287186,
+              18.241725
+            ],
+            [
+              73.287655,
+              18.241677
+            ],
+            [
+              73.288012,
+              18.241752
+            ],
+            [
+              73.288023,
+              18.241862
+            ],
+            [
+              73.287934,
+              18.242004
+            ],
+            [
+              73.287033,
+              18.243382
+            ],
+            [
+              73.286301,
+              18.244052
+            ],
+            [
+              73.285054,
+              18.244895
+            ],
+            [
+              73.284216,
+              18.243906
+            ],
+            [
+              73.283952,
+              18.243569
+            ],
+            [
+              73.283514,
+              18.242903
+            ],
+            [
+              73.284052,
+              18.242843
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Uttekhol",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mangaon Nagarpanchayat",
+        "parent_municipality_local": "Mangaon Nagarpanchayat",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1882,
+        "perimeter_km": 1.8434,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900278",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Mangaon Nagarpanchayat",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.283395,
+              18.242991
+            ],
+            [
+              73.28413,
+              18.243987
+            ],
+            [
+              73.284798,
+              18.24492
+            ],
+            [
+              73.283619,
+              18.245722
+            ],
+            [
+              73.282471,
+              18.246353
+            ],
+            [
+              73.280954,
+              18.244654
+            ],
+            [
+              73.279403,
+              18.242989
+            ],
+            [
+              73.279819,
+              18.242217
+            ],
+            [
+              73.28031,
+              18.241192
+            ],
+            [
+              73.280982,
+              18.239959
+            ],
+            [
+              73.283395,
+              18.242991
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Nanore",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mangaon Nagarpanchayat",
+        "parent_municipality_local": "Mangaon Nagarpanchayat",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.5563,
+        "perimeter_km": 5.2364,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900278",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Mangaon Nagarpanchayat",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.282245,
+              18.246703
+            ],
+            [
+              73.283704,
+              18.246059
+            ],
+            [
+              73.285835,
+              18.247745
+            ],
+            [
+              73.286562,
+              18.248354
+            ],
+            [
+              73.28654,
+              18.248836
+            ],
+            [
+              73.28682,
+              18.249589
+            ],
+            [
+              73.287392,
+              18.24999
+            ],
+            [
+              73.287763,
+              18.251324
+            ],
+            [
+              73.287808,
+              18.252272
+            ],
+            [
+              73.287148,
+              18.25428
+            ],
+            [
+              73.284403,
+              18.254554
+            ],
+            [
+              73.280164,
+              18.253814
+            ],
+            [
+              73.278497,
+              18.255456
+            ],
+            [
+              73.27641,
+              18.256223
+            ],
+            [
+              73.274957,
+              18.255884
+            ],
+            [
+              73.274494,
+              18.254894
+            ],
+            [
+              73.273646,
+              18.253785
+            ],
+            [
+              73.270364,
+              18.250313
+            ],
+            [
+              73.274108,
+              18.247714
+            ],
+            [
+              73.274823,
+              18.246953
+            ],
+            [
+              73.275344,
+              18.245821
+            ],
+            [
+              73.27654,
+              18.243939
+            ],
+            [
+              73.2792,
+              18.243214
+            ],
+            [
+              73.282245,
+              18.246703
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Khandad",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mangaon Nagarpanchayat",
+        "parent_municipality_local": "Mangaon Nagarpanchayat",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3439,
+        "perimeter_km": 2.3615,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900278",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Mangaon Nagarpanchayat",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.281646,
+              18.23834
+            ],
+            [
+              73.281404,
+              18.238685
+            ],
+            [
+              73.280842,
+              18.23983
+            ],
+            [
+              73.280394,
+              18.240402
+            ],
+            [
+              73.279755,
+              18.241662
+            ],
+            [
+              73.279263,
+              18.242783
+            ],
+            [
+              73.278149,
+              18.242914
+            ],
+            [
+              73.27752,
+              18.242549
+            ],
+            [
+              73.276246,
+              18.24184
+            ],
+            [
+              73.275894,
+              18.241147
+            ],
+            [
+              73.274538,
+              18.24063
+            ],
+            [
+              73.27332,
+              18.239935
+            ],
+            [
+              73.273728,
+              18.2386
+            ],
+            [
+              73.274813,
+              18.237447
+            ],
+            [
+              73.27723,
+              18.237241
+            ],
+            [
+              73.278822,
+              18.237651
+            ],
+            [
+              73.281646,
+              18.23834
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Khandad",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mangaon Nagarpanchayat",
+        "parent_municipality_local": "Mangaon Nagarpanchayat",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2091,
+        "perimeter_km": 2.785,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900278",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Mangaon Nagarpanchayat",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.281889,
+              18.235594
+            ],
+            [
+              73.282005,
+              18.235322
+            ],
+            [
+              73.282093,
+              18.234942
+            ],
+            [
+              73.282093,
+              18.234814
+            ],
+            [
+              73.282117,
+              18.234657
+            ],
+            [
+              73.282132,
+              18.234519
+            ],
+            [
+              73.282108,
+              18.234328
+            ],
+            [
+              73.282059,
+              18.233994
+            ],
+            [
+              73.282123,
+              18.233908
+            ],
+            [
+              73.282155,
+              18.233749
+            ],
+            [
+              73.282264,
+              18.233721
+            ],
+            [
+              73.282497,
+              18.233832
+            ],
+            [
+              73.282733,
+              18.23392
+            ],
+            [
+              73.282914,
+              18.23397
+            ],
+            [
+              73.283045,
+              18.234061
+            ],
+            [
+              73.283478,
+              18.234144
+            ],
+            [
+              73.283581,
+              18.234244
+            ],
+            [
+              73.283162,
+              18.235539
+            ],
+            [
+              73.282771,
+              18.23628
+            ],
+            [
+              73.282206,
+              18.237348
+            ],
+            [
+              73.281746,
+              18.23822
+            ],
+            [
+              73.281554,
+              18.238186
+            ],
+            [
+              73.281358,
+              18.238073
+            ],
+            [
+              73.281189,
+              18.237979
+            ],
+            [
+              73.280999,
+              18.237967
+            ],
+            [
+              73.280856,
+              18.237957
+            ],
+            [
+              73.280739,
+              18.237959
+            ],
+            [
+              73.280667,
+              18.23796
+            ],
+            [
+              73.280338,
+              18.23775
+            ],
+            [
+              73.280406,
+              18.237636
+            ],
+            [
+              73.279671,
+              18.237595
+            ],
+            [
+              73.279004,
+              18.237407
+            ],
+            [
+              73.278874,
+              18.237374
+            ],
+            [
+              73.278948,
+              18.237136
+            ],
+            [
+              73.279105,
+              18.236775
+            ],
+            [
+              73.279205,
+              18.236289
+            ],
+            [
+              73.279476,
+              18.235558
+            ],
+            [
+              73.279428,
+              18.23526
+            ],
+            [
+              73.279461,
+              18.235013
+            ],
+            [
+              73.275962,
+              18.232901
+            ],
+            [
+              73.277095,
+              18.231518
+            ],
+            [
+              73.279232,
+              18.233228
+            ],
+            [
+              73.281889,
+              18.235594
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Khandad",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mangaon Nagarpanchayat",
+        "parent_municipality_local": "Mangaon Nagarpanchayat",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1586,
+        "perimeter_km": 1.8342,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900278",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Mangaon Nagarpanchayat",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.283148,
+              18.233985
+            ],
+            [
+              73.282516,
+              18.233791
+            ],
+            [
+              73.2823,
+              18.233556
+            ],
+            [
+              73.282158,
+              18.233551
+            ],
+            [
+              73.282132,
+              18.233642
+            ],
+            [
+              73.282086,
+              18.233662
+            ],
+            [
+              73.282024,
+              18.233911
+            ],
+            [
+              73.281908,
+              18.233942
+            ],
+            [
+              73.281921,
+              18.234008
+            ],
+            [
+              73.28202,
+              18.234298
+            ],
+            [
+              73.281996,
+              18.234647
+            ],
+            [
+              73.281999,
+              18.234993
+            ],
+            [
+              73.281987,
+              18.235122
+            ],
+            [
+              73.281863,
+              18.235485
+            ],
+            [
+              73.280965,
+              18.234693
+            ],
+            [
+              73.279875,
+              18.23367
+            ],
+            [
+              73.278494,
+              18.232522
+            ],
+            [
+              73.278734,
+              18.231957
+            ],
+            [
+              73.279732,
+              18.231167
+            ],
+            [
+              73.281426,
+              18.230634
+            ],
+            [
+              73.281917,
+              18.231288
+            ],
+            [
+              73.282248,
+              18.231622
+            ],
+            [
+              73.28256,
+              18.231842
+            ],
+            [
+              73.282887,
+              18.232109
+            ],
+            [
+              73.2829,
+              18.232123
+            ],
+            [
+              73.283511,
+              18.232399
+            ],
+            [
+              73.283833,
+              18.23267
+            ],
+            [
+              73.284355,
+              18.233055
+            ],
+            [
+              73.28394,
+              18.233756
+            ],
+            [
+              73.2836,
+              18.234091
+            ],
+            [
+              73.283148,
+              18.233985
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Mangaon",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mangaon Nagarpanchayat",
+        "parent_municipality_local": "Mangaon Nagarpanchayat",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.9897,
+        "perimeter_km": 6.8356,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900278",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Mangaon Nagarpanchayat",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.285443,
+              18.232365
+            ],
+            [
+              73.286085,
+              18.231315
+            ],
+            [
+              73.285374,
+              18.230577
+            ],
+            [
+              73.284842,
+              18.230113
+            ],
+            [
+              73.284748,
+              18.229906
+            ],
+            [
+              73.284693,
+              18.229632
+            ],
+            [
+              73.284692,
+              18.228572
+            ],
+            [
+              73.284663,
+              18.228175
+            ],
+            [
+              73.284595,
+              18.22788
+            ],
+            [
+              73.285051,
+              18.227524
+            ],
+            [
+              73.28581,
+              18.227333
+            ],
+            [
+              73.288446,
+              18.226942
+            ],
+            [
+              73.289183,
+              18.227277
+            ],
+            [
+              73.289531,
+              18.227697
+            ],
+            [
+              73.290169,
+              18.228137
+            ],
+            [
+              73.291126,
+              18.228542
+            ],
+            [
+              73.300039,
+              18.235471
+            ],
+            [
+              73.306676,
+              18.236881
+            ],
+            [
+              73.308265,
+              18.239676
+            ],
+            [
+              73.30856,
+              18.241962
+            ],
+            [
+              73.307401,
+              18.241894
+            ],
+            [
+              73.30406,
+              18.244248
+            ],
+            [
+              73.298707,
+              18.242336
+            ],
+            [
+              73.295177,
+              18.240241
+            ],
+            [
+              73.291248,
+              18.236937
+            ],
+            [
+              73.285443,
+              18.232365
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "Mangaon",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mangaon Nagarpanchayat",
+        "parent_municipality_local": "Mangaon Nagarpanchayat",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.4749,
+        "perimeter_km": 3.3061,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900278",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Mangaon Nagarpanchayat",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.284984,
+              18.23223
+            ],
+            [
+              73.282547,
+              18.230754
+            ],
+            [
+              73.280293,
+              18.228351
+            ],
+            [
+              73.27854,
+              18.226256
+            ],
+            [
+              73.278401,
+              18.224878
+            ],
+            [
+              73.279189,
+              18.223652
+            ],
+            [
+              73.27955,
+              18.221694
+            ],
+            [
+              73.280108,
+              18.220596
+            ],
+            [
+              73.280473,
+              18.220636
+            ],
+            [
+              73.282008,
+              18.222863
+            ],
+            [
+              73.28369,
+              18.224405
+            ],
+            [
+              73.284337,
+              18.225987
+            ],
+            [
+              73.285063,
+              18.227096
+            ],
+            [
+              73.284022,
+              18.227295
+            ],
+            [
+              73.284355,
+              18.227884
+            ],
+            [
+              73.284466,
+              18.228217
+            ],
+            [
+              73.284493,
+              18.229026
+            ],
+            [
+              73.284472,
+              18.229594
+            ],
+            [
+              73.284542,
+              18.229983
+            ],
+            [
+              73.284811,
+              18.230433
+            ],
+            [
+              73.285584,
+              18.230959
+            ],
+            [
+              73.285865,
+              18.231238
+            ],
+            [
+              73.284984,
+              18.23223
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

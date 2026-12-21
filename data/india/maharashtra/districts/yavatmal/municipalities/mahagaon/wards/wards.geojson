@@ -1,0 +1,2523 @@
+{
+  "type": "FeatureCollection",
+  "name": "Mahagaon Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Ward",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mahagaon",
+        "parent_municipality_local": "Mahagaon",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2085,
+        "perimeter_km": 2.4425,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900356",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Mahagaon",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.772696,
+              19.794868
+            ],
+            [
+              77.771308,
+              19.793147
+            ],
+            [
+              77.772023,
+              19.790862
+            ],
+            [
+              77.774102,
+              19.790028
+            ],
+            [
+              77.773001,
+              19.78767
+            ],
+            [
+              77.772614,
+              19.787788
+            ],
+            [
+              77.772324,
+              19.787167
+            ],
+            [
+              77.773591,
+              19.786372
+            ],
+            [
+              77.774455,
+              19.788386
+            ],
+            [
+              77.775684,
+              19.792748
+            ],
+            [
+              77.775054,
+              19.793606
+            ],
+            [
+              77.772696,
+              19.794868
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Ward",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mahagaon",
+        "parent_municipality_local": "Mahagaon",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.5317,
+        "perimeter_km": 3.6585,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900356",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Mahagaon",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.781415,
+              19.794122
+            ],
+            [
+              77.779597,
+              19.793883
+            ],
+            [
+              77.777957,
+              19.794109
+            ],
+            [
+              77.77652,
+              19.79425
+            ],
+            [
+              77.774271,
+              19.794993
+            ],
+            [
+              77.773993,
+              19.795049
+            ],
+            [
+              77.774313,
+              19.794804
+            ],
+            [
+              77.774648,
+              19.794487
+            ],
+            [
+              77.775004,
+              19.79422
+            ],
+            [
+              77.775725,
+              19.79374
+            ],
+            [
+              77.776172,
+              19.793237
+            ],
+            [
+              77.776058,
+              19.792398
+            ],
+            [
+              77.775623,
+              19.79132
+            ],
+            [
+              77.775196,
+              19.790091
+            ],
+            [
+              77.774536,
+              19.788169
+            ],
+            [
+              77.773747,
+              19.786355
+            ],
+            [
+              77.774812,
+              19.785546
+            ],
+            [
+              77.775695,
+              19.785051
+            ],
+            [
+              77.776515,
+              19.784596
+            ],
+            [
+              77.777658,
+              19.783988
+            ],
+            [
+              77.77809,
+              19.783798
+            ],
+            [
+              77.778566,
+              19.784806
+            ],
+            [
+              77.779029,
+              19.787058
+            ],
+            [
+              77.779184,
+              19.788961
+            ],
+            [
+              77.781106,
+              19.792254
+            ],
+            [
+              77.781415,
+              19.794122
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Ward",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mahagaon",
+        "parent_municipality_local": "Mahagaon",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3338,
+        "perimeter_km": 3.5844,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900356",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Mahagaon",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.777225,
+              19.781422
+            ],
+            [
+              77.777561,
+              19.782299
+            ],
+            [
+              77.778027,
+              19.783598
+            ],
+            [
+              77.776549,
+              19.784284
+            ],
+            [
+              77.776189,
+              19.783014
+            ],
+            [
+              77.776067,
+              19.782963
+            ],
+            [
+              77.775897,
+              19.782131
+            ],
+            [
+              77.775252,
+              19.781883
+            ],
+            [
+              77.77506,
+              19.781699
+            ],
+            [
+              77.774989,
+              19.78122
+            ],
+            [
+              77.774201,
+              19.778098
+            ],
+            [
+              77.774216,
+              19.777276
+            ],
+            [
+              77.772936,
+              19.770032
+            ],
+            [
+              77.775281,
+              19.770462
+            ],
+            [
+              77.775956,
+              19.77355
+            ],
+            [
+              77.776125,
+              19.775796
+            ],
+            [
+              77.776299,
+              19.778955
+            ],
+            [
+              77.777225,
+              19.781422
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Ward",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mahagaon",
+        "parent_municipality_local": "Mahagaon",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.8175,
+        "perimeter_km": 6.7806,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900356",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Mahagaon",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.771653,
+              19.778281
+            ],
+            [
+              77.771321,
+              19.777971
+            ],
+            [
+              77.77059,
+              19.777699
+            ],
+            [
+              77.770929,
+              19.777236
+            ],
+            [
+              77.770768,
+              19.777009
+            ],
+            [
+              77.770895,
+              19.776602
+            ],
+            [
+              77.770504,
+              19.775147
+            ],
+            [
+              77.770364,
+              19.774133
+            ],
+            [
+              77.770417,
+              19.773249
+            ],
+            [
+              77.770135,
+              19.77175
+            ],
+            [
+              77.770461,
+              19.771802
+            ],
+            [
+              77.770496,
+              19.771811
+            ],
+            [
+              77.770336,
+              19.771134
+            ],
+            [
+              77.770232,
+              19.77057
+            ],
+            [
+              77.767187,
+              19.770936
+            ],
+            [
+              77.765591,
+              19.771064
+            ],
+            [
+              77.76429,
+              19.771458
+            ],
+            [
+              77.763773,
+              19.771537
+            ],
+            [
+              77.763695,
+              19.770864
+            ],
+            [
+              77.763599,
+              19.769943
+            ],
+            [
+              77.762954,
+              19.767969
+            ],
+            [
+              77.765688,
+              19.767592
+            ],
+            [
+              77.768892,
+              19.76654
+            ],
+            [
+              77.772649,
+              19.766755
+            ],
+            [
+              77.774586,
+              19.766963
+            ],
+            [
+              77.775264,
+              19.770216
+            ],
+            [
+              77.773209,
+              19.769703
+            ],
+            [
+              77.772468,
+              19.76978
+            ],
+            [
+              77.773899,
+              19.776492
+            ],
+            [
+              77.77391,
+              19.778516
+            ],
+            [
+              77.775029,
+              19.781717
+            ],
+            [
+              77.775245,
+              19.781906
+            ],
+            [
+              77.77586,
+              19.782152
+            ],
+            [
+              77.776046,
+              19.782957
+            ],
+            [
+              77.776167,
+              19.783032
+            ],
+            [
+              77.776539,
+              19.784282
+            ],
+            [
+              77.775781,
+              19.784753
+            ],
+            [
+              77.775398,
+              19.783864
+            ],
+            [
+              77.775224,
+              19.783078
+            ],
+            [
+              77.775029,
+              19.782291
+            ],
+            [
+              77.774891,
+              19.782259
+            ],
+            [
+              77.774503,
+              19.781615
+            ],
+            [
+              77.77413,
+              19.781184
+            ],
+            [
+              77.773139,
+              19.779969
+            ],
+            [
+              77.773427,
+              19.779446
+            ],
+            [
+              77.772517,
+              19.779468
+            ],
+            [
+              77.772519,
+              19.77846
+            ],
+            [
+              77.771653,
+              19.778281
+            ]
+          ],
+          [
+            [
+              77.772519,
+              19.77846
+            ],
+            [
+              77.772814,
+              19.77852
+            ],
+            [
+              77.772519,
+              19.778432
+            ],
+            [
+              77.772519,
+              19.77846
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Ward",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mahagaon",
+        "parent_municipality_local": "Mahagaon",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.0464,
+        "perimeter_km": 7.0457,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900356",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Mahagaon",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.774395,
+              19.781515
+            ],
+            [
+              77.774785,
+              19.782132
+            ],
+            [
+              77.774848,
+              19.782265
+            ],
+            [
+              77.775015,
+              19.782321
+            ],
+            [
+              77.775103,
+              19.782722
+            ],
+            [
+              77.775236,
+              19.783219
+            ],
+            [
+              77.775312,
+              19.783553
+            ],
+            [
+              77.775369,
+              19.783885
+            ],
+            [
+              77.775517,
+              19.784233
+            ],
+            [
+              77.77573,
+              19.784746
+            ],
+            [
+              77.775308,
+              19.7851
+            ],
+            [
+              77.774621,
+              19.785459
+            ],
+            [
+              77.773779,
+              19.784488
+            ],
+            [
+              77.773277,
+              19.784104
+            ],
+            [
+              77.772475,
+              19.783982
+            ],
+            [
+              77.772253,
+              19.783696
+            ],
+            [
+              77.77192,
+              19.783329
+            ],
+            [
+              77.771464,
+              19.783027
+            ],
+            [
+              77.771936,
+              19.782463
+            ],
+            [
+              77.771893,
+              19.782028
+            ],
+            [
+              77.77203,
+              19.781609
+            ],
+            [
+              77.772103,
+              19.781075
+            ],
+            [
+              77.770836,
+              19.780907
+            ],
+            [
+              77.770878,
+              19.780503
+            ],
+            [
+              77.769719,
+              19.780456
+            ],
+            [
+              77.769648,
+              19.779888
+            ],
+            [
+              77.767723,
+              19.779359
+            ],
+            [
+              77.768334,
+              19.778024
+            ],
+            [
+              77.768359,
+              19.777581
+            ],
+            [
+              77.766469,
+              19.777627
+            ],
+            [
+              77.765148,
+              19.777567
+            ],
+            [
+              77.764976,
+              19.776723
+            ],
+            [
+              77.764838,
+              19.776106
+            ],
+            [
+              77.764226,
+              19.776133
+            ],
+            [
+              77.764093,
+              19.774729
+            ],
+            [
+              77.761181,
+              19.775206
+            ],
+            [
+              77.760366,
+              19.771681
+            ],
+            [
+              77.759561,
+              19.7718
+            ],
+            [
+              77.758686,
+              19.768884
+            ],
+            [
+              77.75833,
+              19.768857
+            ],
+            [
+              77.758394,
+              19.768394
+            ],
+            [
+              77.75967,
+              19.768287
+            ],
+            [
+              77.761067,
+              19.76826
+            ],
+            [
+              77.762909,
+              19.767951
+            ],
+            [
+              77.763518,
+              19.769922
+            ],
+            [
+              77.763713,
+              19.771561
+            ],
+            [
+              77.764708,
+              19.771437
+            ],
+            [
+              77.765526,
+              19.771203
+            ],
+            [
+              77.767165,
+              19.771017
+            ],
+            [
+              77.770183,
+              19.770696
+            ],
+            [
+              77.77037,
+              19.771713
+            ],
+            [
+              77.77008,
+              19.771679
+            ],
+            [
+              77.770309,
+              19.773309
+            ],
+            [
+              77.770283,
+              19.774221
+            ],
+            [
+              77.770798,
+              19.776635
+            ],
+            [
+              77.770754,
+              19.777005
+            ],
+            [
+              77.77091,
+              19.777245
+            ],
+            [
+              77.770572,
+              19.777674
+            ],
+            [
+              77.771276,
+              19.778033
+            ],
+            [
+              77.77157,
+              19.778269
+            ],
+            [
+              77.772468,
+              19.778506
+            ],
+            [
+              77.77248,
+              19.779508
+            ],
+            [
+              77.773338,
+              19.779496
+            ],
+            [
+              77.77311,
+              19.779964
+            ],
+            [
+              77.773742,
+              19.780749
+            ],
+            [
+              77.774333,
+              19.781482
+            ],
+            [
+              77.774348,
+              19.781465
+            ],
+            [
+              77.774395,
+              19.781515
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Ward",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mahagaon",
+        "parent_municipality_local": "Mahagaon",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.9424,
+        "perimeter_km": 7.4296,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900356",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Mahagaon",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.771081,
+              19.785403
+            ],
+            [
+              77.771076,
+              19.785415
+            ],
+            [
+              77.770541,
+              19.78554
+            ],
+            [
+              77.770564,
+              19.78518
+            ],
+            [
+              77.770575,
+              19.784934
+            ],
+            [
+              77.770608,
+              19.784651
+            ],
+            [
+              77.770655,
+              19.784081
+            ],
+            [
+              77.770697,
+              19.783718
+            ],
+            [
+              77.770725,
+              19.783581
+            ],
+            [
+              77.770752,
+              19.783448
+            ],
+            [
+              77.770779,
+              19.783311
+            ],
+            [
+              77.770421,
+              19.782998
+            ],
+            [
+              77.769952,
+              19.782601
+            ],
+            [
+              77.769575,
+              19.782266
+            ],
+            [
+              77.768107,
+              19.781928
+            ],
+            [
+              77.767042,
+              19.781574
+            ],
+            [
+              77.762519,
+              19.779987
+            ],
+            [
+              77.761082,
+              19.779552
+            ],
+            [
+              77.758059,
+              19.774859
+            ],
+            [
+              77.756318,
+              19.772165
+            ],
+            [
+              77.754145,
+              19.768848
+            ],
+            [
+              77.756185,
+              19.768738
+            ],
+            [
+              77.758369,
+              19.768324
+            ],
+            [
+              77.758366,
+              19.768865
+            ],
+            [
+              77.758657,
+              19.768881
+            ],
+            [
+              77.759494,
+              19.771841
+            ],
+            [
+              77.760358,
+              19.771656
+            ],
+            [
+              77.761236,
+              19.775171
+            ],
+            [
+              77.762808,
+              19.775109
+            ],
+            [
+              77.762859,
+              19.775101
+            ],
+            [
+              77.764142,
+              19.774903
+            ],
+            [
+              77.764293,
+              19.77605
+            ],
+            [
+              77.764912,
+              19.776088
+            ],
+            [
+              77.765102,
+              19.7775
+            ],
+            [
+              77.766106,
+              19.777568
+            ],
+            [
+              77.767567,
+              19.7776
+            ],
+            [
+              77.768324,
+              19.777576
+            ],
+            [
+              77.767708,
+              19.779346
+            ],
+            [
+              77.769721,
+              19.779764
+            ],
+            [
+              77.769746,
+              19.780476
+            ],
+            [
+              77.77092,
+              19.780427
+            ],
+            [
+              77.770893,
+              19.780957
+            ],
+            [
+              77.77212,
+              19.781008
+            ],
+            [
+              77.77177,
+              19.782427
+            ],
+            [
+              77.771374,
+              19.783144
+            ],
+            [
+              77.772037,
+              19.783575
+            ],
+            [
+              77.772477,
+              19.784054
+            ],
+            [
+              77.772868,
+              19.784209
+            ],
+            [
+              77.773207,
+              19.784225
+            ],
+            [
+              77.773966,
+              19.784837
+            ],
+            [
+              77.774598,
+              19.785519
+            ],
+            [
+              77.773727,
+              19.786126
+            ],
+            [
+              77.773246,
+              19.786423
+            ],
+            [
+              77.771686,
+              19.78731
+            ],
+            [
+              77.770958,
+              19.787606
+            ],
+            [
+              77.77072,
+              19.786865
+            ],
+            [
+              77.770608,
+              19.786531
+            ],
+            [
+              77.770578,
+              19.786446
+            ],
+            [
+              77.770613,
+              19.786314
+            ],
+            [
+              77.770649,
+              19.786144
+            ],
+            [
+              77.770636,
+              19.785839
+            ],
+            [
+              77.771191,
+              19.785748
+            ],
+            [
+              77.771081,
+              19.785384
+            ],
+            [
+              77.771081,
+              19.785403
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Ward",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mahagaon",
+        "parent_municipality_local": "Mahagaon",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0339,
+        "perimeter_km": 0.9159,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900356",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Mahagaon",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.772307,
+              19.787197
+            ],
+            [
+              77.772616,
+              19.787805
+            ],
+            [
+              77.772984,
+              19.787684
+            ],
+            [
+              77.773494,
+              19.788794
+            ],
+            [
+              77.774067,
+              19.79002
+            ],
+            [
+              77.773197,
+              19.790373
+            ],
+            [
+              77.772557,
+              19.789127
+            ],
+            [
+              77.77225,
+              19.788426
+            ],
+            [
+              77.771772,
+              19.787458
+            ],
+            [
+              77.772307,
+              19.787197
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Ward",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mahagaon",
+        "parent_municipality_local": "Mahagaon",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0242,
+        "perimeter_km": 0.9546,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900356",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Mahagaon",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.772038,
+              19.788008
+            ],
+            [
+              77.772345,
+              19.788637
+            ],
+            [
+              77.772688,
+              19.789399
+            ],
+            [
+              77.773186,
+              19.790376
+            ],
+            [
+              77.772651,
+              19.790593
+            ],
+            [
+              77.772056,
+              19.789355
+            ],
+            [
+              77.771632,
+              19.788584
+            ],
+            [
+              77.771082,
+              19.788788
+            ],
+            [
+              77.770943,
+              19.788416
+            ],
+            [
+              77.771511,
+              19.788214
+            ],
+            [
+              77.771265,
+              19.787691
+            ],
+            [
+              77.771765,
+              19.787456
+            ],
+            [
+              77.772038,
+              19.788008
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Ward",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mahagaon",
+        "parent_municipality_local": "Mahagaon",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0447,
+        "perimeter_km": 1.1733,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900356",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Mahagaon",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.771258,
+              19.787692
+            ],
+            [
+              77.771496,
+              19.788209
+            ],
+            [
+              77.770929,
+              19.788413
+            ],
+            [
+              77.771076,
+              19.788798
+            ],
+            [
+              77.771625,
+              19.788607
+            ],
+            [
+              77.772021,
+              19.789304
+            ],
+            [
+              77.772651,
+              19.790598
+            ],
+            [
+              77.772012,
+              19.79084
+            ],
+            [
+              77.771665,
+              19.791587
+            ],
+            [
+              77.771097,
+              19.790415
+            ],
+            [
+              77.770826,
+              19.789802
+            ],
+            [
+              77.770667,
+              19.789293
+            ],
+            [
+              77.770541,
+              19.788942
+            ],
+            [
+              77.770413,
+              19.788589
+            ],
+            [
+              77.770237,
+              19.788604
+            ],
+            [
+              77.770416,
+              19.788126
+            ],
+            [
+              77.770748,
+              19.7879
+            ],
+            [
+              77.771258,
+              19.787692
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Ward",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mahagaon",
+        "parent_municipality_local": "Mahagaon",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1114,
+        "perimeter_km": 1.3849,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900356",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Mahagaon",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.770236,
+              19.788619
+            ],
+            [
+              77.770415,
+              19.788602
+            ],
+            [
+              77.770604,
+              19.789151
+            ],
+            [
+              77.770789,
+              19.789746
+            ],
+            [
+              77.77127,
+              19.790824
+            ],
+            [
+              77.771653,
+              19.791614
+            ],
+            [
+              77.770807,
+              19.792872
+            ],
+            [
+              77.768946,
+              19.792886
+            ],
+            [
+              77.768331,
+              19.791694
+            ],
+            [
+              77.767863,
+              19.790235
+            ],
+            [
+              77.769049,
+              19.789846
+            ],
+            [
+              77.769539,
+              19.789692
+            ],
+            [
+              77.769888,
+              19.789499
+            ],
+            [
+              77.770236,
+              19.788619
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Ward",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mahagaon",
+        "parent_municipality_local": "Mahagaon",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0289,
+        "perimeter_km": 0.7022,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900356",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Mahagaon",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.766779,
+              19.792835
+            ],
+            [
+              77.766704,
+              19.79265
+            ],
+            [
+              77.766675,
+              19.792161
+            ],
+            [
+              77.766611,
+              19.791631
+            ],
+            [
+              77.766892,
+              19.791438
+            ],
+            [
+              77.767249,
+              19.791597
+            ],
+            [
+              77.767516,
+              19.791543
+            ],
+            [
+              77.768198,
+              19.791327
+            ],
+            [
+              77.768661,
+              19.792963
+            ],
+            [
+              77.766779,
+              19.792835
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Ward",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mahagaon",
+        "parent_municipality_local": "Mahagaon",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0243,
+        "perimeter_km": 0.7591,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900356",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Mahagaon",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.767042,
+              19.790933
+            ],
+            [
+              77.766949,
+              19.791274
+            ],
+            [
+              77.76689,
+              19.791428
+            ],
+            [
+              77.766776,
+              19.791521
+            ],
+            [
+              77.766601,
+              19.791629
+            ],
+            [
+              77.766679,
+              19.792275
+            ],
+            [
+              77.766684,
+              19.792998
+            ],
+            [
+              77.765983,
+              19.792946
+            ],
+            [
+              77.765971,
+              19.792175
+            ],
+            [
+              77.765943,
+              19.791719
+            ],
+            [
+              77.765839,
+              19.791317
+            ],
+            [
+              77.765757,
+              19.791059
+            ],
+            [
+              77.765617,
+              19.790796
+            ],
+            [
+              77.766958,
+              19.79049
+            ],
+            [
+              77.767042,
+              19.790933
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Ward",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mahagaon",
+        "parent_municipality_local": "Mahagaon",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.883,
+        "perimeter_km": 5.0147,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900356",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Mahagaon",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.764938,
+              19.792795
+            ],
+            [
+              77.756368,
+              19.792917
+            ],
+            [
+              77.756511,
+              19.790934
+            ],
+            [
+              77.755327,
+              19.786732
+            ],
+            [
+              77.754069,
+              19.786043
+            ],
+            [
+              77.752679,
+              19.786109
+            ],
+            [
+              77.750482,
+              19.78098
+            ],
+            [
+              77.75257,
+              19.781852
+            ],
+            [
+              77.753308,
+              19.781799
+            ],
+            [
+              77.754913,
+              19.782882
+            ],
+            [
+              77.756505,
+              19.783977
+            ],
+            [
+              77.759354,
+              19.783485
+            ],
+            [
+              77.759705,
+              19.784623
+            ],
+            [
+              77.760538,
+              19.785883
+            ],
+            [
+              77.762563,
+              19.788695
+            ],
+            [
+              77.764306,
+              19.791086
+            ],
+            [
+              77.764567,
+              19.791024
+            ],
+            [
+              77.765613,
+              19.790803
+            ],
+            [
+              77.765764,
+              19.791104
+            ],
+            [
+              77.765924,
+              19.791721
+            ],
+            [
+              77.765963,
+              19.792135
+            ],
+            [
+              77.765893,
+              19.792879
+            ],
+            [
+              77.765787,
+              19.792847
+            ],
+            [
+              77.764938,
+              19.792795
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Ward",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mahagaon",
+        "parent_municipality_local": "Mahagaon",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.861,
+        "perimeter_km": 7.9522,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900356",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Mahagaon",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.765564,
+              19.790788
+            ],
+            [
+              77.764281,
+              19.791037
+            ],
+            [
+              77.762699,
+              19.78878
+            ],
+            [
+              77.760846,
+              19.786216
+            ],
+            [
+              77.759741,
+              19.784606
+            ],
+            [
+              77.759693,
+              19.784481
+            ],
+            [
+              77.759684,
+              19.78444
+            ],
+            [
+              77.759665,
+              19.784416
+            ],
+            [
+              77.759713,
+              19.784421
+            ],
+            [
+              77.759654,
+              19.784396
+            ],
+            [
+              77.75967,
+              19.784389
+            ],
+            [
+              77.759656,
+              19.784376
+            ],
+            [
+              77.759633,
+              19.78431
+            ],
+            [
+              77.75961,
+              19.784245
+            ],
+            [
+              77.759597,
+              19.784164
+            ],
+            [
+              77.759578,
+              19.784117
+            ],
+            [
+              77.759564,
+              19.784069
+            ],
+            [
+              77.759543,
+              19.784008
+            ],
+            [
+              77.759539,
+              19.783968
+            ],
+            [
+              77.759569,
+              19.783928
+            ],
+            [
+              77.75954,
+              19.783873
+            ],
+            [
+              77.75952,
+              19.783798
+            ],
+            [
+              77.759379,
+              19.783455
+            ],
+            [
+              77.756463,
+              19.783898
+            ],
+            [
+              77.753476,
+              19.7816
+            ],
+            [
+              77.752595,
+              19.781641
+            ],
+            [
+              77.75038,
+              19.780702
+            ],
+            [
+              77.74932,
+              19.778029
+            ],
+            [
+              77.748796,
+              19.776516
+            ],
+            [
+              77.748501,
+              19.775554
+            ],
+            [
+              77.748234,
+              19.774557
+            ],
+            [
+              77.74672,
+              19.77273
+            ],
+            [
+              77.746139,
+              19.772568
+            ],
+            [
+              77.745299,
+              19.771505
+            ],
+            [
+              77.744594,
+              19.771169
+            ],
+            [
+              77.743627,
+              19.770769
+            ],
+            [
+              77.743437,
+              19.769528
+            ],
+            [
+              77.74564,
+              19.769371
+            ],
+            [
+              77.748039,
+              19.768968
+            ],
+            [
+              77.749398,
+              19.768604
+            ],
+            [
+              77.751367,
+              19.768325
+            ],
+            [
+              77.753721,
+              19.768281
+            ],
+            [
+              77.754182,
+              19.769064
+            ],
+            [
+              77.756353,
+              19.772321
+            ],
+            [
+              77.761067,
+              19.779555
+            ],
+            [
+              77.759259,
+              19.780367
+            ],
+            [
+              77.759642,
+              19.781502
+            ],
+            [
+              77.760322,
+              19.781422
+            ],
+            [
+              77.761163,
+              19.78374
+            ],
+            [
+              77.76202,
+              19.783633
+            ],
+            [
+              77.76309,
+              19.785566
+            ],
+            [
+              77.763633,
+              19.786321
+            ],
+            [
+              77.763906,
+              19.786938
+            ],
+            [
+              77.764224,
+              19.787239
+            ],
+            [
+              77.764421,
+              19.788275
+            ],
+            [
+              77.764788,
+              19.78833
+            ],
+            [
+              77.765053,
+              19.789141
+            ],
+            [
+              77.765564,
+              19.790788
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Ward",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mahagaon",
+        "parent_municipality_local": "Mahagaon",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0335,
+        "perimeter_km": 0.7399,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900356",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Mahagaon",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.767389,
+              19.790317
+            ],
+            [
+              77.766959,
+              19.790472
+            ],
+            [
+              77.765624,
+              19.790775
+            ],
+            [
+              77.765106,
+              19.789281
+            ],
+            [
+              77.765697,
+              19.789241
+            ],
+            [
+              77.766694,
+              19.789038
+            ],
+            [
+              77.767208,
+              19.78897
+            ],
+            [
+              77.767389,
+              19.790317
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Ward",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mahagaon",
+        "parent_municipality_local": "Mahagaon",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0275,
+        "perimeter_km": 0.917,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900356",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Mahagaon",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.767876,
+              19.7902
+            ],
+            [
+              77.767904,
+              19.790298
+            ],
+            [
+              77.767919,
+              19.790358
+            ],
+            [
+              77.767942,
+              19.790454
+            ],
+            [
+              77.76797,
+              19.790561
+            ],
+            [
+              77.767994,
+              19.790697
+            ],
+            [
+              77.768044,
+              19.790843
+            ],
+            [
+              77.768082,
+              19.790954
+            ],
+            [
+              77.768171,
+              19.791304
+            ],
+            [
+              77.768052,
+              19.79134
+            ],
+            [
+              77.767919,
+              19.791371
+            ],
+            [
+              77.767801,
+              19.791405
+            ],
+            [
+              77.767746,
+              19.791478
+            ],
+            [
+              77.76769,
+              19.791515
+            ],
+            [
+              77.767546,
+              19.791546
+            ],
+            [
+              77.767414,
+              19.791549
+            ],
+            [
+              77.767287,
+              19.791541
+            ],
+            [
+              77.76712,
+              19.79151
+            ],
+            [
+              77.76693,
+              19.791449
+            ],
+            [
+              77.766918,
+              19.791324
+            ],
+            [
+              77.766959,
+              19.791266
+            ],
+            [
+              77.767008,
+              19.791016
+            ],
+            [
+              77.767058,
+              19.79094
+            ],
+            [
+              77.766982,
+              19.790508
+            ],
+            [
+              77.767422,
+              19.790361
+            ],
+            [
+              77.767428,
+              19.790312
+            ],
+            [
+              77.767396,
+              19.790231
+            ],
+            [
+              77.767329,
+              19.790051
+            ],
+            [
+              77.767315,
+              19.789935
+            ],
+            [
+              77.767329,
+              19.789876
+            ],
+            [
+              77.767335,
+              19.789583
+            ],
+            [
+              77.767285,
+              19.789292
+            ],
+            [
+              77.767211,
+              19.788948
+            ],
+            [
+              77.768124,
+              19.789383
+            ],
+            [
+              77.768994,
+              19.78984
+            ],
+            [
+              77.767876,
+              19.7902
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "Ward",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mahagaon",
+        "parent_municipality_local": "Mahagaon",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.7438,
+        "perimeter_km": 3.9922,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900356",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Mahagaon",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.759458,
+              19.780428
+            ],
+            [
+              77.760194,
+              19.780307
+            ],
+            [
+              77.761198,
+              19.779567
+            ],
+            [
+              77.768135,
+              19.781972
+            ],
+            [
+              77.769555,
+              19.782294
+            ],
+            [
+              77.770769,
+              19.783314
+            ],
+            [
+              77.77065,
+              19.784025
+            ],
+            [
+              77.770533,
+              19.785548
+            ],
+            [
+              77.771073,
+              19.785421
+            ],
+            [
+              77.771187,
+              19.785738
+            ],
+            [
+              77.770624,
+              19.785839
+            ],
+            [
+              77.770641,
+              19.786139
+            ],
+            [
+              77.770575,
+              19.786442
+            ],
+            [
+              77.770934,
+              19.787616
+            ],
+            [
+              77.770338,
+              19.788009
+            ],
+            [
+              77.76968,
+              19.789381
+            ],
+            [
+              77.769024,
+              19.789693
+            ],
+            [
+              77.76765,
+              19.788853
+            ],
+            [
+              77.767278,
+              19.788786
+            ],
+            [
+              77.765107,
+              19.7891
+            ],
+            [
+              77.764822,
+              19.788266
+            ],
+            [
+              77.764505,
+              19.788249
+            ],
+            [
+              77.764285,
+              19.787235
+            ],
+            [
+              77.763946,
+              19.786919
+            ],
+            [
+              77.76365,
+              19.786274
+            ],
+            [
+              77.763103,
+              19.7855
+            ],
+            [
+              77.762045,
+              19.783591
+            ],
+            [
+              77.761172,
+              19.783695
+            ],
+            [
+              77.760586,
+              19.78201
+            ],
+            [
+              77.760381,
+              19.781328
+            ],
+            [
+              77.759691,
+              19.781415
+            ],
+            [
+              77.75935,
+              19.780385
+            ],
+            [
+              77.759567,
+              19.780513
+            ],
+            [
+              77.759458,
+              19.780428
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

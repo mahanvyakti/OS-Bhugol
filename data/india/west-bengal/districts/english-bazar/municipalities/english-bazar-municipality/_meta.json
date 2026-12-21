@@ -1,0 +1,50 @@
+{
+  "name": "English Bazar Municipality",
+  "name_local": "English Bazar",
+  "type": "municipal_council",
+  "parent": {
+    "district": "English Bazar",
+    "state": "West Bengal",
+    "country": "India"
+  },
+  "location": {
+    "lat": 25.0041,
+    "lng": 88.13613
+  },
+  "units": {
+    "wards": 29
+  },
+  "sources": [
+    {
+      "title": "West Bengal AMRUT GIS Official Municipal Wards",
+      "type": "official_gis_archive",
+      "url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+      "accessed": "2026-12-22",
+      "department": "Urban Development & Municipal Affairs Dept., Govt. of West Bengal"
+    }
+  ],
+  "data_files": {
+    "wards": {
+      "geojson": "wards/wards.geojson"
+    }
+  },
+  "contributors": [
+    "@mahanvyakti",
+    "BhugolForge"
+  ],
+  "created": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "ulb_code": "249991",
+  "quality_metrics": {
+    "wards": {
+      "ward_count": 29,
+      "area_sq_km": 13.4507,
+      "overlap_ratio_pct": 0.0079,
+      "invalid_geometries": 0,
+      "ward_system": "electoral",
+      "data_year": 2021
+    }
+  },
+  "notes": "Official geographic ward & municipal boundary data for English Bazar Municipality, topology-validated for OS-Bhugol.",
+  "known_issues": []
+}

@@ -1,0 +1,64 @@
+{
+  "generated_at": "2026-12-22",
+  "maharashtra_sbm_ingested": 397,
+  "maharashtra_sbm_skipped": 11,
+  "living_atlas_ingested": 57,
+  "datameet_ingested": 2,
+  "skipped_details": [
+    {
+      "skipped": true,
+      "reason": "excessive_overlap_20.9%",
+      "ulb": "Purna"
+    },
+    {
+      "skipped": true,
+      "reason": "excessive_overlap_249.4%",
+      "ulb": "Sasvad"
+    },
+    {
+      "skipped": true,
+      "reason": "excessive_overlap_553.6%",
+      "ulb": "Baramati"
+    },
+    {
+      "skipped": true,
+      "reason": "excessive_overlap_624.3%",
+      "ulb": "Kurduvadi"
+    },
+    {
+      "skipped": true,
+      "reason": "excessive_overlap_54.7%",
+      "ulb": "Urun Islampur"
+    },
+    {
+      "skipped": true,
+      "reason": "excessive_overlap_321.0%",
+      "ulb": "Rajgurunagar"
+    },
+    {
+      "skipped": true,
+      "reason": "excessive_overlap_280.2%",
+      "ulb": "Nagbhid"
+    },
+    {
+      "skipped": true,
+      "reason": "excessive_overlap_75.7%",
+      "ulb": "Sironcha"
+    },
+    {
+      "skipped": true,
+      "reason": "excessive_overlap_21.2%",
+      "ulb": "Etapalli"
+    },
+    {
+      "skipped": true,
+      "reason": "excessive_overlap_192.9%",
+      "ulb": "Deori"
+    },
+    {
+      "skipped": true,
+      "reason": "excessive_overlap_38.2%",
+      "ulb": "Hupari Municipal Council"
+    }
+  ]
+}

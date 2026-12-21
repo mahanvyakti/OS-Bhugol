@@ -1,0 +1,3281 @@
+{
+  "type": "FeatureCollection",
+  "name": "Dudhani Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Bus Stand Area",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Dudhani",
+        "parent_municipality_local": "Dudhani",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2051,
+        "perimeter_km": 2.2854,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802862",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Dudhani",
+        "district_mr": "सोलापूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.366962,
+              17.365003
+            ],
+            [
+              76.366329,
+              17.365098
+            ],
+            [
+              76.365536,
+              17.365239
+            ],
+            [
+              76.364783,
+              17.36536
+            ],
+            [
+              76.364146,
+              17.365493
+            ],
+            [
+              76.364178,
+              17.364689
+            ],
+            [
+              76.364261,
+              17.363997
+            ],
+            [
+              76.364355,
+              17.363078
+            ],
+            [
+              76.364371,
+              17.362285
+            ],
+            [
+              76.364381,
+              17.361571
+            ],
+            [
+              76.364438,
+              17.360623
+            ],
+            [
+              76.364255,
+              17.359797
+            ],
+            [
+              76.364199,
+              17.359049
+            ],
+            [
+              76.363842,
+              17.3588
+            ],
+            [
+              76.364109,
+              17.358539
+            ],
+            [
+              76.3644,
+              17.358061
+            ],
+            [
+              76.364689,
+              17.357639
+            ],
+            [
+              76.364806,
+              17.357484
+            ],
+            [
+              76.364902,
+              17.357584
+            ],
+            [
+              76.365231,
+              17.357763
+            ],
+            [
+              76.365194,
+              17.357861
+            ],
+            [
+              76.365525,
+              17.357912
+            ],
+            [
+              76.365716,
+              17.357865
+            ],
+            [
+              76.365691,
+              17.358028
+            ],
+            [
+              76.365758,
+              17.358162
+            ],
+            [
+              76.365621,
+              17.358263
+            ],
+            [
+              76.365508,
+              17.358317
+            ],
+            [
+              76.365501,
+              17.358454
+            ],
+            [
+              76.365626,
+              17.358567
+            ],
+            [
+              76.365539,
+              17.358778
+            ],
+            [
+              76.365693,
+              17.358936
+            ],
+            [
+              76.365664,
+              17.359158
+            ],
+            [
+              76.365775,
+              17.359248
+            ],
+            [
+              76.365929,
+              17.359264
+            ],
+            [
+              76.366139,
+              17.359272
+            ],
+            [
+              76.366132,
+              17.359529
+            ],
+            [
+              76.366258,
+              17.359649
+            ],
+            [
+              76.366399,
+              17.359699
+            ],
+            [
+              76.366458,
+              17.360075
+            ],
+            [
+              76.366985,
+              17.360297
+            ],
+            [
+              76.366962,
+              17.365003
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Dhallu Plot, Weekly Market",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Dudhani",
+        "parent_municipality_local": "Dudhani",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2124,
+        "perimeter_km": 1.973,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802862",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Dudhani",
+        "district_mr": "सोलापूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.367608,
+              17.360332
+            ],
+            [
+              76.367838,
+              17.359121
+            ],
+            [
+              76.367991,
+              17.359034
+            ],
+            [
+              76.368033,
+              17.358924
+            ],
+            [
+              76.368121,
+              17.358785
+            ],
+            [
+              76.368153,
+              17.358529
+            ],
+            [
+              76.368479,
+              17.358681
+            ],
+            [
+              76.369423,
+              17.358918
+            ],
+            [
+              76.370618,
+              17.359286
+            ],
+            [
+              76.370481,
+              17.35978
+            ],
+            [
+              76.370358,
+              17.360733
+            ],
+            [
+              76.370731,
+              17.363992
+            ],
+            [
+              76.367129,
+              17.364794
+            ],
+            [
+              76.367046,
+              17.361692
+            ],
+            [
+              76.367073,
+              17.360225
+            ],
+            [
+              76.367608,
+              17.360332
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Melkundi Nagar",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Dudhani",
+        "parent_municipality_local": "Dudhani",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0362,
+        "perimeter_km": 1.0919,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802862",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Dudhani",
+        "district_mr": "सोलापूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.37055,
+              17.361574
+            ],
+            [
+              76.370434,
+              17.360723
+            ],
+            [
+              76.370546,
+              17.359866
+            ],
+            [
+              76.370755,
+              17.359994
+            ],
+            [
+              76.370722,
+              17.360404
+            ],
+            [
+              76.371349,
+              17.360748
+            ],
+            [
+              76.371181,
+              17.361228
+            ],
+            [
+              76.37132,
+              17.361348
+            ],
+            [
+              76.371279,
+              17.36163
+            ],
+            [
+              76.37193,
+              17.363871
+            ],
+            [
+              76.370905,
+              17.364053
+            ],
+            [
+              76.37055,
+              17.361574
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Bsnl Tower",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Dudhani",
+        "parent_municipality_local": "Dudhani",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0217,
+        "perimeter_km": 0.7444,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802862",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Dudhani",
+        "district_mr": "सोलापूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.37247,
+              17.36058
+            ],
+            [
+              76.372259,
+              17.360911
+            ],
+            [
+              76.372112,
+              17.361189
+            ],
+            [
+              76.371875,
+              17.361687
+            ],
+            [
+              76.371693,
+              17.361667
+            ],
+            [
+              76.371389,
+              17.361605
+            ],
+            [
+              76.371414,
+              17.361299
+            ],
+            [
+              76.371289,
+              17.361153
+            ],
+            [
+              76.371371,
+              17.360971
+            ],
+            [
+              76.371475,
+              17.360705
+            ],
+            [
+              76.371244,
+              17.36058
+            ],
+            [
+              76.371038,
+              17.360475
+            ],
+            [
+              76.370814,
+              17.360311
+            ],
+            [
+              76.370857,
+              17.35997
+            ],
+            [
+              76.370738,
+              17.359828
+            ],
+            [
+              76.370552,
+              17.359772
+            ],
+            [
+              76.370583,
+              17.35956
+            ],
+            [
+              76.370657,
+              17.359354
+            ],
+            [
+              76.370907,
+              17.359497
+            ],
+            [
+              76.371273,
+              17.35974
+            ],
+            [
+              76.371617,
+              17.359965
+            ],
+            [
+              76.371937,
+              17.360188
+            ],
+            [
+              76.37247,
+              17.36058
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Nagoba Nagar",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Dudhani",
+        "parent_municipality_local": "Dudhani",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0859,
+        "perimeter_km": 1.2668,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802862",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Dudhani",
+        "district_mr": "सोलापूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.371598,
+              17.362519
+            ],
+            [
+              76.371359,
+              17.361629
+            ],
+            [
+              76.3719,
+              17.361732
+            ],
+            [
+              76.372113,
+              17.361246
+            ],
+            [
+              76.372389,
+              17.360806
+            ],
+            [
+              76.372553,
+              17.360582
+            ],
+            [
+              76.373791,
+              17.361534
+            ],
+            [
+              76.374568,
+              17.362119
+            ],
+            [
+              76.375429,
+              17.36314
+            ],
+            [
+              76.371912,
+              17.36392
+            ],
+            [
+              76.371598,
+              17.362519
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Railway Station Road",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Dudhani",
+        "parent_municipality_local": "Dudhani",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1492,
+        "perimeter_km": 1.9497,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802862",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Dudhani",
+        "district_mr": "सोलापूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.378434,
+              17.364642
+            ],
+            [
+              76.37733,
+              17.365065
+            ],
+            [
+              76.377218,
+              17.365349
+            ],
+            [
+              76.376833,
+              17.365298
+            ],
+            [
+              76.374885,
+              17.367021
+            ],
+            [
+              76.373912,
+              17.363912
+            ],
+            [
+              76.375592,
+              17.363728
+            ],
+            [
+              76.377177,
+              17.363204
+            ],
+            [
+              76.380372,
+              17.362461
+            ],
+            [
+              76.380015,
+              17.363541
+            ],
+            [
+              76.379687,
+              17.364776
+            ],
+            [
+              76.378434,
+              17.364642
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Parmshetti Plot",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Dudhani",
+        "parent_municipality_local": "Dudhani",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.4045,
+        "perimeter_km": 4.1017,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802862",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Dudhani",
+        "district_mr": "सोलापूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.380035,
+              17.364343
+            ],
+            [
+              76.38025,
+              17.363586
+            ],
+            [
+              76.380523,
+              17.362916
+            ],
+            [
+              76.380587,
+              17.362261
+            ],
+            [
+              76.379126,
+              17.362496
+            ],
+            [
+              76.378246,
+              17.362722
+            ],
+            [
+              76.377215,
+              17.362951
+            ],
+            [
+              76.376191,
+              17.36314
+            ],
+            [
+              76.375337,
+              17.362458
+            ],
+            [
+              76.374174,
+              17.361634
+            ],
+            [
+              76.373316,
+              17.360919
+            ],
+            [
+              76.371212,
+              17.3595
+            ],
+            [
+              76.37128,
+              17.359212
+            ],
+            [
+              76.371566,
+              17.359215
+            ],
+            [
+              76.371779,
+              17.358255
+            ],
+            [
+              76.371945,
+              17.357737
+            ],
+            [
+              76.372065,
+              17.357416
+            ],
+            [
+              76.372596,
+              17.357844
+            ],
+            [
+              76.37357,
+              17.357482
+            ],
+            [
+              76.37396,
+              17.357371
+            ],
+            [
+              76.374056,
+              17.357866
+            ],
+            [
+              76.374196,
+              17.358749
+            ],
+            [
+              76.374219,
+              17.359704
+            ],
+            [
+              76.374231,
+              17.360207
+            ],
+            [
+              76.374542,
+              17.360283
+            ],
+            [
+              76.374584,
+              17.360477
+            ],
+            [
+              76.375181,
+              17.360527
+            ],
+            [
+              76.376456,
+              17.360454
+            ],
+            [
+              76.377544,
+              17.360346
+            ],
+            [
+              76.378621,
+              17.360108
+            ],
+            [
+              76.379827,
+              17.360156
+            ],
+            [
+              76.380791,
+              17.360418
+            ],
+            [
+              76.381881,
+              17.360558
+            ],
+            [
+              76.382954,
+              17.360609
+            ],
+            [
+              76.383084,
+              17.361594
+            ],
+            [
+              76.38329,
+              17.361923
+            ],
+            [
+              76.383473,
+              17.362641
+            ],
+            [
+              76.383528,
+              17.364291
+            ],
+            [
+              76.38265,
+              17.364342
+            ],
+            [
+              76.381672,
+              17.36453
+            ],
+            [
+              76.381123,
+              17.364777
+            ],
+            [
+              76.380968,
+              17.364859
+            ],
+            [
+              76.380922,
+              17.365171
+            ],
+            [
+              76.380461,
+              17.365244
+            ],
+            [
+              76.379696,
+              17.364999
+            ],
+            [
+              76.380035,
+              17.364343
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Post Galii",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Dudhani",
+        "parent_municipality_local": "Dudhani",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2596,
+        "perimeter_km": 2.3137,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802862",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Dudhani",
+        "district_mr": "सोलापूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.370021,
+              17.358932
+            ],
+            [
+              76.369414,
+              17.358766
+            ],
+            [
+              76.36864,
+              17.358518
+            ],
+            [
+              76.368876,
+              17.356893
+            ],
+            [
+              76.368332,
+              17.35667
+            ],
+            [
+              76.367835,
+              17.356135
+            ],
+            [
+              76.368043,
+              17.355831
+            ],
+            [
+              76.368891,
+              17.354722
+            ],
+            [
+              76.369603,
+              17.353868
+            ],
+            [
+              76.370502,
+              17.352812
+            ],
+            [
+              76.371471,
+              17.351638
+            ],
+            [
+              76.372748,
+              17.351176
+            ],
+            [
+              76.372636,
+              17.352363
+            ],
+            [
+              76.372395,
+              17.354554
+            ],
+            [
+              76.372135,
+              17.356005
+            ],
+            [
+              76.371926,
+              17.35731
+            ],
+            [
+              76.371637,
+              17.358144
+            ],
+            [
+              76.371475,
+              17.359063
+            ],
+            [
+              76.371131,
+              17.35911
+            ],
+            [
+              76.37097,
+              17.35932
+            ],
+            [
+              76.370021,
+              17.358932
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Buddha Nagar",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Dudhani",
+        "parent_municipality_local": "Dudhani",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0501,
+        "perimeter_km": 1.2817,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802862",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Dudhani",
+        "district_mr": "सोलापूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.365824,
+              17.356606
+            ],
+            [
+              76.364836,
+              17.3559
+            ],
+            [
+              76.363991,
+              17.354463
+            ],
+            [
+              76.364569,
+              17.3541
+            ],
+            [
+              76.364755,
+              17.353881
+            ],
+            [
+              76.364475,
+              17.352903
+            ],
+            [
+              76.365399,
+              17.352852
+            ],
+            [
+              76.365948,
+              17.356429
+            ],
+            [
+              76.366136,
+              17.356424
+            ],
+            [
+              76.366226,
+              17.356561
+            ],
+            [
+              76.366308,
+              17.356589
+            ],
+            [
+              76.366438,
+              17.356589
+            ],
+            [
+              76.366573,
+              17.3566
+            ],
+            [
+              76.366582,
+              17.356632
+            ],
+            [
+              76.366598,
+              17.356698
+            ],
+            [
+              76.366575,
+              17.356753
+            ],
+            [
+              76.366496,
+              17.356807
+            ],
+            [
+              76.366518,
+              17.356895
+            ],
+            [
+              76.366507,
+              17.356967
+            ],
+            [
+              76.366454,
+              17.35698
+            ],
+            [
+              76.366362,
+              17.357006
+            ],
+            [
+              76.366264,
+              17.357029
+            ],
+            [
+              76.366181,
+              17.357041
+            ],
+            [
+              76.366155,
+              17.35698
+            ],
+            [
+              76.366094,
+              17.356979
+            ],
+            [
+              76.365969,
+              17.356979
+            ],
+            [
+              76.365827,
+              17.357008
+            ],
+            [
+              76.365696,
+              17.356875
+            ],
+            [
+              76.365824,
+              17.356606
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Mallikarjun Temple Area",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Dudhani",
+        "parent_municipality_local": "Dudhani",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.013,
+        "perimeter_km": 0.7322,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802862",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Dudhani",
+        "district_mr": "सोलापूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.366656,
+              17.357439
+            ],
+            [
+              76.366426,
+              17.357301
+            ],
+            [
+              76.366328,
+              17.357196
+            ],
+            [
+              76.366298,
+              17.357044
+            ],
+            [
+              76.366528,
+              17.356992
+            ],
+            [
+              76.366539,
+              17.356936
+            ],
+            [
+              76.366554,
+              17.356819
+            ],
+            [
+              76.366619,
+              17.356772
+            ],
+            [
+              76.366593,
+              17.35657
+            ],
+            [
+              76.366299,
+              17.356537
+            ],
+            [
+              76.366212,
+              17.356443
+            ],
+            [
+              76.366074,
+              17.356317
+            ],
+            [
+              76.366279,
+              17.356249
+            ],
+            [
+              76.36695,
+              17.356125
+            ],
+            [
+              76.367454,
+              17.356108
+            ],
+            [
+              76.367611,
+              17.356203
+            ],
+            [
+              76.367923,
+              17.356509
+            ],
+            [
+              76.368064,
+              17.356658
+            ],
+            [
+              76.368032,
+              17.356703
+            ],
+            [
+              76.367846,
+              17.356701
+            ],
+            [
+              76.367696,
+              17.356656
+            ],
+            [
+              76.367701,
+              17.35653
+            ],
+            [
+              76.367291,
+              17.356416
+            ],
+            [
+              76.367163,
+              17.356419
+            ],
+            [
+              76.367139,
+              17.356605
+            ],
+            [
+              76.367153,
+              17.356655
+            ],
+            [
+              76.36713,
+              17.356724
+            ],
+            [
+              76.366996,
+              17.356756
+            ],
+            [
+              76.367015,
+              17.357064
+            ],
+            [
+              76.366966,
+              17.357139
+            ],
+            [
+              76.367025,
+              17.357475
+            ],
+            [
+              76.366997,
+              17.357531
+            ],
+            [
+              76.366656,
+              17.357439
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Dullu Galli",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Dudhani",
+        "parent_municipality_local": "Dudhani",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0092,
+        "perimeter_km": 0.5259,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802862",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Dudhani",
+        "district_mr": "सोलापूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.367192,
+              17.356676
+            ],
+            [
+              76.367167,
+              17.356616
+            ],
+            [
+              76.367183,
+              17.356528
+            ],
+            [
+              76.36718,
+              17.356488
+            ],
+            [
+              76.367175,
+              17.356435
+            ],
+            [
+              76.367269,
+              17.356447
+            ],
+            [
+              76.367401,
+              17.356468
+            ],
+            [
+              76.367485,
+              17.356489
+            ],
+            [
+              76.367538,
+              17.356521
+            ],
+            [
+              76.367624,
+              17.356545
+            ],
+            [
+              76.36768,
+              17.35656
+            ],
+            [
+              76.367661,
+              17.356689
+            ],
+            [
+              76.36776,
+              17.356715
+            ],
+            [
+              76.367807,
+              17.356726
+            ],
+            [
+              76.367851,
+              17.356744
+            ],
+            [
+              76.367922,
+              17.356744
+            ],
+            [
+              76.367996,
+              17.356742
+            ],
+            [
+              76.368045,
+              17.356743
+            ],
+            [
+              76.368116,
+              17.356694
+            ],
+            [
+              76.368144,
+              17.356813
+            ],
+            [
+              76.368174,
+              17.356914
+            ],
+            [
+              76.368176,
+              17.356968
+            ],
+            [
+              76.368187,
+              17.357044
+            ],
+            [
+              76.368199,
+              17.357167
+            ],
+            [
+              76.368215,
+              17.35725
+            ],
+            [
+              76.368221,
+              17.357334
+            ],
+            [
+              76.368196,
+              17.357415
+            ],
+            [
+              76.368129,
+              17.357447
+            ],
+            [
+              76.367892,
+              17.357444
+            ],
+            [
+              76.36778,
+              17.357445
+            ],
+            [
+              76.367728,
+              17.357444
+            ],
+            [
+              76.367691,
+              17.357437
+            ],
+            [
+              76.367683,
+              17.357381
+            ],
+            [
+              76.367692,
+              17.357333
+            ],
+            [
+              76.367707,
+              17.357289
+            ],
+            [
+              76.367709,
+              17.35724
+            ],
+            [
+              76.367701,
+              17.357188
+            ],
+            [
+              76.367708,
+              17.357092
+            ],
+            [
+              76.367588,
+              17.357093
+            ],
+            [
+              76.367528,
+              17.357092
+            ],
+            [
+              76.367467,
+              17.357099
+            ],
+            [
+              76.367369,
+              17.357118
+            ],
+            [
+              76.367315,
+              17.357142
+            ],
+            [
+              76.367237,
+              17.357145
+            ],
+            [
+              76.367258,
+              17.35725
+            ],
+            [
+              76.367267,
+              17.357362
+            ],
+            [
+              76.367213,
+              17.357407
+            ],
+            [
+              76.367072,
+              17.357449
+            ],
+            [
+              76.367044,
+              17.357373
+            ],
+            [
+              76.367015,
+              17.357238
+            ],
+            [
+              76.366996,
+              17.357121
+            ],
+            [
+              76.367045,
+              17.357094
+            ],
+            [
+              76.367051,
+              17.357034
+            ],
+            [
+              76.367047,
+              17.356889
+            ],
+            [
+              76.367048,
+              17.356796
+            ],
+            [
+              76.367039,
+              17.356754
+            ],
+            [
+              76.367113,
+              17.356763
+            ],
+            [
+              76.36716,
+              17.35676
+            ],
+            [
+              76.367168,
+              17.356754
+            ],
+            [
+              76.367192,
+              17.356676
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Jain Temple",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Dudhani",
+        "parent_municipality_local": "Dudhani",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0232,
+        "perimeter_km": 0.792,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802862",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Dudhani",
+        "district_mr": "सोलापूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.368653,
+              17.357787
+            ],
+            [
+              76.368483,
+              17.358678
+            ],
+            [
+              76.368377,
+              17.358603
+            ],
+            [
+              76.368268,
+              17.358554
+            ],
+            [
+              76.368102,
+              17.358508
+            ],
+            [
+              76.367931,
+              17.358423
+            ],
+            [
+              76.367761,
+              17.35838
+            ],
+            [
+              76.36761,
+              17.358372
+            ],
+            [
+              76.367503,
+              17.358368
+            ],
+            [
+              76.367391,
+              17.358401
+            ],
+            [
+              76.367268,
+              17.358397
+            ],
+            [
+              76.36721,
+              17.358366
+            ],
+            [
+              76.36721,
+              17.358311
+            ],
+            [
+              76.367181,
+              17.358192
+            ],
+            [
+              76.367065,
+              17.358053
+            ],
+            [
+              76.367006,
+              17.357907
+            ],
+            [
+              76.367026,
+              17.35779
+            ],
+            [
+              76.367069,
+              17.357769
+            ],
+            [
+              76.367085,
+              17.357704
+            ],
+            [
+              76.367092,
+              17.357575
+            ],
+            [
+              76.367059,
+              17.357452
+            ],
+            [
+              76.367132,
+              17.357429
+            ],
+            [
+              76.367211,
+              17.357408
+            ],
+            [
+              76.36727,
+              17.357356
+            ],
+            [
+              76.367263,
+              17.357259
+            ],
+            [
+              76.367239,
+              17.357144
+            ],
+            [
+              76.36732,
+              17.357142
+            ],
+            [
+              76.367366,
+              17.357119
+            ],
+            [
+              76.367452,
+              17.357103
+            ],
+            [
+              76.367523,
+              17.357093
+            ],
+            [
+              76.367629,
+              17.357091
+            ],
+            [
+              76.367703,
+              17.357091
+            ],
+            [
+              76.367709,
+              17.357162
+            ],
+            [
+              76.367703,
+              17.357247
+            ],
+            [
+              76.367705,
+              17.357303
+            ],
+            [
+              76.367694,
+              17.357332
+            ],
+            [
+              76.367684,
+              17.357396
+            ],
+            [
+              76.3677,
+              17.357439
+            ],
+            [
+              76.367722,
+              17.357452
+            ],
+            [
+              76.367794,
+              17.357445
+            ],
+            [
+              76.367922,
+              17.357453
+            ],
+            [
+              76.368126,
+              17.35745
+            ],
+            [
+              76.368193,
+              17.357425
+            ],
+            [
+              76.368217,
+              17.357335
+            ],
+            [
+              76.368211,
+              17.357213
+            ],
+            [
+              76.368178,
+              17.35695
+            ],
+            [
+              76.368113,
+              17.356691
+            ],
+            [
+              76.368126,
+              17.356658
+            ],
+            [
+              76.368222,
+              17.356768
+            ],
+            [
+              76.368553,
+              17.356937
+            ],
+            [
+              76.3687,
+              17.357027
+            ],
+            [
+              76.368702,
+              17.357119
+            ],
+            [
+              76.36869,
+              17.357338
+            ],
+            [
+              76.368653,
+              17.357787
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Malage Galli",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Dudhani",
+        "parent_municipality_local": "Dudhani",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0139,
+        "perimeter_km": 0.637,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802862",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Dudhani",
+        "district_mr": "सोलापूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.367024,
+              17.357795
+            ],
+            [
+              76.36691,
+              17.357791
+            ],
+            [
+              76.36685,
+              17.357774
+            ],
+            [
+              76.366809,
+              17.357747
+            ],
+            [
+              76.36673,
+              17.357721
+            ],
+            [
+              76.366663,
+              17.357728
+            ],
+            [
+              76.366591,
+              17.357728
+            ],
+            [
+              76.366554,
+              17.357728
+            ],
+            [
+              76.366561,
+              17.357673
+            ],
+            [
+              76.366551,
+              17.357639
+            ],
+            [
+              76.366552,
+              17.357595
+            ],
+            [
+              76.366498,
+              17.35759
+            ],
+            [
+              76.366468,
+              17.3576
+            ],
+            [
+              76.366413,
+              17.357593
+            ],
+            [
+              76.366307,
+              17.357588
+            ],
+            [
+              76.366226,
+              17.357593
+            ],
+            [
+              76.366114,
+              17.357602
+            ],
+            [
+              76.366026,
+              17.357606
+            ],
+            [
+              76.365955,
+              17.35765
+            ],
+            [
+              76.365898,
+              17.357692
+            ],
+            [
+              76.365845,
+              17.35776
+            ],
+            [
+              76.365775,
+              17.357775
+            ],
+            [
+              76.365718,
+              17.357783
+            ],
+            [
+              76.365657,
+              17.357797
+            ],
+            [
+              76.365616,
+              17.357815
+            ],
+            [
+              76.365554,
+              17.357819
+            ],
+            [
+              76.365493,
+              17.35784
+            ],
+            [
+              76.365413,
+              17.357829
+            ],
+            [
+              76.365306,
+              17.357818
+            ],
+            [
+              76.365271,
+              17.357815
+            ],
+            [
+              76.365342,
+              17.357712
+            ],
+            [
+              76.3652,
+              17.357632
+            ],
+            [
+              76.364996,
+              17.357536
+            ],
+            [
+              76.364911,
+              17.357502
+            ],
+            [
+              76.364856,
+              17.357414
+            ],
+            [
+              76.364801,
+              17.357336
+            ],
+            [
+              76.364968,
+              17.357286
+            ],
+            [
+              76.365019,
+              17.357179
+            ],
+            [
+              76.36513,
+              17.356985
+            ],
+            [
+              76.365262,
+              17.356921
+            ],
+            [
+              76.365379,
+              17.356891
+            ],
+            [
+              76.365386,
+              17.356887
+            ],
+            [
+              76.365479,
+              17.356878
+            ],
+            [
+              76.365606,
+              17.356898
+            ],
+            [
+              76.365766,
+              17.356941
+            ],
+            [
+              76.365921,
+              17.356981
+            ],
+            [
+              76.365979,
+              17.356982
+            ],
+            [
+              76.366152,
+              17.356971
+            ],
+            [
+              76.366189,
+              17.357044
+            ],
+            [
+              76.366271,
+              17.357032
+            ],
+            [
+              76.366285,
+              17.35715
+            ],
+            [
+              76.36628,
+              17.357229
+            ],
+            [
+              76.36641,
+              17.357321
+            ],
+            [
+              76.366482,
+              17.357371
+            ],
+            [
+              76.366635,
+              17.357466
+            ],
+            [
+              76.366871,
+              17.357549
+            ],
+            [
+              76.366893,
+              17.357538
+            ],
+            [
+              76.367029,
+              17.357579
+            ],
+            [
+              76.367077,
+              17.35753
+            ],
+            [
+              76.367092,
+              17.357585
+            ],
+            [
+              76.367093,
+              17.357692
+            ],
+            [
+              76.36707,
+              17.357771
+            ],
+            [
+              76.367024,
+              17.357795
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Houde Galli",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Dudhani",
+        "parent_municipality_local": "Dudhani",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.009,
+        "perimeter_km": 0.4131,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802862",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Dudhani",
+        "district_mr": "सोलापूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.36633,
+              17.358399
+            ],
+            [
+              76.366273,
+              17.358382
+            ],
+            [
+              76.366228,
+              17.358392
+            ],
+            [
+              76.366181,
+              17.358424
+            ],
+            [
+              76.36618,
+              17.358452
+            ],
+            [
+              76.366072,
+              17.35844
+            ],
+            [
+              76.365927,
+              17.358389
+            ],
+            [
+              76.36585,
+              17.358361
+            ],
+            [
+              76.365806,
+              17.358318
+            ],
+            [
+              76.365822,
+              17.358268
+            ],
+            [
+              76.365842,
+              17.358209
+            ],
+            [
+              76.365835,
+              17.358151
+            ],
+            [
+              76.365848,
+              17.358124
+            ],
+            [
+              76.365838,
+              17.358101
+            ],
+            [
+              76.365783,
+              17.358093
+            ],
+            [
+              76.36577,
+              17.358053
+            ],
+            [
+              76.365788,
+              17.357965
+            ],
+            [
+              76.365812,
+              17.357884
+            ],
+            [
+              76.365873,
+              17.357858
+            ],
+            [
+              76.365868,
+              17.357811
+            ],
+            [
+              76.365859,
+              17.357758
+            ],
+            [
+              76.365864,
+              17.357741
+            ],
+            [
+              76.365893,
+              17.357705
+            ],
+            [
+              76.36596,
+              17.357652
+            ],
+            [
+              76.366033,
+              17.357607
+            ],
+            [
+              76.366101,
+              17.357605
+            ],
+            [
+              76.366209,
+              17.357599
+            ],
+            [
+              76.366314,
+              17.357593
+            ],
+            [
+              76.366424,
+              17.357594
+            ],
+            [
+              76.366472,
+              17.357608
+            ],
+            [
+              76.3665,
+              17.357593
+            ],
+            [
+              76.366545,
+              17.357593
+            ],
+            [
+              76.366553,
+              17.357641
+            ],
+            [
+              76.366558,
+              17.357682
+            ],
+            [
+              76.366557,
+              17.357729
+            ],
+            [
+              76.366656,
+              17.357729
+            ],
+            [
+              76.366752,
+              17.357728
+            ],
+            [
+              76.366805,
+              17.357746
+            ],
+            [
+              76.366845,
+              17.357776
+            ],
+            [
+              76.366871,
+              17.357778
+            ],
+            [
+              76.366907,
+              17.357786
+            ],
+            [
+              76.366949,
+              17.357795
+            ],
+            [
+              76.367019,
+              17.357797
+            ],
+            [
+              76.367019,
+              17.357833
+            ],
+            [
+              76.367004,
+              17.3579
+            ],
+            [
+              76.367034,
+              17.357969
+            ],
+            [
+              76.367006,
+              17.357967
+            ],
+            [
+              76.36698,
+              17.357969
+            ],
+            [
+              76.366915,
+              17.35798
+            ],
+            [
+              76.366871,
+              17.35798
+            ],
+            [
+              76.366823,
+              17.357993
+            ],
+            [
+              76.366809,
+              17.358066
+            ],
+            [
+              76.366809,
+              17.358119
+            ],
+            [
+              76.366822,
+              17.358193
+            ],
+            [
+              76.366799,
+              17.358277
+            ],
+            [
+              76.36677,
+              17.358328
+            ],
+            [
+              76.366717,
+              17.358363
+            ],
+            [
+              76.36658,
+              17.358374
+            ],
+            [
+              76.366535,
+              17.358379
+            ],
+            [
+              76.366474,
+              17.358379
+            ],
+            [
+              76.366383,
+              17.358379
+            ],
+            [
+              76.36633,
+              17.358399
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Navjyoti Galli",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Dudhani",
+        "parent_municipality_local": "Dudhani",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0127,
+        "perimeter_km": 0.5994,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802862",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Dudhani",
+        "district_mr": "सोलापूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.366261,
+              17.35838
+            ],
+            [
+              76.366318,
+              17.358405
+            ],
+            [
+              76.366405,
+              17.358372
+            ],
+            [
+              76.366488,
+              17.35838
+            ],
+            [
+              76.366587,
+              17.358369
+            ],
+            [
+              76.366712,
+              17.358357
+            ],
+            [
+              76.366778,
+              17.358321
+            ],
+            [
+              76.366797,
+              17.35827
+            ],
+            [
+              76.36682,
+              17.3582
+            ],
+            [
+              76.36681,
+              17.358143
+            ],
+            [
+              76.366818,
+              17.358056
+            ],
+            [
+              76.366822,
+              17.357992
+            ],
+            [
+              76.366858,
+              17.357977
+            ],
+            [
+              76.366897,
+              17.357973
+            ],
+            [
+              76.36694,
+              17.357973
+            ],
+            [
+              76.366983,
+              17.357966
+            ],
+            [
+              76.367028,
+              17.357964
+            ],
+            [
+              76.367064,
+              17.358068
+            ],
+            [
+              76.367132,
+              17.358132
+            ],
+            [
+              76.36718,
+              17.358198
+            ],
+            [
+              76.367199,
+              17.358258
+            ],
+            [
+              76.367217,
+              17.358368
+            ],
+            [
+              76.367274,
+              17.358404
+            ],
+            [
+              76.367258,
+              17.358438
+            ],
+            [
+              76.367262,
+              17.358558
+            ],
+            [
+              76.367274,
+              17.358643
+            ],
+            [
+              76.367246,
+              17.358748
+            ],
+            [
+              76.367202,
+              17.358753
+            ],
+            [
+              76.367048,
+              17.35879
+            ],
+            [
+              76.366969,
+              17.358855
+            ],
+            [
+              76.366855,
+              17.358873
+            ],
+            [
+              76.366751,
+              17.358855
+            ],
+            [
+              76.366663,
+              17.358831
+            ],
+            [
+              76.366598,
+              17.358831
+            ],
+            [
+              76.366565,
+              17.35889
+            ],
+            [
+              76.366536,
+              17.358918
+            ],
+            [
+              76.366448,
+              17.358916
+            ],
+            [
+              76.366344,
+              17.358905
+            ],
+            [
+              76.366331,
+              17.358989
+            ],
+            [
+              76.366319,
+              17.359107
+            ],
+            [
+              76.366267,
+              17.359181
+            ],
+            [
+              76.366234,
+              17.359194
+            ],
+            [
+              76.36619,
+              17.359184
+            ],
+            [
+              76.366054,
+              17.359175
+            ],
+            [
+              76.365968,
+              17.359175
+            ],
+            [
+              76.365853,
+              17.359169
+            ],
+            [
+              76.36575,
+              17.359148
+            ],
+            [
+              76.365752,
+              17.359114
+            ],
+            [
+              76.365772,
+              17.359012
+            ],
+            [
+              76.36577,
+              17.358928
+            ],
+            [
+              76.365745,
+              17.358863
+            ],
+            [
+              76.365608,
+              17.358806
+            ],
+            [
+              76.365639,
+              17.358724
+            ],
+            [
+              76.365673,
+              17.358629
+            ],
+            [
+              76.365693,
+              17.358552
+            ],
+            [
+              76.365645,
+              17.358502
+            ],
+            [
+              76.365602,
+              17.35847
+            ],
+            [
+              76.365568,
+              17.358414
+            ],
+            [
+              76.365565,
+              17.358313
+            ],
+            [
+              76.365624,
+              17.358315
+            ],
+            [
+              76.365702,
+              17.358343
+            ],
+            [
+              76.365813,
+              17.358318
+            ],
+            [
+              76.365865,
+              17.358364
+            ],
+            [
+              76.365948,
+              17.358398
+            ],
+            [
+              76.366087,
+              17.358446
+            ],
+            [
+              76.366181,
+              17.358451
+            ],
+            [
+              76.36618,
+              17.358419
+            ],
+            [
+              76.366261,
+              17.35838
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Pavali Vatar",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Dudhani",
+        "parent_municipality_local": "Dudhani",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0089,
+        "perimeter_km": 0.5142,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802862",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Dudhani",
+        "district_mr": "सोलापूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.366345,
+              17.358907
+            ],
+            [
+              76.366529,
+              17.35892
+            ],
+            [
+              76.366569,
+              17.358883
+            ],
+            [
+              76.366601,
+              17.358832
+            ],
+            [
+              76.36666,
+              17.358836
+            ],
+            [
+              76.36673,
+              17.358846
+            ],
+            [
+              76.366828,
+              17.35887
+            ],
+            [
+              76.36687,
+              17.358871
+            ],
+            [
+              76.366957,
+              17.358854
+            ],
+            [
+              76.36697,
+              17.358854
+            ],
+            [
+              76.367046,
+              17.358792
+            ],
+            [
+              76.367158,
+              17.358766
+            ],
+            [
+              76.367251,
+              17.358743
+            ],
+            [
+              76.367277,
+              17.35864
+            ],
+            [
+              76.367264,
+              17.358556
+            ],
+            [
+              76.367262,
+              17.358466
+            ],
+            [
+              76.36726,
+              17.358442
+            ],
+            [
+              76.367282,
+              17.358396
+            ],
+            [
+              76.367387,
+              17.358397
+            ],
+            [
+              76.367445,
+              17.358389
+            ],
+            [
+              76.367478,
+              17.358372
+            ],
+            [
+              76.367503,
+              17.358368
+            ],
+            [
+              76.367541,
+              17.358372
+            ],
+            [
+              76.367542,
+              17.358376
+            ],
+            [
+              76.367559,
+              17.358431
+            ],
+            [
+              76.367563,
+              17.358496
+            ],
+            [
+              76.367579,
+              17.358555
+            ],
+            [
+              76.367647,
+              17.358614
+            ],
+            [
+              76.367666,
+              17.358653
+            ],
+            [
+              76.367684,
+              17.358718
+            ],
+            [
+              76.367682,
+              17.358805
+            ],
+            [
+              76.367687,
+              17.358882
+            ],
+            [
+              76.367679,
+              17.358979
+            ],
+            [
+              76.367665,
+              17.359025
+            ],
+            [
+              76.367597,
+              17.359033
+            ],
+            [
+              76.367379,
+              17.359018
+            ],
+            [
+              76.367335,
+              17.35903
+            ],
+            [
+              76.367329,
+              17.359258
+            ],
+            [
+              76.367328,
+              17.359264
+            ],
+            [
+              76.367337,
+              17.359419
+            ],
+            [
+              76.367315,
+              17.359514
+            ],
+            [
+              76.367241,
+              17.359522
+            ],
+            [
+              76.367156,
+              17.359507
+            ],
+            [
+              76.367076,
+              17.359492
+            ],
+            [
+              76.367025,
+              17.359472
+            ],
+            [
+              76.366955,
+              17.359454
+            ],
+            [
+              76.366823,
+              17.359445
+            ],
+            [
+              76.366745,
+              17.359433
+            ],
+            [
+              76.366758,
+              17.359341
+            ],
+            [
+              76.366755,
+              17.359341
+            ],
+            [
+              76.366781,
+              17.359251
+            ],
+            [
+              76.366631,
+              17.359245
+            ],
+            [
+              76.366505,
+              17.359232
+            ],
+            [
+              76.366393,
+              17.359209
+            ],
+            [
+              76.366358,
+              17.359199
+            ],
+            [
+              76.366306,
+              17.359199
+            ],
+            [
+              76.366246,
+              17.359199
+            ],
+            [
+              76.36632,
+              17.359116
+            ],
+            [
+              76.366324,
+              17.359029
+            ],
+            [
+              76.366345,
+              17.358907
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "Dafedar Galli,Vegitable Market",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Dudhani",
+        "parent_municipality_local": "Dudhani",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0184,
+        "perimeter_km": 0.8475,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802862",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Dudhani",
+        "district_mr": "सोलापूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.366357,
+              17.359199
+            ],
+            [
+              76.36643,
+              17.359214
+            ],
+            [
+              76.366523,
+              17.359233
+            ],
+            [
+              76.36663,
+              17.359244
+            ],
+            [
+              76.366782,
+              17.359252
+            ],
+            [
+              76.36676,
+              17.359304
+            ],
+            [
+              76.366744,
+              17.359434
+            ],
+            [
+              76.366831,
+              17.359446
+            ],
+            [
+              76.366945,
+              17.359454
+            ],
+            [
+              76.367084,
+              17.359493
+            ],
+            [
+              76.367248,
+              17.359528
+            ],
+            [
+              76.367315,
+              17.359507
+            ],
+            [
+              76.367339,
+              17.359416
+            ],
+            [
+              76.367325,
+              17.359237
+            ],
+            [
+              76.367338,
+              17.359033
+            ],
+            [
+              76.367387,
+              17.359017
+            ],
+            [
+              76.367511,
+              17.359026
+            ],
+            [
+              76.367596,
+              17.359034
+            ],
+            [
+              76.367668,
+              17.359026
+            ],
+            [
+              76.367671,
+              17.35898
+            ],
+            [
+              76.367688,
+              17.35891
+            ],
+            [
+              76.36768,
+              17.358832
+            ],
+            [
+              76.367684,
+              17.358725
+            ],
+            [
+              76.367678,
+              17.358697
+            ],
+            [
+              76.367647,
+              17.358613
+            ],
+            [
+              76.367577,
+              17.358556
+            ],
+            [
+              76.367565,
+              17.358497
+            ],
+            [
+              76.367558,
+              17.358422
+            ],
+            [
+              76.367535,
+              17.35837
+            ],
+            [
+              76.367763,
+              17.35838
+            ],
+            [
+              76.367942,
+              17.358424
+            ],
+            [
+              76.367984,
+              17.35845
+            ],
+            [
+              76.368165,
+              17.358535
+            ],
+            [
+              76.368099,
+              17.358842
+            ],
+            [
+              76.368014,
+              17.358965
+            ],
+            [
+              76.367965,
+              17.359098
+            ],
+            [
+              76.367857,
+              17.359104
+            ],
+            [
+              76.367798,
+              17.359211
+            ],
+            [
+              76.367751,
+              17.359397
+            ],
+            [
+              76.367704,
+              17.359692
+            ],
+            [
+              76.367663,
+              17.360011
+            ],
+            [
+              76.367633,
+              17.360347
+            ],
+            [
+              76.367533,
+              17.360332
+            ],
+            [
+              76.366702,
+              17.360128
+            ],
+            [
+              76.366512,
+              17.360063
+            ],
+            [
+              76.366475,
+              17.359984
+            ],
+            [
+              76.36646,
+              17.359871
+            ],
+            [
+              76.366468,
+              17.359714
+            ],
+            [
+              76.366469,
+              17.359704
+            ],
+            [
+              76.366484,
+              17.359599
+            ],
+            [
+              76.366441,
+              17.359595
+            ],
+            [
+              76.36623,
+              17.359569
+            ],
+            [
+              76.366177,
+              17.359541
+            ],
+            [
+              76.36618,
+              17.359477
+            ],
+            [
+              76.366202,
+              17.359394
+            ],
+            [
+              76.3662,
+              17.359281
+            ],
+            [
+              76.366211,
+              17.359195
+            ],
+            [
+              76.366251,
+              17.359192
+            ],
+            [
+              76.366357,
+              17.359199
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

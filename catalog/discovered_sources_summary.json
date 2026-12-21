@@ -1,0 +1,160 @@
+{
+  "datameet/Municipal_Spatial_Data": 113,
+  "datameet/Pune_wards": 5,
+  "opendatakerala/lsg-kerala-data": 4,
+  "indian_admin_boundaries_releases": [
+    {
+      "tag": "historical",
+      "assets": []
+    },
+    {
+      "tag": "coastal",
+      "assets": []
+    },
+    {
+      "tag": "police",
+      "assets": []
+    },
+    {
+      "tag": "urban",
+      "assets": [
+        [
+          "LivingAtlas_Wards.coverage.png",
+          0.0
+        ],
+        [
+          "LivingAtlas_Wards.geojsonl.7z",
+          7.35
+        ],
+        [
+          "LivingAtlas_Wards.parquet",
+          12.15
+        ],
+        [
+          "LivingAtlas_Wards.pmtiles",
+          10.39
+        ],
+        [
+          "SBM_Areas.coverage.png",
+          0.01
+        ],
+        [
+          "SBM_Areas.geojsonl.7z",
+          15.36
+        ],
+        [
+          "SBM_Areas.parquet",
+          28.17
+        ],
+        [
+          "SBM_Areas.pmtiles",
+          32.86
+        ],
+        [
+          "SBM_ULBs.coverage.png",
+          0.01
+        ],
+        [
+          "SBM_ULBs.geojsonl.7z",
+          10.05
+        ],
+        [
+          "SBM_ULBs.parquet",
+          21.68
+        ],
+        [
+          "SBM_ULBs.pmtiles",
+          11.18
+        ],
+        [
+          "SBM_Wards.coverage.png",
+          0.01
+        ],
+        [
+          "SBM_Wards.geojsonl.7z",
+          51.3
+        ],
+        [
+          "SBM_Wards.parquet",
+          85.23
+        ],
+        [
+          "SBM_Wards.pmtiles",
+          77.73
+        ],
+        [
+          "Shillong_Wards.coverage.png",
+          0.0
+        ],
+        [
+          "Shillong_Wards.geojsonl.7z",
+          0.03
+        ],
+        [
+          "Shillong_Wards.parquet",
+          0.08
+        ],
+        [
+          "Shillong_Wards.pmtiles",
+          0.05
+        ],
+        [
+          "WB_AMRUT_ULBs.coverage.png",
+          0.0
+        ],
+        [
+          "WB_AMRUT_ULBs.geojsonl.7z",
+          0.61
+        ],
+        [
+          "WB_AMRUT_ULBs.parquet",
+          1.31
+        ],
+        [
+          "WB_AMRUT_ULBs.pmtiles",
+          0.47
+        ],
+        [
+          "WB_AMRUT_Wards.coverage.png",
+          0.0
+        ],
+        [
+          "WB_AMRUT_Wards.geojsonl.7z",
+          3.41
+        ],
+        [
+          "WB_AMRUT_Wards.parquet",
+          5.69
+        ],
+        [
+          "WB_AMRUT_Wards.pmtiles",
+          2.11
+        ]
+      ]
+    },
+    {
+      "tag": "postal",
+      "assets": []
+    },
+    {
+      "tag": "constituencies",
+      "assets": []
+    },
+    {
+      "tag": "subdistricts",
+      "assets": []
+    },
+    {
+      "tag": "states",
+      "assets": []
+    },
+    {
+      "tag": "forests",
+      "assets": []
+    },
+    {
+      "tag": "villages",
+      "assets": []
+    }
+  ]
+}

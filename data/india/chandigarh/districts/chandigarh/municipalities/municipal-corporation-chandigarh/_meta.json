@@ -1,0 +1,51 @@
+{
+  "name": "Municipal Corporation Chandigarh",
+  "name_local": "Municipal Corporation Chandigarh",
+  "type": "municipal_corporation",
+  "parent": {
+    "district": "Chandigarh",
+    "state": "Chandigarh",
+    "country": "India"
+  },
+  "location": {
+    "lat": 30.72635,
+    "lng": 76.78043
+  },
+  "units": {
+    "wards": 28
+  },
+  "sources": [
+    {
+      "title": "Chandigarh Wards (DataMeet)",
+      "type": "official_gis_archive",
+      "url": "https://raw.githubusercontent.com/datameet/Municipal_Spatial_Data/master/Chandigarh/Chandigarh_Wards.geojson",
+      "accessed": "2026-12-22",
+      "department": "Municipal Corporation Chandigarh / DataMeet"
+    }
+  ],
+  "data_files": {
+    "wards": {
+      "geojson": "wards/wards.geojson",
+      "kml": "wards/wards.kml",
+      "topojson": "wards/wards.topojson"
+    }
+  },
+  "contributors": [
+    "@mahanvyakti",
+    "BhugolForge"
+  ],
+  "created": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "quality_metrics": {
+    "wards": {
+      "ward_count": 28,
+      "area_sq_km": 108.1641,
+      "overlap_ratio_pct": 0.0,
+      "invalid_geometries": 0,
+      "ward_system": "electoral",
+      "data_year": 2021
+    }
+  },
+  "notes": "Official geographic ward & municipal boundary data for Municipal Corporation Chandigarh, topology-validated for OS-Bhugol.",
+  "known_issues": []
+}

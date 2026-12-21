@@ -1,0 +1,1732 @@
+{
+  "type": "FeatureCollection",
+  "name": "Majalegaon Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Samta Colony,Bank Colony",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Majalegaon",
+        "parent_municipality_local": "Majalegaon",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2805,
+        "perimeter_km": 2.4996,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802834",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Majalegaon",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.201665,
+              19.166641
+            ],
+            [
+              76.204064,
+              19.164242
+            ],
+            [
+              76.204818,
+              19.163427
+            ],
+            [
+              76.206438,
+              19.161833
+            ],
+            [
+              76.206512,
+              19.161777
+            ],
+            [
+              76.209636,
+              19.161801
+            ],
+            [
+              76.209336,
+              19.163084
+            ],
+            [
+              76.210145,
+              19.163201
+            ],
+            [
+              76.210013,
+              19.163858
+            ],
+            [
+              76.209866,
+              19.16469
+            ],
+            [
+              76.209787,
+              19.165336
+            ],
+            [
+              76.210017,
+              19.165975
+            ],
+            [
+              76.208667,
+              19.166048
+            ],
+            [
+              76.207073,
+              19.166037
+            ],
+            [
+              76.205227,
+              19.166164
+            ],
+            [
+              76.20398,
+              19.166237
+            ],
+            [
+              76.202813,
+              19.166431
+            ],
+            [
+              76.201665,
+              19.166641
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Indira Nagar, Panchsheel Nagar",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Majalegaon",
+        "parent_municipality_local": "Majalegaon",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3223,
+        "perimeter_km": 2.746,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802834",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Majalegaon",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.209994,
+              19.16421
+            ],
+            [
+              76.210098,
+              19.163569
+            ],
+            [
+              76.21018,
+              19.163173
+            ],
+            [
+              76.209375,
+              19.163062
+            ],
+            [
+              76.209691,
+              19.161853
+            ],
+            [
+              76.209831,
+              19.161755
+            ],
+            [
+              76.210173,
+              19.161637
+            ],
+            [
+              76.210328,
+              19.161596
+            ],
+            [
+              76.211174,
+              19.161642
+            ],
+            [
+              76.211067,
+              19.162161
+            ],
+            [
+              76.212805,
+              19.162304
+            ],
+            [
+              76.214728,
+              19.162474
+            ],
+            [
+              76.215776,
+              19.162552
+            ],
+            [
+              76.216572,
+              19.162553
+            ],
+            [
+              76.217854,
+              19.1626
+            ],
+            [
+              76.218344,
+              19.162643
+            ],
+            [
+              76.218906,
+              19.165144
+            ],
+            [
+              76.217931,
+              19.165179
+            ],
+            [
+              76.217119,
+              19.165212
+            ],
+            [
+              76.215895,
+              19.165247
+            ],
+            [
+              76.214571,
+              19.165378
+            ],
+            [
+              76.213866,
+              19.165452
+            ],
+            [
+              76.212559,
+              19.165642
+            ],
+            [
+              76.211297,
+              19.165827
+            ],
+            [
+              76.21047,
+              19.165924
+            ],
+            [
+              76.210079,
+              19.16597
+            ],
+            [
+              76.209836,
+              19.165268
+            ],
+            [
+              76.209994,
+              19.16421
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Kalika Nagar",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Majalegaon",
+        "parent_municipality_local": "Majalegaon",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1699,
+        "perimeter_km": 2.3425,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802834",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Majalegaon",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.208411,
+              19.159488
+            ],
+            [
+              76.20927,
+              19.159887
+            ],
+            [
+              76.210245,
+              19.160536
+            ],
+            [
+              76.210451,
+              19.1597
+            ],
+            [
+              76.211017,
+              19.159743
+            ],
+            [
+              76.211748,
+              19.15974
+            ],
+            [
+              76.212999,
+              19.159977
+            ],
+            [
+              76.213031,
+              19.160173
+            ],
+            [
+              76.214436,
+              19.160673
+            ],
+            [
+              76.214403,
+              19.160925
+            ],
+            [
+              76.214872,
+              19.161135
+            ],
+            [
+              76.21473,
+              19.161618
+            ],
+            [
+              76.215126,
+              19.1619
+            ],
+            [
+              76.215267,
+              19.162408
+            ],
+            [
+              76.214072,
+              19.162326
+            ],
+            [
+              76.211142,
+              19.162124
+            ],
+            [
+              76.211281,
+              19.161596
+            ],
+            [
+              76.210088,
+              19.161481
+            ],
+            [
+              76.210008,
+              19.161607
+            ],
+            [
+              76.209821,
+              19.161675
+            ],
+            [
+              76.20969,
+              19.161722
+            ],
+            [
+              76.208794,
+              19.161751
+            ],
+            [
+              76.206524,
+              19.161707
+            ],
+            [
+              76.207474,
+              19.160627
+            ],
+            [
+              76.207996,
+              19.160002
+            ],
+            [
+              76.208411,
+              19.159488
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Shahu Nagar,Manglnath Colony",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Majalegaon",
+        "parent_municipality_local": "Majalegaon",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.7865,
+        "perimeter_km": 3.9095,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802834",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Majalegaon",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.198959,
+              19.159903
+            ],
+            [
+              76.198649,
+              19.158644
+            ],
+            [
+              76.199505,
+              19.158404
+            ],
+            [
+              76.201566,
+              19.157482
+            ],
+            [
+              76.202341,
+              19.156828
+            ],
+            [
+              76.202728,
+              19.156167
+            ],
+            [
+              76.203359,
+              19.155208
+            ],
+            [
+              76.20536,
+              19.155656
+            ],
+            [
+              76.205535,
+              19.155568
+            ],
+            [
+              76.205838,
+              19.155685
+            ],
+            [
+              76.205891,
+              19.155972
+            ],
+            [
+              76.206362,
+              19.156043
+            ],
+            [
+              76.206338,
+              19.156659
+            ],
+            [
+              76.206726,
+              19.156787
+            ],
+            [
+              76.207016,
+              19.156863
+            ],
+            [
+              76.207158,
+              19.156641
+            ],
+            [
+              76.207706,
+              19.156547
+            ],
+            [
+              76.208378,
+              19.156514
+            ],
+            [
+              76.20838,
+              19.156746
+            ],
+            [
+              76.208592,
+              19.157519
+            ],
+            [
+              76.209321,
+              19.157351
+            ],
+            [
+              76.20939,
+              19.157798
+            ],
+            [
+              76.207781,
+              19.160033
+            ],
+            [
+              76.205163,
+              19.162859
+            ],
+            [
+              76.201566,
+              19.166466
+            ],
+            [
+              76.200168,
+              19.166822
+            ],
+            [
+              76.199435,
+              19.163732
+            ],
+            [
+              76.198804,
+              19.161277
+            ],
+            [
+              76.199182,
+              19.16078
+            ],
+            [
+              76.198959,
+              19.159903
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Shivaji Nagar, Jijamata Nagar",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Majalegaon",
+        "parent_municipality_local": "Majalegaon",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1416,
+        "perimeter_km": 1.8815,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802834",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Majalegaon",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.211159,
+              19.155612
+            ],
+            [
+              76.211438,
+              19.155533
+            ],
+            [
+              76.212182,
+              19.155306
+            ],
+            [
+              76.212275,
+              19.155899
+            ],
+            [
+              76.213501,
+              19.156201
+            ],
+            [
+              76.213609,
+              19.156788
+            ],
+            [
+              76.213464,
+              19.15794
+            ],
+            [
+              76.212747,
+              19.15777
+            ],
+            [
+              76.212378,
+              19.157673
+            ],
+            [
+              76.211833,
+              19.157547
+            ],
+            [
+              76.211726,
+              19.158545
+            ],
+            [
+              76.211851,
+              19.158653
+            ],
+            [
+              76.211762,
+              19.159258
+            ],
+            [
+              76.211694,
+              19.159696
+            ],
+            [
+              76.211154,
+              19.159689
+            ],
+            [
+              76.210425,
+              19.159661
+            ],
+            [
+              76.210217,
+              19.160446
+            ],
+            [
+              76.209598,
+              19.16004
+            ],
+            [
+              76.208759,
+              19.159589
+            ],
+            [
+              76.208442,
+              19.159443
+            ],
+            [
+              76.209538,
+              19.157909
+            ],
+            [
+              76.210193,
+              19.157021
+            ],
+            [
+              76.21061,
+              19.156422
+            ],
+            [
+              76.211159,
+              19.155612
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Fule Nagar, Rahemat Nagar, Hanuman Nagar, Ayesha Nagar",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Majalegaon",
+        "parent_municipality_local": "Majalegaon",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1675,
+        "perimeter_km": 2.0905,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802834",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Majalegaon",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                76.213078,
+                19.160117
+              ],
+              [
+                76.213073,
+                19.160107
+              ],
+              [
+                76.213079,
+                19.16011
+              ],
+              [
+                76.213078,
+                19.160117
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                76.213079,
+                19.16011
+              ],
+              [
+                76.213112,
+                19.159931
+              ],
+              [
+                76.211779,
+                19.159635
+              ],
+              [
+                76.211874,
+                19.158648
+              ],
+              [
+                76.211785,
+                19.158529
+              ],
+              [
+                76.211883,
+                19.157658
+              ],
+              [
+                76.21347,
+                19.158065
+              ],
+              [
+                76.214406,
+                19.158416
+              ],
+              [
+                76.21516,
+                19.158323
+              ],
+              [
+                76.215191,
+                19.159171
+              ],
+              [
+                76.216003,
+                19.159707
+              ],
+              [
+                76.216042,
+                19.159748
+              ],
+              [
+                76.217995,
+                19.161124
+              ],
+              [
+                76.218284,
+                19.162528
+              ],
+              [
+                76.215373,
+                19.162472
+              ],
+              [
+                76.215166,
+                19.161843
+              ],
+              [
+                76.214808,
+                19.161598
+              ],
+              [
+                76.214943,
+                19.16111
+              ],
+              [
+                76.214477,
+                19.160895
+              ],
+              [
+                76.214482,
+                19.160629
+              ],
+              [
+                76.213079,
+                19.16011
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Mondha Market, Navnath Nagar, Bhim Nagar",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Majalegaon",
+        "parent_municipality_local": "Majalegaon",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.1008,
+        "perimeter_km": 5.9477,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802834",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Majalegaon",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.21147,
+              19.155417
+            ],
+            [
+              76.211333,
+              19.155458
+            ],
+            [
+              76.211935,
+              19.154564
+            ],
+            [
+              76.212381,
+              19.154202
+            ],
+            [
+              76.212553,
+              19.15401
+            ],
+            [
+              76.212791,
+              19.153921
+            ],
+            [
+              76.213177,
+              19.153864
+            ],
+            [
+              76.213479,
+              19.153891
+            ],
+            [
+              76.214139,
+              19.153796
+            ],
+            [
+              76.21509,
+              19.153758
+            ],
+            [
+              76.21626,
+              19.153745
+            ],
+            [
+              76.217165,
+              19.1537
+            ],
+            [
+              76.216956,
+              19.155055
+            ],
+            [
+              76.217016,
+              19.156954
+            ],
+            [
+              76.219704,
+              19.156636
+            ],
+            [
+              76.224626,
+              19.156314
+            ],
+            [
+              76.224624,
+              19.157746
+            ],
+            [
+              76.226455,
+              19.160941
+            ],
+            [
+              76.228927,
+              19.162572
+            ],
+            [
+              76.231014,
+              19.163936
+            ],
+            [
+              76.23025,
+              19.164048
+            ],
+            [
+              76.228889,
+              19.164471
+            ],
+            [
+              76.228045,
+              19.164774
+            ],
+            [
+              76.226959,
+              19.165003
+            ],
+            [
+              76.225904,
+              19.164397
+            ],
+            [
+              76.224491,
+              19.16455
+            ],
+            [
+              76.222018,
+              19.164184
+            ],
+            [
+              76.220382,
+              19.165147
+            ],
+            [
+              76.219067,
+              19.165182
+            ],
+            [
+              76.218135,
+              19.16101
+            ],
+            [
+              76.21653,
+              19.159926
+            ],
+            [
+              76.215334,
+              19.159064
+            ],
+            [
+              76.215263,
+              19.158207
+            ],
+            [
+              76.214397,
+              19.158185
+            ],
+            [
+              76.213611,
+              19.157916
+            ],
+            [
+              76.213775,
+              19.15689
+            ],
+            [
+              76.213637,
+              19.156116
+            ],
+            [
+              76.212414,
+              19.155725
+            ],
+            [
+              76.212243,
+              19.155163
+            ],
+            [
+              76.21147,
+              19.155417
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Wadarwada, Dagadgavkar Colony, Khatik Galli, Takiya Mohalla",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Majalegaon",
+        "parent_municipality_local": "Majalegaon",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.4153,
+        "perimeter_km": 2.8004,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802834",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Majalegaon",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.217795,
+              19.150993
+            ],
+            [
+              76.217216,
+              19.150982
+            ],
+            [
+              76.217226,
+              19.150113
+            ],
+            [
+              76.218373,
+              19.150588
+            ],
+            [
+              76.219352,
+              19.150981
+            ],
+            [
+              76.220516,
+              19.151474
+            ],
+            [
+              76.221044,
+              19.151663
+            ],
+            [
+              76.221659,
+              19.151809
+            ],
+            [
+              76.222911,
+              19.152131
+            ],
+            [
+              76.223772,
+              19.152383
+            ],
+            [
+              76.224073,
+              19.152655
+            ],
+            [
+              76.224674,
+              19.153243
+            ],
+            [
+              76.22493,
+              19.154004
+            ],
+            [
+              76.224881,
+              19.154611
+            ],
+            [
+              76.224744,
+              19.156047
+            ],
+            [
+              76.224127,
+              19.156162
+            ],
+            [
+              76.222451,
+              19.15617
+            ],
+            [
+              76.220184,
+              19.156408
+            ],
+            [
+              76.217109,
+              19.156811
+            ],
+            [
+              76.217108,
+              19.155151
+            ],
+            [
+              76.217422,
+              19.153601
+            ],
+            [
+              76.2176,
+              19.152029
+            ],
+            [
+              76.217795,
+              19.150993
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Bagavan , Khatik Gdhor Galli, Ambedkar Nagar, Patil Galli",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Majalegaon",
+        "parent_municipality_local": "Majalegaon",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1523,
+        "perimeter_km": 1.7648,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802834",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Majalegaon",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.217361,
+              19.153469
+            ],
+            [
+              76.216471,
+              19.153577
+            ],
+            [
+              76.215254,
+              19.153634
+            ],
+            [
+              76.215286,
+              19.151949
+            ],
+            [
+              76.214838,
+              19.151853
+            ],
+            [
+              76.21381,
+              19.151769
+            ],
+            [
+              76.213188,
+              19.151658
+            ],
+            [
+              76.213391,
+              19.15128
+            ],
+            [
+              76.213498,
+              19.150917
+            ],
+            [
+              76.213902,
+              19.14965
+            ],
+            [
+              76.214068,
+              19.149261
+            ],
+            [
+              76.214354,
+              19.148704
+            ],
+            [
+              76.215315,
+              19.149153
+            ],
+            [
+              76.215822,
+              19.149396
+            ],
+            [
+              76.216312,
+              19.149532
+            ],
+            [
+              76.216665,
+              19.149662
+            ],
+            [
+              76.217104,
+              19.149892
+            ],
+            [
+              76.217152,
+              19.149989
+            ],
+            [
+              76.2171,
+              19.150714
+            ],
+            [
+              76.217104,
+              19.151066
+            ],
+            [
+              76.217688,
+              19.151047
+            ],
+            [
+              76.217483,
+              19.152446
+            ],
+            [
+              76.217361,
+              19.153469
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Math Galli, Bhat Galli, Sirsat Galli, Jujgar Galli, Juna Tahsil Road, Mogal Mohalla, Nagzari",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Majalegaon",
+        "parent_municipality_local": "Majalegaon",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2188,
+        "perimeter_km": 2.5422,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802834",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Majalegaon",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.21354,
+              19.153761
+            ],
+            [
+              76.213138,
+              19.153751
+            ],
+            [
+              76.212865,
+              19.153788
+            ],
+            [
+              76.212473,
+              19.153979
+            ],
+            [
+              76.211872,
+              19.154372
+            ],
+            [
+              76.211603,
+              19.154756
+            ],
+            [
+              76.211217,
+              19.153977
+            ],
+            [
+              76.210686,
+              19.153018
+            ],
+            [
+              76.210139,
+              19.152011
+            ],
+            [
+              76.209395,
+              19.150799
+            ],
+            [
+              76.209277,
+              19.15042
+            ],
+            [
+              76.210035,
+              19.150433
+            ],
+            [
+              76.211673,
+              19.150804
+            ],
+            [
+              76.211827,
+              19.150072
+            ],
+            [
+              76.211895,
+              19.149589
+            ],
+            [
+              76.21215,
+              19.148539
+            ],
+            [
+              76.212424,
+              19.148125
+            ],
+            [
+              76.212765,
+              19.147726
+            ],
+            [
+              76.213233,
+              19.14827
+            ],
+            [
+              76.213427,
+              19.148349
+            ],
+            [
+              76.214297,
+              19.148678
+            ],
+            [
+              76.213829,
+              19.149666
+            ],
+            [
+              76.213598,
+              19.150417
+            ],
+            [
+              76.213231,
+              19.151437
+            ],
+            [
+              76.213111,
+              19.151723
+            ],
+            [
+              76.214697,
+              19.151915
+            ],
+            [
+              76.215189,
+              19.151992
+            ],
+            [
+              76.215186,
+              19.152388
+            ],
+            [
+              76.215173,
+              19.153633
+            ],
+            [
+              76.21354,
+              19.153761
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Khandoba Maidan, Hanuman Chowk, Power House Road, Sanmitra Colony, Tanaji Nagar",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Majalegaon",
+        "parent_municipality_local": "Majalegaon",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1172,
+        "perimeter_km": 1.9181,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802834",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Majalegaon",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.206696,
+              19.155406
+            ],
+            [
+              76.207574,
+              19.155351
+            ],
+            [
+              76.208204,
+              19.155287
+            ],
+            [
+              76.208031,
+              19.154018
+            ],
+            [
+              76.208651,
+              19.153919
+            ],
+            [
+              76.208788,
+              19.15422
+            ],
+            [
+              76.209072,
+              19.154117
+            ],
+            [
+              76.209776,
+              19.154001
+            ],
+            [
+              76.210516,
+              19.153928
+            ],
+            [
+              76.210645,
+              19.153951
+            ],
+            [
+              76.210662,
+              19.154469
+            ],
+            [
+              76.210721,
+              19.155133
+            ],
+            [
+              76.211478,
+              19.154904
+            ],
+            [
+              76.211404,
+              19.155001
+            ],
+            [
+              76.211045,
+              19.155563
+            ],
+            [
+              76.210632,
+              19.156208
+            ],
+            [
+              76.209902,
+              19.157156
+            ],
+            [
+              76.209507,
+              19.157769
+            ],
+            [
+              76.209455,
+              19.157236
+            ],
+            [
+              76.209333,
+              19.157243
+            ],
+            [
+              76.208677,
+              19.157374
+            ],
+            [
+              76.208452,
+              19.156373
+            ],
+            [
+              76.208224,
+              19.156344
+            ],
+            [
+              76.207054,
+              19.156521
+            ],
+            [
+              76.206969,
+              19.156751
+            ],
+            [
+              76.206471,
+              19.156591
+            ],
+            [
+              76.206473,
+              19.15596
+            ],
+            [
+              76.205997,
+              19.155906
+            ],
+            [
+              76.205945,
+              19.155744
+            ],
+            [
+              76.205969,
+              19.15565
+            ],
+            [
+              76.206137,
+              19.155564
+            ],
+            [
+              76.206271,
+              19.155437
+            ],
+            [
+              76.206696,
+              19.155406
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Azad Nagar, Bypass Road",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Majalegaon",
+        "parent_municipality_local": "Majalegaon",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.156,
+        "perimeter_km": 2.4476,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802834",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Majalegaon",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.208899,
+              19.152521
+            ],
+            [
+              76.210125,
+              19.15254
+            ],
+            [
+              76.210677,
+              19.153256
+            ],
+            [
+              76.211498,
+              19.154864
+            ],
+            [
+              76.210807,
+              19.155033
+            ],
+            [
+              76.210695,
+              19.153836
+            ],
+            [
+              76.209495,
+              19.154003
+            ],
+            [
+              76.208818,
+              19.154135
+            ],
+            [
+              76.208705,
+              19.153872
+            ],
+            [
+              76.207943,
+              19.153947
+            ],
+            [
+              76.208135,
+              19.155248
+            ],
+            [
+              76.207089,
+              19.155337
+            ],
+            [
+              76.206224,
+              19.155351
+            ],
+            [
+              76.206142,
+              19.15548
+            ],
+            [
+              76.205959,
+              19.155558
+            ],
+            [
+              76.205549,
+              19.155407
+            ],
+            [
+              76.205201,
+              19.155545
+            ],
+            [
+              76.203378,
+              19.1551
+            ],
+            [
+              76.203414,
+              19.154483
+            ],
+            [
+              76.203249,
+              19.153938
+            ],
+            [
+              76.204784,
+              19.153656
+            ],
+            [
+              76.207027,
+              19.153368
+            ],
+            [
+              76.206809,
+              19.152684
+            ],
+            [
+              76.207871,
+              19.152594
+            ],
+            [
+              76.208899,
+              19.152521
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

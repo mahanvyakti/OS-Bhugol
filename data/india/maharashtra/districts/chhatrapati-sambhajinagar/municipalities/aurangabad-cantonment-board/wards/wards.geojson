@@ -1,0 +1,711 @@
+{
+  "type": "FeatureCollection",
+  "name": "Aurangabad Cantonment Board Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Ward 1",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Aurangabad Cantonment Board",
+        "parent_municipality_local": "Aurangabad Cantonment Board",
+        "district": "Chhatrapati Sambhajinagar",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.3986,
+        "perimeter_km": 6.1385,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802766",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Aurangabad Cantonment Board",
+        "district_mr": "छत्रपती संभाजीनगर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.315073,
+              19.873813
+            ],
+            [
+              75.314241,
+              19.874365
+            ],
+            [
+              75.313895,
+              19.876662
+            ],
+            [
+              75.311582,
+              19.87653
+            ],
+            [
+              75.308691,
+              19.877597
+            ],
+            [
+              75.308789,
+              19.878444
+            ],
+            [
+              75.308239,
+              19.878784
+            ],
+            [
+              75.308432,
+              19.879513
+            ],
+            [
+              75.307151,
+              19.880497
+            ],
+            [
+              75.304754,
+              19.882136
+            ],
+            [
+              75.301546,
+              19.878387
+            ],
+            [
+              75.300345,
+              19.878961
+            ],
+            [
+              75.299312,
+              19.877692
+            ],
+            [
+              75.300758,
+              19.87594
+            ],
+            [
+              75.30345,
+              19.874471
+            ],
+            [
+              75.306086,
+              19.872232
+            ],
+            [
+              75.306753,
+              19.871462
+            ],
+            [
+              75.306967,
+              19.870321
+            ],
+            [
+              75.307972,
+              19.86766
+            ],
+            [
+              75.308052,
+              19.865638
+            ],
+            [
+              75.307371,
+              19.862948
+            ],
+            [
+              75.310401,
+              19.863254
+            ],
+            [
+              75.312293,
+              19.869862
+            ],
+            [
+              75.315073,
+              19.873813
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Ward 2",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Aurangabad Cantonment Board",
+        "parent_municipality_local": "Aurangabad Cantonment Board",
+        "district": "Chhatrapati Sambhajinagar",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.8318,
+        "perimeter_km": 3.5724,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802766",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Aurangabad Cantonment Board",
+        "district_mr": "छत्रपती संभाजीनगर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.306226,
+              19.860763
+            ],
+            [
+              75.307519,
+              19.862321
+            ],
+            [
+              75.307165,
+              19.862865
+            ],
+            [
+              75.307758,
+              19.865382
+            ],
+            [
+              75.307706,
+              19.867994
+            ],
+            [
+              75.30707,
+              19.869214
+            ],
+            [
+              75.306565,
+              19.87096
+            ],
+            [
+              75.305799,
+              19.872015
+            ],
+            [
+              75.304036,
+              19.870823
+            ],
+            [
+              75.303225,
+              19.870561
+            ],
+            [
+              75.300693,
+              19.868221
+            ],
+            [
+              75.299337,
+              19.866829
+            ],
+            [
+              75.29811,
+              19.863367
+            ],
+            [
+              75.301147,
+              19.861588
+            ],
+            [
+              75.306226,
+              19.860763
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Ward 3",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Aurangabad Cantonment Board",
+        "parent_municipality_local": "Aurangabad Cantonment Board",
+        "district": "Chhatrapati Sambhajinagar",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.4367,
+        "perimeter_km": 2.9544,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802766",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Aurangabad Cantonment Board",
+        "district_mr": "छत्रपती संभाजीनगर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.297928,
+              19.86347
+            ],
+            [
+              75.299018,
+              19.866219
+            ],
+            [
+              75.299308,
+              19.867147
+            ],
+            [
+              75.300468,
+              19.868164
+            ],
+            [
+              75.298969,
+              19.86812
+            ],
+            [
+              75.298129,
+              19.869047
+            ],
+            [
+              75.296972,
+              19.870014
+            ],
+            [
+              75.296507,
+              19.870781
+            ],
+            [
+              75.295667,
+              19.871151
+            ],
+            [
+              75.295217,
+              19.871705
+            ],
+            [
+              75.294628,
+              19.871011
+            ],
+            [
+              75.294159,
+              19.870126
+            ],
+            [
+              75.293127,
+              19.869691
+            ],
+            [
+              75.29208,
+              19.869556
+            ],
+            [
+              75.291277,
+              19.869271
+            ],
+            [
+              75.291418,
+              19.868714
+            ],
+            [
+              75.29061,
+              19.867659
+            ],
+            [
+              75.297928,
+              19.86347
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Ward 4",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Aurangabad Cantonment Board",
+        "parent_municipality_local": "Aurangabad Cantonment Board",
+        "district": "Chhatrapati Sambhajinagar",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3551,
+        "perimeter_km": 2.752,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802766",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Aurangabad Cantonment Board",
+        "district_mr": "छत्रपती संभाजीनगर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.305681,
+              19.872247
+            ],
+            [
+              75.303129,
+              19.874177
+            ],
+            [
+              75.300939,
+              19.875652
+            ],
+            [
+              75.300213,
+              19.873724
+            ],
+            [
+              75.299932,
+              19.872394
+            ],
+            [
+              75.296033,
+              19.871228
+            ],
+            [
+              75.297104,
+              19.870541
+            ],
+            [
+              75.297702,
+              19.869532
+            ],
+            [
+              75.298623,
+              19.869137
+            ],
+            [
+              75.298977,
+              19.868442
+            ],
+            [
+              75.300567,
+              19.868287
+            ],
+            [
+              75.303065,
+              19.870721
+            ],
+            [
+              75.304115,
+              19.871091
+            ],
+            [
+              75.305681,
+              19.872247
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Ward 5",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Aurangabad Cantonment Board",
+        "parent_municipality_local": "Aurangabad Cantonment Board",
+        "district": "Chhatrapati Sambhajinagar",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.8118,
+        "perimeter_km": 4.2484,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802766",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Aurangabad Cantonment Board",
+        "district_mr": "छत्रपती संभाजीनगर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.300628,
+              19.875499
+            ],
+            [
+              75.299069,
+              19.877638
+            ],
+            [
+              75.291613,
+              19.875118
+            ],
+            [
+              75.290104,
+              19.874551
+            ],
+            [
+              75.284786,
+              19.871082
+            ],
+            [
+              75.290513,
+              19.867718
+            ],
+            [
+              75.291123,
+              19.868763
+            ],
+            [
+              75.291078,
+              19.869411
+            ],
+            [
+              75.292293,
+              19.869849
+            ],
+            [
+              75.293609,
+              19.8701
+            ],
+            [
+              75.294306,
+              19.870871
+            ],
+            [
+              75.294592,
+              19.87171
+            ],
+            [
+              75.295335,
+              19.871891
+            ],
+            [
+              75.2959,
+              19.871652
+            ],
+            [
+              75.299699,
+              19.872648
+            ],
+            [
+              75.300628,
+              19.875499
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Ward 6",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Aurangabad Cantonment Board",
+        "parent_municipality_local": "Aurangabad Cantonment Board",
+        "district": "Chhatrapati Sambhajinagar",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.6724,
+        "perimeter_km": 7.6881,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802766",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Aurangabad Cantonment Board",
+        "district_mr": "छत्रपती संभाजीनगर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.279798,
+              19.860619
+            ],
+            [
+              75.272197,
+              19.851289
+            ],
+            [
+              75.272161,
+              19.85082
+            ],
+            [
+              75.275921,
+              19.849955
+            ],
+            [
+              75.278732,
+              19.848771
+            ],
+            [
+              75.279227,
+              19.85001
+            ],
+            [
+              75.281559,
+              19.851791
+            ],
+            [
+              75.282328,
+              19.853501
+            ],
+            [
+              75.281854,
+              19.855088
+            ],
+            [
+              75.283249,
+              19.85903
+            ],
+            [
+              75.284747,
+              19.859365
+            ],
+            [
+              75.287304,
+              19.861676
+            ],
+            [
+              75.289174,
+              19.861763
+            ],
+            [
+              75.295148,
+              19.862402
+            ],
+            [
+              75.297425,
+              19.861179
+            ],
+            [
+              75.297876,
+              19.86318
+            ],
+            [
+              75.287821,
+              19.868642
+            ],
+            [
+              75.279798,
+              19.860619
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Ward 7",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Aurangabad Cantonment Board",
+        "parent_municipality_local": "Aurangabad Cantonment Board",
+        "district": "Chhatrapati Sambhajinagar",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.6315,
+        "perimeter_km": 6.1143,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802766",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Aurangabad Cantonment Board",
+        "district_mr": "छत्रपती संभाजीनगर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.278877,
+              19.872519
+            ],
+            [
+              75.278323,
+              19.872368
+            ],
+            [
+              75.275346,
+              19.869705
+            ],
+            [
+              75.270311,
+              19.854198
+            ],
+            [
+              75.271442,
+              19.852051
+            ],
+            [
+              75.272469,
+              19.852417
+            ],
+            [
+              75.27894,
+              19.860989
+            ],
+            [
+              75.287259,
+              19.868973
+            ],
+            [
+              75.280143,
+              19.873275
+            ],
+            [
+              75.278877,
+              19.872519
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

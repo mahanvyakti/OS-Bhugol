@@ -1,0 +1,51 @@
+{
+  "name": "Leh Municipal Committee",
+  "name_local": "Leh Municipal Committee",
+  "type": "municipal_corporation",
+  "parent": {
+    "district": "Leh",
+    "state": "Ladakh",
+    "country": "India"
+  },
+  "location": {
+    "lat": 34.16992,
+    "lng": 77.5847
+  },
+  "units": {
+    "wards": 13
+  },
+  "sources": [
+    {
+      "title": "Esri India Living Atlas — Leh Ward Boundary",
+      "type": "official_gis_archive",
+      "url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+      "accessed": "2026-12-22",
+      "department": "Leh Municipal Committee / Esri India Living Atlas"
+    }
+  ],
+  "data_files": {
+    "wards": {
+      "geojson": "wards/wards.geojson",
+      "kml": "wards/wards.kml",
+      "topojson": "wards/wards.topojson"
+    }
+  },
+  "contributors": [
+    "@mahanvyakti",
+    "BhugolForge"
+  ],
+  "created": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "quality_metrics": {
+    "wards": {
+      "ward_count": 13,
+      "area_sq_km": 17.5156,
+      "overlap_ratio_pct": 0.0,
+      "invalid_geometries": 0,
+      "ward_system": "electoral",
+      "data_year": 2021
+    }
+  },
+  "notes": "Official geographic ward & municipal boundary data for Leh Municipal Committee, topology-validated for OS-Bhugol.",
+  "known_issues": []
+}

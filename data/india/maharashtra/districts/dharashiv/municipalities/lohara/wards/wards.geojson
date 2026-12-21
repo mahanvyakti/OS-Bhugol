@@ -1,0 +1,2093 @@
+{
+  "type": "FeatureCollection",
+  "name": "Lohara Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Ward 1",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Lohara",
+        "parent_municipality_local": "Lohara",
+        "district": "Dharashiv",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.4906,
+        "perimeter_km": 4.9842,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900276",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Lohara",
+        "district_mr": "धाराशिव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.32573,
+              17.993757
+            ],
+            [
+              76.325801,
+              17.993844
+            ],
+            [
+              76.325937,
+              17.993931
+            ],
+            [
+              76.3261,
+              17.994071
+            ],
+            [
+              76.326173,
+              17.994176
+            ],
+            [
+              76.326328,
+              17.994242
+            ],
+            [
+              76.326558,
+              17.994228
+            ],
+            [
+              76.326758,
+              17.994202
+            ],
+            [
+              76.327164,
+              17.994237
+            ],
+            [
+              76.327424,
+              17.994172
+            ],
+            [
+              76.32763,
+              17.994141
+            ],
+            [
+              76.327653,
+              17.993788
+            ],
+            [
+              76.327627,
+              17.993564
+            ],
+            [
+              76.328029,
+              17.993529
+            ],
+            [
+              76.328052,
+              17.993768
+            ],
+            [
+              76.328098,
+              17.994088
+            ],
+            [
+              76.328664,
+              17.994039
+            ],
+            [
+              76.329206,
+              17.993982
+            ],
+            [
+              76.32962,
+              17.994024
+            ],
+            [
+              76.330237,
+              17.99421
+            ],
+            [
+              76.3307,
+              17.994335
+            ],
+            [
+              76.330682,
+              17.994682
+            ],
+            [
+              76.330703,
+              17.99536
+            ],
+            [
+              76.330579,
+              17.996602
+            ],
+            [
+              76.330494,
+              17.997863
+            ],
+            [
+              76.330319,
+              17.999274
+            ],
+            [
+              76.329784,
+              18.001586
+            ],
+            [
+              76.329396,
+              18.003484
+            ],
+            [
+              76.328633,
+              18.005981
+            ],
+            [
+              76.32841,
+              18.006542
+            ],
+            [
+              76.327885,
+              18.006532
+            ],
+            [
+              76.327116,
+              18.006521
+            ],
+            [
+              76.325774,
+              18.006246
+            ],
+            [
+              76.324926,
+              18.006373
+            ],
+            [
+              76.323132,
+              18.006745
+            ],
+            [
+              76.322042,
+              18.006869
+            ],
+            [
+              76.320734,
+              18.007006
+            ],
+            [
+              76.320716,
+              18.006804
+            ],
+            [
+              76.320734,
+              18.006375
+            ],
+            [
+              76.320512,
+              18.005876
+            ],
+            [
+              76.319823,
+              18.004338
+            ],
+            [
+              76.319339,
+              18.002549
+            ],
+            [
+              76.318655,
+              18.000859
+            ],
+            [
+              76.318169,
+              18.000145
+            ],
+            [
+              76.317001,
+              17.998274
+            ],
+            [
+              76.32573,
+              17.993757
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Ward 2",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Lohara",
+        "parent_municipality_local": "Lohara",
+        "district": "Dharashiv",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0182,
+        "perimeter_km": 0.7033,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900276",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Lohara",
+        "district_mr": "धाराशिव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.328581,
+              17.993439
+            ],
+            [
+              76.329008,
+              17.99341
+            ],
+            [
+              76.329373,
+              17.99342
+            ],
+            [
+              76.32985,
+              17.993485
+            ],
+            [
+              76.330486,
+              17.993541
+            ],
+            [
+              76.330764,
+              17.994351
+            ],
+            [
+              76.330339,
+              17.994237
+            ],
+            [
+              76.329842,
+              17.994067
+            ],
+            [
+              76.329356,
+              17.993974
+            ],
+            [
+              76.328119,
+              17.994081
+            ],
+            [
+              76.328061,
+              17.993506
+            ],
+            [
+              76.328581,
+              17.993439
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Ward 3",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Lohara",
+        "parent_municipality_local": "Lohara",
+        "district": "Dharashiv",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.2438,
+        "perimeter_km": 5.5834,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900276",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Lohara",
+        "district_mr": "धाराशिव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.328255,
+              17.993476
+            ],
+            [
+              76.32828,
+              17.993153
+            ],
+            [
+              76.32813,
+              17.992612
+            ],
+            [
+              76.329043,
+              17.992359
+            ],
+            [
+              76.330167,
+              17.992412
+            ],
+            [
+              76.331045,
+              17.992322
+            ],
+            [
+              76.332329,
+              17.992289
+            ],
+            [
+              76.332274,
+              17.99174
+            ],
+            [
+              76.333102,
+              17.991995
+            ],
+            [
+              76.334119,
+              17.992022
+            ],
+            [
+              76.335243,
+              17.991975
+            ],
+            [
+              76.338098,
+              17.990933
+            ],
+            [
+              76.338273,
+              17.991453
+            ],
+            [
+              76.338252,
+              17.993255
+            ],
+            [
+              76.337663,
+              17.995327
+            ],
+            [
+              76.336787,
+              17.995374
+            ],
+            [
+              76.336979,
+              17.99662
+            ],
+            [
+              76.336901,
+              18.004426
+            ],
+            [
+              76.33665,
+              18.00574
+            ],
+            [
+              76.335298,
+              18.006103
+            ],
+            [
+              76.333142,
+              18.006809
+            ],
+            [
+              76.329228,
+              18.006757
+            ],
+            [
+              76.328576,
+              18.006582
+            ],
+            [
+              76.329562,
+              18.00339
+            ],
+            [
+              76.33014,
+              18.000803
+            ],
+            [
+              76.330562,
+              17.998594
+            ],
+            [
+              76.330715,
+              17.995801
+            ],
+            [
+              76.330776,
+              17.994347
+            ],
+            [
+              76.330496,
+              17.993528
+            ],
+            [
+              76.329382,
+              17.993407
+            ],
+            [
+              76.328827,
+              17.993402
+            ],
+            [
+              76.328255,
+              17.993476
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Ward 4",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Lohara",
+        "parent_municipality_local": "Lohara",
+        "district": "Dharashiv",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.877,
+        "perimeter_km": 3.8404,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900276",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Lohara",
+        "district_mr": "धाराशिव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.331244,
+              17.992293
+            ],
+            [
+              76.330154,
+              17.992398
+            ],
+            [
+              76.329057,
+              17.992338
+            ],
+            [
+              76.328721,
+              17.992423
+            ],
+            [
+              76.328217,
+              17.992574
+            ],
+            [
+              76.328127,
+              17.99174
+            ],
+            [
+              76.327865,
+              17.991662
+            ],
+            [
+              76.327924,
+              17.990835
+            ],
+            [
+              76.327991,
+              17.990039
+            ],
+            [
+              76.327824,
+              17.989358
+            ],
+            [
+              76.329073,
+              17.987796
+            ],
+            [
+              76.331113,
+              17.985124
+            ],
+            [
+              76.337501,
+              17.982464
+            ],
+            [
+              76.337614,
+              17.984034
+            ],
+            [
+              76.33818,
+              17.986094
+            ],
+            [
+              76.338528,
+              17.986561
+            ],
+            [
+              76.339058,
+              17.987087
+            ],
+            [
+              76.338949,
+              17.989101
+            ],
+            [
+              76.338658,
+              17.989687
+            ],
+            [
+              76.338395,
+              17.990401
+            ],
+            [
+              76.338098,
+              17.990896
+            ],
+            [
+              76.336462,
+              17.991486
+            ],
+            [
+              76.335216,
+              17.991952
+            ],
+            [
+              76.33311,
+              17.991976
+            ],
+            [
+              76.332262,
+              17.991725
+            ],
+            [
+              76.332308,
+              17.992275
+            ],
+            [
+              76.331244,
+              17.992293
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Ward 5",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Lohara",
+        "parent_municipality_local": "Lohara",
+        "district": "Dharashiv",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1287,
+        "perimeter_km": 1.5394,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900276",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Lohara",
+        "district_mr": "धाराशिव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.327968,
+              17.990038
+            ],
+            [
+              76.327917,
+              17.990827
+            ],
+            [
+              76.32785,
+              17.991672
+            ],
+            [
+              76.328118,
+              17.991744
+            ],
+            [
+              76.32821,
+              17.992578
+            ],
+            [
+              76.328113,
+              17.992604
+            ],
+            [
+              76.328269,
+              17.993152
+            ],
+            [
+              76.328242,
+              17.993471
+            ],
+            [
+              76.327564,
+              17.993546
+            ],
+            [
+              76.32762,
+              17.994105
+            ],
+            [
+              76.326768,
+              17.994226
+            ],
+            [
+              76.326168,
+              17.994231
+            ],
+            [
+              76.325757,
+              17.993724
+            ],
+            [
+              76.3256,
+              17.993256
+            ],
+            [
+              76.325212,
+              17.992498
+            ],
+            [
+              76.3255,
+              17.991751
+            ],
+            [
+              76.325152,
+              17.991448
+            ],
+            [
+              76.325492,
+              17.990767
+            ],
+            [
+              76.325556,
+              17.990461
+            ],
+            [
+              76.325883,
+              17.990504
+            ],
+            [
+              76.326106,
+              17.989519
+            ],
+            [
+              76.327226,
+              17.989518
+            ],
+            [
+              76.327516,
+              17.989672
+            ],
+            [
+              76.327968,
+              17.990038
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Ward 6",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Lohara",
+        "parent_municipality_local": "Lohara",
+        "district": "Dharashiv",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1289,
+        "perimeter_km": 1.8032,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900276",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Lohara",
+        "district_mr": "धाराशिव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.321398,
+              17.995897
+            ],
+            [
+              76.320953,
+              17.99484
+            ],
+            [
+              76.321705,
+              17.993498
+            ],
+            [
+              76.323562,
+              17.993046
+            ],
+            [
+              76.323307,
+              17.991996
+            ],
+            [
+              76.323336,
+              17.990419
+            ],
+            [
+              76.324583,
+              17.991162
+            ],
+            [
+              76.325444,
+              17.991755
+            ],
+            [
+              76.325125,
+              17.992498
+            ],
+            [
+              76.325584,
+              17.993364
+            ],
+            [
+              76.325642,
+              17.993679
+            ],
+            [
+              76.321398,
+              17.995897
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Ward 7",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Lohara",
+        "parent_municipality_local": "Lohara",
+        "district": "Dharashiv",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0503,
+        "perimeter_km": 1.3436,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900276",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Lohara",
+        "district_mr": "धाराशिव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.322449,
+              17.993292
+            ],
+            [
+              76.322206,
+              17.990998
+            ],
+            [
+              76.322202,
+              17.990407
+            ],
+            [
+              76.32233,
+              17.989355
+            ],
+            [
+              76.323165,
+              17.989657
+            ],
+            [
+              76.323204,
+              17.98998
+            ],
+            [
+              76.324654,
+              17.990637
+            ],
+            [
+              76.324482,
+              17.991069
+            ],
+            [
+              76.323321,
+              17.990393
+            ],
+            [
+              76.32328,
+              17.991162
+            ],
+            [
+              76.323263,
+              17.991741
+            ],
+            [
+              76.323343,
+              17.992438
+            ],
+            [
+              76.323521,
+              17.993005
+            ],
+            [
+              76.322449,
+              17.993292
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Ward 8",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Lohara",
+        "parent_municipality_local": "Lohara",
+        "district": "Dharashiv",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0353,
+        "perimeter_km": 1.0366,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900276",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Lohara",
+        "district_mr": "धाराशिव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.322256,
+              17.989709
+            ],
+            [
+              76.322188,
+              17.990495
+            ],
+            [
+              76.322182,
+              17.990905
+            ],
+            [
+              76.322419,
+              17.993309
+            ],
+            [
+              76.321681,
+              17.993469
+            ],
+            [
+              76.321477,
+              17.991914
+            ],
+            [
+              76.321432,
+              17.990852
+            ],
+            [
+              76.321443,
+              17.990316
+            ],
+            [
+              76.32146,
+              17.989955
+            ],
+            [
+              76.321485,
+              17.9893
+            ],
+            [
+              76.322256,
+              17.989709
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Ward 9",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Lohara",
+        "parent_municipality_local": "Lohara",
+        "district": "Dharashiv",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.4825,
+        "perimeter_km": 2.9106,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900276",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Lohara",
+        "district_mr": "धाराशिव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.321386,
+              17.991342
+            ],
+            [
+              76.321431,
+              17.991833
+            ],
+            [
+              76.321496,
+              17.992475
+            ],
+            [
+              76.321551,
+              17.992971
+            ],
+            [
+              76.321645,
+              17.993489
+            ],
+            [
+              76.321531,
+              17.993757
+            ],
+            [
+              76.321456,
+              17.993892
+            ],
+            [
+              76.321367,
+              17.994026
+            ],
+            [
+              76.321097,
+              17.994509
+            ],
+            [
+              76.320916,
+              17.994835
+            ],
+            [
+              76.321155,
+              17.995414
+            ],
+            [
+              76.321403,
+              17.995965
+            ],
+            [
+              76.317795,
+              17.99778
+            ],
+            [
+              76.316956,
+              17.998208
+            ],
+            [
+              76.316288,
+              17.996484
+            ],
+            [
+              76.315015,
+              17.993216
+            ],
+            [
+              76.314276,
+              17.991399
+            ],
+            [
+              76.318227,
+              17.990541
+            ],
+            [
+              76.318486,
+              17.989401
+            ],
+            [
+              76.319249,
+              17.989581
+            ],
+            [
+              76.31984,
+              17.989667
+            ],
+            [
+              76.320602,
+              17.989801
+            ],
+            [
+              76.321429,
+              17.989948
+            ],
+            [
+              76.321386,
+              17.991342
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Ward 10",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Lohara",
+        "parent_municipality_local": "Lohara",
+        "district": "Dharashiv",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2208,
+        "perimeter_km": 2.5263,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900276",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Lohara",
+        "district_mr": "धाराशिव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.32143,
+              17.989928
+            ],
+            [
+              76.320723,
+              17.9898
+            ],
+            [
+              76.319265,
+              17.989568
+            ],
+            [
+              76.318471,
+              17.989376
+            ],
+            [
+              76.318392,
+              17.989721
+            ],
+            [
+              76.318215,
+              17.99052
+            ],
+            [
+              76.31662,
+              17.990867
+            ],
+            [
+              76.314283,
+              17.99136
+            ],
+            [
+              76.313504,
+              17.98933
+            ],
+            [
+              76.312872,
+              17.988764
+            ],
+            [
+              76.312956,
+              17.988226
+            ],
+            [
+              76.312547,
+              17.987856
+            ],
+            [
+              76.312525,
+              17.98742
+            ],
+            [
+              76.313726,
+              17.987455
+            ],
+            [
+              76.315259,
+              17.987911
+            ],
+            [
+              76.31743,
+              17.988647
+            ],
+            [
+              76.318545,
+              17.987499
+            ],
+            [
+              76.321447,
+              17.989282
+            ],
+            [
+              76.32143,
+              17.989928
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Ward 11",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Lohara",
+        "parent_municipality_local": "Lohara",
+        "district": "Dharashiv",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.0199,
+        "perimeter_km": 4.208,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900276",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Lohara",
+        "district_mr": "धाराशिव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.316417,
+              17.988284
+            ],
+            [
+              76.315811,
+              17.988072
+            ],
+            [
+              76.313758,
+              17.987421
+            ],
+            [
+              76.312524,
+              17.987404
+            ],
+            [
+              76.312483,
+              17.986681
+            ],
+            [
+              76.311917,
+              17.982074
+            ],
+            [
+              76.311147,
+              17.980921
+            ],
+            [
+              76.310332,
+              17.977113
+            ],
+            [
+              76.311256,
+              17.977254
+            ],
+            [
+              76.312376,
+              17.977342
+            ],
+            [
+              76.313574,
+              17.977103
+            ],
+            [
+              76.314719,
+              17.977049
+            ],
+            [
+              76.316665,
+              17.976506
+            ],
+            [
+              76.317881,
+              17.976253
+            ],
+            [
+              76.318878,
+              17.976184
+            ],
+            [
+              76.319396,
+              17.976279
+            ],
+            [
+              76.319612,
+              17.980691
+            ],
+            [
+              76.319295,
+              17.98093
+            ],
+            [
+              76.319875,
+              17.983343
+            ],
+            [
+              76.319919,
+              17.984648
+            ],
+            [
+              76.320004,
+              17.985566
+            ],
+            [
+              76.319795,
+              17.985512
+            ],
+            [
+              76.319638,
+              17.985473
+            ],
+            [
+              76.319489,
+              17.985691
+            ],
+            [
+              76.318444,
+              17.987464
+            ],
+            [
+              76.31742,
+              17.988624
+            ],
+            [
+              76.316417,
+              17.988284
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Ward 12",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Lohara",
+        "parent_municipality_local": "Lohara",
+        "district": "Dharashiv",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.222,
+        "perimeter_km": 3.0196,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900276",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Lohara",
+        "district_mr": "धाराशिव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.318526,
+              17.987441
+            ],
+            [
+              76.319495,
+              17.985709
+            ],
+            [
+              76.319644,
+              17.98548
+            ],
+            [
+              76.320012,
+              17.985575
+            ],
+            [
+              76.319941,
+              17.984656
+            ],
+            [
+              76.319913,
+              17.983347
+            ],
+            [
+              76.319321,
+              17.980944
+            ],
+            [
+              76.319635,
+              17.980702
+            ],
+            [
+              76.319546,
+              17.978329
+            ],
+            [
+              76.319437,
+              17.976295
+            ],
+            [
+              76.319899,
+              17.976395
+            ],
+            [
+              76.320969,
+              17.977822
+            ],
+            [
+              76.321338,
+              17.978791
+            ],
+            [
+              76.321353,
+              17.980266
+            ],
+            [
+              76.321406,
+              17.981431
+            ],
+            [
+              76.321377,
+              17.982283
+            ],
+            [
+              76.321301,
+              17.98509
+            ],
+            [
+              76.321008,
+              17.98644
+            ],
+            [
+              76.320785,
+              17.987504
+            ],
+            [
+              76.320316,
+              17.988551
+            ],
+            [
+              76.318526,
+              17.987441
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Ward 13",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Lohara",
+        "parent_municipality_local": "Lohara",
+        "district": "Dharashiv",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1534,
+        "perimeter_km": 2.8905,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900276",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Lohara",
+        "district_mr": "धाराशिव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.320815,
+              17.987506
+            ],
+            [
+              76.321311,
+              17.985093
+            ],
+            [
+              76.321426,
+              17.981472
+            ],
+            [
+              76.321402,
+              17.978798
+            ],
+            [
+              76.321026,
+              17.977852
+            ],
+            [
+              76.321936,
+              17.978093
+            ],
+            [
+              76.32235,
+              17.978278
+            ],
+            [
+              76.32273,
+              17.978514
+            ],
+            [
+              76.322429,
+              17.978659
+            ],
+            [
+              76.322481,
+              17.980686
+            ],
+            [
+              76.322541,
+              17.982419
+            ],
+            [
+              76.322567,
+              17.9831
+            ],
+            [
+              76.322165,
+              17.986259
+            ],
+            [
+              76.322115,
+              17.98658
+            ],
+            [
+              76.322184,
+              17.986994
+            ],
+            [
+              76.322221,
+              17.987245
+            ],
+            [
+              76.322205,
+              17.987469
+            ],
+            [
+              76.322204,
+              17.987635
+            ],
+            [
+              76.322142,
+              17.987806
+            ],
+            [
+              76.322126,
+              17.98796
+            ],
+            [
+              76.322153,
+              17.988056
+            ],
+            [
+              76.322114,
+              17.988242
+            ],
+            [
+              76.322068,
+              17.98885
+            ],
+            [
+              76.322077,
+              17.989072
+            ],
+            [
+              76.322195,
+              17.989289
+            ],
+            [
+              76.322183,
+              17.989623
+            ],
+            [
+              76.320347,
+              17.988565
+            ],
+            [
+              76.320815,
+              17.987506
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Ward 14",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Lohara",
+        "parent_municipality_local": "Lohara",
+        "district": "Dharashiv",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1723,
+        "perimeter_km": 3.0706,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900276",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Lohara",
+        "district_mr": "धाराशिव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.322247,
+              17.989313
+            ],
+            [
+              76.322113,
+              17.989029
+            ],
+            [
+              76.322152,
+              17.988562
+            ],
+            [
+              76.322249,
+              17.987276
+            ],
+            [
+              76.322157,
+              17.986624
+            ],
+            [
+              76.322286,
+              17.985519
+            ],
+            [
+              76.322614,
+              17.98312
+            ],
+            [
+              76.322484,
+              17.978702
+            ],
+            [
+              76.322771,
+              17.978563
+            ],
+            [
+              76.323786,
+              17.978891
+            ],
+            [
+              76.323703,
+              17.981003
+            ],
+            [
+              76.32356,
+              17.984273
+            ],
+            [
+              76.323477,
+              17.986613
+            ],
+            [
+              76.323595,
+              17.987159
+            ],
+            [
+              76.323922,
+              17.987118
+            ],
+            [
+              76.324487,
+              17.987037
+            ],
+            [
+              76.325119,
+              17.986957
+            ],
+            [
+              76.325414,
+              17.987837
+            ],
+            [
+              76.325065,
+              17.987863
+            ],
+            [
+              76.324388,
+              17.987901
+            ],
+            [
+              76.32444,
+              17.988638
+            ],
+            [
+              76.324045,
+              17.988632
+            ],
+            [
+              76.323771,
+              17.988623
+            ],
+            [
+              76.32328,
+              17.988602
+            ],
+            [
+              76.323038,
+              17.98859
+            ],
+            [
+              76.323162,
+              17.989633
+            ],
+            [
+              76.322247,
+              17.989313
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Ward 15",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Lohara",
+        "parent_municipality_local": "Lohara",
+        "district": "Dharashiv",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0265,
+        "perimeter_km": 0.6723,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900276",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Lohara",
+        "district_mr": "धाराशिव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.323098,
+              17.988992
+            ],
+            [
+              76.323046,
+              17.9886
+            ],
+            [
+              76.324436,
+              17.988655
+            ],
+            [
+              76.324483,
+              17.98926
+            ],
+            [
+              76.324667,
+              17.989298
+            ],
+            [
+              76.324472,
+              17.990538
+            ],
+            [
+              76.323768,
+              17.990215
+            ],
+            [
+              76.323219,
+              17.989964
+            ],
+            [
+              76.323183,
+              17.989652
+            ],
+            [
+              76.323098,
+              17.988992
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Ward 16",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Lohara",
+        "parent_municipality_local": "Lohara",
+        "district": "Dharashiv",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0248,
+        "perimeter_km": 0.6995,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900276",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Lohara",
+        "district_mr": "धाराशिव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.326074,
+              17.98951
+            ],
+            [
+              76.32585,
+              17.990448
+            ],
+            [
+              76.325538,
+              17.990418
+            ],
+            [
+              76.325454,
+              17.990767
+            ],
+            [
+              76.325329,
+              17.990993
+            ],
+            [
+              76.325125,
+              17.99142
+            ],
+            [
+              76.324819,
+              17.991241
+            ],
+            [
+              76.324505,
+              17.991078
+            ],
+            [
+              76.32461,
+              17.99081
+            ],
+            [
+              76.324678,
+              17.990629
+            ],
+            [
+              76.324481,
+              17.990553
+            ],
+            [
+              76.324686,
+              17.989306
+            ],
+            [
+              76.326074,
+              17.98951
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "Ward 17",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Lohara",
+        "parent_municipality_local": "Lohara",
+        "district": "Dharashiv",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.8731,
+        "perimeter_km": 4.8075,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900276",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Lohara",
+        "district_mr": "धाराशिव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.324505,
+              17.989247
+            ],
+            [
+              76.3244,
+              17.987911
+            ],
+            [
+              76.325423,
+              17.987847
+            ],
+            [
+              76.325136,
+              17.986937
+            ],
+            [
+              76.323606,
+              17.987145
+            ],
+            [
+              76.323484,
+              17.986606
+            ],
+            [
+              76.323858,
+              17.97898
+            ],
+            [
+              76.325341,
+              17.979555
+            ],
+            [
+              76.326328,
+              17.979669
+            ],
+            [
+              76.327095,
+              17.980003
+            ],
+            [
+              76.32791,
+              17.980531
+            ],
+            [
+              76.329054,
+              17.980864
+            ],
+            [
+              76.330665,
+              17.98108
+            ],
+            [
+              76.332948,
+              17.981339
+            ],
+            [
+              76.334847,
+              17.981349
+            ],
+            [
+              76.336096,
+              17.981488
+            ],
+            [
+              76.337639,
+              17.981471
+            ],
+            [
+              76.33748,
+              17.982405
+            ],
+            [
+              76.335312,
+              17.983346
+            ],
+            [
+              76.331069,
+              17.98511
+            ],
+            [
+              76.329263,
+              17.987483
+            ],
+            [
+              76.327792,
+              17.989349
+            ],
+            [
+              76.327877,
+              17.989887
+            ],
+            [
+              76.327319,
+              17.989453
+            ],
+            [
+              76.326061,
+              17.989488
+            ],
+            [
+              76.324505,
+              17.989247
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,3271 @@
+{
+  "type": "FeatureCollection",
+  "name": "Osmanabad Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Ward 1",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Osmanabad",
+        "parent_municipality_local": "Osmanabad",
+        "district": "Dharashiv",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 5.3782,
+        "perimeter_km": 11.2027,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802848",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Osmanabad",
+        "district_mr": "धाराशिव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.016714,
+              18.210813
+            ],
+            [
+              76.014868,
+              18.209238
+            ],
+            [
+              76.013356,
+              18.208998
+            ],
+            [
+              76.011608,
+              18.207302
+            ],
+            [
+              76.01124,
+              18.204889
+            ],
+            [
+              76.008683,
+              18.203808
+            ],
+            [
+              76.008121,
+              18.203099
+            ],
+            [
+              76.010843,
+              18.203526
+            ],
+            [
+              76.017216,
+              18.203732
+            ],
+            [
+              76.029377,
+              18.203183
+            ],
+            [
+              76.034397,
+              18.203547
+            ],
+            [
+              76.034609,
+              18.205142
+            ],
+            [
+              76.034089,
+              18.205412
+            ],
+            [
+              76.034309,
+              18.206715
+            ],
+            [
+              76.03675,
+              18.206589
+            ],
+            [
+              76.036778,
+              18.205265
+            ],
+            [
+              76.040943,
+              18.205274
+            ],
+            [
+              76.041562,
+              18.204797
+            ],
+            [
+              76.042768,
+              18.204737
+            ],
+            [
+              76.042929,
+              18.20575
+            ],
+            [
+              76.040843,
+              18.205856
+            ],
+            [
+              76.040566,
+              18.211819
+            ],
+            [
+              76.038536,
+              18.217965
+            ],
+            [
+              76.03963,
+              18.220048
+            ],
+            [
+              76.039013,
+              18.222821
+            ],
+            [
+              76.036524,
+              18.225045
+            ],
+            [
+              76.032653,
+              18.224018
+            ],
+            [
+              76.031306,
+              18.224123
+            ],
+            [
+              76.024825,
+              18.223435
+            ],
+            [
+              76.02123,
+              18.220465
+            ],
+            [
+              76.020029,
+              18.218707
+            ],
+            [
+              76.019178,
+              18.217882
+            ],
+            [
+              76.017201,
+              18.215408
+            ],
+            [
+              76.016646,
+              18.212703
+            ],
+            [
+              76.016714,
+              18.210813
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Ward 2",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Osmanabad",
+        "parent_municipality_local": "Osmanabad",
+        "district": "Dharashiv",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 2.0633,
+        "perimeter_km": 10.6583,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802848",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Osmanabad",
+        "district_mr": "धाराशिव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.006927,
+              18.200148
+            ],
+            [
+              76.010524,
+              18.201018
+            ],
+            [
+              76.021007,
+              18.201334
+            ],
+            [
+              76.021497,
+              18.201983
+            ],
+            [
+              76.0223,
+              18.201753
+            ],
+            [
+              76.02371,
+              18.201943
+            ],
+            [
+              76.023879,
+              18.196373
+            ],
+            [
+              76.02461,
+              18.196388
+            ],
+            [
+              76.024659,
+              18.196199
+            ],
+            [
+              76.025061,
+              18.196115
+            ],
+            [
+              76.027369,
+              18.195879
+            ],
+            [
+              76.028458,
+              18.195863
+            ],
+            [
+              76.029009,
+              18.19577
+            ],
+            [
+              76.029281,
+              18.194393
+            ],
+            [
+              76.030561,
+              18.192536
+            ],
+            [
+              76.032365,
+              18.193597
+            ],
+            [
+              76.03261,
+              18.19329
+            ],
+            [
+              76.033199,
+              18.193409
+            ],
+            [
+              76.0335,
+              18.192437
+            ],
+            [
+              76.034377,
+              18.192238
+            ],
+            [
+              76.034664,
+              18.191864
+            ],
+            [
+              76.036042,
+              18.194342
+            ],
+            [
+              76.037079,
+              18.199402
+            ],
+            [
+              76.037681,
+              18.199948
+            ],
+            [
+              76.038303,
+              18.200243
+            ],
+            [
+              76.040858,
+              18.201015
+            ],
+            [
+              76.040854,
+              18.198829
+            ],
+            [
+              76.041473,
+              18.198775
+            ],
+            [
+              76.041171,
+              18.204531
+            ],
+            [
+              76.041002,
+              18.205018
+            ],
+            [
+              76.036573,
+              18.204979
+            ],
+            [
+              76.036516,
+              18.206353
+            ],
+            [
+              76.03487,
+              18.206582
+            ],
+            [
+              76.034601,
+              18.206431
+            ],
+            [
+              76.034458,
+              18.205777
+            ],
+            [
+              76.034769,
+              18.205398
+            ],
+            [
+              76.034763,
+              18.203328
+            ],
+            [
+              76.03366,
+              18.203186
+            ],
+            [
+              76.021846,
+              18.203454
+            ],
+            [
+              76.019731,
+              18.203476
+            ],
+            [
+              76.019188,
+              18.203384
+            ],
+            [
+              76.018356,
+              18.203304
+            ],
+            [
+              76.010843,
+              18.203131
+            ],
+            [
+              76.007731,
+              18.202505
+            ],
+            [
+              76.006927,
+              18.200148
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Ward 3",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Osmanabad",
+        "parent_municipality_local": "Osmanabad",
+        "district": "Dharashiv",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 3.6168,
+        "perimeter_km": 9.0214,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802848",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Osmanabad",
+        "district_mr": "धाराशिव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.039204,
+              18.223402
+            ],
+            [
+              76.040016,
+              18.22015
+            ],
+            [
+              76.038822,
+              18.21799
+            ],
+            [
+              76.039512,
+              18.215769
+            ],
+            [
+              76.040546,
+              18.212978
+            ],
+            [
+              76.041281,
+              18.205963
+            ],
+            [
+              76.043066,
+              18.20576
+            ],
+            [
+              76.043032,
+              18.204599
+            ],
+            [
+              76.041339,
+              18.204508
+            ],
+            [
+              76.041564,
+              18.199754
+            ],
+            [
+              76.046181,
+              18.199665
+            ],
+            [
+              76.049327,
+              18.199171
+            ],
+            [
+              76.05176,
+              18.200266
+            ],
+            [
+              76.053292,
+              18.201938
+            ],
+            [
+              76.051956,
+              18.206834
+            ],
+            [
+              76.054219,
+              18.207045
+            ],
+            [
+              76.054498,
+              18.207711
+            ],
+            [
+              76.058825,
+              18.2078
+            ],
+            [
+              76.058334,
+              18.209569
+            ],
+            [
+              76.058568,
+              18.217918
+            ],
+            [
+              76.048704,
+              18.218908
+            ],
+            [
+              76.039204,
+              18.223402
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Ward 4",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Osmanabad",
+        "parent_municipality_local": "Osmanabad",
+        "district": "Dharashiv",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.4367,
+        "perimeter_km": 2.8406,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802848",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Osmanabad",
+        "district_mr": "धाराशिव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.040839,
+              18.198793
+            ],
+            [
+              76.040666,
+              18.199811
+            ],
+            [
+              76.040729,
+              18.200998
+            ],
+            [
+              76.040098,
+              18.200662
+            ],
+            [
+              76.039473,
+              18.200511
+            ],
+            [
+              76.03883,
+              18.200242
+            ],
+            [
+              76.037273,
+              18.199529
+            ],
+            [
+              76.037002,
+              18.199049
+            ],
+            [
+              76.036186,
+              18.195383
+            ],
+            [
+              76.036085,
+              18.194541
+            ],
+            [
+              76.035544,
+              18.192982
+            ],
+            [
+              76.038931,
+              18.192638
+            ],
+            [
+              76.039375,
+              18.192694
+            ],
+            [
+              76.040199,
+              18.192692
+            ],
+            [
+              76.041037,
+              18.192499
+            ],
+            [
+              76.041676,
+              18.192218
+            ],
+            [
+              76.041422,
+              18.198718
+            ],
+            [
+              76.040839,
+              18.198793
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Ward 5",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Osmanabad",
+        "parent_municipality_local": "Osmanabad",
+        "district": "Dharashiv",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.8938,
+        "perimeter_km": 7.0872,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802848",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Osmanabad",
+        "district_mr": "धाराशिव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.041744,
+              18.196131
+            ],
+            [
+              76.04234,
+              18.196021
+            ],
+            [
+              76.04228,
+              18.196346
+            ],
+            [
+              76.043335,
+              18.196417
+            ],
+            [
+              76.043215,
+              18.195591
+            ],
+            [
+              76.043567,
+              18.195521
+            ],
+            [
+              76.043412,
+              18.193939
+            ],
+            [
+              76.047634,
+              18.193174
+            ],
+            [
+              76.047212,
+              18.192224
+            ],
+            [
+              76.048119,
+              18.191882
+            ],
+            [
+              76.052372,
+              18.191839
+            ],
+            [
+              76.055201,
+              18.192333
+            ],
+            [
+              76.055133,
+              18.194323
+            ],
+            [
+              76.058715,
+              18.195042
+            ],
+            [
+              76.059575,
+              18.198697
+            ],
+            [
+              76.060077,
+              18.203324
+            ],
+            [
+              76.058823,
+              18.203479
+            ],
+            [
+              76.058603,
+              18.207441
+            ],
+            [
+              76.054533,
+              18.207711
+            ],
+            [
+              76.054122,
+              18.206912
+            ],
+            [
+              76.052082,
+              18.20667
+            ],
+            [
+              76.053229,
+              18.20189
+            ],
+            [
+              76.050943,
+              18.199847
+            ],
+            [
+              76.049442,
+              18.199061
+            ],
+            [
+              76.046032,
+              18.199767
+            ],
+            [
+              76.041502,
+              18.199566
+            ],
+            [
+              76.041744,
+              18.196131
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Ward 6",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Osmanabad",
+        "parent_municipality_local": "Osmanabad",
+        "district": "Dharashiv",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.0222,
+        "perimeter_km": 6.4389,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802848",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Osmanabad",
+        "district_mr": "धाराशिव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.041962,
+              18.18628
+            ],
+            [
+              76.044493,
+              18.185697
+            ],
+            [
+              76.0456,
+              18.185689
+            ],
+            [
+              76.049911,
+              18.186865
+            ],
+            [
+              76.052126,
+              18.187952
+            ],
+            [
+              76.052069,
+              18.189406
+            ],
+            [
+              76.052661,
+              18.189397
+            ],
+            [
+              76.052604,
+              18.190775
+            ],
+            [
+              76.055526,
+              18.191178
+            ],
+            [
+              76.055892,
+              18.189433
+            ],
+            [
+              76.058221,
+              18.190517
+            ],
+            [
+              76.058217,
+              18.192818
+            ],
+            [
+              76.058263,
+              18.193009
+            ],
+            [
+              76.058378,
+              18.193075
+            ],
+            [
+              76.058838,
+              18.194878
+            ],
+            [
+              76.055191,
+              18.194139
+            ],
+            [
+              76.055092,
+              18.192302
+            ],
+            [
+              76.051429,
+              18.191659
+            ],
+            [
+              76.048866,
+              18.191746
+            ],
+            [
+              76.047107,
+              18.19212
+            ],
+            [
+              76.047686,
+              18.193143
+            ],
+            [
+              76.043435,
+              18.19383
+            ],
+            [
+              76.043567,
+              18.195483
+            ],
+            [
+              76.043228,
+              18.195586
+            ],
+            [
+              76.043362,
+              18.196461
+            ],
+            [
+              76.042233,
+              18.196339
+            ],
+            [
+              76.042339,
+              18.196004
+            ],
+            [
+              76.041723,
+              18.19595
+            ],
+            [
+              76.041962,
+              18.18628
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Ward 7",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Osmanabad",
+        "parent_municipality_local": "Osmanabad",
+        "district": "Dharashiv",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 3.6394,
+        "perimeter_km": 11.6766,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802848",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Osmanabad",
+        "district_mr": "धाराशिव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.042239,
+              18.183211
+            ],
+            [
+              76.043105,
+              18.183015
+            ],
+            [
+              76.042778,
+              18.180663
+            ],
+            [
+              76.042448,
+              18.18062
+            ],
+            [
+              76.042956,
+              18.178509
+            ],
+            [
+              76.043214,
+              18.17863
+            ],
+            [
+              76.045538,
+              18.178554
+            ],
+            [
+              76.055449,
+              18.178117
+            ],
+            [
+              76.054791,
+              18.175069
+            ],
+            [
+              76.066861,
+              18.172602
+            ],
+            [
+              76.070033,
+              18.170637
+            ],
+            [
+              76.070025,
+              18.170231
+            ],
+            [
+              76.072567,
+              18.169579
+            ],
+            [
+              76.076418,
+              18.169553
+            ],
+            [
+              76.075196,
+              18.1709
+            ],
+            [
+              76.075896,
+              18.171292
+            ],
+            [
+              76.075867,
+              18.173694
+            ],
+            [
+              76.071731,
+              18.173752
+            ],
+            [
+              76.072017,
+              18.176793
+            ],
+            [
+              76.068763,
+              18.177049
+            ],
+            [
+              76.06937,
+              18.178529
+            ],
+            [
+              76.066798,
+              18.178855
+            ],
+            [
+              76.066576,
+              18.180166
+            ],
+            [
+              76.066682,
+              18.181473
+            ],
+            [
+              76.066237,
+              18.181606
+            ],
+            [
+              76.066432,
+              18.182445
+            ],
+            [
+              76.066119,
+              18.182446
+            ],
+            [
+              76.066526,
+              18.183815
+            ],
+            [
+              76.065525,
+              18.183879
+            ],
+            [
+              76.065818,
+              18.184571
+            ],
+            [
+              76.062825,
+              18.18466
+            ],
+            [
+              76.06266,
+              18.186088
+            ],
+            [
+              76.058904,
+              18.185633
+            ],
+            [
+              76.058593,
+              18.189631
+            ],
+            [
+              76.05826,
+              18.190531
+            ],
+            [
+              76.055816,
+              18.189331
+            ],
+            [
+              76.055527,
+              18.191038
+            ],
+            [
+              76.052673,
+              18.190754
+            ],
+            [
+              76.052673,
+              18.189313
+            ],
+            [
+              76.052222,
+              18.189318
+            ],
+            [
+              76.052205,
+              18.187877
+            ],
+            [
+              76.049865,
+              18.186735
+            ],
+            [
+              76.045298,
+              18.185621
+            ],
+            [
+              76.043926,
+              18.185716
+            ],
+            [
+              76.042152,
+              18.186015
+            ],
+            [
+              76.042239,
+              18.183211
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Ward 8",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Osmanabad",
+        "parent_municipality_local": "Osmanabad",
+        "district": "Dharashiv",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 7.9232,
+        "perimeter_km": 15.0344,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802848",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Osmanabad",
+        "district_mr": "धाराशिव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.04347,
+              18.177497
+            ],
+            [
+              76.04334,
+              18.175316
+            ],
+            [
+              76.045053,
+              18.170077
+            ],
+            [
+              76.04698,
+              18.167972
+            ],
+            [
+              76.050971,
+              18.165903
+            ],
+            [
+              76.056434,
+              18.159973
+            ],
+            [
+              76.059404,
+              18.154478
+            ],
+            [
+              76.060938,
+              18.159587
+            ],
+            [
+              76.07249,
+              18.156126
+            ],
+            [
+              76.074712,
+              18.156667
+            ],
+            [
+              76.074626,
+              18.155572
+            ],
+            [
+              76.087518,
+              18.151163
+            ],
+            [
+              76.088383,
+              18.153797
+            ],
+            [
+              76.089447,
+              18.153747
+            ],
+            [
+              76.090116,
+              18.159699
+            ],
+            [
+              76.089555,
+              18.160044
+            ],
+            [
+              76.09074,
+              18.16561
+            ],
+            [
+              76.09031,
+              18.169184
+            ],
+            [
+              76.088409,
+              18.169236
+            ],
+            [
+              76.087622,
+              18.172207
+            ],
+            [
+              76.082942,
+              18.17146
+            ],
+            [
+              76.082816,
+              18.170959
+            ],
+            [
+              76.080481,
+              18.170048
+            ],
+            [
+              76.077736,
+              18.170404
+            ],
+            [
+              76.076333,
+              18.169381
+            ],
+            [
+              76.069858,
+              18.170136
+            ],
+            [
+              76.069707,
+              18.170588
+            ],
+            [
+              76.05497,
+              18.174932
+            ],
+            [
+              76.055399,
+              18.178004
+            ],
+            [
+              76.043002,
+              18.178282
+            ],
+            [
+              76.04347,
+              18.177497
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Ward 9",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Osmanabad",
+        "parent_municipality_local": "Osmanabad",
+        "district": "Dharashiv",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1288,
+        "perimeter_km": 1.6113,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802848",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Osmanabad",
+        "district_mr": "धाराशिव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.040225,
+              18.174751
+            ],
+            [
+              76.040112,
+              18.174133
+            ],
+            [
+              76.040549,
+              18.174106
+            ],
+            [
+              76.040535,
+              18.173223
+            ],
+            [
+              76.040426,
+              18.172529
+            ],
+            [
+              76.040652,
+              18.17248
+            ],
+            [
+              76.040966,
+              18.172303
+            ],
+            [
+              76.041368,
+              18.17178
+            ],
+            [
+              76.041837,
+              18.171673
+            ],
+            [
+              76.041981,
+              18.171744
+            ],
+            [
+              76.042075,
+              18.171898
+            ],
+            [
+              76.042805,
+              18.171909
+            ],
+            [
+              76.043673,
+              18.171784
+            ],
+            [
+              76.044435,
+              18.171796
+            ],
+            [
+              76.043817,
+              18.173667
+            ],
+            [
+              76.043711,
+              18.174123
+            ],
+            [
+              76.043512,
+              18.174767
+            ],
+            [
+              76.043239,
+              18.1758
+            ],
+            [
+              76.042757,
+              18.175429
+            ],
+            [
+              76.042594,
+              18.175219
+            ],
+            [
+              76.0423,
+              18.17508
+            ],
+            [
+              76.041904,
+              18.175162
+            ],
+            [
+              76.041567,
+              18.175142
+            ],
+            [
+              76.041012,
+              18.174538
+            ],
+            [
+              76.040512,
+              18.17476
+            ],
+            [
+              76.040225,
+              18.174751
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Ward 10",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Osmanabad",
+        "parent_municipality_local": "Osmanabad",
+        "district": "Dharashiv",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1897,
+        "perimeter_km": 2.5054,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802848",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Osmanabad",
+        "district_mr": "धाराशिव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.036883,
+              18.174627
+            ],
+            [
+              76.036651,
+              18.17344
+            ],
+            [
+              76.037208,
+              18.173573
+            ],
+            [
+              76.039103,
+              18.173866
+            ],
+            [
+              76.039992,
+              18.173912
+            ],
+            [
+              76.039942,
+              18.172751
+            ],
+            [
+              76.040129,
+              18.172568
+            ],
+            [
+              76.040357,
+              18.172562
+            ],
+            [
+              76.040471,
+              18.174041
+            ],
+            [
+              76.040044,
+              18.174048
+            ],
+            [
+              76.040149,
+              18.174943
+            ],
+            [
+              76.040597,
+              18.174846
+            ],
+            [
+              76.040762,
+              18.174664
+            ],
+            [
+              76.041099,
+              18.174575
+            ],
+            [
+              76.04157,
+              18.175293
+            ],
+            [
+              76.042019,
+              18.175203
+            ],
+            [
+              76.042357,
+              18.175025
+            ],
+            [
+              76.043105,
+              18.175733
+            ],
+            [
+              76.043352,
+              18.176185
+            ],
+            [
+              76.043356,
+              18.17752
+            ],
+            [
+              76.042138,
+              18.177793
+            ],
+            [
+              76.041902,
+              18.177988
+            ],
+            [
+              76.041169,
+              18.178379
+            ],
+            [
+              76.041123,
+              18.178079
+            ],
+            [
+              76.040766,
+              18.177827
+            ],
+            [
+              76.040717,
+              18.177514
+            ],
+            [
+              76.040197,
+              18.177434
+            ],
+            [
+              76.039205,
+              18.176581
+            ],
+            [
+              76.038776,
+              18.175877
+            ],
+            [
+              76.037986,
+              18.175199
+            ],
+            [
+              76.037041,
+              18.174957
+            ],
+            [
+              76.036883,
+              18.174627
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Ward 11",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Osmanabad",
+        "parent_municipality_local": "Osmanabad",
+        "district": "Dharashiv",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.7684,
+        "perimeter_km": 3.4156,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802848",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Osmanabad",
+        "district_mr": "धाराशिव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.032679,
+              18.1871
+            ],
+            [
+              76.034291,
+              18.186048
+            ],
+            [
+              76.035983,
+              18.184516
+            ],
+            [
+              76.037675,
+              18.184652
+            ],
+            [
+              76.039167,
+              18.185083
+            ],
+            [
+              76.041847,
+              18.185299
+            ],
+            [
+              76.041869,
+              18.188754
+            ],
+            [
+              76.041569,
+              18.192099
+            ],
+            [
+              76.040325,
+              18.192559
+            ],
+            [
+              76.038987,
+              18.192425
+            ],
+            [
+              76.038134,
+              18.192463
+            ],
+            [
+              76.03728,
+              18.192851
+            ],
+            [
+              76.035447,
+              18.192853
+            ],
+            [
+              76.033889,
+              18.191209
+            ],
+            [
+              76.030989,
+              18.188404
+            ],
+            [
+              76.032679,
+              18.1871
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Ward 12",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Osmanabad",
+        "parent_municipality_local": "Osmanabad",
+        "district": "Dharashiv",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1146,
+        "perimeter_km": 1.7182,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802848",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Osmanabad",
+        "district_mr": "धाराशिव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.036639,
+              18.179414
+            ],
+            [
+              76.03698,
+              18.179429
+            ],
+            [
+              76.037194,
+              18.179463
+            ],
+            [
+              76.037385,
+              18.179422
+            ],
+            [
+              76.037434,
+              18.179073
+            ],
+            [
+              76.037386,
+              18.178896
+            ],
+            [
+              76.03714,
+              18.178833
+            ],
+            [
+              76.037166,
+              18.178608
+            ],
+            [
+              76.037036,
+              18.178178
+            ],
+            [
+              76.037647,
+              18.177907
+            ],
+            [
+              76.03747,
+              18.177107
+            ],
+            [
+              76.037188,
+              18.176472
+            ],
+            [
+              76.036919,
+              18.17523
+            ],
+            [
+              76.037119,
+              18.175234
+            ],
+            [
+              76.037614,
+              18.175414
+            ],
+            [
+              76.038295,
+              18.17593
+            ],
+            [
+              76.039496,
+              18.177067
+            ],
+            [
+              76.04006,
+              18.177792
+            ],
+            [
+              76.040049,
+              18.178068
+            ],
+            [
+              76.040104,
+              18.178891
+            ],
+            [
+              76.04006,
+              18.179257
+            ],
+            [
+              76.039971,
+              18.179545
+            ],
+            [
+              76.038776,
+              18.179592
+            ],
+            [
+              76.038214,
+              18.179716
+            ],
+            [
+              76.03728,
+              18.180021
+            ],
+            [
+              76.037121,
+              18.180012
+            ],
+            [
+              76.036572,
+              18.180173
+            ],
+            [
+              76.036538,
+              18.179671
+            ],
+            [
+              76.036639,
+              18.179414
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Ward 13",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Osmanabad",
+        "parent_municipality_local": "Osmanabad",
+        "district": "Dharashiv",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.7667,
+        "perimeter_km": 3.4188,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802848",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Osmanabad",
+        "district_mr": "धाराशिव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.03604,
+              18.184557
+            ],
+            [
+              76.037636,
+              18.184642
+            ],
+            [
+              76.037792,
+              18.184789
+            ],
+            [
+              76.039333,
+              18.185147
+            ],
+            [
+              76.041963,
+              18.1853
+            ],
+            [
+              76.041686,
+              18.192065
+            ],
+            [
+              76.040255,
+              18.192525
+            ],
+            [
+              76.039484,
+              18.192493
+            ],
+            [
+              76.037612,
+              18.192514
+            ],
+            [
+              76.037148,
+              18.19273
+            ],
+            [
+              76.035461,
+              18.19283
+            ],
+            [
+              76.03379,
+              18.191095
+            ],
+            [
+              76.031035,
+              18.188346
+            ],
+            [
+              76.03604,
+              18.184557
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Ward 14",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Osmanabad",
+        "parent_municipality_local": "Osmanabad",
+        "district": "Dharashiv",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 2.8701,
+        "perimeter_km": 10.3838,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802848",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Osmanabad",
+        "district_mr": "धाराशिव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.00257,
+              18.176504
+            ],
+            [
+              76.002127,
+              18.173143
+            ],
+            [
+              76.004776,
+              18.174517
+            ],
+            [
+              76.00611,
+              18.174996
+            ],
+            [
+              76.007649,
+              18.176177
+            ],
+            [
+              76.014563,
+              18.176082
+            ],
+            [
+              76.016419,
+              18.174417
+            ],
+            [
+              76.017807,
+              18.175167
+            ],
+            [
+              76.021085,
+              18.177436
+            ],
+            [
+              76.022519,
+              18.179109
+            ],
+            [
+              76.023334,
+              18.179818
+            ],
+            [
+              76.025648,
+              18.181058
+            ],
+            [
+              76.02651,
+              18.181126
+            ],
+            [
+              76.028443,
+              18.1803
+            ],
+            [
+              76.031417,
+              18.180303
+            ],
+            [
+              76.031519,
+              18.181075
+            ],
+            [
+              76.030956,
+              18.182351
+            ],
+            [
+              76.030363,
+              18.18344
+            ],
+            [
+              76.030127,
+              18.184004
+            ],
+            [
+              76.030423,
+              18.184188
+            ],
+            [
+              76.030657,
+              18.184097
+            ],
+            [
+              76.031556,
+              18.184421
+            ],
+            [
+              76.031161,
+              18.18544
+            ],
+            [
+              76.031596,
+              18.187487
+            ],
+            [
+              76.031632,
+              18.187868
+            ],
+            [
+              76.031095,
+              18.188293
+            ],
+            [
+              76.031097,
+              18.188441
+            ],
+            [
+              76.031437,
+              18.18883
+            ],
+            [
+              76.03167,
+              18.188948
+            ],
+            [
+              76.034619,
+              18.191899
+            ],
+            [
+              76.034421,
+              18.192163
+            ],
+            [
+              76.033386,
+              18.192387
+            ],
+            [
+              76.033047,
+              18.193012
+            ],
+            [
+              76.03182,
+              18.193225
+            ],
+            [
+              76.030661,
+              18.192476
+            ],
+            [
+              76.030277,
+              18.192042
+            ],
+            [
+              76.030128,
+              18.191954
+            ],
+            [
+              76.028682,
+              18.191864
+            ],
+            [
+              76.028324,
+              18.191664
+            ],
+            [
+              76.028063,
+              18.191854
+            ],
+            [
+              76.027729,
+              18.191626
+            ],
+            [
+              76.027695,
+              18.191424
+            ],
+            [
+              76.029354,
+              18.18984
+            ],
+            [
+              76.029736,
+              18.189451
+            ],
+            [
+              76.029687,
+              18.189255
+            ],
+            [
+              76.028818,
+              18.189152
+            ],
+            [
+              76.028468,
+              18.188768
+            ],
+            [
+              76.028197,
+              18.188954
+            ],
+            [
+              76.027517,
+              18.188512
+            ],
+            [
+              76.026501,
+              18.187571
+            ],
+            [
+              76.024285,
+              18.187385
+            ],
+            [
+              76.020528,
+              18.187031
+            ],
+            [
+              76.017727,
+              18.187381
+            ],
+            [
+              76.015605,
+              18.187094
+            ],
+            [
+              76.014436,
+              18.186911
+            ],
+            [
+              76.013154,
+              18.186487
+            ],
+            [
+              76.011568,
+              18.185328
+            ],
+            [
+              76.010357,
+              18.181041
+            ],
+            [
+              76.007498,
+              18.181465
+            ],
+            [
+              76.005848,
+              18.179374
+            ],
+            [
+              76.005557,
+              18.178853
+            ],
+            [
+              76.00257,
+              18.176504
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Ward 15",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Osmanabad",
+        "parent_municipality_local": "Osmanabad",
+        "district": "Dharashiv",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 3.9317,
+        "perimeter_km": 9.5091,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802848",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Osmanabad",
+        "district_mr": "धाराशिव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.00209,
+              18.195159
+            ],
+            [
+              76.003845,
+              18.193032
+            ],
+            [
+              76.004947,
+              18.192363
+            ],
+            [
+              76.005483,
+              18.191755
+            ],
+            [
+              76.005015,
+              18.190034
+            ],
+            [
+              76.005016,
+              18.187851
+            ],
+            [
+              76.006218,
+              18.184845
+            ],
+            [
+              76.007943,
+              18.181579
+            ],
+            [
+              76.010278,
+              18.18129
+            ],
+            [
+              76.011111,
+              18.184362
+            ],
+            [
+              76.01116,
+              18.185001
+            ],
+            [
+              76.012748,
+              18.186765
+            ],
+            [
+              76.01907,
+              18.187471
+            ],
+            [
+              76.020793,
+              18.187059
+            ],
+            [
+              76.024793,
+              18.187653
+            ],
+            [
+              76.026439,
+              18.187647
+            ],
+            [
+              76.026725,
+              18.187871
+            ],
+            [
+              76.02754,
+              18.188611
+            ],
+            [
+              76.028196,
+              18.188892
+            ],
+            [
+              76.028477,
+              18.188687
+            ],
+            [
+              76.029587,
+              18.189358
+            ],
+            [
+              76.027662,
+              18.191481
+            ],
+            [
+              76.02796,
+              18.191743
+            ],
+            [
+              76.028357,
+              18.191635
+            ],
+            [
+              76.028747,
+              18.191851
+            ],
+            [
+              76.030336,
+              18.192059
+            ],
+            [
+              76.030497,
+              18.192339
+            ],
+            [
+              76.029631,
+              18.19354
+            ],
+            [
+              76.028865,
+              18.195843
+            ],
+            [
+              76.024821,
+              18.196143
+            ],
+            [
+              76.024518,
+              18.19653
+            ],
+            [
+              76.02395,
+              18.196345
+            ],
+            [
+              76.023402,
+              18.197425
+            ],
+            [
+              76.02385,
+              18.198041
+            ],
+            [
+              76.023737,
+              18.201974
+            ],
+            [
+              76.021387,
+              18.201772
+            ],
+            [
+              76.010231,
+              18.200517
+            ],
+            [
+              76.008908,
+              18.200518
+            ],
+            [
+              76.006729,
+              18.200268
+            ],
+            [
+              76.004891,
+              18.198011
+            ],
+            [
+              76.005105,
+              18.196496
+            ],
+            [
+              76.002889,
+              18.196538
+            ],
+            [
+              76.00209,
+              18.195159
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Ward 16",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Osmanabad",
+        "parent_municipality_local": "Osmanabad",
+        "district": "Dharashiv",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3505,
+        "perimeter_km": 3.7008,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802848",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Osmanabad",
+        "district_mr": "धाराशिव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.031231,
+              18.186043
+            ],
+            [
+              76.031265,
+              18.185286
+            ],
+            [
+              76.031697,
+              18.184404
+            ],
+            [
+              76.030879,
+              18.183988
+            ],
+            [
+              76.030061,
+              18.184035
+            ],
+            [
+              76.030712,
+              18.18282
+            ],
+            [
+              76.030896,
+              18.182347
+            ],
+            [
+              76.031204,
+              18.181996
+            ],
+            [
+              76.03154,
+              18.181177
+            ],
+            [
+              76.031524,
+              18.180318
+            ],
+            [
+              76.033092,
+              18.180381
+            ],
+            [
+              76.035891,
+              18.180482
+            ],
+            [
+              76.035921,
+              18.180092
+            ],
+            [
+              76.036562,
+              18.180186
+            ],
+            [
+              76.037249,
+              18.179997
+            ],
+            [
+              76.038023,
+              18.179783
+            ],
+            [
+              76.038239,
+              18.180698
+            ],
+            [
+              76.03455,
+              18.180824
+            ],
+            [
+              76.034423,
+              18.182064
+            ],
+            [
+              76.034614,
+              18.182072
+            ],
+            [
+              76.035084,
+              18.182294
+            ],
+            [
+              76.035917,
+              18.182451
+            ],
+            [
+              76.036276,
+              18.182171
+            ],
+            [
+              76.036345,
+              18.181884
+            ],
+            [
+              76.03728,
+              18.18192
+            ],
+            [
+              76.037136,
+              18.183031
+            ],
+            [
+              76.036327,
+              18.182991
+            ],
+            [
+              76.036266,
+              18.184098
+            ],
+            [
+              76.036098,
+              18.184596
+            ],
+            [
+              76.034643,
+              18.185934
+            ],
+            [
+              76.032564,
+              18.187029
+            ],
+            [
+              76.031747,
+              18.187704
+            ],
+            [
+              76.031231,
+              18.186043
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "Ward 17",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Osmanabad",
+        "parent_municipality_local": "Osmanabad",
+        "district": "Dharashiv",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.78,
+        "perimeter_km": 7.2797,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802848",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Osmanabad",
+        "district_mr": "धाराशिव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.016483,
+              18.174368
+            ],
+            [
+              76.017081,
+              18.174497
+            ],
+            [
+              76.017989,
+              18.174235
+            ],
+            [
+              76.018651,
+              18.173675
+            ],
+            [
+              76.020952,
+              18.172341
+            ],
+            [
+              76.023201,
+              18.172048
+            ],
+            [
+              76.025754,
+              18.172515
+            ],
+            [
+              76.029272,
+              18.171741
+            ],
+            [
+              76.02956,
+              18.170003
+            ],
+            [
+              76.029596,
+              18.168739
+            ],
+            [
+              76.028955,
+              18.167627
+            ],
+            [
+              76.030543,
+              18.167492
+            ],
+            [
+              76.031294,
+              18.168787
+            ],
+            [
+              76.031767,
+              18.16955
+            ],
+            [
+              76.0327,
+              18.170039
+            ],
+            [
+              76.034384,
+              18.171044
+            ],
+            [
+              76.034991,
+              18.17185
+            ],
+            [
+              76.035939,
+              18.173119
+            ],
+            [
+              76.036627,
+              18.173421
+            ],
+            [
+              76.036882,
+              18.173472
+            ],
+            [
+              76.036834,
+              18.173228
+            ],
+            [
+              76.037607,
+              18.173274
+            ],
+            [
+              76.037766,
+              18.173323
+            ],
+            [
+              76.038041,
+              18.173419
+            ],
+            [
+              76.038094,
+              18.173276
+            ],
+            [
+              76.0381,
+              18.173053
+            ],
+            [
+              76.038616,
+              18.173159
+            ],
+            [
+              76.039829,
+              18.173173
+            ],
+            [
+              76.039984,
+              18.173889
+            ],
+            [
+              76.038127,
+              18.17391
+            ],
+            [
+              76.036551,
+              18.173615
+            ],
+            [
+              76.036931,
+              18.175705
+            ],
+            [
+              76.037597,
+              18.177886
+            ],
+            [
+              76.036998,
+              18.178007
+            ],
+            [
+              76.037136,
+              18.178902
+            ],
+            [
+              76.037415,
+              18.178942
+            ],
+            [
+              76.037489,
+              18.179036
+            ],
+            [
+              76.037339,
+              18.1794
+            ],
+            [
+              76.036629,
+              18.179356
+            ],
+            [
+              76.036502,
+              18.17981
+            ],
+            [
+              76.036606,
+              18.180189
+            ],
+            [
+              76.035869,
+              18.180068
+            ],
+            [
+              76.035797,
+              18.180468
+            ],
+            [
+              76.031531,
+              18.179936
+            ],
+            [
+              76.030431,
+              18.180246
+            ],
+            [
+              76.02846,
+              18.180177
+            ],
+            [
+              76.026473,
+              18.181136
+            ],
+            [
+              76.023027,
+              18.179525
+            ],
+            [
+              76.021594,
+              18.17744
+            ],
+            [
+              76.020228,
+              18.177251
+            ],
+            [
+              76.016483,
+              18.174368
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 18,
+        "ward_name_en": "Ward 18",
+        "ward_name_mr": "प्रभाग १८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Osmanabad",
+        "parent_municipality_local": "Osmanabad",
+        "district": "Dharashiv",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1991,
+        "perimeter_km": 2.6101,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802848",
+        "sbm_ward_code": "18",
+        "name": "Ward18",
+        "parent_municipality_mr": "Osmanabad",
+        "district_mr": "धाराशिव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.039929,
+              18.172552
+            ],
+            [
+              76.04097,
+              18.172226
+            ],
+            [
+              76.041134,
+              18.171788
+            ],
+            [
+              76.040815,
+              18.170804
+            ],
+            [
+              76.040356,
+              18.170959
+            ],
+            [
+              76.039989,
+              18.170195
+            ],
+            [
+              76.039626,
+              18.169845
+            ],
+            [
+              76.039718,
+              18.169582
+            ],
+            [
+              76.04033,
+              18.169537
+            ],
+            [
+              76.040319,
+              18.169266
+            ],
+            [
+              76.043033,
+              18.169471
+            ],
+            [
+              76.043765,
+              18.168982
+            ],
+            [
+              76.044216,
+              18.170745
+            ],
+            [
+              76.044919,
+              18.170624
+            ],
+            [
+              76.044334,
+              18.17241
+            ],
+            [
+              76.042423,
+              18.172265
+            ],
+            [
+              76.042404,
+              18.172456
+            ],
+            [
+              76.042625,
+              18.172799
+            ],
+            [
+              76.04197,
+              18.172958
+            ],
+            [
+              76.042063,
+              18.174165
+            ],
+            [
+              76.042353,
+              18.174958
+            ],
+            [
+              76.041528,
+              18.175245
+            ],
+            [
+              76.041421,
+              18.174891
+            ],
+            [
+              76.041192,
+              18.174735
+            ],
+            [
+              76.041175,
+              18.174458
+            ],
+            [
+              76.040161,
+              18.174881
+            ],
+            [
+              76.039894,
+              18.172655
+            ],
+            [
+              76.039929,
+              18.172552
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 19,
+        "ward_name_en": "Ward 19",
+        "ward_name_mr": "प्रभाग १९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Osmanabad",
+        "parent_municipality_local": "Osmanabad",
+        "district": "Dharashiv",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 19.2585,
+        "perimeter_km": 27.8815,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802848",
+        "sbm_ward_code": "19",
+        "name": "Ward19",
+        "parent_municipality_mr": "Osmanabad",
+        "district_mr": "धाराशिव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.999599,
+              18.158899
+            ],
+            [
+              75.998206,
+              18.150968
+            ],
+            [
+              75.998503,
+              18.143943
+            ],
+            [
+              75.992555,
+              18.138683
+            ],
+            [
+              75.992316,
+              18.136873
+            ],
+            [
+              75.993693,
+              18.133756
+            ],
+            [
+              76.004062,
+              18.139545
+            ],
+            [
+              76.005944,
+              18.139115
+            ],
+            [
+              76.007824,
+              18.132825
+            ],
+            [
+              76.007922,
+              18.130358
+            ],
+            [
+              76.009274,
+              18.127498
+            ],
+            [
+              76.009769,
+              18.127282
+            ],
+            [
+              76.012578,
+              18.127314
+            ],
+            [
+              76.017697,
+              18.129306
+            ],
+            [
+              76.020614,
+              18.130786
+            ],
+            [
+              76.029366,
+              18.133616
+            ],
+            [
+              76.035871,
+              18.13775
+            ],
+            [
+              76.042067,
+              18.145323
+            ],
+            [
+              76.045895,
+              18.153217
+            ],
+            [
+              76.050561,
+              18.153444
+            ],
+            [
+              76.056213,
+              18.153342
+            ],
+            [
+              76.057337,
+              18.152967
+            ],
+            [
+              76.058687,
+              18.152883
+            ],
+            [
+              76.059336,
+              18.154243
+            ],
+            [
+              76.050834,
+              18.166186
+            ],
+            [
+              76.046945,
+              18.167841
+            ],
+            [
+              76.042434,
+              18.169519
+            ],
+            [
+              76.040329,
+              18.169037
+            ],
+            [
+              76.03972,
+              18.169657
+            ],
+            [
+              76.038254,
+              18.16859
+            ],
+            [
+              76.037964,
+              18.164707
+            ],
+            [
+              76.032787,
+              18.153334
+            ],
+            [
+              76.031162,
+              18.151108
+            ],
+            [
+              76.030329,
+              18.149259
+            ],
+            [
+              76.019647,
+              18.149649
+            ],
+            [
+              76.01547,
+              18.151702
+            ],
+            [
+              76.01567,
+              18.152029
+            ],
+            [
+              76.015203,
+              18.15247
+            ],
+            [
+              76.015252,
+              18.15309
+            ],
+            [
+              76.015029,
+              18.153781
+            ],
+            [
+              76.016046,
+              18.154061
+            ],
+            [
+              76.016925,
+              18.153479
+            ],
+            [
+              76.017272,
+              18.152591
+            ],
+            [
+              76.01876,
+              18.155478
+            ],
+            [
+              76.019893,
+              18.156812
+            ],
+            [
+              76.02068,
+              18.155986
+            ],
+            [
+              76.021703,
+              18.156775
+            ],
+            [
+              76.022719,
+              18.156585
+            ],
+            [
+              76.022879,
+              18.157389
+            ],
+            [
+              76.023296,
+              18.158782
+            ],
+            [
+              76.023864,
+              18.159997
+            ],
+            [
+              76.02545,
+              18.159944
+            ],
+            [
+              76.026735,
+              18.161905
+            ],
+            [
+              76.026069,
+              18.163147
+            ],
+            [
+              76.026828,
+              18.164082
+            ],
+            [
+              76.028896,
+              18.166549
+            ],
+            [
+              76.029689,
+              18.17137
+            ],
+            [
+              76.022575,
+              18.17295
+            ],
+            [
+              76.011428,
+              18.176306
+            ],
+            [
+              76.005892,
+              18.174661
+            ],
+            [
+              76.001109,
+              18.16778
+            ],
+            [
+              75.997673,
+              18.166134
+            ],
+            [
+              75.999599,
+              18.158899
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

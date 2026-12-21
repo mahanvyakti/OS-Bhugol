@@ -1,0 +1,2541 @@
+{
+  "type": "FeatureCollection",
+  "name": "Kaij Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Kranti Nagar, Kolhewasti",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kaij",
+        "parent_municipality_local": "Kaij",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.5407,
+        "perimeter_km": 4.6524,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802836",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Kaij",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.077559,
+              18.72279
+            ],
+            [
+              76.061283,
+              18.7253
+            ],
+            [
+              76.062539,
+              18.718467
+            ],
+            [
+              76.063864,
+              18.719021
+            ],
+            [
+              76.064369,
+              18.718332
+            ],
+            [
+              76.064401,
+              18.71834
+            ],
+            [
+              76.064749,
+              18.718533
+            ],
+            [
+              76.065023,
+              18.718818
+            ],
+            [
+              76.065162,
+              18.719011
+            ],
+            [
+              76.065264,
+              18.719173
+            ],
+            [
+              76.065565,
+              18.719402
+            ],
+            [
+              76.065838,
+              18.719565
+            ],
+            [
+              76.065935,
+              18.719595
+            ],
+            [
+              76.066155,
+              18.71993
+            ],
+            [
+              76.06638,
+              18.720139
+            ],
+            [
+              76.066729,
+              18.72024
+            ],
+            [
+              76.066863,
+              18.720271
+            ],
+            [
+              76.067705,
+              18.721739
+            ],
+            [
+              76.068329,
+              18.721927
+            ],
+            [
+              76.068833,
+              18.722644
+            ],
+            [
+              76.069353,
+              18.723097
+            ],
+            [
+              76.069649,
+              18.72334
+            ],
+            [
+              76.070096,
+              18.723235
+            ],
+            [
+              76.070682,
+              18.723057
+            ],
+            [
+              76.076803,
+              18.720499
+            ],
+            [
+              76.077559,
+              18.72279
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Madhava Nagar, Bhavani Nagar",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kaij",
+        "parent_municipality_local": "Kaij",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.9346,
+        "perimeter_km": 4.2748,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802836",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Kaij",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.071037,
+              18.722583
+            ],
+            [
+              76.07034,
+              18.722976
+            ],
+            [
+              76.069854,
+              18.7231
+            ],
+            [
+              76.069351,
+              18.722925
+            ],
+            [
+              76.068831,
+              18.722302
+            ],
+            [
+              76.068386,
+              18.721732
+            ],
+            [
+              76.067815,
+              18.721647
+            ],
+            [
+              76.067035,
+              18.720606
+            ],
+            [
+              76.06796,
+              18.719572
+            ],
+            [
+              76.068834,
+              18.7189
+            ],
+            [
+              76.069516,
+              18.718391
+            ],
+            [
+              76.070568,
+              18.717634
+            ],
+            [
+              76.071611,
+              18.716745
+            ],
+            [
+              76.07263,
+              18.715556
+            ],
+            [
+              76.073102,
+              18.714733
+            ],
+            [
+              76.073676,
+              18.71393
+            ],
+            [
+              76.077264,
+              18.713813
+            ],
+            [
+              76.078673,
+              18.713945
+            ],
+            [
+              76.080151,
+              18.714021
+            ],
+            [
+              76.080896,
+              18.717549
+            ],
+            [
+              76.0803,
+              18.71898
+            ],
+            [
+              76.079158,
+              18.721407
+            ],
+            [
+              76.077905,
+              18.722778
+            ],
+            [
+              76.077621,
+              18.722288
+            ],
+            [
+              76.077425,
+              18.721637
+            ],
+            [
+              76.076821,
+              18.720472
+            ],
+            [
+              76.071037,
+              18.722583
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Samarth Nagar",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kaij",
+        "parent_municipality_local": "Kaij",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2389,
+        "perimeter_km": 2.4316,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802836",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Kaij",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.073209,
+              18.713971
+            ],
+            [
+              76.072759,
+              18.714651
+            ],
+            [
+              76.072222,
+              18.715282
+            ],
+            [
+              76.071651,
+              18.715952
+            ],
+            [
+              76.071505,
+              18.716239
+            ],
+            [
+              76.071274,
+              18.716486
+            ],
+            [
+              76.070747,
+              18.716877
+            ],
+            [
+              76.069741,
+              18.717588
+            ],
+            [
+              76.068765,
+              18.718404
+            ],
+            [
+              76.067917,
+              18.719135
+            ],
+            [
+              76.066863,
+              18.720271
+            ],
+            [
+              76.066833,
+              18.720261
+            ],
+            [
+              76.067364,
+              18.719643
+            ],
+            [
+              76.067405,
+              18.719598
+            ],
+            [
+              76.067158,
+              18.71937
+            ],
+            [
+              76.066756,
+              18.719183
+            ],
+            [
+              76.06649,
+              18.719208
+            ],
+            [
+              76.066589,
+              18.7185
+            ],
+            [
+              76.066809,
+              18.717603
+            ],
+            [
+              76.066866,
+              18.717286
+            ],
+            [
+              76.067077,
+              18.716265
+            ],
+            [
+              76.067118,
+              18.715833
+            ],
+            [
+              76.066984,
+              18.715828
+            ],
+            [
+              76.066809,
+              18.715838
+            ],
+            [
+              76.067131,
+              18.714113
+            ],
+            [
+              76.073209,
+              18.713971
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Prashant Nagar",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kaij",
+        "parent_municipality_local": "Kaij",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1344,
+        "perimeter_km": 2.3627,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802836",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Kaij",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.066815,
+              18.715838
+            ],
+            [
+              76.067123,
+              18.715833
+            ],
+            [
+              76.067083,
+              18.716303
+            ],
+            [
+              76.067029,
+              18.716592
+            ],
+            [
+              76.066815,
+              18.717644
+            ],
+            [
+              76.0666,
+              18.718533
+            ],
+            [
+              76.066496,
+              18.719208
+            ],
+            [
+              76.066761,
+              18.719183
+            ],
+            [
+              76.066917,
+              18.719255
+            ],
+            [
+              76.067163,
+              18.71937
+            ],
+            [
+              76.06741,
+              18.719598
+            ],
+            [
+              76.066868,
+              18.720271
+            ],
+            [
+              76.066385,
+              18.720139
+            ],
+            [
+              76.066171,
+              18.719966
+            ],
+            [
+              76.06594,
+              18.719595
+            ],
+            [
+              76.065758,
+              18.719529
+            ],
+            [
+              76.06527,
+              18.719173
+            ],
+            [
+              76.065028,
+              18.718818
+            ],
+            [
+              76.064755,
+              18.718533
+            ],
+            [
+              76.064374,
+              18.718332
+            ],
+            [
+              76.064712,
+              18.717756
+            ],
+            [
+              76.064288,
+              18.717593
+            ],
+            [
+              76.063285,
+              18.717126
+            ],
+            [
+              76.063505,
+              18.716816
+            ],
+            [
+              76.063524,
+              18.716699
+            ],
+            [
+              76.063467,
+              18.716597
+            ],
+            [
+              76.06332,
+              18.716412
+            ],
+            [
+              76.06336,
+              18.716379
+            ],
+            [
+              76.063778,
+              18.715937
+            ],
+            [
+              76.064293,
+              18.715358
+            ],
+            [
+              76.06468,
+              18.715078
+            ],
+            [
+              76.065275,
+              18.71456
+            ],
+            [
+              76.066273,
+              18.714977
+            ],
+            [
+              76.06645,
+              18.715022
+            ],
+            [
+              76.066434,
+              18.715175
+            ],
+            [
+              76.066407,
+              18.715541
+            ],
+            [
+              76.066284,
+              18.716191
+            ],
+            [
+              76.066176,
+              18.716948
+            ],
+            [
+              76.066026,
+              18.717786
+            ],
+            [
+              76.065967,
+              18.718066
+            ],
+            [
+              76.0663,
+              18.718127
+            ],
+            [
+              76.066375,
+              18.717796
+            ],
+            [
+              76.066815,
+              18.715838
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Ahilyadevi Nagar, Shahu Nagar",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kaij",
+        "parent_municipality_local": "Kaij",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.486,
+        "perimeter_km": 3.6838,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802836",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Kaij",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.06332,
+              18.716412
+            ],
+            [
+              76.06351,
+              18.716648
+            ],
+            [
+              76.063524,
+              18.716699
+            ],
+            [
+              76.063505,
+              18.716816
+            ],
+            [
+              76.063285,
+              18.717126
+            ],
+            [
+              76.06469,
+              18.717791
+            ],
+            [
+              76.064369,
+              18.718332
+            ],
+            [
+              76.063864,
+              18.719021
+            ],
+            [
+              76.062539,
+              18.718467
+            ],
+            [
+              76.061835,
+              18.720958
+            ],
+            [
+              76.061268,
+              18.7241
+            ],
+            [
+              76.060969,
+              18.725272
+            ],
+            [
+              76.055347,
+              18.725347
+            ],
+            [
+              76.053965,
+              18.725116
+            ],
+            [
+              76.053199,
+              18.724724
+            ],
+            [
+              76.052619,
+              18.724459
+            ],
+            [
+              76.05511,
+              18.722532
+            ],
+            [
+              76.059058,
+              18.719707
+            ],
+            [
+              76.061654,
+              18.717817
+            ],
+            [
+              76.06332,
+              18.716412
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Shikshak Colony, Samta Nagar",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kaij",
+        "parent_municipality_local": "Kaij",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.6835,
+        "perimeter_km": 4.4836,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802836",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Kaij",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.065275,
+              18.71456
+            ],
+            [
+              76.06468,
+              18.715078
+            ],
+            [
+              76.06332,
+              18.716412
+            ],
+            [
+              76.061654,
+              18.717817
+            ],
+            [
+              76.060174,
+              18.718934
+            ],
+            [
+              76.058457,
+              18.720174
+            ],
+            [
+              76.056569,
+              18.721515
+            ],
+            [
+              76.052592,
+              18.724242
+            ],
+            [
+              76.052034,
+              18.724004
+            ],
+            [
+              76.051685,
+              18.723801
+            ],
+            [
+              76.050985,
+              18.723479
+            ],
+            [
+              76.049825,
+              18.723257
+            ],
+            [
+              76.048988,
+              18.722968
+            ],
+            [
+              76.048449,
+              18.722729
+            ],
+            [
+              76.048021,
+              18.722439
+            ],
+            [
+              76.047779,
+              18.721929
+            ],
+            [
+              76.048272,
+              18.720584
+            ],
+            [
+              76.051966,
+              18.719077
+            ],
+            [
+              76.058489,
+              18.716577
+            ],
+            [
+              76.063274,
+              18.714677
+            ],
+            [
+              76.064948,
+              18.714128
+            ],
+            [
+              76.06557,
+              18.714138
+            ],
+            [
+              76.065275,
+              18.71456
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Phule Nagar(North Side)",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kaij",
+        "parent_municipality_local": "Kaij",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.6732,
+        "perimeter_km": 4.2355,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802836",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Kaij",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.06108,
+              18.713384
+            ],
+            [
+              76.061177,
+              18.713752
+            ],
+            [
+              76.061389,
+              18.714804
+            ],
+            [
+              76.061619,
+              18.715335
+            ],
+            [
+              76.058264,
+              18.716679
+            ],
+            [
+              76.052234,
+              18.718975
+            ],
+            [
+              76.047337,
+              18.720755
+            ],
+            [
+              76.047928,
+              18.719848
+            ],
+            [
+              76.04911,
+              18.718491
+            ],
+            [
+              76.051639,
+              18.716125
+            ],
+            [
+              76.053753,
+              18.713772
+            ],
+            [
+              76.056209,
+              18.71207
+            ],
+            [
+              76.056848,
+              18.71174
+            ],
+            [
+              76.059342,
+              18.710465
+            ],
+            [
+              76.060061,
+              18.710041
+            ],
+            [
+              76.060458,
+              18.709789
+            ],
+            [
+              76.060784,
+              18.709909
+            ],
+            [
+              76.061413,
+              18.710182
+            ],
+            [
+              76.061466,
+              18.711176
+            ],
+            [
+              76.061595,
+              18.712126
+            ],
+            [
+              76.06166,
+              18.712561
+            ],
+            [
+              76.06174,
+              18.71298
+            ],
+            [
+              76.061793,
+              18.7132
+            ],
+            [
+              76.061308,
+              18.713323
+            ],
+            [
+              76.06108,
+              18.713384
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Housing Colony",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kaij",
+        "parent_municipality_local": "Kaij",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3051,
+        "perimeter_km": 2.5102,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802836",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Kaij",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.06476,
+              18.712441
+            ],
+            [
+              76.063188,
+              18.712782
+            ],
+            [
+              76.062684,
+              18.713005
+            ],
+            [
+              76.06241,
+              18.713056
+            ],
+            [
+              76.061793,
+              18.7132
+            ],
+            [
+              76.061686,
+              18.712797
+            ],
+            [
+              76.06157,
+              18.711951
+            ],
+            [
+              76.061464,
+              18.711125
+            ],
+            [
+              76.061413,
+              18.710182
+            ],
+            [
+              76.060784,
+              18.709909
+            ],
+            [
+              76.060739,
+              18.709685
+            ],
+            [
+              76.060318,
+              18.70733
+            ],
+            [
+              76.06064,
+              18.704719
+            ],
+            [
+              76.062237,
+              18.70397
+            ],
+            [
+              76.063059,
+              18.704409
+            ],
+            [
+              76.063349,
+              18.70607
+            ],
+            [
+              76.063896,
+              18.708417
+            ],
+            [
+              76.064261,
+              18.710135
+            ],
+            [
+              76.064562,
+              18.711415
+            ],
+            [
+              76.06476,
+              18.712441
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Phule Nagar(North)",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kaij",
+        "parent_municipality_local": "Kaij",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0814,
+        "perimeter_km": 1.2013,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802836",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Kaij",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.06498,
+              18.714118
+            ],
+            [
+              76.063993,
+              18.714443
+            ],
+            [
+              76.06322,
+              18.714713
+            ],
+            [
+              76.062228,
+              18.715093
+            ],
+            [
+              76.061619,
+              18.715335
+            ],
+            [
+              76.061389,
+              18.714804
+            ],
+            [
+              76.061348,
+              18.714636
+            ],
+            [
+              76.06126,
+              18.714212
+            ],
+            [
+              76.061158,
+              18.713666
+            ],
+            [
+              76.061093,
+              18.713435
+            ],
+            [
+              76.06108,
+              18.713384
+            ],
+            [
+              76.062207,
+              18.713092
+            ],
+            [
+              76.062684,
+              18.713005
+            ],
+            [
+              76.063188,
+              18.712782
+            ],
+            [
+              76.06476,
+              18.712441
+            ],
+            [
+              76.064825,
+              18.712726
+            ],
+            [
+              76.065119,
+              18.71394
+            ],
+            [
+              76.06498,
+              18.714118
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Rojja Mohalla, Maullana Azad Chwok",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kaij",
+        "parent_municipality_local": "Kaij",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0942,
+        "perimeter_km": 1.7083,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802836",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Kaij",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.065254,
+              18.714093
+            ],
+            [
+              76.065211,
+              18.714044
+            ],
+            [
+              76.065119,
+              18.71394
+            ],
+            [
+              76.064749,
+              18.712317
+            ],
+            [
+              76.066131,
+              18.711941
+            ],
+            [
+              76.066568,
+              18.711844
+            ],
+            [
+              76.067005,
+              18.711773
+            ],
+            [
+              76.066852,
+              18.71123
+            ],
+            [
+              76.066887,
+              18.711021
+            ],
+            [
+              76.066879,
+              18.71077
+            ],
+            [
+              76.066882,
+              18.710297
+            ],
+            [
+              76.066874,
+              18.710013
+            ],
+            [
+              76.066873,
+              18.709226
+            ],
+            [
+              76.066865,
+              18.708846
+            ],
+            [
+              76.067287,
+              18.708812
+            ],
+            [
+              76.067615,
+              18.709089
+            ],
+            [
+              76.067998,
+              18.709572
+            ],
+            [
+              76.068219,
+              18.709923
+            ],
+            [
+              76.068335,
+              18.710103
+            ],
+            [
+              76.068522,
+              18.710207
+            ],
+            [
+              76.068862,
+              18.710478
+            ],
+            [
+              76.068924,
+              18.71053
+            ],
+            [
+              76.068934,
+              18.710612
+            ],
+            [
+              76.068761,
+              18.710683
+            ],
+            [
+              76.068445,
+              18.710795
+            ],
+            [
+              76.068521,
+              18.710988
+            ],
+            [
+              76.068601,
+              18.711186
+            ],
+            [
+              76.068649,
+              18.71142
+            ],
+            [
+              76.068735,
+              18.711603
+            ],
+            [
+              76.067877,
+              18.712111
+            ],
+            [
+              76.06733,
+              18.712436
+            ],
+            [
+              76.06689,
+              18.712767
+            ],
+            [
+              76.066563,
+              18.713082
+            ],
+            [
+              76.066096,
+              18.713554
+            ],
+            [
+              76.065688,
+              18.713986
+            ],
+            [
+              76.065254,
+              18.714093
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Sbh Bank, Bagwan Galli",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kaij",
+        "parent_municipality_local": "Kaij",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1052,
+        "perimeter_km": 2.0931,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802836",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Kaij",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.070194,
+              18.714027
+            ],
+            [
+              76.067131,
+              18.714113
+            ],
+            [
+              76.066809,
+              18.715838
+            ],
+            [
+              76.066552,
+              18.717024
+            ],
+            [
+              76.0663,
+              18.718127
+            ],
+            [
+              76.065967,
+              18.718066
+            ],
+            [
+              76.065972,
+              18.718005
+            ],
+            [
+              76.066037,
+              18.717669
+            ],
+            [
+              76.066262,
+              18.716328
+            ],
+            [
+              76.06645,
+              18.715022
+            ],
+            [
+              76.065987,
+              18.714871
+            ],
+            [
+              76.065275,
+              18.71456
+            ],
+            [
+              76.06557,
+              18.714138
+            ],
+            [
+              76.065688,
+              18.713986
+            ],
+            [
+              76.066305,
+              18.71332
+            ],
+            [
+              76.066809,
+              18.712838
+            ],
+            [
+              76.067292,
+              18.712446
+            ],
+            [
+              76.068735,
+              18.711603
+            ],
+            [
+              76.069073,
+              18.712081
+            ],
+            [
+              76.069309,
+              18.712457
+            ],
+            [
+              76.069502,
+              18.712792
+            ],
+            [
+              76.069609,
+              18.713021
+            ],
+            [
+              76.069921,
+              18.713442
+            ],
+            [
+              76.070194,
+              18.714027
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Mangalwar Peth, Gund Galli",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kaij",
+        "parent_municipality_local": "Kaij",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0601,
+        "perimeter_km": 1.0384,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802836",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Kaij",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.068735,
+              18.711603
+            ],
+            [
+              76.069824,
+              18.710881
+            ],
+            [
+              76.070232,
+              18.711044
+            ],
+            [
+              76.070548,
+              18.711176
+            ],
+            [
+              76.070833,
+              18.711308
+            ],
+            [
+              76.070849,
+              18.711578
+            ],
+            [
+              76.070988,
+              18.712076
+            ],
+            [
+              76.071146,
+              18.712401
+            ],
+            [
+              76.071117,
+              18.712413
+            ],
+            [
+              76.071294,
+              18.712858
+            ],
+            [
+              76.071387,
+              18.713164
+            ],
+            [
+              76.071442,
+              18.713358
+            ],
+            [
+              76.071463,
+              18.713444
+            ],
+            [
+              76.071546,
+              18.713402
+            ],
+            [
+              76.071656,
+              18.713529
+            ],
+            [
+              76.071608,
+              18.713764
+            ],
+            [
+              76.07157,
+              18.713973
+            ],
+            [
+              76.070189,
+              18.714009
+            ],
+            [
+              76.069966,
+              18.713552
+            ],
+            [
+              76.069921,
+              18.713442
+            ],
+            [
+              76.069609,
+              18.713038
+            ],
+            [
+              76.069518,
+              18.712833
+            ],
+            [
+              76.069352,
+              18.71253
+            ],
+            [
+              76.069162,
+              18.712218
+            ],
+            [
+              76.068987,
+              18.711971
+            ],
+            [
+              76.068735,
+              18.711603
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Mali Galli, Deshpande Galli",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kaij",
+        "parent_municipality_local": "Kaij",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.4761,
+        "perimeter_km": 3.2726,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802836",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Kaij",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.072254,
+              18.711092
+            ],
+            [
+              76.07234,
+              18.711227
+            ],
+            [
+              76.072455,
+              18.711285
+            ],
+            [
+              76.072809,
+              18.711285
+            ],
+            [
+              76.073059,
+              18.711222
+            ],
+            [
+              76.073332,
+              18.711092
+            ],
+            [
+              76.073563,
+              18.711019
+            ],
+            [
+              76.073826,
+              18.711001
+            ],
+            [
+              76.073973,
+              18.711024
+            ],
+            [
+              76.074073,
+              18.711237
+            ],
+            [
+              76.074255,
+              18.711344
+            ],
+            [
+              76.074496,
+              18.711293
+            ],
+            [
+              76.074647,
+              18.711293
+            ],
+            [
+              76.074722,
+              18.711341
+            ],
+            [
+              76.07484,
+              18.710932
+            ],
+            [
+              76.075315,
+              18.709233
+            ],
+            [
+              76.076336,
+              18.709191
+            ],
+            [
+              76.080963,
+              18.70928
+            ],
+            [
+              76.082275,
+              18.711748
+            ],
+            [
+              76.082634,
+              18.71363
+            ],
+            [
+              76.081395,
+              18.713712
+            ],
+            [
+              76.074808,
+              18.713884
+            ],
+            [
+              76.073526,
+              18.71392
+            ],
+            [
+              76.072345,
+              18.713955
+            ],
+            [
+              76.07157,
+              18.713973
+            ],
+            [
+              76.071617,
+              18.713659
+            ],
+            [
+              76.071656,
+              18.713529
+            ],
+            [
+              76.071546,
+              18.713402
+            ],
+            [
+              76.071463,
+              18.713444
+            ],
+            [
+              76.071294,
+              18.712858
+            ],
+            [
+              76.071117,
+              18.712413
+            ],
+            [
+              76.071146,
+              18.712401
+            ],
+            [
+              76.071771,
+              18.712238
+            ],
+            [
+              76.072222,
+              18.712134
+            ],
+            [
+              76.072152,
+              18.711811
+            ],
+            [
+              76.072072,
+              18.711606
+            ],
+            [
+              76.072074,
+              18.711273
+            ],
+            [
+              76.072093,
+              18.711102
+            ],
+            [
+              76.072254,
+              18.711092
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Azispura, Balaji Mandir",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kaij",
+        "parent_municipality_local": "Kaij",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0778,
+        "perimeter_km": 1.1765,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802836",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Kaij",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.072254,
+              18.711092
+            ],
+            [
+              76.07226,
+              18.710224
+            ],
+            [
+              76.072418,
+              18.710201
+            ],
+            [
+              76.072421,
+              18.710086
+            ],
+            [
+              76.072439,
+              18.710003
+            ],
+            [
+              76.072463,
+              18.709896
+            ],
+            [
+              76.072461,
+              18.709802
+            ],
+            [
+              76.072445,
+              18.70969
+            ],
+            [
+              76.072379,
+              18.708855
+            ],
+            [
+              76.072549,
+              18.708834
+            ],
+            [
+              76.073692,
+              18.708687
+            ],
+            [
+              76.07525,
+              18.708465
+            ],
+            [
+              76.075148,
+              18.709373
+            ],
+            [
+              76.075048,
+              18.709826
+            ],
+            [
+              76.074945,
+              18.710137
+            ],
+            [
+              76.074789,
+              18.71081
+            ],
+            [
+              76.074647,
+              18.711293
+            ],
+            [
+              76.074513,
+              18.711296
+            ],
+            [
+              76.074255,
+              18.711344
+            ],
+            [
+              76.074073,
+              18.711237
+            ],
+            [
+              76.073973,
+              18.711024
+            ],
+            [
+              76.073826,
+              18.711001
+            ],
+            [
+              76.073563,
+              18.711019
+            ],
+            [
+              76.073367,
+              18.711082
+            ],
+            [
+              76.073193,
+              18.711161
+            ],
+            [
+              76.073045,
+              18.711237
+            ],
+            [
+              76.072852,
+              18.711278
+            ],
+            [
+              76.072769,
+              18.711291
+            ],
+            [
+              76.072673,
+              18.711291
+            ],
+            [
+              76.072509,
+              18.711275
+            ],
+            [
+              76.072431,
+              18.711275
+            ],
+            [
+              76.07234,
+              18.711227
+            ],
+            [
+              76.072254,
+              18.711092
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Siddharth Nagar, Gund Galli",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kaij",
+        "parent_municipality_local": "Kaij",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0485,
+        "perimeter_km": 1.0728,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802836",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Kaij",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.069824,
+              18.710881
+            ],
+            [
+              76.069961,
+              18.710841
+            ],
+            [
+              76.070082,
+              18.710782
+            ],
+            [
+              76.070103,
+              18.71066
+            ],
+            [
+              76.070108,
+              18.710554
+            ],
+            [
+              76.070436,
+              18.710518
+            ],
+            [
+              76.070669,
+              18.710478
+            ],
+            [
+              76.070656,
+              18.710371
+            ],
+            [
+              76.070605,
+              18.710168
+            ],
+            [
+              76.070664,
+              18.710043
+            ],
+            [
+              76.070776,
+              18.709959
+            ],
+            [
+              76.070991,
+              18.70984
+            ],
+            [
+              76.071278,
+              18.709733
+            ],
+            [
+              76.071425,
+              18.709713
+            ],
+            [
+              76.071522,
+              18.709789
+            ],
+            [
+              76.071656,
+              18.709771
+            ],
+            [
+              76.071773,
+              18.709757
+            ],
+            [
+              76.07179,
+              18.709553
+            ],
+            [
+              76.072422,
+              18.709468
+            ],
+            [
+              76.072445,
+              18.70969
+            ],
+            [
+              76.072461,
+              18.709802
+            ],
+            [
+              76.072463,
+              18.709896
+            ],
+            [
+              76.072439,
+              18.710003
+            ],
+            [
+              76.072421,
+              18.710104
+            ],
+            [
+              76.072418,
+              18.710201
+            ],
+            [
+              76.07226,
+              18.710224
+            ],
+            [
+              76.072262,
+              18.710483
+            ],
+            [
+              76.072254,
+              18.711092
+            ],
+            [
+              76.072093,
+              18.711102
+            ],
+            [
+              76.072074,
+              18.711273
+            ],
+            [
+              76.072072,
+              18.711606
+            ],
+            [
+              76.072152,
+              18.711811
+            ],
+            [
+              76.072222,
+              18.712134
+            ],
+            [
+              76.071146,
+              18.712401
+            ],
+            [
+              76.070991,
+              18.712091
+            ],
+            [
+              76.070859,
+              18.711595
+            ],
+            [
+              76.070833,
+              18.711308
+            ],
+            [
+              76.070232,
+              18.711044
+            ],
+            [
+              76.069824,
+              18.710881
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Bhim Nagar, Shanti Nagar, Khureshi",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kaij",
+        "parent_municipality_local": "Kaij",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0884,
+        "perimeter_km": 1.4806,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802836",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Kaij",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.069824,
+              18.710881
+            ],
+            [
+              76.069341,
+              18.711209
+            ],
+            [
+              76.068735,
+              18.711603
+            ],
+            [
+              76.068649,
+              18.71142
+            ],
+            [
+              76.068588,
+              18.711169
+            ],
+            [
+              76.068445,
+              18.710795
+            ],
+            [
+              76.068934,
+              18.710612
+            ],
+            [
+              76.068924,
+              18.71053
+            ],
+            [
+              76.068862,
+              18.710478
+            ],
+            [
+              76.068522,
+              18.710207
+            ],
+            [
+              76.068335,
+              18.710103
+            ],
+            [
+              76.068219,
+              18.709923
+            ],
+            [
+              76.067963,
+              18.70952
+            ],
+            [
+              76.067442,
+              18.708868
+            ],
+            [
+              76.067703,
+              18.70891
+            ],
+            [
+              76.067932,
+              18.708738
+            ],
+            [
+              76.068551,
+              18.708577
+            ],
+            [
+              76.06929,
+              18.708504
+            ],
+            [
+              76.069706,
+              18.708448
+            ],
+            [
+              76.070109,
+              18.708594
+            ],
+            [
+              76.070528,
+              18.7087
+            ],
+            [
+              76.070948,
+              18.708495
+            ],
+            [
+              76.071283,
+              18.70842
+            ],
+            [
+              76.071771,
+              18.70829
+            ],
+            [
+              76.071821,
+              18.709463
+            ],
+            [
+              76.07179,
+              18.709553
+            ],
+            [
+              76.071773,
+              18.709757
+            ],
+            [
+              76.071616,
+              18.709774
+            ],
+            [
+              76.071581,
+              18.709786
+            ],
+            [
+              76.071522,
+              18.709789
+            ],
+            [
+              76.071425,
+              18.709713
+            ],
+            [
+              76.071278,
+              18.709733
+            ],
+            [
+              76.070975,
+              18.709847
+            ],
+            [
+              76.070664,
+              18.710043
+            ],
+            [
+              76.070605,
+              18.710168
+            ],
+            [
+              76.070669,
+              18.710478
+            ],
+            [
+              76.070108,
+              18.710554
+            ],
+            [
+              76.070103,
+              18.71066
+            ],
+            [
+              76.070082,
+              18.710782
+            ],
+            [
+              76.069824,
+              18.710881
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "Rojja Mohlla,Noorjaha Vidyalay",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kaij",
+        "parent_municipality_local": "Kaij",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2763,
+        "perimeter_km": 2.4861,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802836",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Kaij",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.064749,
+              18.712317
+            ],
+            [
+              76.063628,
+              18.70734
+            ],
+            [
+              76.062795,
+              18.703461
+            ],
+            [
+              76.063456,
+              18.703107
+            ],
+            [
+              76.0641,
+              18.702877
+            ],
+            [
+              76.064402,
+              18.702903
+            ],
+            [
+              76.064665,
+              18.70344
+            ],
+            [
+              76.064981,
+              18.703915
+            ],
+            [
+              76.065383,
+              18.704621
+            ],
+            [
+              76.066069,
+              18.705851
+            ],
+            [
+              76.066815,
+              18.706842
+            ],
+            [
+              76.066879,
+              18.709002
+            ],
+            [
+              76.066863,
+              18.709962
+            ],
+            [
+              76.06689,
+              18.710577
+            ],
+            [
+              76.066887,
+              18.711021
+            ],
+            [
+              76.066852,
+              18.71123
+            ],
+            [
+              76.067005,
+              18.711773
+            ],
+            [
+              76.066691,
+              18.711827
+            ],
+            [
+              76.065994,
+              18.711984
+            ],
+            [
+              76.064749,
+              18.712317
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

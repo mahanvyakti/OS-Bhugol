@@ -20,7 +20,10 @@
         "author": "MC Nanded Waghala",
         "source_url": "https://www.google.com/maps/d/viewer?mid=1_8SZuP7IvR3SbZuBo75ICCO2JWaXeb8",
         "created_date": "2026-01-20",
-        "data_year": 2025
+        "data_year": 2025,
+        "name": "Ward01",
+        "area_sq_km": 3.542,
+        "perimeter_km": 8.484
       },
       "geometry": {
         "type": "Polygon",
@@ -304,7 +307,10 @@
         "author": "MC Nanded Waghala",
         "source_url": "https://www.google.com/maps/d/viewer?mid=1_8SZuP7IvR3SbZuBo75ICCO2JWaXeb8",
         "created_date": "2026-01-20",
-        "data_year": 2025
+        "data_year": 2025,
+        "name": "Ward02",
+        "area_sq_km": 5.9321,
+        "perimeter_km": 12.5475
       },
       "geometry": {
         "type": "Polygon",
@@ -724,7 +730,10 @@
         "author": "MC Nanded Waghala",
         "source_url": "https://www.google.com/maps/d/viewer?mid=1_8SZuP7IvR3SbZuBo75ICCO2JWaXeb8",
         "created_date": "2026-01-20",
-        "data_year": 2025
+        "data_year": 2025,
+        "name": "Ward03",
+        "area_sq_km": 8.4242,
+        "perimeter_km": 16.6739
       },
       "geometry": {
         "type": "Polygon",
@@ -1216,7 +1225,10 @@
         "author": "MC Nanded Waghala",
         "source_url": "https://www.google.com/maps/d/viewer?mid=1_8SZuP7IvR3SbZuBo75ICCO2JWaXeb8",
         "created_date": "2026-01-20",
-        "data_year": 2025
+        "data_year": 2025,
+        "name": "Ward04",
+        "area_sq_km": 1.3655,
+        "perimeter_km": 5.2288
       },
       "geometry": {
         "type": "Polygon",
@@ -1336,7 +1348,10 @@
         "author": "MC Nanded Waghala",
         "source_url": "https://www.google.com/maps/d/viewer?mid=1_8SZuP7IvR3SbZuBo75ICCO2JWaXeb8",
         "created_date": "2026-01-20",
-        "data_year": 2025
+        "data_year": 2025,
+        "name": "Ward05",
+        "area_sq_km": 1.0883,
+        "perimeter_km": 4.6694
       },
       "geometry": {
         "type": "Polygon",
@@ -1700,7 +1715,10 @@
         "author": "MC Nanded Waghala",
         "source_url": "https://www.google.com/maps/d/viewer?mid=1_8SZuP7IvR3SbZuBo75ICCO2JWaXeb8",
         "created_date": "2026-01-20",
-        "data_year": 2025
+        "data_year": 2025,
+        "name": "Ward06",
+        "area_sq_km": 2.3373,
+        "perimeter_km": 7.2756
       },
       "geometry": {
         "type": "Polygon",
@@ -2012,7 +2030,10 @@
         "author": "MC Nanded Waghala",
         "source_url": "https://www.google.com/maps/d/viewer?mid=1_8SZuP7IvR3SbZuBo75ICCO2JWaXeb8",
         "created_date": "2026-01-20",
-        "data_year": 2025
+        "data_year": 2025,
+        "name": "Ward07",
+        "area_sq_km": 1.1476,
+        "perimeter_km": 6.4875
       },
       "geometry": {
         "type": "Polygon",
@@ -2584,7 +2605,10 @@
         "author": "MC Nanded Waghala",
         "source_url": "https://www.google.com/maps/d/viewer?mid=1_8SZuP7IvR3SbZuBo75ICCO2JWaXeb8",
         "created_date": "2026-01-20",
-        "data_year": 2025
+        "data_year": 2025,
+        "name": "Ward08",
+        "area_sq_km": 1.7737,
+        "perimeter_km": 8.568
       },
       "geometry": {
         "type": "Polygon",
@@ -3256,7 +3280,10 @@
         "author": "MC Nanded Waghala",
         "source_url": "https://www.google.com/maps/d/viewer?mid=1_8SZuP7IvR3SbZuBo75ICCO2JWaXeb8",
         "created_date": "2026-01-20",
-        "data_year": 2025
+        "data_year": 2025,
+        "name": "Ward09",
+        "area_sq_km": 1.0415,
+        "perimeter_km": 4.4963
       },
       "geometry": {
         "type": "Polygon",
@@ -3592,7 +3619,10 @@
         "author": "MC Nanded Waghala",
         "source_url": "https://www.google.com/maps/d/viewer?mid=1_8SZuP7IvR3SbZuBo75ICCO2JWaXeb8",
         "created_date": "2026-01-20",
-        "data_year": 2025
+        "data_year": 2025,
+        "name": "Ward10",
+        "area_sq_km": 1.2751,
+        "perimeter_km": 4.8287
       },
       "geometry": {
         "type": "Polygon",
@@ -3772,7 +3802,10 @@
         "author": "MC Nanded Waghala",
         "source_url": "https://www.google.com/maps/d/viewer?mid=1_8SZuP7IvR3SbZuBo75ICCO2JWaXeb8",
         "created_date": "2026-01-20",
-        "data_year": 2025
+        "data_year": 2025,
+        "name": "Ward11",
+        "area_sq_km": 3.5175,
+        "perimeter_km": 8.8736
       },
       "geometry": {
         "type": "Polygon",
@@ -4004,7 +4037,10 @@
         "author": "MC Nanded Waghala",
         "source_url": "https://www.google.com/maps/d/viewer?mid=1_8SZuP7IvR3SbZuBo75ICCO2JWaXeb8",
         "created_date": "2026-01-20",
-        "data_year": 2025
+        "data_year": 2025,
+        "name": "Ward12",
+        "area_sq_km": 2.3194,
+        "perimeter_km": 6.9363
       },
       "geometry": {
         "type": "Polygon",
@@ -4252,7 +4288,10 @@
         "author": "MC Nanded Waghala",
         "source_url": "https://www.google.com/maps/d/viewer?mid=1_8SZuP7IvR3SbZuBo75ICCO2JWaXeb8",
         "created_date": "2026-01-20",
-        "data_year": 2025
+        "data_year": 2025,
+        "name": "Ward13",
+        "area_sq_km": 0.6383,
+        "perimeter_km": 3.9213
       },
       "geometry": {
         "type": "Polygon",
@@ -4668,7 +4707,10 @@
         "author": "MC Nanded Waghala",
         "source_url": "https://www.google.com/maps/d/viewer?mid=1_8SZuP7IvR3SbZuBo75ICCO2JWaXeb8",
         "created_date": "2026-01-20",
-        "data_year": 2025
+        "data_year": 2025,
+        "name": "Ward14",
+        "area_sq_km": 0.7053,
+        "perimeter_km": 3.9034
       },
       "geometry": {
         "type": "Polygon",
@@ -4948,7 +4990,10 @@
         "author": "MC Nanded Waghala",
         "source_url": "https://www.google.com/maps/d/viewer?mid=1_8SZuP7IvR3SbZuBo75ICCO2JWaXeb8",
         "created_date": "2026-01-20",
-        "data_year": 2025
+        "data_year": 2025,
+        "name": "Ward15",
+        "area_sq_km": 0.5322,
+        "perimeter_km": 3.3452
       },
       "geometry": {
         "type": "Polygon",
@@ -5284,7 +5329,10 @@
         "author": "MC Nanded Waghala",
         "source_url": "https://www.google.com/maps/d/viewer?mid=1_8SZuP7IvR3SbZuBo75ICCO2JWaXeb8",
         "created_date": "2026-01-20",
-        "data_year": 2025
+        "data_year": 2025,
+        "name": "Ward16",
+        "area_sq_km": 1.4663,
+        "perimeter_km": 6.2997
       },
       "geometry": {
         "type": "Polygon",
@@ -5628,7 +5676,10 @@
         "author": "MC Nanded Waghala",
         "source_url": "https://www.google.com/maps/d/viewer?mid=1_8SZuP7IvR3SbZuBo75ICCO2JWaXeb8",
         "created_date": "2026-01-20",
-        "data_year": 2025
+        "data_year": 2025,
+        "name": "Ward17",
+        "area_sq_km": 1.9085,
+        "perimeter_km": 6.9761
       },
       "geometry": {
         "type": "Polygon",
@@ -6012,7 +6063,10 @@
         "author": "MC Nanded Waghala",
         "source_url": "https://www.google.com/maps/d/viewer?mid=1_8SZuP7IvR3SbZuBo75ICCO2JWaXeb8",
         "created_date": "2026-01-20",
-        "data_year": 2025
+        "data_year": 2025,
+        "name": "Ward18",
+        "area_sq_km": 1.851,
+        "perimeter_km": 6.5671
       },
       "geometry": {
         "type": "Polygon",
@@ -6420,7 +6474,10 @@
         "author": "MC Nanded Waghala",
         "source_url": "https://www.google.com/maps/d/viewer?mid=1_8SZuP7IvR3SbZuBo75ICCO2JWaXeb8",
         "created_date": "2026-01-20",
-        "data_year": 2025
+        "data_year": 2025,
+        "name": "Ward19",
+        "area_sq_km": 14.3992,
+        "perimeter_km": 16.721
       },
       "geometry": {
         "type": "Polygon",
@@ -6832,7 +6889,10 @@
         "author": "MC Nanded Waghala",
         "source_url": "https://www.google.com/maps/d/viewer?mid=1_8SZuP7IvR3SbZuBo75ICCO2JWaXeb8",
         "created_date": "2026-01-20",
-        "data_year": 2025
+        "data_year": 2025,
+        "name": "Ward20",
+        "area_sq_km": 8.1798,
+        "perimeter_km": 12.5943
       },
       "geometry": {
         "type": "Polygon",

@@ -1,0 +1,2993 @@
+{
+  "type": "FeatureCollection",
+  "name": "Sindkkedraja Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Ward 1",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sindkkedraja",
+        "parent_municipality_local": "Sindkkedraja",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 9.5933,
+        "perimeter_km": 15.7494,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802671",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Sindkkedraja",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.109163,
+              19.957982
+            ],
+            [
+              76.109767,
+              19.957707
+            ],
+            [
+              76.110681,
+              19.957924
+            ],
+            [
+              76.114198,
+              19.957899
+            ],
+            [
+              76.116309,
+              19.957601
+            ],
+            [
+              76.119088,
+              19.957498
+            ],
+            [
+              76.119085,
+              19.957607
+            ],
+            [
+              76.120882,
+              19.957556
+            ],
+            [
+              76.124312,
+              19.95741
+            ],
+            [
+              76.127076,
+              19.955696
+            ],
+            [
+              76.12971,
+              19.956056
+            ],
+            [
+              76.132223,
+              19.956363
+            ],
+            [
+              76.133924,
+              19.957174
+            ],
+            [
+              76.137635,
+              19.9587
+            ],
+            [
+              76.142165,
+              19.960727
+            ],
+            [
+              76.145955,
+              19.963063
+            ],
+            [
+              76.150008,
+              19.964824
+            ],
+            [
+              76.156812,
+              19.966762
+            ],
+            [
+              76.161849,
+              19.967105
+            ],
+            [
+              76.165837,
+              19.967755
+            ],
+            [
+              76.166056,
+              19.973801
+            ],
+            [
+              76.162872,
+              19.975443
+            ],
+            [
+              76.15935,
+              19.97549
+            ],
+            [
+              76.157574,
+              19.974371
+            ],
+            [
+              76.154957,
+              19.974013
+            ],
+            [
+              76.153152,
+              19.975565
+            ],
+            [
+              76.152222,
+              19.976613
+            ],
+            [
+              76.151209,
+              19.977729
+            ],
+            [
+              76.148511,
+              19.978626
+            ],
+            [
+              76.144735,
+              19.975716
+            ],
+            [
+              76.142752,
+              19.974873
+            ],
+            [
+              76.141221,
+              19.974698
+            ],
+            [
+              76.138574,
+              19.975182
+            ],
+            [
+              76.133095,
+              19.975707
+            ],
+            [
+              76.129612,
+              19.975878
+            ],
+            [
+              76.129197,
+              19.979406
+            ],
+            [
+              76.122536,
+              19.976685
+            ],
+            [
+              76.113544,
+              19.970993
+            ],
+            [
+              76.1095,
+              19.965809
+            ],
+            [
+              76.103697,
+              19.958913
+            ],
+            [
+              76.109163,
+              19.957982
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Ward 2",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sindkkedraja",
+        "parent_municipality_local": "Sindkkedraja",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 6.6376,
+        "perimeter_km": 11.0619,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802671",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Sindkkedraja",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.137968,
+              19.948647
+            ],
+            [
+              76.14006,
+              19.948077
+            ],
+            [
+              76.146994,
+              19.945998
+            ],
+            [
+              76.155562,
+              19.942502
+            ],
+            [
+              76.159065,
+              19.943705
+            ],
+            [
+              76.161081,
+              19.945523
+            ],
+            [
+              76.165488,
+              19.952501
+            ],
+            [
+              76.165596,
+              19.954614
+            ],
+            [
+              76.166639,
+              19.959898
+            ],
+            [
+              76.166531,
+              19.960598
+            ],
+            [
+              76.166349,
+              19.961164
+            ],
+            [
+              76.166504,
+              19.962496
+            ],
+            [
+              76.166548,
+              19.963501
+            ],
+            [
+              76.166682,
+              19.96426
+            ],
+            [
+              76.166295,
+              19.964659
+            ],
+            [
+              76.16618,
+              19.96523
+            ],
+            [
+              76.165849,
+              19.965928
+            ],
+            [
+              76.16623,
+              19.966476
+            ],
+            [
+              76.165809,
+              19.967527
+            ],
+            [
+              76.161585,
+              19.966851
+            ],
+            [
+              76.156776,
+              19.966499
+            ],
+            [
+              76.149329,
+              19.964304
+            ],
+            [
+              76.145387,
+              19.96247
+            ],
+            [
+              76.141592,
+              19.960142
+            ],
+            [
+              76.138648,
+              19.95881
+            ],
+            [
+              76.13638,
+              19.957814
+            ],
+            [
+              76.132921,
+              19.956378
+            ],
+            [
+              76.131075,
+              19.955943
+            ],
+            [
+              76.128083,
+              19.955566
+            ],
+            [
+              76.128129,
+              19.954965
+            ],
+            [
+              76.128718,
+              19.954574
+            ],
+            [
+              76.129019,
+              19.954259
+            ],
+            [
+              76.129518,
+              19.954026
+            ],
+            [
+              76.129423,
+              19.953721
+            ],
+            [
+              76.130432,
+              19.953244
+            ],
+            [
+              76.130032,
+              19.95207
+            ],
+            [
+              76.130497,
+              19.951905
+            ],
+            [
+              76.130045,
+              19.950944
+            ],
+            [
+              76.137968,
+              19.948647
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Ward 3",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sindkkedraja",
+        "parent_municipality_local": "Sindkkedraja",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0256,
+        "perimeter_km": 0.8049,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802671",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Sindkkedraja",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.130146,
+              19.951279
+            ],
+            [
+              76.130424,
+              19.951874
+            ],
+            [
+              76.129992,
+              19.95205
+            ],
+            [
+              76.130204,
+              19.952726
+            ],
+            [
+              76.130353,
+              19.953217
+            ],
+            [
+              76.130231,
+              19.953276
+            ],
+            [
+              76.129851,
+              19.953304
+            ],
+            [
+              76.129859,
+              19.952923
+            ],
+            [
+              76.129773,
+              19.95291
+            ],
+            [
+              76.129713,
+              19.952728
+            ],
+            [
+              76.129542,
+              19.952741
+            ],
+            [
+              76.12945,
+              19.952513
+            ],
+            [
+              76.129297,
+              19.95252
+            ],
+            [
+              76.129254,
+              19.952414
+            ],
+            [
+              76.12901,
+              19.952405
+            ],
+            [
+              76.129003,
+              19.95228
+            ],
+            [
+              76.128938,
+              19.952283
+            ],
+            [
+              76.12893,
+              19.95213
+            ],
+            [
+              76.128874,
+              19.952108
+            ],
+            [
+              76.12883,
+              19.952008
+            ],
+            [
+              76.128792,
+              19.951706
+            ],
+            [
+              76.128777,
+              19.951477
+            ],
+            [
+              76.12916,
+              19.951419
+            ],
+            [
+              76.129238,
+              19.951316
+            ],
+            [
+              76.129284,
+              19.951181
+            ],
+            [
+              76.129335,
+              19.951056
+            ],
+            [
+              76.129309,
+              19.950967
+            ],
+            [
+              76.129381,
+              19.950941
+            ],
+            [
+              76.129987,
+              19.950937
+            ],
+            [
+              76.130146,
+              19.951279
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Ward 4",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sindkkedraja",
+        "parent_municipality_local": "Sindkkedraja",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0272,
+        "perimeter_km": 0.8021,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802671",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Sindkkedraja",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.128809,
+              19.952041
+            ],
+            [
+              76.128868,
+              19.952127
+            ],
+            [
+              76.128912,
+              19.952154
+            ],
+            [
+              76.128924,
+              19.9523
+            ],
+            [
+              76.128987,
+              19.952304
+            ],
+            [
+              76.128993,
+              19.952425
+            ],
+            [
+              76.129228,
+              19.952436
+            ],
+            [
+              76.129283,
+              19.952544
+            ],
+            [
+              76.12943,
+              19.952541
+            ],
+            [
+              76.129532,
+              19.952756
+            ],
+            [
+              76.129697,
+              19.95277
+            ],
+            [
+              76.12975,
+              19.952931
+            ],
+            [
+              76.129824,
+              19.952945
+            ],
+            [
+              76.129834,
+              19.953325
+            ],
+            [
+              76.130221,
+              19.953303
+            ],
+            [
+              76.129387,
+              19.953708
+            ],
+            [
+              76.128107,
+              19.954334
+            ],
+            [
+              76.128072,
+              19.953469
+            ],
+            [
+              76.128367,
+              19.953316
+            ],
+            [
+              76.128297,
+              19.952548
+            ],
+            [
+              76.128586,
+              19.952249
+            ],
+            [
+              76.128707,
+              19.952118
+            ],
+            [
+              76.128809,
+              19.952041
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Ward 5",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sindkkedraja",
+        "parent_municipality_local": "Sindkkedraja",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0474,
+        "perimeter_km": 1.3671,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802671",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Sindkkedraja",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.128013,
+              19.955669
+            ],
+            [
+              76.127091,
+              19.955547
+            ],
+            [
+              76.124977,
+              19.95683
+            ],
+            [
+              76.124796,
+              19.956539
+            ],
+            [
+              76.124716,
+              19.956153
+            ],
+            [
+              76.124662,
+              19.955521
+            ],
+            [
+              76.125707,
+              19.955374
+            ],
+            [
+              76.125741,
+              19.954955
+            ],
+            [
+              76.127062,
+              19.954892
+            ],
+            [
+              76.128121,
+              19.954364
+            ],
+            [
+              76.129367,
+              19.953758
+            ],
+            [
+              76.129459,
+              19.95399
+            ],
+            [
+              76.12899,
+              19.954231
+            ],
+            [
+              76.128746,
+              19.954503
+            ],
+            [
+              76.128096,
+              19.954929
+            ],
+            [
+              76.128013,
+              19.955669
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Ward 6",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sindkkedraja",
+        "parent_municipality_local": "Sindkkedraja",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0434,
+        "perimeter_km": 0.8817,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802671",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Sindkkedraja",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.128068,
+              19.954323
+            ],
+            [
+              76.127066,
+              19.954847
+            ],
+            [
+              76.126813,
+              19.954863
+            ],
+            [
+              76.125742,
+              19.954911
+            ],
+            [
+              76.125717,
+              19.954315
+            ],
+            [
+              76.125636,
+              19.953979
+            ],
+            [
+              76.125356,
+              19.953222
+            ],
+            [
+              76.125881,
+              19.953173
+            ],
+            [
+              76.125868,
+              19.953297
+            ],
+            [
+              76.126253,
+              19.953356
+            ],
+            [
+              76.126622,
+              19.953187
+            ],
+            [
+              76.126649,
+              19.953105
+            ],
+            [
+              76.12737,
+              19.953125
+            ],
+            [
+              76.127382,
+              19.953181
+            ],
+            [
+              76.127685,
+              19.953202
+            ],
+            [
+              76.127696,
+              19.953326
+            ],
+            [
+              76.128014,
+              19.953357
+            ],
+            [
+              76.128068,
+              19.954323
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Ward 7",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sindkkedraja",
+        "parent_municipality_local": "Sindkkedraja",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0308,
+        "perimeter_km": 0.8065,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802671",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Sindkkedraja",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.125126,
+              19.954178
+            ],
+            [
+              76.124794,
+              19.954319
+            ],
+            [
+              76.124452,
+              19.954347
+            ],
+            [
+              76.1244,
+              19.953905
+            ],
+            [
+              76.12437,
+              19.953409
+            ],
+            [
+              76.124284,
+              19.952926
+            ],
+            [
+              76.124261,
+              19.952688
+            ],
+            [
+              76.124203,
+              19.952178
+            ],
+            [
+              76.124152,
+              19.951593
+            ],
+            [
+              76.124254,
+              19.951498
+            ],
+            [
+              76.124491,
+              19.951509
+            ],
+            [
+              76.124724,
+              19.951547
+            ],
+            [
+              76.124921,
+              19.951643
+            ],
+            [
+              76.125009,
+              19.951709
+            ],
+            [
+              76.125067,
+              19.9519
+            ],
+            [
+              76.125151,
+              19.952309
+            ],
+            [
+              76.125228,
+              19.952783
+            ],
+            [
+              76.125322,
+              19.953214
+            ],
+            [
+              76.125477,
+              19.953641
+            ],
+            [
+              76.125629,
+              19.954096
+            ],
+            [
+              76.125126,
+              19.954178
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Ward 8",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sindkkedraja",
+        "parent_municipality_local": "Sindkkedraja",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0248,
+        "perimeter_km": 0.6835,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802671",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Sindkkedraja",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.125642,
+              19.95412
+            ],
+            [
+              76.125696,
+              19.95431
+            ],
+            [
+              76.125723,
+              19.954922
+            ],
+            [
+              76.125676,
+              19.95531
+            ],
+            [
+              76.124669,
+              19.955483
+            ],
+            [
+              76.123634,
+              19.955691
+            ],
+            [
+              76.123665,
+              19.954957
+            ],
+            [
+              76.123913,
+              19.954915
+            ],
+            [
+              76.124022,
+              19.954786
+            ],
+            [
+              76.124122,
+              19.954751
+            ],
+            [
+              76.124133,
+              19.954559
+            ],
+            [
+              76.124452,
+              19.954503
+            ],
+            [
+              76.124459,
+              19.954396
+            ],
+            [
+              76.124816,
+              19.954355
+            ],
+            [
+              76.125149,
+              19.954208
+            ],
+            [
+              76.125642,
+              19.95412
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Ward 9",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sindkkedraja",
+        "parent_municipality_local": "Sindkkedraja",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.8333,
+        "perimeter_km": 6.1289,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802671",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Sindkkedraja",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.123559,
+              19.955751
+            ],
+            [
+              76.124582,
+              19.955596
+            ],
+            [
+              76.124705,
+              19.95646
+            ],
+            [
+              76.124904,
+              19.956876
+            ],
+            [
+              76.124289,
+              19.957246
+            ],
+            [
+              76.123605,
+              19.957343
+            ],
+            [
+              76.122433,
+              19.957373
+            ],
+            [
+              76.119323,
+              19.957426
+            ],
+            [
+              76.116245,
+              19.957488
+            ],
+            [
+              76.114467,
+              19.957728
+            ],
+            [
+              76.11413,
+              19.957597
+            ],
+            [
+              76.113863,
+              19.957725
+            ],
+            [
+              76.113204,
+              19.957674
+            ],
+            [
+              76.112541,
+              19.95755
+            ],
+            [
+              76.110895,
+              19.957667
+            ],
+            [
+              76.110275,
+              19.957431
+            ],
+            [
+              76.109962,
+              19.957393
+            ],
+            [
+              76.107864,
+              19.957973
+            ],
+            [
+              76.10358,
+              19.958679
+            ],
+            [
+              76.100294,
+              19.954814
+            ],
+            [
+              76.101966,
+              19.954377
+            ],
+            [
+              76.10284,
+              19.95447
+            ],
+            [
+              76.103036,
+              19.954515
+            ],
+            [
+              76.104468,
+              19.954356
+            ],
+            [
+              76.10479,
+              19.954069
+            ],
+            [
+              76.105157,
+              19.95418
+            ],
+            [
+              76.105212,
+              19.95446
+            ],
+            [
+              76.106692,
+              19.954489
+            ],
+            [
+              76.106917,
+              19.954278
+            ],
+            [
+              76.107745,
+              19.954416
+            ],
+            [
+              76.10851,
+              19.954853
+            ],
+            [
+              76.109376,
+              19.954865
+            ],
+            [
+              76.109455,
+              19.955367
+            ],
+            [
+              76.1096,
+              19.955739
+            ],
+            [
+              76.109883,
+              19.956
+            ],
+            [
+              76.110459,
+              19.956244
+            ],
+            [
+              76.111574,
+              19.955964
+            ],
+            [
+              76.112395,
+              19.955163
+            ],
+            [
+              76.113454,
+              19.954455
+            ],
+            [
+              76.114011,
+              19.954007
+            ],
+            [
+              76.114497,
+              19.954154
+            ],
+            [
+              76.114757,
+              19.954026
+            ],
+            [
+              76.115128,
+              19.954064
+            ],
+            [
+              76.116679,
+              19.953201
+            ],
+            [
+              76.117008,
+              19.953862
+            ],
+            [
+              76.118696,
+              19.953276
+            ],
+            [
+              76.120615,
+              19.952937
+            ],
+            [
+              76.120767,
+              19.954413
+            ],
+            [
+              76.120933,
+              19.955094
+            ],
+            [
+              76.121273,
+              19.955874
+            ],
+            [
+              76.123559,
+              19.955751
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Ward 10",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sindkkedraja",
+        "parent_municipality_local": "Sindkkedraja",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1095,
+        "perimeter_km": 1.4497,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802671",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Sindkkedraja",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.124346,
+              19.953866
+            ],
+            [
+              76.124425,
+              19.95447
+            ],
+            [
+              76.124113,
+              19.954528
+            ],
+            [
+              76.124083,
+              19.954713
+            ],
+            [
+              76.123979,
+              19.95476
+            ],
+            [
+              76.123896,
+              19.954863
+            ],
+            [
+              76.12363,
+              19.954924
+            ],
+            [
+              76.123565,
+              19.955616
+            ],
+            [
+              76.121335,
+              19.955795
+            ],
+            [
+              76.120991,
+              19.955067
+            ],
+            [
+              76.120816,
+              19.954375
+            ],
+            [
+              76.120665,
+              19.952931
+            ],
+            [
+              76.120695,
+              19.952654
+            ],
+            [
+              76.121323,
+              19.952678
+            ],
+            [
+              76.121354,
+              19.952766
+            ],
+            [
+              76.12174,
+              19.952753
+            ],
+            [
+              76.121721,
+              19.952441
+            ],
+            [
+              76.122989,
+              19.95246
+            ],
+            [
+              76.123214,
+              19.952368
+            ],
+            [
+              76.123676,
+              19.952434
+            ],
+            [
+              76.123642,
+              19.953976
+            ],
+            [
+              76.124346,
+              19.953866
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Ward 11",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sindkkedraja",
+        "parent_municipality_local": "Sindkkedraja",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0769,
+        "perimeter_km": 1.7812,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802671",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Sindkkedraja",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.124352,
+              19.953832
+            ],
+            [
+              76.12367,
+              19.953928
+            ],
+            [
+              76.123687,
+              19.953349
+            ],
+            [
+              76.123704,
+              19.952775
+            ],
+            [
+              76.123695,
+              19.952408
+            ],
+            [
+              76.123209,
+              19.952339
+            ],
+            [
+              76.122975,
+              19.952426
+            ],
+            [
+              76.121689,
+              19.952409
+            ],
+            [
+              76.121705,
+              19.952723
+            ],
+            [
+              76.121389,
+              19.952725
+            ],
+            [
+              76.121339,
+              19.952651
+            ],
+            [
+              76.12068,
+              19.952627
+            ],
+            [
+              76.12064,
+              19.952888
+            ],
+            [
+              76.120031,
+              19.952984
+            ],
+            [
+              76.119827,
+              19.951761
+            ],
+            [
+              76.119494,
+              19.951818
+            ],
+            [
+              76.119506,
+              19.95156
+            ],
+            [
+              76.119597,
+              19.951261
+            ],
+            [
+              76.119536,
+              19.950804
+            ],
+            [
+              76.119401,
+              19.950789
+            ],
+            [
+              76.119421,
+              19.950666
+            ],
+            [
+              76.119704,
+              19.950695
+            ],
+            [
+              76.120149,
+              19.9507
+            ],
+            [
+              76.120666,
+              19.950738
+            ],
+            [
+              76.120764,
+              19.951053
+            ],
+            [
+              76.121345,
+              19.951352
+            ],
+            [
+              76.121935,
+              19.951388
+            ],
+            [
+              76.122373,
+              19.95148
+            ],
+            [
+              76.122947,
+              19.951514
+            ],
+            [
+              76.124111,
+              19.951625
+            ],
+            [
+              76.124323,
+              19.953403
+            ],
+            [
+              76.124352,
+              19.953832
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Ward 12",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sindkkedraja",
+        "parent_municipality_local": "Sindkkedraja",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 3.501,
+        "perimeter_km": 9.1749,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802671",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Sindkkedraja",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.123014,
+              19.951431
+            ],
+            [
+              76.122384,
+              19.951443
+            ],
+            [
+              76.121985,
+              19.951353
+            ],
+            [
+              76.121372,
+              19.951306
+            ],
+            [
+              76.120834,
+              19.951028
+            ],
+            [
+              76.120698,
+              19.950704
+            ],
+            [
+              76.120081,
+              19.950657
+            ],
+            [
+              76.119761,
+              19.950659
+            ],
+            [
+              76.119416,
+              19.950636
+            ],
+            [
+              76.119367,
+              19.950797
+            ],
+            [
+              76.119502,
+              19.95084
+            ],
+            [
+              76.119552,
+              19.951246
+            ],
+            [
+              76.119474,
+              19.951536
+            ],
+            [
+              76.119457,
+              19.95185
+            ],
+            [
+              76.119788,
+              19.951818
+            ],
+            [
+              76.119953,
+              19.952974
+            ],
+            [
+              76.118707,
+              19.953217
+            ],
+            [
+              76.11705,
+              19.953752
+            ],
+            [
+              76.116749,
+              19.953126
+            ],
+            [
+              76.115134,
+              19.95398
+            ],
+            [
+              76.114784,
+              19.953975
+            ],
+            [
+              76.114503,
+              19.954068
+            ],
+            [
+              76.113996,
+              19.953922
+            ],
+            [
+              76.113478,
+              19.954355
+            ],
+            [
+              76.112933,
+              19.954711
+            ],
+            [
+              76.112352,
+              19.955105
+            ],
+            [
+              76.111552,
+              19.955877
+            ],
+            [
+              76.110501,
+              19.956157
+            ],
+            [
+              76.109968,
+              19.955961
+            ],
+            [
+              76.109681,
+              19.955675
+            ],
+            [
+              76.109541,
+              19.9553
+            ],
+            [
+              76.109457,
+              19.954833
+            ],
+            [
+              76.108545,
+              19.954778
+            ],
+            [
+              76.107777,
+              19.954338
+            ],
+            [
+              76.106918,
+              19.954188
+            ],
+            [
+              76.106684,
+              19.954411
+            ],
+            [
+              76.105286,
+              19.954407
+            ],
+            [
+              76.105212,
+              19.954128
+            ],
+            [
+              76.104781,
+              19.954006
+            ],
+            [
+              76.104436,
+              19.954281
+            ],
+            [
+              76.103038,
+              19.954481
+            ],
+            [
+              76.10199,
+              19.954312
+            ],
+            [
+              76.100264,
+              19.954712
+            ],
+            [
+              76.09954,
+              19.953925
+            ],
+            [
+              76.098886,
+              19.95313
+            ],
+            [
+              76.098016,
+              19.952057
+            ],
+            [
+              76.09726,
+              19.951126
+            ],
+            [
+              76.096368,
+              19.950147
+            ],
+            [
+              76.095544,
+              19.949241
+            ],
+            [
+              76.094538,
+              19.948179
+            ],
+            [
+              76.093361,
+              19.946849
+            ],
+            [
+              76.092139,
+              19.945362
+            ],
+            [
+              76.092147,
+              19.943501
+            ],
+            [
+              76.092182,
+              19.941912
+            ],
+            [
+              76.092193,
+              19.940853
+            ],
+            [
+              76.092235,
+              19.939116
+            ],
+            [
+              76.092288,
+              19.936937
+            ],
+            [
+              76.093861,
+              19.937835
+            ],
+            [
+              76.095645,
+              19.938774
+            ],
+            [
+              76.097026,
+              19.939217
+            ],
+            [
+              76.099241,
+              19.939854
+            ],
+            [
+              76.102291,
+              19.940695
+            ],
+            [
+              76.104902,
+              19.941264
+            ],
+            [
+              76.106762,
+              19.941753
+            ],
+            [
+              76.107245,
+              19.942094
+            ],
+            [
+              76.107401,
+              19.942877
+            ],
+            [
+              76.107686,
+              19.943432
+            ],
+            [
+              76.108103,
+              19.944001
+            ],
+            [
+              76.108918,
+              19.94419
+            ],
+            [
+              76.110295,
+              19.944181
+            ],
+            [
+              76.1119,
+              19.944268
+            ],
+            [
+              76.113803,
+              19.945214
+            ],
+            [
+              76.115287,
+              19.945968
+            ],
+            [
+              76.116087,
+              19.946568
+            ],
+            [
+              76.116738,
+              19.946881
+            ],
+            [
+              76.117672,
+              19.947175
+            ],
+            [
+              76.118326,
+              19.947346
+            ],
+            [
+              76.119283,
+              19.94773
+            ],
+            [
+              76.120045,
+              19.94845
+            ],
+            [
+              76.120885,
+              19.948987
+            ],
+            [
+              76.121732,
+              19.949551
+            ],
+            [
+              76.122358,
+              19.949987
+            ],
+            [
+              76.122982,
+              19.950328
+            ],
+            [
+              76.123014,
+              19.951431
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Ward 13",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sindkkedraja",
+        "parent_municipality_local": "Sindkkedraja",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 6.7784,
+        "perimeter_km": 11.7595,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802671",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Sindkkedraja",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.125259,
+              19.951829
+            ],
+            [
+              76.12507,
+              19.951793
+            ],
+            [
+              76.125023,
+              19.951681
+            ],
+            [
+              76.124743,
+              19.951517
+            ],
+            [
+              76.124419,
+              19.951469
+            ],
+            [
+              76.124262,
+              19.951477
+            ],
+            [
+              76.124126,
+              19.951572
+            ],
+            [
+              76.12304,
+              19.951467
+            ],
+            [
+              76.123026,
+              19.950344
+            ],
+            [
+              76.122388,
+              19.949943
+            ],
+            [
+              76.120092,
+              19.948432
+            ],
+            [
+              76.119305,
+              19.947695
+            ],
+            [
+              76.118368,
+              19.947285
+            ],
+            [
+              76.116771,
+              19.94683
+            ],
+            [
+              76.116124,
+              19.94653
+            ],
+            [
+              76.11537,
+              19.94594
+            ],
+            [
+              76.111949,
+              19.944209
+            ],
+            [
+              76.108921,
+              19.94414
+            ],
+            [
+              76.108156,
+              19.943953
+            ],
+            [
+              76.107756,
+              19.943416
+            ],
+            [
+              76.107446,
+              19.94283
+            ],
+            [
+              76.107304,
+              19.942054
+            ],
+            [
+              76.106822,
+              19.941698
+            ],
+            [
+              76.103432,
+              19.940875
+            ],
+            [
+              76.102372,
+              19.940618
+            ],
+            [
+              76.099579,
+              19.939873
+            ],
+            [
+              76.09848,
+              19.939573
+            ],
+            [
+              76.097236,
+              19.9392
+            ],
+            [
+              76.095674,
+              19.938717
+            ],
+            [
+              76.092387,
+              19.936804
+            ],
+            [
+              76.092434,
+              19.93539
+            ],
+            [
+              76.092473,
+              19.933944
+            ],
+            [
+              76.092487,
+              19.932314
+            ],
+            [
+              76.093943,
+              19.931579
+            ],
+            [
+              76.096211,
+              19.930516
+            ],
+            [
+              76.097143,
+              19.93009
+            ],
+            [
+              76.098541,
+              19.929486
+            ],
+            [
+              76.100906,
+              19.928314
+            ],
+            [
+              76.102653,
+              19.927489
+            ],
+            [
+              76.103742,
+              19.926897
+            ],
+            [
+              76.104632,
+              19.926458
+            ],
+            [
+              76.106651,
+              19.925479
+            ],
+            [
+              76.108458,
+              19.924695
+            ],
+            [
+              76.109399,
+              19.924224
+            ],
+            [
+              76.110315,
+              19.924755
+            ],
+            [
+              76.112918,
+              19.925888
+            ],
+            [
+              76.115355,
+              19.927
+            ],
+            [
+              76.116565,
+              19.927464
+            ],
+            [
+              76.117759,
+              19.927212
+            ],
+            [
+              76.11944,
+              19.926885
+            ],
+            [
+              76.120301,
+              19.926772
+            ],
+            [
+              76.121903,
+              19.926486
+            ],
+            [
+              76.12323,
+              19.926464
+            ],
+            [
+              76.125148,
+              19.926474
+            ],
+            [
+              76.126308,
+              19.92659
+            ],
+            [
+              76.126821,
+              19.926496
+            ],
+            [
+              76.126606,
+              19.926734
+            ],
+            [
+              76.126753,
+              19.92789
+            ],
+            [
+              76.126847,
+              19.928604
+            ],
+            [
+              76.12693,
+              19.93151
+            ],
+            [
+              76.12676,
+              19.932346
+            ],
+            [
+              76.126948,
+              19.933355
+            ],
+            [
+              76.126564,
+              19.93414
+            ],
+            [
+              76.127098,
+              19.934632
+            ],
+            [
+              76.127938,
+              19.935905
+            ],
+            [
+              76.128787,
+              19.938439
+            ],
+            [
+              76.129306,
+              19.939497
+            ],
+            [
+              76.129314,
+              19.939786
+            ],
+            [
+              76.128604,
+              19.941852
+            ],
+            [
+              76.127116,
+              19.942039
+            ],
+            [
+              76.126944,
+              19.942188
+            ],
+            [
+              76.126919,
+              19.94323
+            ],
+            [
+              76.126836,
+              19.944352
+            ],
+            [
+              76.126637,
+              19.946112
+            ],
+            [
+              76.1265,
+              19.946995
+            ],
+            [
+              76.126128,
+              19.947718
+            ],
+            [
+              76.12619,
+              19.948028
+            ],
+            [
+              76.126613,
+              19.948468
+            ],
+            [
+              76.126408,
+              19.948515
+            ],
+            [
+              76.12669,
+              19.949959
+            ],
+            [
+              76.126968,
+              19.950324
+            ],
+            [
+              76.127118,
+              19.950301
+            ],
+            [
+              76.12715,
+              19.950987
+            ],
+            [
+              76.126771,
+              19.951031
+            ],
+            [
+              76.126687,
+              19.951547
+            ],
+            [
+              76.12603,
+              19.951593
+            ],
+            [
+              76.125331,
+              19.951531
+            ],
+            [
+              76.125259,
+              19.951829
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Ward 14",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sindkkedraja",
+        "parent_municipality_local": "Sindkkedraja",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0265,
+        "perimeter_km": 0.7789,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802671",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Sindkkedraja",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.127661,
+              19.953161
+            ],
+            [
+              76.127411,
+              19.953147
+            ],
+            [
+              76.127383,
+              19.953091
+            ],
+            [
+              76.126653,
+              19.953082
+            ],
+            [
+              76.126602,
+              19.953155
+            ],
+            [
+              76.126249,
+              19.953312
+            ],
+            [
+              76.1259,
+              19.953273
+            ],
+            [
+              76.1259,
+              19.953137
+            ],
+            [
+              76.125355,
+              19.953185
+            ],
+            [
+              76.125246,
+              19.952729
+            ],
+            [
+              76.125165,
+              19.952208
+            ],
+            [
+              76.125072,
+              19.951828
+            ],
+            [
+              76.125267,
+              19.951841
+            ],
+            [
+              76.126017,
+              19.952034
+            ],
+            [
+              76.126296,
+              19.952126
+            ],
+            [
+              76.126487,
+              19.95221
+            ],
+            [
+              76.126708,
+              19.952448
+            ],
+            [
+              76.126975,
+              19.952503
+            ],
+            [
+              76.127684,
+              19.952592
+            ],
+            [
+              76.127661,
+              19.953161
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Ward 15",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sindkkedraja",
+        "parent_municipality_local": "Sindkkedraja",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0244,
+        "perimeter_km": 0.775,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802671",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Sindkkedraja",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.127681,
+              19.952568
+            ],
+            [
+              76.127226,
+              19.952497
+            ],
+            [
+              76.126717,
+              19.952423
+            ],
+            [
+              76.126491,
+              19.952188
+            ],
+            [
+              76.126313,
+              19.952101
+            ],
+            [
+              76.125727,
+              19.951937
+            ],
+            [
+              76.125301,
+              19.951815
+            ],
+            [
+              76.125355,
+              19.95156
+            ],
+            [
+              76.125852,
+              19.951594
+            ],
+            [
+              76.126054,
+              19.95161
+            ],
+            [
+              76.126712,
+              19.951565
+            ],
+            [
+              76.126761,
+              19.951327
+            ],
+            [
+              76.126786,
+              19.951047
+            ],
+            [
+              76.127162,
+              19.950999
+            ],
+            [
+              76.127722,
+              19.950958
+            ],
+            [
+              76.12773,
+              19.951375
+            ],
+            [
+              76.127681,
+              19.952568
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Ward 16",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sindkkedraja",
+        "parent_municipality_local": "Sindkkedraja",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0224,
+        "perimeter_km": 0.7093,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802671",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Sindkkedraja",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.128748,
+              19.951479
+            ],
+            [
+              76.128802,
+              19.951995
+            ],
+            [
+              76.128271,
+              19.952533
+            ],
+            [
+              76.128334,
+              19.953274
+            ],
+            [
+              76.128055,
+              19.953432
+            ],
+            [
+              76.128024,
+              19.953318
+            ],
+            [
+              76.12772,
+              19.953286
+            ],
+            [
+              76.127696,
+              19.953151
+            ],
+            [
+              76.127713,
+              19.952596
+            ],
+            [
+              76.127753,
+              19.951429
+            ],
+            [
+              76.127756,
+              19.950964
+            ],
+            [
+              76.128606,
+              19.95093
+            ],
+            [
+              76.12866,
+              19.951238
+            ],
+            [
+              76.128748,
+              19.951479
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "Ward 17",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sindkkedraja",
+        "parent_municipality_local": "Sindkkedraja",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 5.5517,
+        "perimeter_km": 10.0607,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802671",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Sindkkedraja",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.130032,
+              19.950854
+            ],
+            [
+              76.12935,
+              19.950895
+            ],
+            [
+              76.129269,
+              19.950959
+            ],
+            [
+              76.129302,
+              19.951042
+            ],
+            [
+              76.129149,
+              19.951364
+            ],
+            [
+              76.128787,
+              19.951432
+            ],
+            [
+              76.128697,
+              19.951218
+            ],
+            [
+              76.128639,
+              19.950903
+            ],
+            [
+              76.127773,
+              19.950914
+            ],
+            [
+              76.127201,
+              19.950934
+            ],
+            [
+              76.127168,
+              19.950266
+            ],
+            [
+              76.127005,
+              19.950271
+            ],
+            [
+              76.12674,
+              19.949932
+            ],
+            [
+              76.126495,
+              19.948544
+            ],
+            [
+              76.126688,
+              19.948483
+            ],
+            [
+              76.126187,
+              19.947715
+            ],
+            [
+              76.126555,
+              19.946967
+            ],
+            [
+              76.126888,
+              19.944561
+            ],
+            [
+              76.127304,
+              19.942369
+            ],
+            [
+              76.128717,
+              19.942053
+            ],
+            [
+              76.129569,
+              19.939654
+            ],
+            [
+              76.128869,
+              19.938331
+            ],
+            [
+              76.128008,
+              19.935917
+            ],
+            [
+              76.127192,
+              19.934573
+            ],
+            [
+              76.126683,
+              19.934111
+            ],
+            [
+              76.127048,
+              19.933371
+            ],
+            [
+              76.126881,
+              19.932355
+            ],
+            [
+              76.127012,
+              19.931468
+            ],
+            [
+              76.126947,
+              19.928603
+            ],
+            [
+              76.126735,
+              19.926801
+            ],
+            [
+              76.127136,
+              19.926466
+            ],
+            [
+              76.128108,
+              19.926492
+            ],
+            [
+              76.130888,
+              19.926512
+            ],
+            [
+              76.133604,
+              19.92656
+            ],
+            [
+              76.135713,
+              19.926613
+            ],
+            [
+              76.138106,
+              19.927618
+            ],
+            [
+              76.139631,
+              19.928264
+            ],
+            [
+              76.142663,
+              19.929529
+            ],
+            [
+              76.145035,
+              19.929991
+            ],
+            [
+              76.145871,
+              19.930146
+            ],
+            [
+              76.147371,
+              19.931254
+            ],
+            [
+              76.149104,
+              19.932534
+            ],
+            [
+              76.150754,
+              19.935092
+            ],
+            [
+              76.151088,
+              19.935755
+            ],
+            [
+              76.151414,
+              19.936844
+            ],
+            [
+              76.152208,
+              19.937556
+            ],
+            [
+              76.152703,
+              19.937848
+            ],
+            [
+              76.154588,
+              19.938367
+            ],
+            [
+              76.155199,
+              19.941168
+            ],
+            [
+              76.155429,
+              19.9423
+            ],
+            [
+              76.15376,
+              19.943039
+            ],
+            [
+              76.151462,
+              19.944016
+            ],
+            [
+              76.148209,
+              19.945295
+            ],
+            [
+              76.147013,
+              19.945725
+            ],
+            [
+              76.145279,
+              19.946344
+            ],
+            [
+              76.142334,
+              19.947194
+            ],
+            [
+              76.138915,
+              19.948224
+            ],
+            [
+              76.135091,
+              19.949323
+            ],
+            [
+              76.132521,
+              19.950091
+            ],
+            [
+              76.131992,
+              19.950183
+            ],
+            [
+              76.131532,
+              19.950329
+            ],
+            [
+              76.131131,
+              19.950478
+            ],
+            [
+              76.130787,
+              19.950606
+            ],
+            [
+              76.130444,
+              19.950685
+            ],
+            [
+              76.130225,
+              19.950738
+            ],
+            [
+              76.130032,
+              19.950854
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

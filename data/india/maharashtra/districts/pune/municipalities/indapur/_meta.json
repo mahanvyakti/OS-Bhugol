@@ -1,0 +1,50 @@
+{
+  "name": "Indapur",
+  "name_local": "Indapur",
+  "type": "nagar_panchayat",
+  "parent": {
+    "district": "Pune",
+    "state": "Maharashtra",
+    "country": "India"
+  },
+  "location": {
+    "lat": 18.11499,
+    "lng": 75.0229
+  },
+  "units": {
+    "wards": 8
+  },
+  "sources": [
+    {
+      "title": "Swachh Bharat Mission (Urban) Official ULB Wards GIS",
+      "type": "official_gis_archive",
+      "url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+      "accessed": "2026-12-22",
+      "department": "Ministry of Housing and Urban Affairs (MoHUA), Govt. of India"
+    }
+  ],
+  "data_files": {
+    "wards": {
+      "geojson": "wards/wards.geojson"
+    }
+  },
+  "contributors": [
+    "@mahanvyakti",
+    "BhugolForge"
+  ],
+  "created": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "ulb_code": "802821",
+  "quality_metrics": {
+    "wards": {
+      "ward_count": 8,
+      "area_sq_km": 6.7387,
+      "overlap_ratio_pct": 0.0,
+      "invalid_geometries": 0,
+      "ward_system": "electoral",
+      "data_year": 2022
+    }
+  },
+  "notes": "Official geographic ward & municipal boundary data for Indapur, topology-validated for OS-Bhugol.",
+  "known_issues": []
+}

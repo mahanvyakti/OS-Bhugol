@@ -12,7 +12,8 @@
     "lng": 76.7745
   },
   "units": {
-    "wards": 16
+    "wards": 16,
+    "sbm_mohua": 16
   },
   "sources": [
     {
@@ -21,17 +22,42 @@
       "description": "Hand-traced from official Parbhani Municipal Corporation ward boundary maps, along with Parbhani Municipal Corporation Outline",
       "accessed": "2026-01-18",
       "department": "Parbhani Municipal Corporation"
+    },
+    {
+      "title": "Swachh Bharat Mission (Urban) Official ULB Wards GIS",
+      "type": "official_gis_archive",
+      "url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+      "accessed": "2026-12-22",
+      "department": "Ministry of Housing and Urban Affairs (MoHUA), Govt. of India"
     }
   ],
   "data_files": {
     "wards": {
       "kml": "wards/wards.kml",
       "geojson": "wards/wards.geojson"
+    },
+    "sbm_mohua": {
+      "geojson": "history/sbm_mohua/wards.geojson",
+      "kml": "history/sbm_mohua/wards.kml",
+      "topojson": "history/sbm_mohua/wards.topojson"
     }
   },
-  "contributors": ["@mahanvyakti"],
+  "contributors": [
+    "@mahanvyakti"
+  ],
   "created": "2026-01-18",
-  "last_updated": "2026-01-18",
+  "last_updated": "2026-12-22",
   "notes": "Hand-traced ward boundaries from official government ward delimitation documents, along with Parbhani Municipal Corporation Outline. 16 wards covering the entire municipal corporation area.",
-  "known_issues": []
+  "known_issues": [],
+  "ulb_code": "802753",
+  "quality_metrics": {
+    "sbm_mohua": {
+      "ward_count": 16,
+      "area_sq_km": 58.7801,
+      "overlap_ratio_pct": 0.0525,
+      "invalid_geometries": 0,
+      "ward_system": "electoral",
+      "data_year": 2022
+    }
+  }
 }

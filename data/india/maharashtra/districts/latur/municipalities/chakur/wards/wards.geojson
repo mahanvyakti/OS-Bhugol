@@ -1,0 +1,1665 @@
+{
+  "type": "FeatureCollection",
+  "name": "Chakur Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Lecturer Colony",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chakur",
+        "parent_municipality_local": "Chakur",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.8571,
+        "perimeter_km": 5.9288,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900269",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Chakur",
+        "district_mr": "लातूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.87917,
+              18.521504
+            ],
+            [
+              76.879318,
+              18.524084
+            ],
+            [
+              76.879782,
+              18.525954
+            ],
+            [
+              76.8813,
+              18.529754
+            ],
+            [
+              76.880816,
+              18.534355
+            ],
+            [
+              76.878391,
+              18.534655
+            ],
+            [
+              76.878092,
+              18.533422
+            ],
+            [
+              76.877199,
+              18.531423
+            ],
+            [
+              76.8751,
+              18.530235
+            ],
+            [
+              76.8754,
+              18.529036
+            ],
+            [
+              76.874658,
+              18.527541
+            ],
+            [
+              76.873673,
+              18.526264
+            ],
+            [
+              76.869564,
+              18.529718
+            ],
+            [
+              76.869368,
+              18.530947
+            ],
+            [
+              76.867923,
+              18.531746
+            ],
+            [
+              76.86613,
+              18.530744
+            ],
+            [
+              76.865801,
+              18.529232
+            ],
+            [
+              76.868481,
+              18.52906
+            ],
+            [
+              76.878802,
+              18.520795
+            ],
+            [
+              76.87917,
+              18.521504
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Vastivaad",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chakur",
+        "parent_municipality_local": "Chakur",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.5135,
+        "perimeter_km": 2.9541,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900269",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Chakur",
+        "district_mr": "लातूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.879217,
+              18.520384
+            ],
+            [
+              76.886096,
+              18.522888
+            ],
+            [
+              76.88717,
+              18.524001
+            ],
+            [
+              76.883657,
+              18.529011
+            ],
+            [
+              76.881399,
+              18.529686
+            ],
+            [
+              76.879836,
+              18.525785
+            ],
+            [
+              76.879396,
+              18.524088
+            ],
+            [
+              76.879242,
+              18.521489
+            ],
+            [
+              76.878843,
+              18.520765
+            ],
+            [
+              76.879217,
+              18.520384
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Chavan Plotting",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chakur",
+        "parent_municipality_local": "Chakur",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1698,
+        "perimeter_km": 2.807,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900269",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Chakur",
+        "district_mr": "लातूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.879142,
+              18.520286
+            ],
+            [
+              76.87682,
+              18.522223
+            ],
+            [
+              76.876134,
+              18.522046
+            ],
+            [
+              76.875714,
+              18.519681
+            ],
+            [
+              76.877936,
+              18.519539
+            ],
+            [
+              76.878301,
+              18.519748
+            ],
+            [
+              76.878521,
+              18.519459
+            ],
+            [
+              76.880228,
+              18.519066
+            ],
+            [
+              76.880381,
+              18.519216
+            ],
+            [
+              76.880654,
+              18.51912
+            ],
+            [
+              76.880627,
+              18.518888
+            ],
+            [
+              76.880931,
+              18.518657
+            ],
+            [
+              76.882648,
+              18.520731
+            ],
+            [
+              76.883749,
+              18.520316
+            ],
+            [
+              76.885843,
+              18.522676
+            ],
+            [
+              76.879142,
+              18.520286
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Adarsh Colony,Mahadev Mandir",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chakur",
+        "parent_municipality_local": "Chakur",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.1787,
+        "perimeter_km": 7.3797,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900269",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Chakur",
+        "district_mr": "लातूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.860012,
+              18.512661
+            ],
+            [
+              76.866736,
+              18.511137
+            ],
+            [
+              76.871398,
+              18.510882
+            ],
+            [
+              76.87184,
+              18.511271
+            ],
+            [
+              76.873426,
+              18.513004
+            ],
+            [
+              76.875235,
+              18.514751
+            ],
+            [
+              76.875983,
+              18.515988
+            ],
+            [
+              76.877872,
+              18.519459
+            ],
+            [
+              76.875766,
+              18.519548
+            ],
+            [
+              76.875208,
+              18.516044
+            ],
+            [
+              76.871413,
+              18.51581
+            ],
+            [
+              76.869861,
+              18.514158
+            ],
+            [
+              76.86969,
+              18.51284
+            ],
+            [
+              76.852788,
+              18.520862
+            ],
+            [
+              76.851744,
+              18.514943
+            ],
+            [
+              76.860012,
+              18.512661
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Rehmat Nagar, Indira Nagar",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chakur",
+        "parent_municipality_local": "Chakur",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.052,
+        "perimeter_km": 1.0452,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900269",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Chakur",
+        "district_mr": "लातूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.877433,
+              18.518561
+            ],
+            [
+              76.876544,
+              18.5169
+            ],
+            [
+              76.877262,
+              18.51654
+            ],
+            [
+              76.87763,
+              18.517177
+            ],
+            [
+              76.878359,
+              18.516732
+            ],
+            [
+              76.87937,
+              18.519204
+            ],
+            [
+              76.878495,
+              18.519447
+            ],
+            [
+              76.878283,
+              18.519676
+            ],
+            [
+              76.877934,
+              18.519479
+            ],
+            [
+              76.877433,
+              18.518561
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Siddharth Nagar,Indira Nagar",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chakur",
+        "parent_municipality_local": "Chakur",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0625,
+        "perimeter_km": 1.0383,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900269",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Chakur",
+        "district_mr": "लातूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.879406,
+              18.519211
+            ],
+            [
+              76.878412,
+              18.516707
+            ],
+            [
+              76.878908,
+              18.51637
+            ],
+            [
+              76.879865,
+              18.515808
+            ],
+            [
+              76.880189,
+              18.516799
+            ],
+            [
+              76.880957,
+              18.517351
+            ],
+            [
+              76.880927,
+              18.518603
+            ],
+            [
+              76.880596,
+              18.518845
+            ],
+            [
+              76.8806,
+              18.519068
+            ],
+            [
+              76.880406,
+              18.519158
+            ],
+            [
+              76.880262,
+              18.51904
+            ],
+            [
+              76.879406,
+              18.519211
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Rehmat Nagar",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chakur",
+        "parent_municipality_local": "Chakur",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0661,
+        "perimeter_km": 1.0239,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900269",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Chakur",
+        "district_mr": "लातूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.879795,
+              18.515745
+            ],
+            [
+              76.878384,
+              18.516658
+            ],
+            [
+              76.877646,
+              18.517079
+            ],
+            [
+              76.877279,
+              18.516478
+            ],
+            [
+              76.876683,
+              18.514761
+            ],
+            [
+              76.878187,
+              18.51373
+            ],
+            [
+              76.879795,
+              18.515745
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "R.B. Nagar",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chakur",
+        "parent_municipality_local": "Chakur",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1102,
+        "perimeter_km": 1.6876,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900269",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Chakur",
+        "district_mr": "लातूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.875298,
+              18.514726
+            ],
+            [
+              76.87284,
+              18.51226
+            ],
+            [
+              76.873906,
+              18.51151
+            ],
+            [
+              76.875207,
+              18.510832
+            ],
+            [
+              76.876591,
+              18.514739
+            ],
+            [
+              76.877229,
+              18.516461
+            ],
+            [
+              76.876516,
+              18.516859
+            ],
+            [
+              76.875298,
+              18.514726
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Sathe Nagar",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chakur",
+        "parent_municipality_local": "Chakur",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0992,
+        "perimeter_km": 1.3596,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900269",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Chakur",
+        "district_mr": "लातूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.876422,
+              18.509888
+            ],
+            [
+              76.877234,
+              18.509954
+            ],
+            [
+              76.87743,
+              18.510967
+            ],
+            [
+              76.878185,
+              18.513078
+            ],
+            [
+              76.878154,
+              18.513624
+            ],
+            [
+              76.876673,
+              18.514707
+            ],
+            [
+              76.875528,
+              18.511501
+            ],
+            [
+              76.875103,
+              18.510398
+            ],
+            [
+              76.876422,
+              18.509888
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Jogwada,Sathe Nagar",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chakur",
+        "parent_municipality_local": "Chakur",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0428,
+        "perimeter_km": 0.9511,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900269",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Chakur",
+        "district_mr": "लातूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.872617,
+              18.510644
+            ],
+            [
+              76.873107,
+              18.510119
+            ],
+            [
+              76.87335,
+              18.510583
+            ],
+            [
+              76.873563,
+              18.51055
+            ],
+            [
+              76.873621,
+              18.510267
+            ],
+            [
+              76.874798,
+              18.509868
+            ],
+            [
+              76.87514,
+              18.510778
+            ],
+            [
+              76.872786,
+              18.51218
+            ],
+            [
+              76.871974,
+              18.511291
+            ],
+            [
+              76.872617,
+              18.510644
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Limboni",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chakur",
+        "parent_municipality_local": "Chakur",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.0432,
+        "perimeter_km": 5.8771,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900269",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Chakur",
+        "district_mr": "लातूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.872545,
+              18.507648
+            ],
+            [
+              76.87272,
+              18.507882
+            ],
+            [
+              76.873034,
+              18.50799
+            ],
+            [
+              76.873537,
+              18.507925
+            ],
+            [
+              76.873768,
+              18.50854
+            ],
+            [
+              76.873938,
+              18.508791
+            ],
+            [
+              76.87424,
+              18.508884
+            ],
+            [
+              76.874486,
+              18.508972
+            ],
+            [
+              76.873101,
+              18.510027
+            ],
+            [
+              76.871954,
+              18.511198
+            ],
+            [
+              76.871427,
+              18.51079
+            ],
+            [
+              76.866425,
+              18.511103
+            ],
+            [
+              76.851597,
+              18.514887
+            ],
+            [
+              76.849154,
+              18.513263
+            ],
+            [
+              76.849258,
+              18.512413
+            ],
+            [
+              76.858336,
+              18.509467
+            ],
+            [
+              76.860962,
+              18.507497
+            ],
+            [
+              76.864767,
+              18.50704
+            ],
+            [
+              76.871628,
+              18.50755
+            ],
+            [
+              76.872545,
+              18.507648
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Ganesh Mandir, Jadhav Galli",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chakur",
+        "parent_municipality_local": "Chakur",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0333,
+        "perimeter_km": 0.9503,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900269",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Chakur",
+        "district_mr": "लातूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.874538,
+              18.509066
+            ],
+            [
+              76.874596,
+              18.509111
+            ],
+            [
+              76.874682,
+              18.509103
+            ],
+            [
+              76.874762,
+              18.509031
+            ],
+            [
+              76.874872,
+              18.508885
+            ],
+            [
+              76.875036,
+              18.509063
+            ],
+            [
+              76.875884,
+              18.508875
+            ],
+            [
+              76.876192,
+              18.50886
+            ],
+            [
+              76.876389,
+              18.509858
+            ],
+            [
+              76.875136,
+              18.510341
+            ],
+            [
+              76.875028,
+              18.510369
+            ],
+            [
+              76.874788,
+              18.509845
+            ],
+            [
+              76.873594,
+              18.510245
+            ],
+            [
+              76.873526,
+              18.510498
+            ],
+            [
+              76.873366,
+              18.510531
+            ],
+            [
+              76.873137,
+              18.510092
+            ],
+            [
+              76.874538,
+              18.509066
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Brahman Galli, Komti Galli",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chakur",
+        "parent_municipality_local": "Chakur",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.064,
+        "perimeter_km": 1.362,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900269",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Chakur",
+        "district_mr": "लातूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.874518,
+              18.508953
+            ],
+            [
+              76.87453,
+              18.508749
+            ],
+            [
+              76.874537,
+              18.508492
+            ],
+            [
+              76.874562,
+              18.50833
+            ],
+            [
+              76.874616,
+              18.508067
+            ],
+            [
+              76.874906,
+              18.50798
+            ],
+            [
+              76.874887,
+              18.506306
+            ],
+            [
+              76.874871,
+              18.505527
+            ],
+            [
+              76.874915,
+              18.50463
+            ],
+            [
+              76.875048,
+              18.504356
+            ],
+            [
+              76.875265,
+              18.504149
+            ],
+            [
+              76.87548,
+              18.504096
+            ],
+            [
+              76.87553,
+              18.504146
+            ],
+            [
+              76.875541,
+              18.504264
+            ],
+            [
+              76.876126,
+              18.507501
+            ],
+            [
+              76.876686,
+              18.508258
+            ],
+            [
+              76.876241,
+              18.508835
+            ],
+            [
+              76.875772,
+              18.508832
+            ],
+            [
+              76.875055,
+              18.508989
+            ],
+            [
+              76.874895,
+              18.508814
+            ],
+            [
+              76.874621,
+              18.509033
+            ],
+            [
+              76.874518,
+              18.508953
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Khadakpura",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chakur",
+        "parent_municipality_local": "Chakur",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0388,
+        "perimeter_km": 1.269,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900269",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Chakur",
+        "district_mr": "लातूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.87446,
+              18.50874
+            ],
+            [
+              76.874468,
+              18.508884
+            ],
+            [
+              76.873953,
+              18.508704
+            ],
+            [
+              76.873787,
+              18.508458
+            ],
+            [
+              76.873531,
+              18.507861
+            ],
+            [
+              76.873049,
+              18.507937
+            ],
+            [
+              76.872747,
+              18.507808
+            ],
+            [
+              76.872538,
+              18.507599
+            ],
+            [
+              76.87165,
+              18.507466
+            ],
+            [
+              76.87248,
+              18.504835
+            ],
+            [
+              76.87271,
+              18.504952
+            ],
+            [
+              76.872587,
+              18.506367
+            ],
+            [
+              76.872704,
+              18.506906
+            ],
+            [
+              76.872839,
+              18.506928
+            ],
+            [
+              76.873209,
+              18.507152
+            ],
+            [
+              76.873701,
+              18.507335
+            ],
+            [
+              76.873971,
+              18.507555
+            ],
+            [
+              76.874158,
+              18.507716
+            ],
+            [
+              76.874349,
+              18.507719
+            ],
+            [
+              76.8745,
+              18.507831
+            ],
+            [
+              76.874539,
+              18.50783
+            ],
+            [
+              76.874587,
+              18.507958
+            ],
+            [
+              76.874557,
+              18.508095
+            ],
+            [
+              76.874486,
+              18.508355
+            ],
+            [
+              76.87446,
+              18.50874
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Peth Mohalla",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chakur",
+        "parent_municipality_local": "Chakur",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.039,
+        "perimeter_km": 0.859,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900269",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Chakur",
+        "district_mr": "लातूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.872693,
+              18.50563
+            ],
+            [
+              76.872878,
+              18.505568
+            ],
+            [
+              76.873127,
+              18.505747
+            ],
+            [
+              76.873372,
+              18.505793
+            ],
+            [
+              76.873654,
+              18.505899
+            ],
+            [
+              76.873973,
+              18.505963
+            ],
+            [
+              76.874016,
+              18.505961
+            ],
+            [
+              76.874332,
+              18.505933
+            ],
+            [
+              76.874392,
+              18.505931
+            ],
+            [
+              76.87471,
+              18.505908
+            ],
+            [
+              76.87485,
+              18.505925
+            ],
+            [
+              76.874855,
+              18.507905
+            ],
+            [
+              76.874663,
+              18.507939
+            ],
+            [
+              76.874574,
+              18.507778
+            ],
+            [
+              76.874404,
+              18.507667
+            ],
+            [
+              76.874184,
+              18.507665
+            ],
+            [
+              76.87371,
+              18.507297
+            ],
+            [
+              76.872733,
+              18.506847
+            ],
+            [
+              76.872642,
+              18.506329
+            ],
+            [
+              76.872693,
+              18.50563
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Jaybhawani Gali",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chakur",
+        "parent_municipality_local": "Chakur",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0373,
+        "perimeter_km": 0.9661,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900269",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Chakur",
+        "district_mr": "लातूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.873954,
+              18.505903
+            ],
+            [
+              76.873177,
+              18.505695
+            ],
+            [
+              76.872896,
+              18.505519
+            ],
+            [
+              76.872711,
+              18.505582
+            ],
+            [
+              76.872736,
+              18.504914
+            ],
+            [
+              76.872508,
+              18.50477
+            ],
+            [
+              76.872842,
+              18.503738
+            ],
+            [
+              76.872891,
+              18.503578
+            ],
+            [
+              76.873701,
+              18.503725
+            ],
+            [
+              76.873927,
+              18.504332
+            ],
+            [
+              76.873925,
+              18.504449
+            ],
+            [
+              76.873824,
+              18.50448
+            ],
+            [
+              76.873661,
+              18.504491
+            ],
+            [
+              76.873498,
+              18.50452
+            ],
+            [
+              76.873516,
+              18.50474
+            ],
+            [
+              76.87355,
+              18.504856
+            ],
+            [
+              76.873974,
+              18.504843
+            ],
+            [
+              76.874321,
+              18.504885
+            ],
+            [
+              76.874542,
+              18.504911
+            ],
+            [
+              76.874837,
+              18.504944
+            ],
+            [
+              76.874837,
+              18.505097
+            ],
+            [
+              76.874818,
+              18.505246
+            ],
+            [
+              76.874822,
+              18.505538
+            ],
+            [
+              76.874809,
+              18.505861
+            ],
+            [
+              76.873954,
+              18.505903
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "Laxmi Nagar Mahurwadi",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chakur",
+        "parent_municipality_local": "Chakur",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 2.7091,
+        "perimeter_km": 10.4002,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900269",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Chakur",
+        "district_mr": "लातूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.887514,
+              18.46976
+            ],
+            [
+              76.890722,
+              18.470532
+            ],
+            [
+              76.892054,
+              18.473582
+            ],
+            [
+              76.896776,
+              18.474028
+            ],
+            [
+              76.894078,
+              18.477123
+            ],
+            [
+              76.891747,
+              18.479012
+            ],
+            [
+              76.888024,
+              18.483302
+            ],
+            [
+              76.888213,
+              18.485975
+            ],
+            [
+              76.881645,
+              18.489604
+            ],
+            [
+              76.876609,
+              18.502792
+            ],
+            [
+              76.875584,
+              18.503977
+            ],
+            [
+              76.874997,
+              18.50417
+            ],
+            [
+              76.874775,
+              18.504798
+            ],
+            [
+              76.874127,
+              18.504496
+            ],
+            [
+              76.873797,
+              18.503678
+            ],
+            [
+              76.872845,
+              18.50342
+            ],
+            [
+              76.86945,
+              18.49481
+            ],
+            [
+              76.878638,
+              18.49014
+            ],
+            [
+              76.887514,
+              18.46976
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

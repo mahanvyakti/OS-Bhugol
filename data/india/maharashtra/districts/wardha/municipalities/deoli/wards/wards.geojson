@@ -1,0 +1,2375 @@
+{
+  "type": "FeatureCollection",
+  "name": "Deoli Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Kedar Layout",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Deoli",
+        "parent_municipality_local": "Deoli",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.6885,
+        "perimeter_km": 5.2592,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802698",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Deoli",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.471536,
+              20.654673
+            ],
+            [
+              78.476072,
+              20.652165
+            ],
+            [
+              78.476482,
+              20.65228
+            ],
+            [
+              78.477159,
+              20.653351
+            ],
+            [
+              78.479022,
+              20.653348
+            ],
+            [
+              78.47993,
+              20.653596
+            ],
+            [
+              78.479394,
+              20.656141
+            ],
+            [
+              78.479016,
+              20.661691
+            ],
+            [
+              78.477778,
+              20.667294
+            ],
+            [
+              78.475722,
+              20.666712
+            ],
+            [
+              78.468709,
+              20.665674
+            ],
+            [
+              78.464193,
+              20.661749
+            ],
+            [
+              78.471536,
+              20.654673
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Athavdi Bajar",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Deoli",
+        "parent_municipality_local": "Deoli",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.3496,
+        "perimeter_km": 6.7157,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802698",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Deoli",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.480867,
+              20.650384
+            ],
+            [
+              78.481064,
+              20.650411
+            ],
+            [
+              78.481201,
+              20.65042
+            ],
+            [
+              78.481273,
+              20.650836
+            ],
+            [
+              78.481021,
+              20.650884
+            ],
+            [
+              78.48101,
+              20.651139
+            ],
+            [
+              78.481088,
+              20.651134
+            ],
+            [
+              78.481308,
+              20.651457
+            ],
+            [
+              78.481376,
+              20.651445
+            ],
+            [
+              78.48162,
+              20.651819
+            ],
+            [
+              78.48293,
+              20.651245
+            ],
+            [
+              78.482997,
+              20.651368
+            ],
+            [
+              78.483328,
+              20.65103
+            ],
+            [
+              78.483643,
+              20.651018
+            ],
+            [
+              78.483728,
+              20.651222
+            ],
+            [
+              78.484258,
+              20.653207
+            ],
+            [
+              78.48375,
+              20.65322
+            ],
+            [
+              78.483745,
+              20.653542
+            ],
+            [
+              78.484442,
+              20.655197
+            ],
+            [
+              78.484429,
+              20.655982
+            ],
+            [
+              78.484541,
+              20.657568
+            ],
+            [
+              78.484942,
+              20.657626
+            ],
+            [
+              78.485634,
+              20.661264
+            ],
+            [
+              78.485043,
+              20.661637
+            ],
+            [
+              78.487939,
+              20.673048
+            ],
+            [
+              78.484354,
+              20.673916
+            ],
+            [
+              78.483228,
+              20.669044
+            ],
+            [
+              78.478964,
+              20.669531
+            ],
+            [
+              78.479215,
+              20.66819
+            ],
+            [
+              78.478508,
+              20.66771
+            ],
+            [
+              78.478771,
+              20.66585
+            ],
+            [
+              78.479451,
+              20.662582
+            ],
+            [
+              78.479663,
+              20.660455
+            ],
+            [
+              78.479743,
+              20.658536
+            ],
+            [
+              78.480023,
+              20.655012
+            ],
+            [
+              78.48056,
+              20.653257
+            ],
+            [
+              78.480619,
+              20.652326
+            ],
+            [
+              78.480588,
+              20.6517
+            ],
+            [
+              78.480511,
+              20.650412
+            ],
+            [
+              78.480867,
+              20.650384
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Ambedkar Nagar 1",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Deoli",
+        "parent_municipality_local": "Deoli",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 4.1806,
+        "perimeter_km": 9.8015,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802698",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Deoli",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.492357,
+              20.643775
+            ],
+            [
+              78.494518,
+              20.640914
+            ],
+            [
+              78.495769,
+              20.637929
+            ],
+            [
+              78.496282,
+              20.637613
+            ],
+            [
+              78.496898,
+              20.642972
+            ],
+            [
+              78.499678,
+              20.642896
+            ],
+            [
+              78.499777,
+              20.643831
+            ],
+            [
+              78.498809,
+              20.65319
+            ],
+            [
+              78.498169,
+              20.671024
+            ],
+            [
+              78.488489,
+              20.672131
+            ],
+            [
+              78.485491,
+              20.662067
+            ],
+            [
+              78.48603,
+              20.661409
+            ],
+            [
+              78.485154,
+              20.657808
+            ],
+            [
+              78.484689,
+              20.655531
+            ],
+            [
+              78.483936,
+              20.653337
+            ],
+            [
+              78.484392,
+              20.653233
+            ],
+            [
+              78.483927,
+              20.651239
+            ],
+            [
+              78.483169,
+              20.650313
+            ],
+            [
+              78.483279,
+              20.649619
+            ],
+            [
+              78.484595,
+              20.649929
+            ],
+            [
+              78.484176,
+              20.648931
+            ],
+            [
+              78.484871,
+              20.648851
+            ],
+            [
+              78.486717,
+              20.64854
+            ],
+            [
+              78.487985,
+              20.647457
+            ],
+            [
+              78.492357,
+              20.643775
+            ]
+          ],
+          [
+            [
+              78.492281,
+              20.643875
+            ],
+            [
+              78.493446,
+              20.642858
+            ],
+            [
+              78.492357,
+              20.643775
+            ],
+            [
+              78.492281,
+              20.643875
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Ambedkar Nagar 2",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Deoli",
+        "parent_municipality_local": "Deoli",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0344,
+        "perimeter_km": 0.9162,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802698",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Deoli",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.481675,
+              20.650799
+            ],
+            [
+              78.481663,
+              20.650199
+            ],
+            [
+              78.481496,
+              20.65009
+            ],
+            [
+              78.481467,
+              20.649744
+            ],
+            [
+              78.481605,
+              20.649717
+            ],
+            [
+              78.481775,
+              20.649613
+            ],
+            [
+              78.482999,
+              20.64954
+            ],
+            [
+              78.482948,
+              20.650522
+            ],
+            [
+              78.482973,
+              20.650431
+            ],
+            [
+              78.483212,
+              20.650456
+            ],
+            [
+              78.483325,
+              20.65063
+            ],
+            [
+              78.483563,
+              20.650913
+            ],
+            [
+              78.483452,
+              20.650958
+            ],
+            [
+              78.483332,
+              20.650887
+            ],
+            [
+              78.48304,
+              20.65121
+            ],
+            [
+              78.482962,
+              20.651118
+            ],
+            [
+              78.482003,
+              20.651558
+            ],
+            [
+              78.481842,
+              20.651566
+            ],
+            [
+              78.481685,
+              20.651705
+            ],
+            [
+              78.481412,
+              20.651319
+            ],
+            [
+              78.481345,
+              20.651344
+            ],
+            [
+              78.481121,
+              20.651047
+            ],
+            [
+              78.481067,
+              20.651059
+            ],
+            [
+              78.481084,
+              20.65095
+            ],
+            [
+              78.481661,
+              20.650786
+            ],
+            [
+              78.481675,
+              20.650799
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Admane Pura",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Deoli",
+        "parent_municipality_local": "Deoli",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0435,
+        "perimeter_km": 1.2179,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802698",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Deoli",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.478513,
+              20.650213
+            ],
+            [
+              78.478773,
+              20.649992
+            ],
+            [
+              78.479542,
+              20.649849
+            ],
+            [
+              78.48036,
+              20.649689
+            ],
+            [
+              78.481619,
+              20.64955
+            ],
+            [
+              78.481572,
+              20.649677
+            ],
+            [
+              78.481386,
+              20.649696
+            ],
+            [
+              78.481409,
+              20.649852
+            ],
+            [
+              78.481379,
+              20.64995
+            ],
+            [
+              78.481392,
+              20.650116
+            ],
+            [
+              78.481574,
+              20.650232
+            ],
+            [
+              78.481575,
+              20.650394
+            ],
+            [
+              78.481616,
+              20.65075
+            ],
+            [
+              78.481337,
+              20.650833
+            ],
+            [
+              78.481281,
+              20.650352
+            ],
+            [
+              78.481082,
+              20.650312
+            ],
+            [
+              78.480447,
+              20.650362
+            ],
+            [
+              78.480486,
+              20.651658
+            ],
+            [
+              78.479247,
+              20.651753
+            ],
+            [
+              78.479114,
+              20.651152
+            ],
+            [
+              78.479126,
+              20.65071
+            ],
+            [
+              78.479134,
+              20.65055
+            ],
+            [
+              78.47892,
+              20.650556
+            ],
+            [
+              78.478594,
+              20.650666
+            ],
+            [
+              78.478474,
+              20.650505
+            ],
+            [
+              78.478334,
+              20.650496
+            ],
+            [
+              78.478276,
+              20.650412
+            ],
+            [
+              78.478513,
+              20.650213
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Navgurga Mandir",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Deoli",
+        "parent_municipality_local": "Deoli",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.075,
+        "perimeter_km": 1.2233,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802698",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Deoli",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.477133,
+              20.651239
+            ],
+            [
+              78.477599,
+              20.650976
+            ],
+            [
+              78.478203,
+              20.650467
+            ],
+            [
+              78.478314,
+              20.650564
+            ],
+            [
+              78.478412,
+              20.65057
+            ],
+            [
+              78.478552,
+              20.650715
+            ],
+            [
+              78.479056,
+              20.650598
+            ],
+            [
+              78.479031,
+              20.651165
+            ],
+            [
+              78.479162,
+              20.651845
+            ],
+            [
+              78.480486,
+              20.651752
+            ],
+            [
+              78.480418,
+              20.653123
+            ],
+            [
+              78.477312,
+              20.653027
+            ],
+            [
+              78.477041,
+              20.652577
+            ],
+            [
+              78.476851,
+              20.652004
+            ],
+            [
+              78.476869,
+              20.651343
+            ],
+            [
+              78.477133,
+              20.651239
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Nagar Parishad Layout",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Deoli",
+        "parent_municipality_local": "Deoli",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.342,
+        "perimeter_km": 5.1773,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802698",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Deoli",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.47039,
+              20.647447
+            ],
+            [
+              78.472055,
+              20.6478
+            ],
+            [
+              78.474844,
+              20.648122
+            ],
+            [
+              78.476845,
+              20.64844
+            ],
+            [
+              78.477294,
+              20.648893
+            ],
+            [
+              78.477826,
+              20.649504
+            ],
+            [
+              78.477427,
+              20.65015
+            ],
+            [
+              78.477794,
+              20.650613
+            ],
+            [
+              78.476767,
+              20.65121
+            ],
+            [
+              78.476738,
+              20.651934
+            ],
+            [
+              78.475962,
+              20.651799
+            ],
+            [
+              78.47086,
+              20.654531
+            ],
+            [
+              78.464269,
+              20.660984
+            ],
+            [
+              78.463001,
+              20.658917
+            ],
+            [
+              78.461894,
+              20.657825
+            ],
+            [
+              78.461395,
+              20.65779
+            ],
+            [
+              78.460943,
+              20.656692
+            ],
+            [
+              78.463065,
+              20.653021
+            ],
+            [
+              78.463272,
+              20.651926
+            ],
+            [
+              78.464266,
+              20.64786
+            ],
+            [
+              78.47039,
+              20.647447
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Datta Mandir",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Deoli",
+        "parent_municipality_local": "Deoli",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0425,
+        "perimeter_km": 1.0191,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802698",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Deoli",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.477641,
+              20.648868
+            ],
+            [
+              78.477821,
+              20.648867
+            ],
+            [
+              78.477864,
+              20.648926
+            ],
+            [
+              78.478128,
+              20.648948
+            ],
+            [
+              78.478152,
+              20.648871
+            ],
+            [
+              78.478434,
+              20.648822
+            ],
+            [
+              78.478516,
+              20.648611
+            ],
+            [
+              78.478667,
+              20.648592
+            ],
+            [
+              78.478871,
+              20.648603
+            ],
+            [
+              78.479053,
+              20.648615
+            ],
+            [
+              78.479252,
+              20.648643
+            ],
+            [
+              78.479578,
+              20.648736
+            ],
+            [
+              78.479677,
+              20.648771
+            ],
+            [
+              78.479888,
+              20.648767
+            ],
+            [
+              78.480396,
+              20.648815
+            ],
+            [
+              78.480669,
+              20.648756
+            ],
+            [
+              78.480774,
+              20.648794
+            ],
+            [
+              78.480728,
+              20.649068
+            ],
+            [
+              78.480734,
+              20.64926
+            ],
+            [
+              78.480656,
+              20.649375
+            ],
+            [
+              78.480655,
+              20.649579
+            ],
+            [
+              78.478796,
+              20.649931
+            ],
+            [
+              78.478648,
+              20.649986
+            ],
+            [
+              78.477874,
+              20.650647
+            ],
+            [
+              78.477488,
+              20.650148
+            ],
+            [
+              78.477881,
+              20.649496
+            ],
+            [
+              78.477446,
+              20.648962
+            ],
+            [
+              78.477641,
+              20.648868
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Khade Pura",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Deoli",
+        "parent_municipality_local": "Deoli",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0445,
+        "perimeter_km": 0.9311,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802698",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Deoli",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.480793,
+              20.649125
+            ],
+            [
+              78.480863,
+              20.648812
+            ],
+            [
+              78.481207,
+              20.648771
+            ],
+            [
+              78.481286,
+              20.648603
+            ],
+            [
+              78.481809,
+              20.648187
+            ],
+            [
+              78.482906,
+              20.648183
+            ],
+            [
+              78.483719,
+              20.648267
+            ],
+            [
+              78.483984,
+              20.648758
+            ],
+            [
+              78.484142,
+              20.648909
+            ],
+            [
+              78.484055,
+              20.649641
+            ],
+            [
+              78.483113,
+              20.64947
+            ],
+            [
+              78.481839,
+              20.649504
+            ],
+            [
+              78.480729,
+              20.649603
+            ],
+            [
+              78.480793,
+              20.649125
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Thakre Pura",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Deoli",
+        "parent_municipality_local": "Deoli",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.6126,
+        "perimeter_km": 4.3197,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802698",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Deoli",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.481308,
+              20.648114
+            ],
+            [
+              78.481294,
+              20.647735
+            ],
+            [
+              78.481248,
+              20.647268
+            ],
+            [
+              78.481346,
+              20.647205
+            ],
+            [
+              78.481338,
+              20.646227
+            ],
+            [
+              78.482791,
+              20.646009
+            ],
+            [
+              78.482804,
+              20.645646
+            ],
+            [
+              78.485622,
+              20.644661
+            ],
+            [
+              78.487302,
+              20.644415
+            ],
+            [
+              78.487989,
+              20.64327
+            ],
+            [
+              78.487859,
+              20.642535
+            ],
+            [
+              78.488639,
+              20.641537
+            ],
+            [
+              78.489909,
+              20.639684
+            ],
+            [
+              78.491845,
+              20.638498
+            ],
+            [
+              78.495058,
+              20.637693
+            ],
+            [
+              78.495595,
+              20.637833
+            ],
+            [
+              78.494818,
+              20.639687
+            ],
+            [
+              78.493863,
+              20.641536
+            ],
+            [
+              78.492022,
+              20.643357
+            ],
+            [
+              78.489492,
+              20.645874
+            ],
+            [
+              78.48736,
+              20.647565
+            ],
+            [
+              78.48695,
+              20.647785
+            ],
+            [
+              78.486007,
+              20.648315
+            ],
+            [
+              78.48405,
+              20.648669
+            ],
+            [
+              78.483788,
+              20.6482
+            ],
+            [
+              78.482828,
+              20.648104
+            ],
+            [
+              78.481815,
+              20.648113
+            ],
+            [
+              78.481702,
+              20.648158
+            ],
+            [
+              78.481246,
+              20.648569
+            ],
+            [
+              78.481308,
+              20.648114
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Vaidya Pura",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Deoli",
+        "parent_municipality_local": "Deoli",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0315,
+        "perimeter_km": 0.8798,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802698",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Deoli",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.480192,
+              20.646231
+            ],
+            [
+              78.48033,
+              20.646345
+            ],
+            [
+              78.480413,
+              20.646284
+            ],
+            [
+              78.480379,
+              20.646132
+            ],
+            [
+              78.481036,
+              20.645972
+            ],
+            [
+              78.481138,
+              20.646139
+            ],
+            [
+              78.481276,
+              20.646252
+            ],
+            [
+              78.481277,
+              20.647155
+            ],
+            [
+              78.481151,
+              20.647263
+            ],
+            [
+              78.48121,
+              20.647489
+            ],
+            [
+              78.481225,
+              20.64822
+            ],
+            [
+              78.48118,
+              20.648604
+            ],
+            [
+              78.48116,
+              20.648694
+            ],
+            [
+              78.480851,
+              20.648738
+            ],
+            [
+              78.480878,
+              20.648585
+            ],
+            [
+              78.480745,
+              20.648519
+            ],
+            [
+              78.480714,
+              20.648371
+            ],
+            [
+              78.480605,
+              20.648149
+            ],
+            [
+              78.480431,
+              20.647865
+            ],
+            [
+              78.479849,
+              20.647824
+            ],
+            [
+              78.479823,
+              20.647758
+            ],
+            [
+              78.479882,
+              20.647592
+            ],
+            [
+              78.479917,
+              20.647565
+            ],
+            [
+              78.479926,
+              20.647087
+            ],
+            [
+              78.479981,
+              20.646905
+            ],
+            [
+              78.480009,
+              20.646584
+            ],
+            [
+              78.479861,
+              20.646079
+            ],
+            [
+              78.480192,
+              20.646231
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Kamdi Pura",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Deoli",
+        "parent_municipality_local": "Deoli",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0279,
+        "perimeter_km": 0.9459,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802698",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Deoli",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.47876,
+              20.647793
+            ],
+            [
+              78.478933,
+              20.647811
+            ],
+            [
+              78.47906,
+              20.647553
+            ],
+            [
+              78.479163,
+              20.647512
+            ],
+            [
+              78.479366,
+              20.647164
+            ],
+            [
+              78.479757,
+              20.646667
+            ],
+            [
+              78.47973,
+              20.646048
+            ],
+            [
+              78.479831,
+              20.646093
+            ],
+            [
+              78.479979,
+              20.646602
+            ],
+            [
+              78.479946,
+              20.646926
+            ],
+            [
+              78.4799,
+              20.647137
+            ],
+            [
+              78.479884,
+              20.647539
+            ],
+            [
+              78.479798,
+              20.647782
+            ],
+            [
+              78.479794,
+              20.647837
+            ],
+            [
+              78.480417,
+              20.647903
+            ],
+            [
+              78.480676,
+              20.648362
+            ],
+            [
+              78.480726,
+              20.648536
+            ],
+            [
+              78.480829,
+              20.648621
+            ],
+            [
+              78.480799,
+              20.648728
+            ],
+            [
+              78.480692,
+              20.64872
+            ],
+            [
+              78.480383,
+              20.648774
+            ],
+            [
+              78.479653,
+              20.64871
+            ],
+            [
+              78.47923,
+              20.648592
+            ],
+            [
+              78.478537,
+              20.648547
+            ],
+            [
+              78.47876,
+              20.647793
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Yendil Pura",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Deoli",
+        "parent_municipality_local": "Deoli",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3957,
+        "perimeter_km": 3.6842,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802698",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Deoli",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.465502,
+              20.645849
+            ],
+            [
+              78.465825,
+              20.644531
+            ],
+            [
+              78.466224,
+              20.643675
+            ],
+            [
+              78.46925,
+              20.643919
+            ],
+            [
+              78.472963,
+              20.644706
+            ],
+            [
+              78.473387,
+              20.644885
+            ],
+            [
+              78.477025,
+              20.647926
+            ],
+            [
+              78.4771,
+              20.64768
+            ],
+            [
+              78.477393,
+              20.647637
+            ],
+            [
+              78.477452,
+              20.647601
+            ],
+            [
+              78.477792,
+              20.647579
+            ],
+            [
+              78.478138,
+              20.64753
+            ],
+            [
+              78.478092,
+              20.647219
+            ],
+            [
+              78.478114,
+              20.647187
+            ],
+            [
+              78.478348,
+              20.647333
+            ],
+            [
+              78.478442,
+              20.64743
+            ],
+            [
+              78.478579,
+              20.647469
+            ],
+            [
+              78.47869,
+              20.647759
+            ],
+            [
+              78.478606,
+              20.648171
+            ],
+            [
+              78.478446,
+              20.64863
+            ],
+            [
+              78.478403,
+              20.648803
+            ],
+            [
+              78.478137,
+              20.648853
+            ],
+            [
+              78.478097,
+              20.648916
+            ],
+            [
+              78.477906,
+              20.648888
+            ],
+            [
+              78.477875,
+              20.648834
+            ],
+            [
+              78.477654,
+              20.648824
+            ],
+            [
+              78.47749,
+              20.648857
+            ],
+            [
+              78.477461,
+              20.648791
+            ],
+            [
+              78.477342,
+              20.648715
+            ],
+            [
+              78.477308,
+              20.648503
+            ],
+            [
+              78.477114,
+              20.64845
+            ],
+            [
+              78.476954,
+              20.64831
+            ],
+            [
+              78.476801,
+              20.648229
+            ],
+            [
+              78.47154,
+              20.647508
+            ],
+            [
+              78.470421,
+              20.647182
+            ],
+            [
+              78.469094,
+              20.647232
+            ],
+            [
+              78.464213,
+              20.647592
+            ],
+            [
+              78.465502,
+              20.645849
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Miranath Mandir",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Deoli",
+        "parent_municipality_local": "Deoli",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.7292,
+        "perimeter_km": 4.0946,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802698",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Deoli",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.467179,
+              20.642228
+            ],
+            [
+              78.468066,
+              20.64159
+            ],
+            [
+              78.470052,
+              20.639512
+            ],
+            [
+              78.472125,
+              20.638355
+            ],
+            [
+              78.473343,
+              20.637047
+            ],
+            [
+              78.475134,
+              20.636267
+            ],
+            [
+              78.476484,
+              20.6388
+            ],
+            [
+              78.47713,
+              20.642637
+            ],
+            [
+              78.477764,
+              20.645453
+            ],
+            [
+              78.477768,
+              20.64601
+            ],
+            [
+              78.477556,
+              20.646707
+            ],
+            [
+              78.477613,
+              20.646771
+            ],
+            [
+              78.477812,
+              20.646816
+            ],
+            [
+              78.477905,
+              20.646889
+            ],
+            [
+              78.478348,
+              20.64673
+            ],
+            [
+              78.478379,
+              20.646963
+            ],
+            [
+              78.478549,
+              20.647396
+            ],
+            [
+              78.478156,
+              20.647166
+            ],
+            [
+              78.47804,
+              20.647136
+            ],
+            [
+              78.478047,
+              20.647465
+            ],
+            [
+              78.477062,
+              20.647639
+            ],
+            [
+              78.476968,
+              20.647803
+            ],
+            [
+              78.473604,
+              20.644958
+            ],
+            [
+              78.473117,
+              20.644703
+            ],
+            [
+              78.472686,
+              20.644545
+            ],
+            [
+              78.469799,
+              20.643885
+            ],
+            [
+              78.466294,
+              20.643493
+            ],
+            [
+              78.467179,
+              20.642228
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Fiske Hanuman Mandir",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Deoli",
+        "parent_municipality_local": "Deoli",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0299,
+        "perimeter_km": 0.798,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802698",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Deoli",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.477786,
+              20.646071
+            ],
+            [
+              78.477824,
+              20.645565
+            ],
+            [
+              78.478269,
+              20.645674
+            ],
+            [
+              78.478306,
+              20.64585
+            ],
+            [
+              78.478992,
+              20.645879
+            ],
+            [
+              78.479714,
+              20.646043
+            ],
+            [
+              78.479721,
+              20.646666
+            ],
+            [
+              78.479148,
+              20.647495
+            ],
+            [
+              78.479073,
+              20.647512
+            ],
+            [
+              78.478911,
+              20.647789
+            ],
+            [
+              78.478756,
+              20.647762
+            ],
+            [
+              78.478581,
+              20.647361
+            ],
+            [
+              78.478366,
+              20.646689
+            ],
+            [
+              78.477912,
+              20.646854
+            ],
+            [
+              78.477829,
+              20.646784
+            ],
+            [
+              78.477656,
+              20.646764
+            ],
+            [
+              78.477603,
+              20.646681
+            ],
+            [
+              78.477786,
+              20.646071
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Indira Gandhi 1",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Deoli",
+        "parent_municipality_local": "Deoli",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2943,
+        "perimeter_km": 2.8924,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802698",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Deoli",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.475635,
+              20.635994
+            ],
+            [
+              78.476728,
+              20.636508
+            ],
+            [
+              78.478668,
+              20.636273
+            ],
+            [
+              78.479086,
+              20.637161
+            ],
+            [
+              78.479377,
+              20.638675
+            ],
+            [
+              78.479461,
+              20.640319
+            ],
+            [
+              78.479565,
+              20.641119
+            ],
+            [
+              78.479644,
+              20.641722
+            ],
+            [
+              78.479648,
+              20.642798
+            ],
+            [
+              78.479816,
+              20.643307
+            ],
+            [
+              78.479962,
+              20.643888
+            ],
+            [
+              78.47971,
+              20.644012
+            ],
+            [
+              78.480308,
+              20.646178
+            ],
+            [
+              78.48032,
+              20.646265
+            ],
+            [
+              78.480117,
+              20.646127
+            ],
+            [
+              78.479053,
+              20.645831
+            ],
+            [
+              78.478357,
+              20.645814
+            ],
+            [
+              78.478314,
+              20.645664
+            ],
+            [
+              78.477864,
+              20.645511
+            ],
+            [
+              78.477279,
+              20.642672
+            ],
+            [
+              78.476545,
+              20.638802
+            ],
+            [
+              78.475852,
+              20.637497
+            ],
+            [
+              78.475173,
+              20.636172
+            ],
+            [
+              78.475635,
+              20.635994
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "Indira Gandhi 2",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Deoli",
+        "parent_municipality_local": "Deoli",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.5047,
+        "perimeter_km": 5.7321,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802698",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Deoli",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.48099,
+              20.635582
+            ],
+            [
+              78.482804,
+              20.635981
+            ],
+            [
+              78.484232,
+              20.635704
+            ],
+            [
+              78.485376,
+              20.634701
+            ],
+            [
+              78.487744,
+              20.633647
+            ],
+            [
+              78.489501,
+              20.633821
+            ],
+            [
+              78.491053,
+              20.633196
+            ],
+            [
+              78.49242,
+              20.633128
+            ],
+            [
+              78.493574,
+              20.632862
+            ],
+            [
+              78.495072,
+              20.63219
+            ],
+            [
+              78.495665,
+              20.632175
+            ],
+            [
+              78.49666,
+              20.637101
+            ],
+            [
+              78.495175,
+              20.637563
+            ],
+            [
+              78.491808,
+              20.63838
+            ],
+            [
+              78.489701,
+              20.639743
+            ],
+            [
+              78.488981,
+              20.640936
+            ],
+            [
+              78.487775,
+              20.642446
+            ],
+            [
+              78.487859,
+              20.643278
+            ],
+            [
+              78.487238,
+              20.644336
+            ],
+            [
+              78.485736,
+              20.644503
+            ],
+            [
+              78.484949,
+              20.644835
+            ],
+            [
+              78.482693,
+              20.645616
+            ],
+            [
+              78.482713,
+              20.645717
+            ],
+            [
+              78.482718,
+              20.645955
+            ],
+            [
+              78.482149,
+              20.646018
+            ],
+            [
+              78.481923,
+              20.646029
+            ],
+            [
+              78.481286,
+              20.646153
+            ],
+            [
+              78.481034,
+              20.645912
+            ],
+            [
+              78.480372,
+              20.646093
+            ],
+            [
+              78.479838,
+              20.644098
+            ],
+            [
+              78.480039,
+              20.643894
+            ],
+            [
+              78.479713,
+              20.642781
+            ],
+            [
+              78.479626,
+              20.640622
+            ],
+            [
+              78.479445,
+              20.638537
+            ],
+            [
+              78.479218,
+              20.637095
+            ],
+            [
+              78.478821,
+              20.636255
+            ],
+            [
+              78.48099,
+              20.635582
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

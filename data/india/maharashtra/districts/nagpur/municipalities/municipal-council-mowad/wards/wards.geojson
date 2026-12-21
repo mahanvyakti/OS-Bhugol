@@ -1,0 +1,2005 @@
+{
+  "type": "FeatureCollection",
+  "name": "Municipal Council Mowad Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Bajrang Ward",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Mowad",
+        "parent_municipality_local": "Municipal Council Mowad",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1306,
+        "perimeter_km": 1.7113,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802700",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Municipal Council Mowad",
+        "district_mr": "नागपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.448026,
+              21.47225
+            ],
+            [
+              78.4472,
+              21.472144
+            ],
+            [
+              78.446323,
+              21.471571
+            ],
+            [
+              78.446909,
+              21.471011
+            ],
+            [
+              78.449208,
+              21.470685
+            ],
+            [
+              78.449555,
+              21.470515
+            ],
+            [
+              78.449406,
+              21.469888
+            ],
+            [
+              78.450115,
+              21.468898
+            ],
+            [
+              78.452528,
+              21.470396
+            ],
+            [
+              78.451352,
+              21.472115
+            ],
+            [
+              78.45098,
+              21.472033
+            ],
+            [
+              78.450922,
+              21.472689
+            ],
+            [
+              78.448026,
+              21.47225
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Rani Durgawati Ward",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Mowad",
+        "parent_municipality_local": "Municipal Council Mowad",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0722,
+        "perimeter_km": 1.2286,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802700",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Municipal Council Mowad",
+        "district_mr": "नागपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.452586,
+              21.470434
+            ],
+            [
+              78.453772,
+              21.471111
+            ],
+            [
+              78.453775,
+              21.471108
+            ],
+            [
+              78.454309,
+              21.471428
+            ],
+            [
+              78.454729,
+              21.471676
+            ],
+            [
+              78.455196,
+              21.471959
+            ],
+            [
+              78.45558,
+              21.472188
+            ],
+            [
+              78.455796,
+              21.472319
+            ],
+            [
+              78.453257,
+              21.472967
+            ],
+            [
+              78.450995,
+              21.472677
+            ],
+            [
+              78.451061,
+              21.472132
+            ],
+            [
+              78.451368,
+              21.472199
+            ],
+            [
+              78.452586,
+              21.470434
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Mahatma Fule Ward",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Mowad",
+        "parent_municipality_local": "Municipal Council Mowad",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.6376,
+        "perimeter_km": 4.0307,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802700",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Municipal Council Mowad",
+        "district_mr": "नागपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.454616,
+              21.471503
+            ],
+            [
+              78.453784,
+              21.470995
+            ],
+            [
+              78.453663,
+              21.46957
+            ],
+            [
+              78.454341,
+              21.469552
+            ],
+            [
+              78.454677,
+              21.469543
+            ],
+            [
+              78.454888,
+              21.469537
+            ],
+            [
+              78.454843,
+              21.469281
+            ],
+            [
+              78.455095,
+              21.469306
+            ],
+            [
+              78.455091,
+              21.468058
+            ],
+            [
+              78.453563,
+              21.467989
+            ],
+            [
+              78.453553,
+              21.465915
+            ],
+            [
+              78.454055,
+              21.465913
+            ],
+            [
+              78.454015,
+              21.464348
+            ],
+            [
+              78.454823,
+              21.464346
+            ],
+            [
+              78.454847,
+              21.464737
+            ],
+            [
+              78.45573,
+              21.464764
+            ],
+            [
+              78.456252,
+              21.464748
+            ],
+            [
+              78.456667,
+              21.465193
+            ],
+            [
+              78.457103,
+              21.465435
+            ],
+            [
+              78.457372,
+              21.465689
+            ],
+            [
+              78.457557,
+              21.465911
+            ],
+            [
+              78.45858,
+              21.465898
+            ],
+            [
+              78.459819,
+              21.465882
+            ],
+            [
+              78.459767,
+              21.465278
+            ],
+            [
+              78.460711,
+              21.465211
+            ],
+            [
+              78.461749,
+              21.465168
+            ],
+            [
+              78.461704,
+              21.465635
+            ],
+            [
+              78.461836,
+              21.465804
+            ],
+            [
+              78.462243,
+              21.465768
+            ],
+            [
+              78.462585,
+              21.465749
+            ],
+            [
+              78.463174,
+              21.465719
+            ],
+            [
+              78.465308,
+              21.465726
+            ],
+            [
+              78.465224,
+              21.466096
+            ],
+            [
+              78.460511,
+              21.471076
+            ],
+            [
+              78.455915,
+              21.472265
+            ],
+            [
+              78.454616,
+              21.471503
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Savitribai Fule Ward",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Mowad",
+        "parent_municipality_local": "Municipal Council Mowad",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 2.1462,
+        "perimeter_km": 6.5702,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802700",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Municipal Council Mowad",
+        "district_mr": "नागपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.451092,
+              21.462622
+            ],
+            [
+              78.451084,
+              21.461275
+            ],
+            [
+              78.451068,
+              21.460845
+            ],
+            [
+              78.451685,
+              21.460806
+            ],
+            [
+              78.451632,
+              21.459817
+            ],
+            [
+              78.451115,
+              21.459766
+            ],
+            [
+              78.450853,
+              21.457825
+            ],
+            [
+              78.451893,
+              21.457538
+            ],
+            [
+              78.452665,
+              21.45735
+            ],
+            [
+              78.45304,
+              21.457221
+            ],
+            [
+              78.453173,
+              21.456978
+            ],
+            [
+              78.453221,
+              21.456774
+            ],
+            [
+              78.453237,
+              21.456407
+            ],
+            [
+              78.453379,
+              21.456346
+            ],
+            [
+              78.454005,
+              21.456195
+            ],
+            [
+              78.455306,
+              21.455891
+            ],
+            [
+              78.455693,
+              21.455719
+            ],
+            [
+              78.45603,
+              21.455529
+            ],
+            [
+              78.456615,
+              21.455221
+            ],
+            [
+              78.456863,
+              21.454975
+            ],
+            [
+              78.45774,
+              21.454096
+            ],
+            [
+              78.45875,
+              21.452665
+            ],
+            [
+              78.459101,
+              21.452185
+            ],
+            [
+              78.459409,
+              21.45181
+            ],
+            [
+              78.459708,
+              21.451396
+            ],
+            [
+              78.460096,
+              21.451148
+            ],
+            [
+              78.461986,
+              21.45065
+            ],
+            [
+              78.46238,
+              21.4505
+            ],
+            [
+              78.462557,
+              21.450252
+            ],
+            [
+              78.46258,
+              21.450152
+            ],
+            [
+              78.462892,
+              21.450028
+            ],
+            [
+              78.465602,
+              21.449202
+            ],
+            [
+              78.466577,
+              21.449091
+            ],
+            [
+              78.467318,
+              21.449156
+            ],
+            [
+              78.467703,
+              21.449089
+            ],
+            [
+              78.468014,
+              21.448971
+            ],
+            [
+              78.468352,
+              21.448862
+            ],
+            [
+              78.468586,
+              21.449193
+            ],
+            [
+              78.468637,
+              21.449391
+            ],
+            [
+              78.468545,
+              21.449893
+            ],
+            [
+              78.465369,
+              21.465466
+            ],
+            [
+              78.461874,
+              21.46554
+            ],
+            [
+              78.461916,
+              21.464986
+            ],
+            [
+              78.459612,
+              21.465107
+            ],
+            [
+              78.459643,
+              21.465728
+            ],
+            [
+              78.457653,
+              21.465723
+            ],
+            [
+              78.457436,
+              21.46551
+            ],
+            [
+              78.457117,
+              21.465209
+            ],
+            [
+              78.456698,
+              21.464985
+            ],
+            [
+              78.456319,
+              21.464574
+            ],
+            [
+              78.455669,
+              21.464575
+            ],
+            [
+              78.455034,
+              21.464552
+            ],
+            [
+              78.454988,
+              21.464187
+            ],
+            [
+              78.454983,
+              21.463704
+            ],
+            [
+              78.45494,
+              21.463521
+            ],
+            [
+              78.454582,
+              21.463372
+            ],
+            [
+              78.454542,
+              21.462707
+            ],
+            [
+              78.451092,
+              21.462622
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Ambedkar Ward",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Mowad",
+        "parent_municipality_local": "Municipal Council Mowad",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1494,
+        "perimeter_km": 1.9915,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802700",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Municipal Council Mowad",
+        "district_mr": "नागपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.450519,
+              21.462714
+            ],
+            [
+              78.449004,
+              21.462695
+            ],
+            [
+              78.449015,
+              21.462311
+            ],
+            [
+              78.449393,
+              21.462311
+            ],
+            [
+              78.449408,
+              21.461492
+            ],
+            [
+              78.448587,
+              21.461629
+            ],
+            [
+              78.448575,
+              21.461336
+            ],
+            [
+              78.448426,
+              21.461359
+            ],
+            [
+              78.448303,
+              21.459938
+            ],
+            [
+              78.446871,
+              21.460061
+            ],
+            [
+              78.447062,
+              21.458858
+            ],
+            [
+              78.44707,
+              21.458739
+            ],
+            [
+              78.450662,
+              21.457858
+            ],
+            [
+              78.450816,
+              21.458617
+            ],
+            [
+              78.450899,
+              21.459235
+            ],
+            [
+              78.450959,
+              21.459934
+            ],
+            [
+              78.451446,
+              21.459964
+            ],
+            [
+              78.451529,
+              21.460613
+            ],
+            [
+              78.451019,
+              21.460641
+            ],
+            [
+              78.451007,
+              21.462708
+            ],
+            [
+              78.450519,
+              21.462714
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Subhashchandra Ward",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Mowad",
+        "parent_municipality_local": "Municipal Council Mowad",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0665,
+        "perimeter_km": 1.5344,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802700",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Municipal Council Mowad",
+        "district_mr": "नागपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.446858,
+              21.460146
+            ],
+            [
+              78.448264,
+              21.460011
+            ],
+            [
+              78.448363,
+              21.461079
+            ],
+            [
+              78.448394,
+              21.461408
+            ],
+            [
+              78.44853,
+              21.461389
+            ],
+            [
+              78.448534,
+              21.461678
+            ],
+            [
+              78.449346,
+              21.46155
+            ],
+            [
+              78.449355,
+              21.462256
+            ],
+            [
+              78.448973,
+              21.462252
+            ],
+            [
+              78.448944,
+              21.462751
+            ],
+            [
+              78.450542,
+              21.462774
+            ],
+            [
+              78.45054,
+              21.463157
+            ],
+            [
+              78.449926,
+              21.463156
+            ],
+            [
+              78.448562,
+              21.463148
+            ],
+            [
+              78.448583,
+              21.462726
+            ],
+            [
+              78.447165,
+              21.462471
+            ],
+            [
+              78.446533,
+              21.462406
+            ],
+            [
+              78.446586,
+              21.461985
+            ],
+            [
+              78.446673,
+              21.461365
+            ],
+            [
+              78.446737,
+              21.460935
+            ],
+            [
+              78.446821,
+              21.460394
+            ],
+            [
+              78.446858,
+              21.460146
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Rajendra Ward",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Mowad",
+        "parent_municipality_local": "Municipal Council Mowad",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.223,
+        "perimeter_km": 2.4845,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802700",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Municipal Council Mowad",
+        "district_mr": "नागपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.447161,
+              21.464162
+            ],
+            [
+              78.447006,
+              21.464178
+            ],
+            [
+              78.446211,
+              21.464165
+            ],
+            [
+              78.446188,
+              21.464238
+            ],
+            [
+              78.445724,
+              21.464243
+            ],
+            [
+              78.44558,
+              21.46293
+            ],
+            [
+              78.445139,
+              21.462996
+            ],
+            [
+              78.444633,
+              21.463183
+            ],
+            [
+              78.44426,
+              21.463351
+            ],
+            [
+              78.443789,
+              21.463452
+            ],
+            [
+              78.443489,
+              21.463459
+            ],
+            [
+              78.443174,
+              21.463221
+            ],
+            [
+              78.442872,
+              21.462932
+            ],
+            [
+              78.442575,
+              21.462477
+            ],
+            [
+              78.441945,
+              21.462358
+            ],
+            [
+              78.441514,
+              21.462428
+            ],
+            [
+              78.441831,
+              21.460191
+            ],
+            [
+              78.447016,
+              21.458736
+            ],
+            [
+              78.446312,
+              21.463283
+            ],
+            [
+              78.446819,
+              21.463265
+            ],
+            [
+              78.446892,
+              21.463543
+            ],
+            [
+              78.448099,
+              21.463327
+            ],
+            [
+              78.448057,
+              21.463982
+            ],
+            [
+              78.447161,
+              21.464162
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Azad Ward",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Mowad",
+        "parent_municipality_local": "Municipal Council Mowad",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3166,
+        "perimeter_km": 2.89,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802700",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Municipal Council Mowad",
+        "district_mr": "नागपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.441771,
+              21.462603
+            ],
+            [
+              78.442044,
+              21.462587
+            ],
+            [
+              78.44253,
+              21.462717
+            ],
+            [
+              78.442817,
+              21.463149
+            ],
+            [
+              78.443229,
+              21.463476
+            ],
+            [
+              78.443573,
+              21.463627
+            ],
+            [
+              78.443964,
+              21.463587
+            ],
+            [
+              78.444448,
+              21.463465
+            ],
+            [
+              78.444895,
+              21.463248
+            ],
+            [
+              78.445141,
+              21.463156
+            ],
+            [
+              78.44528,
+              21.463108
+            ],
+            [
+              78.445469,
+              21.463087
+            ],
+            [
+              78.44563,
+              21.464336
+            ],
+            [
+              78.446118,
+              21.464332
+            ],
+            [
+              78.445958,
+              21.465499
+            ],
+            [
+              78.445658,
+              21.467597
+            ],
+            [
+              78.445589,
+              21.468277
+            ],
+            [
+              78.44444,
+              21.468312
+            ],
+            [
+              78.445476,
+              21.46938
+            ],
+            [
+              78.445815,
+              21.4695
+            ],
+            [
+              78.446048,
+              21.469678
+            ],
+            [
+              78.44614,
+              21.469888
+            ],
+            [
+              78.446229,
+              21.470073
+            ],
+            [
+              78.446348,
+              21.470355
+            ],
+            [
+              78.446473,
+              21.470574
+            ],
+            [
+              78.446594,
+              21.470769
+            ],
+            [
+              78.446702,
+              21.470964
+            ],
+            [
+              78.446231,
+              21.471525
+            ],
+            [
+              78.443547,
+              21.469984
+            ],
+            [
+              78.44173,
+              21.467532
+            ],
+            [
+              78.441434,
+              21.462633
+            ],
+            [
+              78.441771,
+              21.462603
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Shrikrushna Ward",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Mowad",
+        "parent_municipality_local": "Municipal Council Mowad",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0547,
+        "perimeter_km": 1.2048,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802700",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Municipal Council Mowad",
+        "district_mr": "नागपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.446084,
+              21.465464
+            ],
+            [
+              78.446739,
+              21.465467
+            ],
+            [
+              78.446902,
+              21.466465
+            ],
+            [
+              78.448463,
+              21.466333
+            ],
+            [
+              78.448471,
+              21.465878
+            ],
+            [
+              78.448972,
+              21.465889
+            ],
+            [
+              78.448948,
+              21.467609
+            ],
+            [
+              78.445771,
+              21.467618
+            ],
+            [
+              78.446084,
+              21.465464
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Bhagat Sing Ward",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Mowad",
+        "parent_municipality_local": "Municipal Council Mowad",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1839,
+        "perimeter_km": 2.1239,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802700",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Municipal Council Mowad",
+        "district_mr": "नागपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.445708,
+              21.468396
+            ],
+            [
+              78.445781,
+              21.467679
+            ],
+            [
+              78.449006,
+              21.467676
+            ],
+            [
+              78.449021,
+              21.465896
+            ],
+            [
+              78.449826,
+              21.465915
+            ],
+            [
+              78.45101,
+              21.465929
+            ],
+            [
+              78.451027,
+              21.467564
+            ],
+            [
+              78.450083,
+              21.468843
+            ],
+            [
+              78.44932,
+              21.469873
+            ],
+            [
+              78.449439,
+              21.470466
+            ],
+            [
+              78.449308,
+              21.470537
+            ],
+            [
+              78.44889,
+              21.470624
+            ],
+            [
+              78.448292,
+              21.470715
+            ],
+            [
+              78.446803,
+              21.470905
+            ],
+            [
+              78.446678,
+              21.470738
+            ],
+            [
+              78.446535,
+              21.470434
+            ],
+            [
+              78.446433,
+              21.470254
+            ],
+            [
+              78.446342,
+              21.469999
+            ],
+            [
+              78.44622,
+              21.469697
+            ],
+            [
+              78.445973,
+              21.469388
+            ],
+            [
+              78.44549,
+              21.469252
+            ],
+            [
+              78.445141,
+              21.468901
+            ],
+            [
+              78.444808,
+              21.468583
+            ],
+            [
+              78.44469,
+              21.468454
+            ],
+            [
+              78.445708,
+              21.468396
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Mahatma Gandhi Ward",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Mowad",
+        "parent_municipality_local": "Municipal Council Mowad",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1121,
+        "perimeter_km": 2.2377,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802700",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Municipal Council Mowad",
+        "district_mr": "नागपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.450155,
+              21.468853
+            ],
+            [
+              78.451105,
+              21.467577
+            ],
+            [
+              78.451079,
+              21.465913
+            ],
+            [
+              78.452091,
+              21.465898
+            ],
+            [
+              78.452075,
+              21.467669
+            ],
+            [
+              78.452977,
+              21.467654
+            ],
+            [
+              78.45295,
+              21.469411
+            ],
+            [
+              78.453222,
+              21.469661
+            ],
+            [
+              78.453565,
+              21.469351
+            ],
+            [
+              78.453589,
+              21.46806
+            ],
+            [
+              78.455021,
+              21.468111
+            ],
+            [
+              78.455033,
+              21.469238
+            ],
+            [
+              78.454759,
+              21.469204
+            ],
+            [
+              78.454788,
+              21.469476
+            ],
+            [
+              78.453588,
+              21.469513
+            ],
+            [
+              78.453709,
+              21.471001
+            ],
+            [
+              78.450155,
+              21.468853
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Rani Lakshmibai Ward",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Mowad",
+        "parent_municipality_local": "Municipal Council Mowad",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0374,
+        "perimeter_km": 1.0687,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802700",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Municipal Council Mowad",
+        "district_mr": "नागपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.453507,
+              21.468014
+            ],
+            [
+              78.453503,
+              21.468464
+            ],
+            [
+              78.453499,
+              21.46875
+            ],
+            [
+              78.453496,
+              21.468938
+            ],
+            [
+              78.453493,
+              21.469319
+            ],
+            [
+              78.453221,
+              21.469561
+            ],
+            [
+              78.452999,
+              21.469397
+            ],
+            [
+              78.45303,
+              21.467616
+            ],
+            [
+              78.452128,
+              21.467611
+            ],
+            [
+              78.452131,
+              21.467236
+            ],
+            [
+              78.45214,
+              21.465901
+            ],
+            [
+              78.452652,
+              21.465902
+            ],
+            [
+              78.453516,
+              21.465907
+            ],
+            [
+              78.453515,
+              21.466108
+            ],
+            [
+              78.453515,
+              21.466711
+            ],
+            [
+              78.453512,
+              21.467388
+            ],
+            [
+              78.453508,
+              21.467958
+            ],
+            [
+              78.453507,
+              21.468014
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Chandika Ward",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Mowad",
+        "parent_municipality_local": "Municipal Council Mowad",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0696,
+        "perimeter_km": 1.4502,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802700",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Municipal Council Mowad",
+        "district_mr": "नागपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.451015,
+              21.465849
+            ],
+            [
+              78.451072,
+              21.464339
+            ],
+            [
+              78.453046,
+              21.464322
+            ],
+            [
+              78.453522,
+              21.464335
+            ],
+            [
+              78.453577,
+              21.462769
+            ],
+            [
+              78.454427,
+              21.462773
+            ],
+            [
+              78.45441,
+              21.463452
+            ],
+            [
+              78.454689,
+              21.463592
+            ],
+            [
+              78.454813,
+              21.463648
+            ],
+            [
+              78.454846,
+              21.463803
+            ],
+            [
+              78.454843,
+              21.464274
+            ],
+            [
+              78.453954,
+              21.464288
+            ],
+            [
+              78.453983,
+              21.465436
+            ],
+            [
+              78.453995,
+              21.465863
+            ],
+            [
+              78.453515,
+              21.465852
+            ],
+            [
+              78.45346,
+              21.465848
+            ],
+            [
+              78.452613,
+              21.465827
+            ],
+            [
+              78.45214,
+              21.465834
+            ],
+            [
+              78.451015,
+              21.465849
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Indira Ward",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Mowad",
+        "parent_municipality_local": "Municipal Council Mowad",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0427,
+        "perimeter_km": 0.8424,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802700",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Municipal Council Mowad",
+        "district_mr": "नागपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.451067,
+              21.464286
+            ],
+            [
+              78.45109,
+              21.462719
+            ],
+            [
+              78.453528,
+              21.462768
+            ],
+            [
+              78.453464,
+              21.464281
+            ],
+            [
+              78.451067,
+              21.464286
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Kasturba Ward",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Mowad",
+        "parent_municipality_local": "Municipal Council Mowad",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0539,
+        "perimeter_km": 1.4282,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802700",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Municipal Council Mowad",
+        "district_mr": "नागपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.448133,
+              21.463299
+            ],
+            [
+              78.446914,
+              21.463501
+            ],
+            [
+              78.446874,
+              21.463196
+            ],
+            [
+              78.446393,
+              21.463223
+            ],
+            [
+              78.446532,
+              21.462471
+            ],
+            [
+              78.447231,
+              21.462537
+            ],
+            [
+              78.448519,
+              21.46275
+            ],
+            [
+              78.448518,
+              21.463201
+            ],
+            [
+              78.450589,
+              21.46319
+            ],
+            [
+              78.450583,
+              21.46276
+            ],
+            [
+              78.451033,
+              21.462774
+            ],
+            [
+              78.450992,
+              21.464266
+            ],
+            [
+              78.448109,
+              21.464202
+            ],
+            [
+              78.448106,
+              21.463831
+            ],
+            [
+              78.448133,
+              21.463299
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Shivaji Ward",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Mowad",
+        "parent_municipality_local": "Municipal Council Mowad",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0469,
+        "perimeter_km": 0.929,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802700",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Municipal Council Mowad",
+        "district_mr": "नागपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.44629,
+              21.464244
+            ],
+            [
+              78.447026,
+              21.464228
+            ],
+            [
+              78.44806,
+              21.464061
+            ],
+            [
+              78.448046,
+              21.464267
+            ],
+            [
+              78.448486,
+              21.464256
+            ],
+            [
+              78.448381,
+              21.466234
+            ],
+            [
+              78.44696,
+              21.466356
+            ],
+            [
+              78.44686,
+              21.465875
+            ],
+            [
+              78.446797,
+              21.465399
+            ],
+            [
+              78.446104,
+              21.465399
+            ],
+            [
+              78.44629,
+              21.464244
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "Kamla Neharu Ward",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Mowad",
+        "parent_municipality_local": "Municipal Council Mowad",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0433,
+        "perimeter_km": 0.851,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802700",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Municipal Council Mowad",
+        "district_mr": "नागपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.448557,
+              21.464259
+            ],
+            [
+              78.451028,
+              21.464332
+            ],
+            [
+              78.450952,
+              21.465865
+            ],
+            [
+              78.450336,
+              21.465839
+            ],
+            [
+              78.450208,
+              21.465836
+            ],
+            [
+              78.450113,
+              21.465836
+            ],
+            [
+              78.44984,
+              21.465828
+            ],
+            [
+              78.44945,
+              21.465834
+            ],
+            [
+              78.449219,
+              21.465827
+            ],
+            [
+              78.44907,
+              21.465825
+            ],
+            [
+              78.448993,
+              21.465825
+            ],
+            [
+              78.44853,
+              21.465827
+            ],
+            [
+              78.448557,
+              21.464259
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

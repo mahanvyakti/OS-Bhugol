@@ -1,0 +1,850 @@
+{
+  "type": "FeatureCollection",
+  "name": "Chikhaldara Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Ward 1",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chikhaldara",
+        "parent_municipality_local": "Chikhaldara",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0237,
+        "perimeter_km": 1.2795,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802683",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Chikhaldara",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.318274,
+              21.418809
+            ],
+            [
+              77.317549,
+              21.418549
+            ],
+            [
+              77.316596,
+              21.418156
+            ],
+            [
+              77.317778,
+              21.417923
+            ],
+            [
+              77.317269,
+              21.416747
+            ],
+            [
+              77.317365,
+              21.415848
+            ],
+            [
+              77.31722,
+              21.415049
+            ],
+            [
+              77.317438,
+              21.414965
+            ],
+            [
+              77.317553,
+              21.416181
+            ],
+            [
+              77.317682,
+              21.416996
+            ],
+            [
+              77.318137,
+              21.417758
+            ],
+            [
+              77.318796,
+              21.418759
+            ],
+            [
+              77.319134,
+              21.419108
+            ],
+            [
+              77.318765,
+              21.419194
+            ],
+            [
+              77.318274,
+              21.418809
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Ward 2",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chikhaldara",
+        "parent_municipality_local": "Chikhaldara",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0526,
+        "perimeter_km": 1.2383,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802683",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Chikhaldara",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.316459,
+              21.418084
+            ],
+            [
+              77.316194,
+              21.417785
+            ],
+            [
+              77.316365,
+              21.417098
+            ],
+            [
+              77.316393,
+              21.41687
+            ],
+            [
+              77.316144,
+              21.416581
+            ],
+            [
+              77.315216,
+              21.415862
+            ],
+            [
+              77.31503,
+              21.415738
+            ],
+            [
+              77.315623,
+              21.415171
+            ],
+            [
+              77.316332,
+              21.415068
+            ],
+            [
+              77.317348,
+              21.414461
+            ],
+            [
+              77.317724,
+              21.414188
+            ],
+            [
+              77.31761,
+              21.414713
+            ],
+            [
+              77.317094,
+              21.415073
+            ],
+            [
+              77.317341,
+              21.415821
+            ],
+            [
+              77.31724,
+              21.416968
+            ],
+            [
+              77.317627,
+              21.417797
+            ],
+            [
+              77.316459,
+              21.418084
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Ward 3",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chikhaldara",
+        "parent_municipality_local": "Chikhaldara",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0886,
+        "perimeter_km": 1.3634,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802683",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Chikhaldara",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.324353,
+              21.406918
+            ],
+            [
+              77.323941,
+              21.405745
+            ],
+            [
+              77.322825,
+              21.404701
+            ],
+            [
+              77.321704,
+              21.403614
+            ],
+            [
+              77.32514,
+              21.403642
+            ],
+            [
+              77.325113,
+              21.403837
+            ],
+            [
+              77.325424,
+              21.403793
+            ],
+            [
+              77.325404,
+              21.404084
+            ],
+            [
+              77.325982,
+              21.404944
+            ],
+            [
+              77.325994,
+              21.405119
+            ],
+            [
+              77.325191,
+              21.407079
+            ],
+            [
+              77.324353,
+              21.406918
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Dr.Babasaheb Ambedkar Ward",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chikhaldara",
+        "parent_municipality_local": "Chikhaldara",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0911,
+        "perimeter_km": 1.3839,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802683",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Chikhaldara",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.329532,
+              21.40666
+            ],
+            [
+              77.329885,
+              21.405725
+            ],
+            [
+              77.330092,
+              21.40463
+            ],
+            [
+              77.330029,
+              21.403757
+            ],
+            [
+              77.330061,
+              21.403078
+            ],
+            [
+              77.330675,
+              21.40274
+            ],
+            [
+              77.33089,
+              21.402258
+            ],
+            [
+              77.331666,
+              21.402451
+            ],
+            [
+              77.3326,
+              21.402798
+            ],
+            [
+              77.332933,
+              21.403589
+            ],
+            [
+              77.332313,
+              21.404318
+            ],
+            [
+              77.331217,
+              21.405602
+            ],
+            [
+              77.330576,
+              21.406352
+            ],
+            [
+              77.329894,
+              21.406804
+            ],
+            [
+              77.329454,
+              21.406989
+            ],
+            [
+              77.329532,
+              21.40666
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Ward 5",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chikhaldara",
+        "parent_municipality_local": "Chikhaldara",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1271,
+        "perimeter_km": 1.4565,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802683",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Chikhaldara",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.326983,
+              21.404615
+            ],
+            [
+              77.327103,
+              21.403739
+            ],
+            [
+              77.327093,
+              21.403249
+            ],
+            [
+              77.327094,
+              21.402967
+            ],
+            [
+              77.327288,
+              21.402748
+            ],
+            [
+              77.327284,
+              21.402137
+            ],
+            [
+              77.327502,
+              21.40165
+            ],
+            [
+              77.329319,
+              21.402058
+            ],
+            [
+              77.330286,
+              21.402278
+            ],
+            [
+              77.330292,
+              21.402653
+            ],
+            [
+              77.329972,
+              21.402729
+            ],
+            [
+              77.329853,
+              21.403584
+            ],
+            [
+              77.329902,
+              21.404691
+            ],
+            [
+              77.329864,
+              21.405614
+            ],
+            [
+              77.329612,
+              21.405814
+            ],
+            [
+              77.327856,
+              21.40623
+            ],
+            [
+              77.326983,
+              21.404615
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Ward 6",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chikhaldara",
+        "parent_municipality_local": "Chikhaldara",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0693,
+        "perimeter_km": 1.3116,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802683",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Chikhaldara",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.326381,
+              21.404693
+            ],
+            [
+              77.325757,
+              21.404259
+            ],
+            [
+              77.325514,
+              21.403729
+            ],
+            [
+              77.325288,
+              21.403584
+            ],
+            [
+              77.324801,
+              21.40348
+            ],
+            [
+              77.324555,
+              21.403357
+            ],
+            [
+              77.325526,
+              21.403107
+            ],
+            [
+              77.325546,
+              21.402595
+            ],
+            [
+              77.325265,
+              21.40188
+            ],
+            [
+              77.32469,
+              21.401265
+            ],
+            [
+              77.324745,
+              21.40081
+            ],
+            [
+              77.325712,
+              21.401068
+            ],
+            [
+              77.326879,
+              21.401395
+            ],
+            [
+              77.327444,
+              21.401574
+            ],
+            [
+              77.327213,
+              21.402209
+            ],
+            [
+              77.327107,
+              21.402933
+            ],
+            [
+              77.327045,
+              21.40343
+            ],
+            [
+              77.326907,
+              21.403978
+            ],
+            [
+              77.326882,
+              21.404361
+            ],
+            [
+              77.326381,
+              21.404693
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Devi Point Ward",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chikhaldara",
+        "parent_municipality_local": "Chikhaldara",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2101,
+        "perimeter_km": 2.6501,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802683",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Chikhaldara",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.328191,
+              21.401547
+            ],
+            [
+              77.327064,
+              21.401408
+            ],
+            [
+              77.325471,
+              21.400667
+            ],
+            [
+              77.324939,
+              21.400554
+            ],
+            [
+              77.325138,
+              21.399614
+            ],
+            [
+              77.326163,
+              21.3992
+            ],
+            [
+              77.326421,
+              21.398798
+            ],
+            [
+              77.326736,
+              21.396699
+            ],
+            [
+              77.32767,
+              21.39512
+            ],
+            [
+              77.328507,
+              21.394303
+            ],
+            [
+              77.330745,
+              21.394807
+            ],
+            [
+              77.332147,
+              21.395193
+            ],
+            [
+              77.329838,
+              21.397716
+            ],
+            [
+              77.327768,
+              21.39739
+            ],
+            [
+              77.327292,
+              21.398934
+            ],
+            [
+              77.328191,
+              21.401547
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Pandhari",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chikhaldara",
+        "parent_municipality_local": "Chikhaldara",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.5172,
+        "perimeter_km": 3.8109,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802683",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Chikhaldara",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.313674,
+              21.403545
+            ],
+            [
+              77.313111,
+              21.403181
+            ],
+            [
+              77.312008,
+              21.401404
+            ],
+            [
+              77.311563,
+              21.402007
+            ],
+            [
+              77.310593,
+              21.40346
+            ],
+            [
+              77.309504,
+              21.403992
+            ],
+            [
+              77.30871,
+              21.403471
+            ],
+            [
+              77.308146,
+              21.402326
+            ],
+            [
+              77.306365,
+              21.400702
+            ],
+            [
+              77.304355,
+              21.400459
+            ],
+            [
+              77.303508,
+              21.399715
+            ],
+            [
+              77.30304,
+              21.397966
+            ],
+            [
+              77.303575,
+              21.397408
+            ],
+            [
+              77.304509,
+              21.397119
+            ],
+            [
+              77.305477,
+              21.397834
+            ],
+            [
+              77.306991,
+              21.398453
+            ],
+            [
+              77.30881,
+              21.398385
+            ],
+            [
+              77.309076,
+              21.398012
+            ],
+            [
+              77.309333,
+              21.397776
+            ],
+            [
+              77.309834,
+              21.398414
+            ],
+            [
+              77.310923,
+              21.399018
+            ],
+            [
+              77.312165,
+              21.399248
+            ],
+            [
+              77.314735,
+              21.399618
+            ],
+            [
+              77.315554,
+              21.400867
+            ],
+            [
+              77.316142,
+              21.402082
+            ],
+            [
+              77.315982,
+              21.403478
+            ],
+            [
+              77.314699,
+              21.403391
+            ],
+            [
+              77.313674,
+              21.403545
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

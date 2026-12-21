@@ -1,0 +1,2837 @@
+{
+  "type": "FeatureCollection",
+  "name": "Municipal Council Ghatanji Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Mahatma Gandhi Ward",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Ghatanji",
+        "parent_municipality_local": "Municipal Council Ghatanji",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2659,
+        "perimeter_km": 2.412,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802732",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Municipal Council Ghatanji",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.306694,
+              20.150462
+            ],
+            [
+              78.306026,
+              20.148413
+            ],
+            [
+              78.305913,
+              20.147916
+            ],
+            [
+              78.30583,
+              20.147355
+            ],
+            [
+              78.305727,
+              20.146943
+            ],
+            [
+              78.305637,
+              20.146422
+            ],
+            [
+              78.305459,
+              20.146198
+            ],
+            [
+              78.305218,
+              20.144708
+            ],
+            [
+              78.305361,
+              20.144593
+            ],
+            [
+              78.306004,
+              20.144415
+            ],
+            [
+              78.307951,
+              20.144041
+            ],
+            [
+              78.308464,
+              20.143105
+            ],
+            [
+              78.308713,
+              20.143141
+            ],
+            [
+              78.308906,
+              20.143143
+            ],
+            [
+              78.309782,
+              20.143105
+            ],
+            [
+              78.310971,
+              20.143053
+            ],
+            [
+              78.311064,
+              20.143383
+            ],
+            [
+              78.311865,
+              20.143362
+            ],
+            [
+              78.306694,
+              20.150462
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Nursihn Ward",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Ghatanji",
+        "parent_municipality_local": "Municipal Council Ghatanji",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2759,
+        "perimeter_km": 3.0261,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802732",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Municipal Council Ghatanji",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.313797,
+              20.143306
+            ],
+            [
+              78.3138,
+              20.143796
+            ],
+            [
+              78.313368,
+              20.143886
+            ],
+            [
+              78.312771,
+              20.143887
+            ],
+            [
+              78.312742,
+              20.143914
+            ],
+            [
+              78.312492,
+              20.143905
+            ],
+            [
+              78.312521,
+              20.144329
+            ],
+            [
+              78.312541,
+              20.144588
+            ],
+            [
+              78.312673,
+              20.14489
+            ],
+            [
+              78.313656,
+              20.14495
+            ],
+            [
+              78.313851,
+              20.145053
+            ],
+            [
+              78.313613,
+              20.145274
+            ],
+            [
+              78.312977,
+              20.145892
+            ],
+            [
+              78.312427,
+              20.146443
+            ],
+            [
+              78.312271,
+              20.146591
+            ],
+            [
+              78.312091,
+              20.14678
+            ],
+            [
+              78.311723,
+              20.147564
+            ],
+            [
+              78.312223,
+              20.147597
+            ],
+            [
+              78.312126,
+              20.148317
+            ],
+            [
+              78.312049,
+              20.14901
+            ],
+            [
+              78.312034,
+              20.149207
+            ],
+            [
+              78.311438,
+              20.149182
+            ],
+            [
+              78.311029,
+              20.151014
+            ],
+            [
+              78.310808,
+              20.151039
+            ],
+            [
+              78.310315,
+              20.151014
+            ],
+            [
+              78.309898,
+              20.151034
+            ],
+            [
+              78.309594,
+              20.151037
+            ],
+            [
+              78.309236,
+              20.151049
+            ],
+            [
+              78.309199,
+              20.151025
+            ],
+            [
+              78.309197,
+              20.150962
+            ],
+            [
+              78.309191,
+              20.150916
+            ],
+            [
+              78.309167,
+              20.150849
+            ],
+            [
+              78.309079,
+              20.150828
+            ],
+            [
+              78.308796,
+              20.150821
+            ],
+            [
+              78.308621,
+              20.150838
+            ],
+            [
+              78.308509,
+              20.150813
+            ],
+            [
+              78.308157,
+              20.150845
+            ],
+            [
+              78.30791,
+              20.150904
+            ],
+            [
+              78.307753,
+              20.150963
+            ],
+            [
+              78.3076,
+              20.151003
+            ],
+            [
+              78.30743,
+              20.151039
+            ],
+            [
+              78.307146,
+              20.151069
+            ],
+            [
+              78.306885,
+              20.151103
+            ],
+            [
+              78.30651,
+              20.151146
+            ],
+            [
+              78.306441,
+              20.151098
+            ],
+            [
+              78.306464,
+              20.151001
+            ],
+            [
+              78.306556,
+              20.150863
+            ],
+            [
+              78.306575,
+              20.150781
+            ],
+            [
+              78.306638,
+              20.150692
+            ],
+            [
+              78.306658,
+              20.150592
+            ],
+            [
+              78.30675,
+              20.150457
+            ],
+            [
+              78.306772,
+              20.150405
+            ],
+            [
+              78.307205,
+              20.149815
+            ],
+            [
+              78.308524,
+              20.148057
+            ],
+            [
+              78.311947,
+              20.14335
+            ],
+            [
+              78.313797,
+              20.143306
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Devulpind Ward",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Ghatanji",
+        "parent_municipality_local": "Municipal Council Ghatanji",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1937,
+        "perimeter_km": 2.5651,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802732",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Municipal Council Ghatanji",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.311473,
+              20.149275
+            ],
+            [
+              78.311623,
+              20.149243
+            ],
+            [
+              78.311869,
+              20.149247
+            ],
+            [
+              78.312069,
+              20.149212
+            ],
+            [
+              78.312277,
+              20.147672
+            ],
+            [
+              78.312233,
+              20.147563
+            ],
+            [
+              78.311805,
+              20.147515
+            ],
+            [
+              78.312123,
+              20.146823
+            ],
+            [
+              78.312822,
+              20.146068
+            ],
+            [
+              78.313822,
+              20.145104
+            ],
+            [
+              78.313879,
+              20.14504
+            ],
+            [
+              78.313662,
+              20.144926
+            ],
+            [
+              78.312684,
+              20.144872
+            ],
+            [
+              78.312619,
+              20.144682
+            ],
+            [
+              78.312577,
+              20.144626
+            ],
+            [
+              78.312563,
+              20.144502
+            ],
+            [
+              78.312537,
+              20.144367
+            ],
+            [
+              78.312532,
+              20.144265
+            ],
+            [
+              78.312505,
+              20.14393
+            ],
+            [
+              78.3126,
+              20.143927
+            ],
+            [
+              78.312728,
+              20.143925
+            ],
+            [
+              78.312832,
+              20.143903
+            ],
+            [
+              78.313072,
+              20.143895
+            ],
+            [
+              78.313372,
+              20.143895
+            ],
+            [
+              78.313706,
+              20.143829
+            ],
+            [
+              78.31382,
+              20.143785
+            ],
+            [
+              78.313856,
+              20.143282
+            ],
+            [
+              78.314452,
+              20.143244
+            ],
+            [
+              78.315511,
+              20.143247
+            ],
+            [
+              78.315712,
+              20.144284
+            ],
+            [
+              78.315758,
+              20.144948
+            ],
+            [
+              78.31541,
+              20.145446
+            ],
+            [
+              78.315258,
+              20.145867
+            ],
+            [
+              78.314221,
+              20.147652
+            ],
+            [
+              78.313623,
+              20.149036
+            ],
+            [
+              78.312884,
+              20.151081
+            ],
+            [
+              78.311136,
+              20.151019
+            ],
+            [
+              78.311473,
+              20.149275
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Gurudev Ward",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Ghatanji",
+        "parent_municipality_local": "Municipal Council Ghatanji",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.7291,
+        "perimeter_km": 4.3674,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802732",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Municipal Council Ghatanji",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.317254,
+              20.139939
+            ],
+            [
+              78.317397,
+              20.139493
+            ],
+            [
+              78.318502,
+              20.138975
+            ],
+            [
+              78.319125,
+              20.141397
+            ],
+            [
+              78.319355,
+              20.142106
+            ],
+            [
+              78.319412,
+              20.142252
+            ],
+            [
+              78.321654,
+              20.141539
+            ],
+            [
+              78.321556,
+              20.141143
+            ],
+            [
+              78.322355,
+              20.141017
+            ],
+            [
+              78.323051,
+              20.141058
+            ],
+            [
+              78.323086,
+              20.141245
+            ],
+            [
+              78.323074,
+              20.14197
+            ],
+            [
+              78.323392,
+              20.143978
+            ],
+            [
+              78.322824,
+              20.144882
+            ],
+            [
+              78.322907,
+              20.147521
+            ],
+            [
+              78.323025,
+              20.150261
+            ],
+            [
+              78.318782,
+              20.151052
+            ],
+            [
+              78.31802,
+              20.151077
+            ],
+            [
+              78.317672,
+              20.148483
+            ],
+            [
+              78.316037,
+              20.148165
+            ],
+            [
+              78.315051,
+              20.147675
+            ],
+            [
+              78.315735,
+              20.146273
+            ],
+            [
+              78.316169,
+              20.145549
+            ],
+            [
+              78.316298,
+              20.143939
+            ],
+            [
+              78.315766,
+              20.142092
+            ],
+            [
+              78.315922,
+              20.142092
+            ],
+            [
+              78.316906,
+              20.142511
+            ],
+            [
+              78.317326,
+              20.143098
+            ],
+            [
+              78.317254,
+              20.139939
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Indira Awas Ward",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Ghatanji",
+        "parent_municipality_local": "Municipal Council Ghatanji",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0577,
+        "perimeter_km": 0.9869,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802732",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Municipal Council Ghatanji",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.319125,
+              20.141271
+            ],
+            [
+              78.31895,
+              20.140584
+            ],
+            [
+              78.318779,
+              20.139809
+            ],
+            [
+              78.319278,
+              20.139866
+            ],
+            [
+              78.31979,
+              20.139922
+            ],
+            [
+              78.320001,
+              20.139962
+            ],
+            [
+              78.320053,
+              20.139729
+            ],
+            [
+              78.321327,
+              20.139937
+            ],
+            [
+              78.321461,
+              20.140524
+            ],
+            [
+              78.321554,
+              20.140999
+            ],
+            [
+              78.321538,
+              20.141159
+            ],
+            [
+              78.321621,
+              20.14152
+            ],
+            [
+              78.320899,
+              20.141737
+            ],
+            [
+              78.319428,
+              20.14222
+            ],
+            [
+              78.319125,
+              20.141271
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Vidhyabhuwan Ward",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Ghatanji",
+        "parent_municipality_local": "Municipal Council Ghatanji",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3031,
+        "perimeter_km": 3.3081,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802732",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Municipal Council Ghatanji",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.318552,
+              20.138962
+            ],
+            [
+              78.318491,
+              20.138955
+            ],
+            [
+              78.318402,
+              20.13898
+            ],
+            [
+              78.318307,
+              20.139012
+            ],
+            [
+              78.318224,
+              20.139077
+            ],
+            [
+              78.318163,
+              20.139099
+            ],
+            [
+              78.318051,
+              20.139154
+            ],
+            [
+              78.317964,
+              20.139199
+            ],
+            [
+              78.317909,
+              20.139231
+            ],
+            [
+              78.317831,
+              20.139246
+            ],
+            [
+              78.317758,
+              20.139279
+            ],
+            [
+              78.31769,
+              20.139319
+            ],
+            [
+              78.317615,
+              20.139353
+            ],
+            [
+              78.317483,
+              20.139392
+            ],
+            [
+              78.317441,
+              20.139431
+            ],
+            [
+              78.317377,
+              20.13946
+            ],
+            [
+              78.317343,
+              20.139565
+            ],
+            [
+              78.317328,
+              20.139644
+            ],
+            [
+              78.317282,
+              20.139738
+            ],
+            [
+              78.317243,
+              20.139854
+            ],
+            [
+              78.317227,
+              20.140038
+            ],
+            [
+              78.317219,
+              20.140188
+            ],
+            [
+              78.317206,
+              20.140271
+            ],
+            [
+              78.316727,
+              20.140307
+            ],
+            [
+              78.316666,
+              20.140048
+            ],
+            [
+              78.316227,
+              20.139955
+            ],
+            [
+              78.315967,
+              20.139947
+            ],
+            [
+              78.315726,
+              20.139828
+            ],
+            [
+              78.315721,
+              20.139602
+            ],
+            [
+              78.315831,
+              20.139337
+            ],
+            [
+              78.317087,
+              20.13717
+            ],
+            [
+              78.31927,
+              20.137033
+            ],
+            [
+              78.320505,
+              20.137858
+            ],
+            [
+              78.321467,
+              20.137536
+            ],
+            [
+              78.321351,
+              20.136623
+            ],
+            [
+              78.322306,
+              20.136509
+            ],
+            [
+              78.322539,
+              20.137512
+            ],
+            [
+              78.322437,
+              20.135383
+            ],
+            [
+              78.324615,
+              20.135537
+            ],
+            [
+              78.324762,
+              20.137573
+            ],
+            [
+              78.325129,
+              20.137595
+            ],
+            [
+              78.325291,
+              20.139619
+            ],
+            [
+              78.322218,
+              20.13977
+            ],
+            [
+              78.321332,
+              20.139885
+            ],
+            [
+              78.320235,
+              20.139734
+            ],
+            [
+              78.320061,
+              20.139703
+            ],
+            [
+              78.320036,
+              20.139734
+            ],
+            [
+              78.319986,
+              20.139943
+            ],
+            [
+              78.319538,
+              20.139871
+            ],
+            [
+              78.318738,
+              20.139791
+            ],
+            [
+              78.318552,
+              20.138962
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Subhash Ward",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Ghatanji",
+        "parent_municipality_local": "Municipal Council Ghatanji",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0278,
+        "perimeter_km": 0.9233,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802732",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Municipal Council Ghatanji",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.31731,
+              20.143054
+            ],
+            [
+              78.317069,
+              20.142717
+            ],
+            [
+              78.316937,
+              20.142523
+            ],
+            [
+              78.316721,
+              20.142236
+            ],
+            [
+              78.3166,
+              20.141869
+            ],
+            [
+              78.31653,
+              20.141577
+            ],
+            [
+              78.316491,
+              20.141396
+            ],
+            [
+              78.31642,
+              20.141224
+            ],
+            [
+              78.316315,
+              20.141061
+            ],
+            [
+              78.316194,
+              20.140911
+            ],
+            [
+              78.316071,
+              20.140621
+            ],
+            [
+              78.315967,
+              20.140487
+            ],
+            [
+              78.315842,
+              20.140395
+            ],
+            [
+              78.315636,
+              20.140311
+            ],
+            [
+              78.315489,
+              20.140157
+            ],
+            [
+              78.315501,
+              20.14008
+            ],
+            [
+              78.315536,
+              20.139981
+            ],
+            [
+              78.315555,
+              20.139923
+            ],
+            [
+              78.315685,
+              20.139827
+            ],
+            [
+              78.315745,
+              20.139858
+            ],
+            [
+              78.315788,
+              20.139871
+            ],
+            [
+              78.315852,
+              20.139901
+            ],
+            [
+              78.315907,
+              20.139941
+            ],
+            [
+              78.315933,
+              20.13995
+            ],
+            [
+              78.315979,
+              20.139962
+            ],
+            [
+              78.31602,
+              20.139965
+            ],
+            [
+              78.316057,
+              20.139964
+            ],
+            [
+              78.316095,
+              20.139959
+            ],
+            [
+              78.316166,
+              20.139971
+            ],
+            [
+              78.316213,
+              20.139972
+            ],
+            [
+              78.316251,
+              20.139971
+            ],
+            [
+              78.31629,
+              20.13999
+            ],
+            [
+              78.316338,
+              20.139996
+            ],
+            [
+              78.316364,
+              20.139998
+            ],
+            [
+              78.316402,
+              20.140009
+            ],
+            [
+              78.316433,
+              20.14001
+            ],
+            [
+              78.316474,
+              20.140026
+            ],
+            [
+              78.316607,
+              20.140055
+            ],
+            [
+              78.316645,
+              20.14006
+            ],
+            [
+              78.316708,
+              20.140296
+            ],
+            [
+              78.316719,
+              20.140319
+            ],
+            [
+              78.316791,
+              20.140313
+            ],
+            [
+              78.317206,
+              20.140286
+            ],
+            [
+              78.31725,
+              20.140323
+            ],
+            [
+              78.31731,
+              20.143054
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Samarth Ward",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Ghatanji",
+        "parent_municipality_local": "Municipal Council Ghatanji",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0178,
+        "perimeter_km": 0.6467,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802732",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Municipal Council Ghatanji",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.315477,
+              20.140196
+            ],
+            [
+              78.315615,
+              20.140326
+            ],
+            [
+              78.315793,
+              20.140395
+            ],
+            [
+              78.31594,
+              20.140487
+            ],
+            [
+              78.316022,
+              20.140596
+            ],
+            [
+              78.316167,
+              20.140904
+            ],
+            [
+              78.316289,
+              20.141068
+            ],
+            [
+              78.316405,
+              20.141234
+            ],
+            [
+              78.316466,
+              20.141399
+            ],
+            [
+              78.31652,
+              20.141607
+            ],
+            [
+              78.316587,
+              20.141881
+            ],
+            [
+              78.316673,
+              20.142137
+            ],
+            [
+              78.316716,
+              20.142258
+            ],
+            [
+              78.316748,
+              20.142298
+            ],
+            [
+              78.316825,
+              20.142395
+            ],
+            [
+              78.316885,
+              20.142472
+            ],
+            [
+              78.316844,
+              20.14247
+            ],
+            [
+              78.316762,
+              20.142429
+            ],
+            [
+              78.316661,
+              20.142387
+            ],
+            [
+              78.316586,
+              20.14236
+            ],
+            [
+              78.316517,
+              20.142326
+            ],
+            [
+              78.31647,
+              20.142304
+            ],
+            [
+              78.316402,
+              20.14228
+            ],
+            [
+              78.316108,
+              20.142146
+            ],
+            [
+              78.315974,
+              20.142088
+            ],
+            [
+              78.315776,
+              20.142068
+            ],
+            [
+              78.315681,
+              20.14205
+            ],
+            [
+              78.315566,
+              20.141651
+            ],
+            [
+              78.315457,
+              20.141177
+            ],
+            [
+              78.315449,
+              20.140732
+            ],
+            [
+              78.315477,
+              20.140196
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Dr. Ambedkar Ward",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Ghatanji",
+        "parent_municipality_local": "Municipal Council Ghatanji",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2951,
+        "perimeter_km": 3.0763,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802732",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Municipal Council Ghatanji",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.314839,
+              20.143202
+            ],
+            [
+              78.314686,
+              20.142698
+            ],
+            [
+              78.314314,
+              20.142486
+            ],
+            [
+              78.313752,
+              20.142542
+            ],
+            [
+              78.313704,
+              20.142015
+            ],
+            [
+              78.313542,
+              20.141354
+            ],
+            [
+              78.313506,
+              20.141092
+            ],
+            [
+              78.313994,
+              20.140607
+            ],
+            [
+              78.31407,
+              20.139671
+            ],
+            [
+              78.31397,
+              20.139318
+            ],
+            [
+              78.313729,
+              20.138022
+            ],
+            [
+              78.313663,
+              20.137603
+            ],
+            [
+              78.313607,
+              20.137413
+            ],
+            [
+              78.313609,
+              20.136752
+            ],
+            [
+              78.313727,
+              20.13617
+            ],
+            [
+              78.314059,
+              20.13385
+            ],
+            [
+              78.314282,
+              20.132512
+            ],
+            [
+              78.314908,
+              20.132154
+            ],
+            [
+              78.314969,
+              20.132532
+            ],
+            [
+              78.315943,
+              20.132415
+            ],
+            [
+              78.316914,
+              20.132361
+            ],
+            [
+              78.317973,
+              20.132462
+            ],
+            [
+              78.317456,
+              20.134745
+            ],
+            [
+              78.316753,
+              20.136931
+            ],
+            [
+              78.316325,
+              20.137944
+            ],
+            [
+              78.316017,
+              20.138771
+            ],
+            [
+              78.315718,
+              20.139091
+            ],
+            [
+              78.315469,
+              20.139299
+            ],
+            [
+              78.314967,
+              20.139876
+            ],
+            [
+              78.314773,
+              20.141184
+            ],
+            [
+              78.314658,
+              20.141678
+            ],
+            [
+              78.314859,
+              20.14212
+            ],
+            [
+              78.315151,
+              20.142653
+            ],
+            [
+              78.315356,
+              20.142961
+            ],
+            [
+              78.315417,
+              20.143117
+            ],
+            [
+              78.314839,
+              20.143202
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Sant Maroti Ward",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Ghatanji",
+        "parent_municipality_local": "Municipal Council Ghatanji",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0196,
+        "perimeter_km": 0.666,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802732",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Municipal Council Ghatanji",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.312054,
+              20.143184
+            ],
+            [
+              78.312245,
+              20.142943
+            ],
+            [
+              78.31249,
+              20.142631
+            ],
+            [
+              78.312612,
+              20.142638
+            ],
+            [
+              78.312812,
+              20.142592
+            ],
+            [
+              78.312992,
+              20.142594
+            ],
+            [
+              78.313409,
+              20.142589
+            ],
+            [
+              78.313754,
+              20.142566
+            ],
+            [
+              78.313951,
+              20.142535
+            ],
+            [
+              78.314295,
+              20.142507
+            ],
+            [
+              78.314358,
+              20.14253
+            ],
+            [
+              78.314439,
+              20.142575
+            ],
+            [
+              78.314557,
+              20.142644
+            ],
+            [
+              78.314678,
+              20.142754
+            ],
+            [
+              78.314717,
+              20.142942
+            ],
+            [
+              78.314731,
+              20.143229
+            ],
+            [
+              78.31376,
+              20.143268
+            ],
+            [
+              78.31202,
+              20.143307
+            ],
+            [
+              78.312054,
+              20.143184
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Shivajin Ward",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Ghatanji",
+        "parent_municipality_local": "Municipal Council Ghatanji",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0432,
+        "perimeter_km": 0.9701,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802732",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Municipal Council Ghatanji",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.313847,
+              20.138715
+            ],
+            [
+              78.313772,
+              20.138722
+            ],
+            [
+              78.313699,
+              20.138749
+            ],
+            [
+              78.313601,
+              20.13882
+            ],
+            [
+              78.313495,
+              20.138871
+            ],
+            [
+              78.3134,
+              20.138906
+            ],
+            [
+              78.313307,
+              20.138918
+            ],
+            [
+              78.313104,
+              20.138956
+            ],
+            [
+              78.312998,
+              20.139001
+            ],
+            [
+              78.312978,
+              20.138885
+            ],
+            [
+              78.312935,
+              20.138488
+            ],
+            [
+              78.312889,
+              20.138494
+            ],
+            [
+              78.31285,
+              20.13849
+            ],
+            [
+              78.312795,
+              20.138496
+            ],
+            [
+              78.31263,
+              20.138486
+            ],
+            [
+              78.312558,
+              20.138499
+            ],
+            [
+              78.3122,
+              20.138393
+            ],
+            [
+              78.312299,
+              20.137557
+            ],
+            [
+              78.312278,
+              20.136972
+            ],
+            [
+              78.312252,
+              20.136381
+            ],
+            [
+              78.312248,
+              20.135539
+            ],
+            [
+              78.312328,
+              20.13552
+            ],
+            [
+              78.312477,
+              20.135584
+            ],
+            [
+              78.312592,
+              20.13563
+            ],
+            [
+              78.312595,
+              20.135632
+            ],
+            [
+              78.31269,
+              20.135698
+            ],
+            [
+              78.312691,
+              20.135701
+            ],
+            [
+              78.312736,
+              20.135781
+            ],
+            [
+              78.312824,
+              20.135832
+            ],
+            [
+              78.312921,
+              20.135914
+            ],
+            [
+              78.312932,
+              20.135926
+            ],
+            [
+              78.313005,
+              20.136025
+            ],
+            [
+              78.313575,
+              20.13674
+            ],
+            [
+              78.313582,
+              20.137364
+            ],
+            [
+              78.313847,
+              20.138715
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Sant Gajanan Ward",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Ghatanji",
+        "parent_municipality_local": "Municipal Council Ghatanji",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.8128,
+        "perimeter_km": 4.1495,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802732",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Municipal Council Ghatanji",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.312173,
+              20.138324
+            ],
+            [
+              78.311339,
+              20.138201
+            ],
+            [
+              78.31054,
+              20.138062
+            ],
+            [
+              78.309743,
+              20.139514
+            ],
+            [
+              78.309616,
+              20.139671
+            ],
+            [
+              78.308462,
+              20.139455
+            ],
+            [
+              78.306161,
+              20.13948
+            ],
+            [
+              78.304356,
+              20.139105
+            ],
+            [
+              78.304198,
+              20.136612
+            ],
+            [
+              78.304278,
+              20.134944
+            ],
+            [
+              78.304964,
+              20.133711
+            ],
+            [
+              78.305732,
+              20.132285
+            ],
+            [
+              78.307613,
+              20.131126
+            ],
+            [
+              78.309455,
+              20.129953
+            ],
+            [
+              78.309807,
+              20.129722
+            ],
+            [
+              78.309918,
+              20.129831
+            ],
+            [
+              78.310208,
+              20.129518
+            ],
+            [
+              78.310618,
+              20.12919
+            ],
+            [
+              78.310744,
+              20.129578
+            ],
+            [
+              78.312375,
+              20.129092
+            ],
+            [
+              78.312466,
+              20.13311
+            ],
+            [
+              78.314097,
+              20.132824
+            ],
+            [
+              78.314176,
+              20.132866
+            ],
+            [
+              78.314038,
+              20.133744
+            ],
+            [
+              78.313844,
+              20.13497
+            ],
+            [
+              78.313769,
+              20.135729
+            ],
+            [
+              78.313699,
+              20.136208
+            ],
+            [
+              78.313592,
+              20.136688
+            ],
+            [
+              78.313541,
+              20.136639
+            ],
+            [
+              78.313397,
+              20.13645
+            ],
+            [
+              78.312965,
+              20.135906
+            ],
+            [
+              78.312792,
+              20.135763
+            ],
+            [
+              78.31259,
+              20.135598
+            ],
+            [
+              78.312356,
+              20.135492
+            ],
+            [
+              78.312265,
+              20.135495
+            ],
+            [
+              78.312209,
+              20.135528
+            ],
+            [
+              78.312173,
+              20.138324
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Dharmashala Ward",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Ghatanji",
+        "parent_municipality_local": "Municipal Council Ghatanji",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1017,
+        "perimeter_km": 1.3227,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802732",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Municipal Council Ghatanji",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.312526,
+              20.138527
+            ],
+            [
+              78.312456,
+              20.13895
+            ],
+            [
+              78.312386,
+              20.139953
+            ],
+            [
+              78.312364,
+              20.140172
+            ],
+            [
+              78.312391,
+              20.141121
+            ],
+            [
+              78.312301,
+              20.141191
+            ],
+            [
+              78.31172,
+              20.141299
+            ],
+            [
+              78.31076,
+              20.141489
+            ],
+            [
+              78.310271,
+              20.141578
+            ],
+            [
+              78.309702,
+              20.141651
+            ],
+            [
+              78.30903,
+              20.141928
+            ],
+            [
+              78.308948,
+              20.141896
+            ],
+            [
+              78.309054,
+              20.141497
+            ],
+            [
+              78.309149,
+              20.141168
+            ],
+            [
+              78.30916,
+              20.141149
+            ],
+            [
+              78.309183,
+              20.141118
+            ],
+            [
+              78.30956,
+              20.140066
+            ],
+            [
+              78.310119,
+              20.138944
+            ],
+            [
+              78.310476,
+              20.13833
+            ],
+            [
+              78.310584,
+              20.138153
+            ],
+            [
+              78.310731,
+              20.138131
+            ],
+            [
+              78.311796,
+              20.138297
+            ],
+            [
+              78.312063,
+              20.138331
+            ],
+            [
+              78.312526,
+              20.138527
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Ambadevi Ward",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Ghatanji",
+        "parent_municipality_local": "Municipal Council Ghatanji",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0588,
+        "perimeter_km": 1.2133,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802732",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Municipal Council Ghatanji",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.312496,
+              20.142572
+            ],
+            [
+              78.312508,
+              20.14169
+            ],
+            [
+              78.312411,
+              20.140601
+            ],
+            [
+              78.312392,
+              20.140158
+            ],
+            [
+              78.312543,
+              20.138522
+            ],
+            [
+              78.312905,
+              20.138503
+            ],
+            [
+              78.312955,
+              20.138791
+            ],
+            [
+              78.312973,
+              20.138994
+            ],
+            [
+              78.313028,
+              20.139008
+            ],
+            [
+              78.31314,
+              20.138967
+            ],
+            [
+              78.313271,
+              20.138937
+            ],
+            [
+              78.313422,
+              20.138911
+            ],
+            [
+              78.313597,
+              20.138838
+            ],
+            [
+              78.313739,
+              20.138756
+            ],
+            [
+              78.313839,
+              20.138734
+            ],
+            [
+              78.313864,
+              20.138781
+            ],
+            [
+              78.313911,
+              20.139069
+            ],
+            [
+              78.313975,
+              20.139378
+            ],
+            [
+              78.314058,
+              20.139671
+            ],
+            [
+              78.314007,
+              20.140234
+            ],
+            [
+              78.313971,
+              20.14058
+            ],
+            [
+              78.313499,
+              20.141036
+            ],
+            [
+              78.313503,
+              20.141161
+            ],
+            [
+              78.31354,
+              20.1414
+            ],
+            [
+              78.313674,
+              20.142003
+            ],
+            [
+              78.313732,
+              20.142524
+            ],
+            [
+              78.312496,
+              20.142572
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Sant Mungsaji Ward",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Ghatanji",
+        "parent_municipality_local": "Municipal Council Ghatanji",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0201,
+        "perimeter_km": 0.9354,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802732",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Municipal Council Ghatanji",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.308806,
+              20.142484
+            ],
+            [
+              78.308717,
+              20.142495
+            ],
+            [
+              78.308871,
+              20.142211
+            ],
+            [
+              78.308977,
+              20.142023
+            ],
+            [
+              78.30906,
+              20.141963
+            ],
+            [
+              78.309674,
+              20.141688
+            ],
+            [
+              78.310418,
+              20.141611
+            ],
+            [
+              78.3113,
+              20.141412
+            ],
+            [
+              78.312157,
+              20.141248
+            ],
+            [
+              78.312443,
+              20.141206
+            ],
+            [
+              78.312449,
+              20.141461
+            ],
+            [
+              78.312475,
+              20.141625
+            ],
+            [
+              78.312483,
+              20.141707
+            ],
+            [
+              78.312038,
+              20.141745
+            ],
+            [
+              78.311667,
+              20.141769
+            ],
+            [
+              78.31141,
+              20.141771
+            ],
+            [
+              78.311314,
+              20.141766
+            ],
+            [
+              78.310913,
+              20.141855
+            ],
+            [
+              78.310905,
+              20.141936
+            ],
+            [
+              78.310907,
+              20.142155
+            ],
+            [
+              78.310432,
+              20.142187
+            ],
+            [
+              78.309796,
+              20.142259
+            ],
+            [
+              78.309142,
+              20.142308
+            ],
+            [
+              78.308996,
+              20.142283
+            ],
+            [
+              78.308898,
+              20.142279
+            ],
+            [
+              78.308806,
+              20.142484
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Mahatma Fule Ward",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Ghatanji",
+        "parent_municipality_local": "Municipal Council Ghatanji",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0225,
+        "perimeter_km": 0.9613,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802732",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Municipal Council Ghatanji",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.308813,
+              20.142506
+            ],
+            [
+              78.308919,
+              20.142298
+            ],
+            [
+              78.309192,
+              20.142335
+            ],
+            [
+              78.309869,
+              20.142284
+            ],
+            [
+              78.310332,
+              20.142235
+            ],
+            [
+              78.310936,
+              20.142163
+            ],
+            [
+              78.310918,
+              20.141959
+            ],
+            [
+              78.310924,
+              20.141881
+            ],
+            [
+              78.311284,
+              20.141791
+            ],
+            [
+              78.311453,
+              20.141802
+            ],
+            [
+              78.311792,
+              20.14179
+            ],
+            [
+              78.312326,
+              20.141746
+            ],
+            [
+              78.312482,
+              20.141751
+            ],
+            [
+              78.312483,
+              20.142123
+            ],
+            [
+              78.312463,
+              20.14256
+            ],
+            [
+              78.312385,
+              20.142689
+            ],
+            [
+              78.312318,
+              20.142735
+            ],
+            [
+              78.312316,
+              20.142771
+            ],
+            [
+              78.312038,
+              20.142761
+            ],
+            [
+              78.311732,
+              20.142758
+            ],
+            [
+              78.311353,
+              20.142777
+            ],
+            [
+              78.311049,
+              20.142786
+            ],
+            [
+              78.310984,
+              20.142794
+            ],
+            [
+              78.310961,
+              20.14277
+            ],
+            [
+              78.310963,
+              20.142726
+            ],
+            [
+              78.310962,
+              20.142543
+            ],
+            [
+              78.310967,
+              20.142416
+            ],
+            [
+              78.310965,
+              20.142404
+            ],
+            [
+              78.310619,
+              20.142431
+            ],
+            [
+              78.310471,
+              20.142457
+            ],
+            [
+              78.310239,
+              20.142484
+            ],
+            [
+              78.309783,
+              20.142515
+            ],
+            [
+              78.30924,
+              20.142522
+            ],
+            [
+              78.308813,
+              20.142506
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "Durgamata Ward",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Ghatanji",
+        "parent_municipality_local": "Municipal Council Ghatanji",
+        "district": "Yavatmal",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1148,
+        "perimeter_km": 2.1244,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802732",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Municipal Council Ghatanji",
+        "district_mr": "यवतमाळ",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.311836,
+              20.14334
+            ],
+            [
+              78.311087,
+              20.143361
+            ],
+            [
+              78.311006,
+              20.143079
+            ],
+            [
+              78.31097,
+              20.143011
+            ],
+            [
+              78.310599,
+              20.143039
+            ],
+            [
+              78.308925,
+              20.143096
+            ],
+            [
+              78.308503,
+              20.143079
+            ],
+            [
+              78.308456,
+              20.143057
+            ],
+            [
+              78.308373,
+              20.143129
+            ],
+            [
+              78.307931,
+              20.143984
+            ],
+            [
+              78.307245,
+              20.144073
+            ],
+            [
+              78.306072,
+              20.144303
+            ],
+            [
+              78.305945,
+              20.143313
+            ],
+            [
+              78.305909,
+              20.142291
+            ],
+            [
+              78.305957,
+              20.142188
+            ],
+            [
+              78.305801,
+              20.141355
+            ],
+            [
+              78.306804,
+              20.141282
+            ],
+            [
+              78.307814,
+              20.141257
+            ],
+            [
+              78.307794,
+              20.140599
+            ],
+            [
+              78.308744,
+              20.140723
+            ],
+            [
+              78.308939,
+              20.141226
+            ],
+            [
+              78.30892,
+              20.141457
+            ],
+            [
+              78.308897,
+              20.141744
+            ],
+            [
+              78.30887,
+              20.141896
+            ],
+            [
+              78.308786,
+              20.142012
+            ],
+            [
+              78.308741,
+              20.142112
+            ],
+            [
+              78.308689,
+              20.142525
+            ],
+            [
+              78.309091,
+              20.14256
+            ],
+            [
+              78.309688,
+              20.142547
+            ],
+            [
+              78.310065,
+              20.142518
+            ],
+            [
+              78.310953,
+              20.14241
+            ],
+            [
+              78.310953,
+              20.142815
+            ],
+            [
+              78.311682,
+              20.142773
+            ],
+            [
+              78.312316,
+              20.142784
+            ],
+            [
+              78.311973,
+              20.143225
+            ],
+            [
+              78.31191,
+              20.143305
+            ],
+            [
+              78.311836,
+              20.14334
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

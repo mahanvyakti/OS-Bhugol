@@ -1,0 +1,51 @@
+{
+  "name": "Varanasi Municipal Corporation",
+  "name_local": "Varanasi Municipal Corporation",
+  "type": "municipal_corporation",
+  "parent": {
+    "district": "Varanasi",
+    "state": "Uttar Pradesh",
+    "country": "India"
+  },
+  "location": {
+    "lat": 25.3296,
+    "lng": 82.99316
+  },
+  "units": {
+    "wards": 89
+  },
+  "sources": [
+    {
+      "title": "Esri India Living Atlas — Varanasi Wards",
+      "type": "official_gis_archive",
+      "url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+      "accessed": "2026-12-22",
+      "department": "Varanasi Municipal Corporation / Esri India Living Atlas"
+    }
+  ],
+  "data_files": {
+    "wards": {
+      "geojson": "wards/wards.geojson",
+      "kml": "wards/wards.kml",
+      "topojson": "wards/wards.topojson"
+    }
+  },
+  "contributors": [
+    "@mahanvyakti",
+    "BhugolForge"
+  ],
+  "created": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "quality_metrics": {
+    "wards": {
+      "ward_count": 89,
+      "area_sq_km": 68.8227,
+      "overlap_ratio_pct": 0.0,
+      "invalid_geometries": 0,
+      "ward_system": "electoral",
+      "data_year": 2022
+    }
+  },
+  "notes": "Official geographic ward & municipal boundary data for Varanasi Municipal Corporation, topology-validated for OS-Bhugol.",
+  "known_issues": []
+}

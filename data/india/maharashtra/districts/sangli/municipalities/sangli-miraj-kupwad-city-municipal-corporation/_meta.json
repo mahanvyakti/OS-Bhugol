@@ -1,0 +1,73 @@
+{
+  "name": "Sangli-Miraj-Kupwad City Municipal Corporation",
+  "name_local": "सांगली-मिरज-कुपवाड शहर महानगरपालिका",
+  "type": "municipal_corporation",
+  "parent": {
+    "district": "Sangli",
+    "state": "Maharashtra",
+    "country": "India"
+  },
+  "location": {
+    "lat": 16.84525,
+    "lng": 74.60661
+  },
+  "units": {
+    "wards": 69,
+    "living_atlas_historical": 69
+  },
+  "sources": [
+    {
+      "title": "Swachh Bharat Mission (Urban) Official ULB Wards GIS",
+      "type": "official_gis_archive",
+      "url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+      "accessed": "2026-12-22",
+      "department": "Ministry of Housing and Urban Affairs (MoHUA), Govt. of India"
+    },
+    {
+      "title": "Esri India Living Atlas — Sangli Ward Boundary",
+      "type": "official_gis_archive",
+      "url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+      "accessed": "2026-12-22",
+      "department": "Esri India Living Atlas / Municipal Corporation"
+    }
+  ],
+  "data_files": {
+    "wards": {
+      "geojson": "wards/wards.geojson",
+      "kml": "wards/wards.kml",
+      "topojson": "wards/wards.topojson"
+    },
+    "living_atlas_historical": {
+      "geojson": "history/living_atlas_historical/wards.geojson",
+      "kml": "history/living_atlas_historical/wards.kml",
+      "topojson": "history/living_atlas_historical/wards.topojson"
+    }
+  },
+  "contributors": [
+    "@mahanvyakti",
+    "BhugolForge"
+  ],
+  "created": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "ulb_code": "802895",
+  "quality_metrics": {
+    "wards": {
+      "ward_count": 20,
+      "area_sq_km": 104.0821,
+      "overlap_ratio_pct": 0.0003,
+      "invalid_geometries": 0,
+      "ward_system": "electoral",
+      "data_year": 2022
+    },
+    "living_atlas_historical": {
+      "ward_count": 69,
+      "area_sq_km": 106.2571,
+      "overlap_ratio_pct": 0.0,
+      "invalid_geometries": 0,
+      "ward_system": "electoral",
+      "data_year": 2017
+    }
+  },
+  "notes": "Official geographic ward & municipal boundary data for Sangli-Miraj-Kupwad City Municipal Corporation, topology-validated for OS-Bhugol.",
+  "known_issues": []
+}

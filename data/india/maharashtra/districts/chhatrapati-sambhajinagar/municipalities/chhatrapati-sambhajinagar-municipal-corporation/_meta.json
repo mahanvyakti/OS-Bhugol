@@ -1,0 +1,73 @@
+{
+  "name": "Chhatrapati Sambhajinagar Municipal Corporation",
+  "name_local": "छत्रपती संभाजीनगर महानगरपालिका",
+  "type": "municipal_corporation",
+  "parent": {
+    "district": "Chhatrapati Sambhajinagar",
+    "state": "Maharashtra",
+    "country": "India"
+  },
+  "location": {
+    "lat": 19.87393,
+    "lng": 75.3361
+  },
+  "units": {
+    "wards": 115,
+    "living_atlas_historical": 115
+  },
+  "sources": [
+    {
+      "title": "Swachh Bharat Mission (Urban) Official ULB Wards GIS",
+      "type": "official_gis_archive",
+      "url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+      "accessed": "2026-12-22",
+      "department": "Ministry of Housing and Urban Affairs (MoHUA), Govt. of India"
+    },
+    {
+      "title": "Esri India Living Atlas — Aurangabad_Ward_Boundary",
+      "type": "official_gis_archive",
+      "url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+      "accessed": "2026-12-22",
+      "department": "Esri India Living Atlas / Municipal Corporation"
+    }
+  ],
+  "data_files": {
+    "wards": {
+      "geojson": "wards/wards.geojson",
+      "kml": "wards/wards.kml",
+      "topojson": "wards/wards.topojson"
+    },
+    "living_atlas_historical": {
+      "geojson": "history/living_atlas_historical/wards.geojson",
+      "kml": "history/living_atlas_historical/wards.kml",
+      "topojson": "history/living_atlas_historical/wards.topojson"
+    }
+  },
+  "contributors": [
+    "@mahanvyakti",
+    "BhugolForge"
+  ],
+  "created": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "ulb_code": "802765",
+  "quality_metrics": {
+    "wards": {
+      "ward_count": 115,
+      "area_sq_km": 177.7059,
+      "overlap_ratio_pct": 0.0341,
+      "invalid_geometries": 0,
+      "ward_system": "electoral",
+      "data_year": 2022
+    },
+    "living_atlas_historical": {
+      "ward_count": 115,
+      "area_sq_km": 179.4685,
+      "overlap_ratio_pct": 0.0013,
+      "invalid_geometries": 0,
+      "ward_system": "electoral",
+      "data_year": 2017
+    }
+  },
+  "notes": "Official geographic ward & municipal boundary data for Chhatrapati Sambhajinagar Municipal Corporation, topology-validated for OS-Bhugol.",
+  "known_issues": []
+}

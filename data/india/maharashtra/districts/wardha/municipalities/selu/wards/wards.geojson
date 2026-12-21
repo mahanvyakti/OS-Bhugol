@@ -1,0 +1,2001 @@
+{
+  "type": "FeatureCollection",
+  "name": "Selu Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Ward 1",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Selu",
+        "parent_municipality_local": "Selu",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0311,
+        "perimeter_km": 0.9464,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900310",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Selu",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.703492,
+              20.840229
+            ],
+            [
+              78.703728,
+              20.840143
+            ],
+            [
+              78.703807,
+              20.840143
+            ],
+            [
+              78.704609,
+              20.840084
+            ],
+            [
+              78.705394,
+              20.840055
+            ],
+            [
+              78.706049,
+              20.839958
+            ],
+            [
+              78.706227,
+              20.839968
+            ],
+            [
+              78.706426,
+              20.839936
+            ],
+            [
+              78.706508,
+              20.840275
+            ],
+            [
+              78.706527,
+              20.840477
+            ],
+            [
+              78.706615,
+              20.840791
+            ],
+            [
+              78.706838,
+              20.841253
+            ],
+            [
+              78.706861,
+              20.841483
+            ],
+            [
+              78.706476,
+              20.841275
+            ],
+            [
+              78.706171,
+              20.84103
+            ],
+            [
+              78.705962,
+              20.840739
+            ],
+            [
+              78.704789,
+              20.840892
+            ],
+            [
+              78.703706,
+              20.841061
+            ],
+            [
+              78.703492,
+              20.840229
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Ward 2",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Selu",
+        "parent_municipality_local": "Selu",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0537,
+        "perimeter_km": 1.2771,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900310",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Selu",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.706585,
+              20.842685
+            ],
+            [
+              78.706809,
+              20.842431
+            ],
+            [
+              78.706903,
+              20.842077
+            ],
+            [
+              78.706919,
+              20.841707
+            ],
+            [
+              78.706917,
+              20.841386
+            ],
+            [
+              78.706814,
+              20.841121
+            ],
+            [
+              78.70659,
+              20.840622
+            ],
+            [
+              78.706585,
+              20.840434
+            ],
+            [
+              78.707044,
+              20.840322
+            ],
+            [
+              78.707457,
+              20.840189
+            ],
+            [
+              78.707523,
+              20.840362
+            ],
+            [
+              78.707732,
+              20.840851
+            ],
+            [
+              78.707894,
+              20.841131
+            ],
+            [
+              78.70814,
+              20.841464
+            ],
+            [
+              78.708539,
+              20.84212
+            ],
+            [
+              78.708427,
+              20.842126
+            ],
+            [
+              78.707819,
+              20.842362
+            ],
+            [
+              78.70775,
+              20.842605
+            ],
+            [
+              78.707353,
+              20.843143
+            ],
+            [
+              78.706714,
+              20.844124
+            ],
+            [
+              78.706497,
+              20.844179
+            ],
+            [
+              78.705681,
+              20.84445
+            ],
+            [
+              78.705385,
+              20.844297
+            ],
+            [
+              78.706585,
+              20.842685
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Ward 3",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Selu",
+        "parent_municipality_local": "Selu",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0585,
+        "perimeter_km": 1.1297,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900310",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Selu",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.707942,
+              20.838705
+            ],
+            [
+              78.708465,
+              20.838327
+            ],
+            [
+              78.708815,
+              20.838386
+            ],
+            [
+              78.708859,
+              20.839185
+            ],
+            [
+              78.709014,
+              20.839451
+            ],
+            [
+              78.70914,
+              20.839933
+            ],
+            [
+              78.708917,
+              20.840257
+            ],
+            [
+              78.709416,
+              20.84099
+            ],
+            [
+              78.709765,
+              20.841063
+            ],
+            [
+              78.709735,
+              20.841264
+            ],
+            [
+              78.709778,
+              20.841274
+            ],
+            [
+              78.70955,
+              20.841499
+            ],
+            [
+              78.709265,
+              20.84165
+            ],
+            [
+              78.709132,
+              20.842005
+            ],
+            [
+              78.708575,
+              20.841945
+            ],
+            [
+              78.708085,
+              20.841349
+            ],
+            [
+              78.707795,
+              20.840876
+            ],
+            [
+              78.70766,
+              20.840464
+            ],
+            [
+              78.707574,
+              20.840167
+            ],
+            [
+              78.707439,
+              20.840083
+            ],
+            [
+              78.707353,
+              20.839549
+            ],
+            [
+              78.707266,
+              20.839045
+            ],
+            [
+              78.707261,
+              20.838639
+            ],
+            [
+              78.707942,
+              20.838705
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Ward 4",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Selu",
+        "parent_municipality_local": "Selu",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.065,
+        "perimeter_km": 1.1273,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900310",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Selu",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.710288,
+              20.838798
+            ],
+            [
+              78.710368,
+              20.838443
+            ],
+            [
+              78.710786,
+              20.837983
+            ],
+            [
+              78.710975,
+              20.837827
+            ],
+            [
+              78.711415,
+              20.838063
+            ],
+            [
+              78.711811,
+              20.838336
+            ],
+            [
+              78.712454,
+              20.83872
+            ],
+            [
+              78.712684,
+              20.839103
+            ],
+            [
+              78.713023,
+              20.839336
+            ],
+            [
+              78.713533,
+              20.839484
+            ],
+            [
+              78.714151,
+              20.839695
+            ],
+            [
+              78.714116,
+              20.840172
+            ],
+            [
+              78.712867,
+              20.840268
+            ],
+            [
+              78.712425,
+              20.84031
+            ],
+            [
+              78.712214,
+              20.840156
+            ],
+            [
+              78.711889,
+              20.84019
+            ],
+            [
+              78.711483,
+              20.840176
+            ],
+            [
+              78.711025,
+              20.840312
+            ],
+            [
+              78.710571,
+              20.840085
+            ],
+            [
+              78.710561,
+              20.839924
+            ],
+            [
+              78.71022,
+              20.839591
+            ],
+            [
+              78.710288,
+              20.838798
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Ward 5",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Selu",
+        "parent_municipality_local": "Selu",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0792,
+        "perimeter_km": 1.3513,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900310",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Selu",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.712268,
+              20.836884
+            ],
+            [
+              78.713374,
+              20.837603
+            ],
+            [
+              78.714214,
+              20.83815
+            ],
+            [
+              78.715609,
+              20.838555
+            ],
+            [
+              78.715648,
+              20.840156
+            ],
+            [
+              78.714242,
+              20.840235
+            ],
+            [
+              78.714213,
+              20.839585
+            ],
+            [
+              78.713587,
+              20.839403
+            ],
+            [
+              78.712829,
+              20.83913
+            ],
+            [
+              78.71247,
+              20.838629
+            ],
+            [
+              78.711674,
+              20.838179
+            ],
+            [
+              78.711042,
+              20.837787
+            ],
+            [
+              78.712268,
+              20.836884
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Ward 6",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Selu",
+        "parent_municipality_local": "Selu",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2014,
+        "perimeter_km": 1.8498,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900310",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Selu",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.715674,
+              20.835269
+            ],
+            [
+              78.717169,
+              20.835148
+            ],
+            [
+              78.71855,
+              20.834837
+            ],
+            [
+              78.718904,
+              20.836221
+            ],
+            [
+              78.719147,
+              20.837188
+            ],
+            [
+              78.719294,
+              20.838456
+            ],
+            [
+              78.719502,
+              20.840382
+            ],
+            [
+              78.715869,
+              20.840177
+            ],
+            [
+              78.715674,
+              20.835269
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Ward 7",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Selu",
+        "parent_municipality_local": "Selu",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.4626,
+        "perimeter_km": 3.0883,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900310",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Selu",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.71372,
+              20.837801
+            ],
+            [
+              78.712475,
+              20.836552
+            ],
+            [
+              78.712277,
+              20.834409
+            ],
+            [
+              78.712925,
+              20.83307
+            ],
+            [
+              78.71349,
+              20.829854
+            ],
+            [
+              78.717309,
+              20.827405
+            ],
+            [
+              78.717685,
+              20.830133
+            ],
+            [
+              78.718042,
+              20.832258
+            ],
+            [
+              78.718452,
+              20.834816
+            ],
+            [
+              78.715654,
+              20.835284
+            ],
+            [
+              78.715547,
+              20.838291
+            ],
+            [
+              78.71372,
+              20.837801
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Ward 8",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Selu",
+        "parent_municipality_local": "Selu",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0308,
+        "perimeter_km": 0.8083,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900310",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Selu",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.708485,
+              20.837682
+            ],
+            [
+              78.708242,
+              20.837254
+            ],
+            [
+              78.708453,
+              20.83704
+            ],
+            [
+              78.708439,
+              20.836659
+            ],
+            [
+              78.708713,
+              20.836642
+            ],
+            [
+              78.708945,
+              20.836631
+            ],
+            [
+              78.709204,
+              20.83655
+            ],
+            [
+              78.709395,
+              20.836358
+            ],
+            [
+              78.709633,
+              20.836312
+            ],
+            [
+              78.709839,
+              20.836309
+            ],
+            [
+              78.710009,
+              20.836371
+            ],
+            [
+              78.710453,
+              20.836516
+            ],
+            [
+              78.711075,
+              20.836646
+            ],
+            [
+              78.709988,
+              20.837268
+            ],
+            [
+              78.708873,
+              20.838271
+            ],
+            [
+              78.708491,
+              20.838176
+            ],
+            [
+              78.708485,
+              20.837682
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Ward 9",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Selu",
+        "parent_municipality_local": "Selu",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0277,
+        "perimeter_km": 0.6915,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900310",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Selu",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.707241,
+              20.838465
+            ],
+            [
+              78.707246,
+              20.838336
+            ],
+            [
+              78.707259,
+              20.838063
+            ],
+            [
+              78.707301,
+              20.837877
+            ],
+            [
+              78.707217,
+              20.837572
+            ],
+            [
+              78.707046,
+              20.837311
+            ],
+            [
+              78.706855,
+              20.837022
+            ],
+            [
+              78.70688,
+              20.836915
+            ],
+            [
+              78.707134,
+              20.836755
+            ],
+            [
+              78.707719,
+              20.836573
+            ],
+            [
+              78.708188,
+              20.836581
+            ],
+            [
+              78.708405,
+              20.836659
+            ],
+            [
+              78.708422,
+              20.837008
+            ],
+            [
+              78.708293,
+              20.8371
+            ],
+            [
+              78.708212,
+              20.837251
+            ],
+            [
+              78.708377,
+              20.837556
+            ],
+            [
+              78.708451,
+              20.837864
+            ],
+            [
+              78.708383,
+              20.838283
+            ],
+            [
+              78.708191,
+              20.838508
+            ],
+            [
+              78.707865,
+              20.838638
+            ],
+            [
+              78.70762,
+              20.838667
+            ],
+            [
+              78.707288,
+              20.838585
+            ],
+            [
+              78.707241,
+              20.838465
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Ward 10",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Selu",
+        "parent_municipality_local": "Selu",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0168,
+        "perimeter_km": 0.5484,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900310",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Selu",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.706289,
+              20.838764
+            ],
+            [
+              78.706322,
+              20.838608
+            ],
+            [
+              78.706273,
+              20.837786
+            ],
+            [
+              78.706349,
+              20.837562
+            ],
+            [
+              78.70637,
+              20.836981
+            ],
+            [
+              78.706759,
+              20.83701
+            ],
+            [
+              78.706854,
+              20.837104
+            ],
+            [
+              78.707002,
+              20.837336
+            ],
+            [
+              78.707127,
+              20.837511
+            ],
+            [
+              78.707243,
+              20.837736
+            ],
+            [
+              78.707225,
+              20.837976
+            ],
+            [
+              78.707191,
+              20.83858
+            ],
+            [
+              78.706795,
+              20.838762
+            ],
+            [
+              78.706661,
+              20.838871
+            ],
+            [
+              78.706384,
+              20.838968
+            ],
+            [
+              78.706289,
+              20.838764
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Ward 11",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Selu",
+        "parent_municipality_local": "Selu",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0281,
+        "perimeter_km": 0.7982,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900310",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Selu",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.705024,
+              20.840027
+            ],
+            [
+              78.704887,
+              20.839304
+            ],
+            [
+              78.705251,
+              20.839252
+            ],
+            [
+              78.705341,
+              20.839295
+            ],
+            [
+              78.705609,
+              20.839168
+            ],
+            [
+              78.705963,
+              20.839112
+            ],
+            [
+              78.706527,
+              20.838954
+            ],
+            [
+              78.706715,
+              20.838891
+            ],
+            [
+              78.706857,
+              20.838768
+            ],
+            [
+              78.70713,
+              20.838665
+            ],
+            [
+              78.707207,
+              20.838645
+            ],
+            [
+              78.707251,
+              20.839424
+            ],
+            [
+              78.707302,
+              20.839682
+            ],
+            [
+              78.707384,
+              20.84016
+            ],
+            [
+              78.707203,
+              20.840246
+            ],
+            [
+              78.706748,
+              20.840363
+            ],
+            [
+              78.706552,
+              20.84034
+            ],
+            [
+              78.706484,
+              20.840059
+            ],
+            [
+              78.70645,
+              20.839905
+            ],
+            [
+              78.706172,
+              20.839947
+            ],
+            [
+              78.705747,
+              20.839946
+            ],
+            [
+              78.705024,
+              20.840027
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Ward 12",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Selu",
+        "parent_municipality_local": "Selu",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0363,
+        "perimeter_km": 0.7709,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900310",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Selu",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.704917,
+              20.83923
+            ],
+            [
+              78.704611,
+              20.837819
+            ],
+            [
+              78.704991,
+              20.837469
+            ],
+            [
+              78.70538,
+              20.837051
+            ],
+            [
+              78.705561,
+              20.836773
+            ],
+            [
+              78.705915,
+              20.836865
+            ],
+            [
+              78.706252,
+              20.836938
+            ],
+            [
+              78.706322,
+              20.836959
+            ],
+            [
+              78.706327,
+              20.837413
+            ],
+            [
+              78.706226,
+              20.837758
+            ],
+            [
+              78.706255,
+              20.838179
+            ],
+            [
+              78.706278,
+              20.838322
+            ],
+            [
+              78.70631,
+              20.838539
+            ],
+            [
+              78.706261,
+              20.838707
+            ],
+            [
+              78.706266,
+              20.838854
+            ],
+            [
+              78.706313,
+              20.838995
+            ],
+            [
+              78.70581,
+              20.839106
+            ],
+            [
+              78.705323,
+              20.839199
+            ],
+            [
+              78.70502,
+              20.839222
+            ],
+            [
+              78.704917,
+              20.83923
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Ward 13",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Selu",
+        "parent_municipality_local": "Selu",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0891,
+        "perimeter_km": 1.8812,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900310",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Selu",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.704927,
+              20.836134
+            ],
+            [
+              78.704998,
+              20.836169
+            ],
+            [
+              78.70516,
+              20.83635
+            ],
+            [
+              78.705405,
+              20.836631
+            ],
+            [
+              78.705439,
+              20.836722
+            ],
+            [
+              78.70532,
+              20.836932
+            ],
+            [
+              78.705151,
+              20.837253
+            ],
+            [
+              78.704868,
+              20.837525
+            ],
+            [
+              78.704547,
+              20.837699
+            ],
+            [
+              78.704537,
+              20.837902
+            ],
+            [
+              78.704622,
+              20.838197
+            ],
+            [
+              78.704752,
+              20.838866
+            ],
+            [
+              78.704864,
+              20.8395
+            ],
+            [
+              78.704945,
+              20.839942
+            ],
+            [
+              78.70445,
+              20.84003
+            ],
+            [
+              78.704004,
+              20.840044
+            ],
+            [
+              78.703689,
+              20.840121
+            ],
+            [
+              78.703432,
+              20.840207
+            ],
+            [
+              78.703652,
+              20.841021
+            ],
+            [
+              78.703569,
+              20.841024
+            ],
+            [
+              78.703159,
+              20.841115
+            ],
+            [
+              78.702924,
+              20.84071
+            ],
+            [
+              78.702699,
+              20.840683
+            ],
+            [
+              78.702392,
+              20.840768
+            ],
+            [
+              78.702238,
+              20.840809
+            ],
+            [
+              78.70182,
+              20.840842
+            ],
+            [
+              78.70128,
+              20.841003
+            ],
+            [
+              78.70102,
+              20.841139
+            ],
+            [
+              78.700844,
+              20.841076
+            ],
+            [
+              78.70077,
+              20.840861
+            ],
+            [
+              78.700846,
+              20.840527
+            ],
+            [
+              78.700752,
+              20.840204
+            ],
+            [
+              78.700866,
+              20.839989
+            ],
+            [
+              78.701046,
+              20.839757
+            ],
+            [
+              78.701336,
+              20.839633
+            ],
+            [
+              78.701628,
+              20.839539
+            ],
+            [
+              78.701744,
+              20.839583
+            ],
+            [
+              78.701852,
+              20.839685
+            ],
+            [
+              78.702391,
+              20.839323
+            ],
+            [
+              78.703107,
+              20.838699
+            ],
+            [
+              78.703799,
+              20.838197
+            ],
+            [
+              78.704059,
+              20.837511
+            ],
+            [
+              78.704209,
+              20.837381
+            ],
+            [
+              78.704515,
+              20.837207
+            ],
+            [
+              78.704836,
+              20.83705
+            ],
+            [
+              78.705107,
+              20.836922
+            ],
+            [
+              78.705075,
+              20.836831
+            ],
+            [
+              78.704919,
+              20.83621
+            ],
+            [
+              78.704927,
+              20.836134
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Ward 14",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Selu",
+        "parent_municipality_local": "Selu",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.5346,
+        "perimeter_km": 3.7504,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900310",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Selu",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.697018,
+              20.833124
+            ],
+            [
+              78.697212,
+              20.829597
+            ],
+            [
+              78.697339,
+              20.827638
+            ],
+            [
+              78.698172,
+              20.827578
+            ],
+            [
+              78.699083,
+              20.828728
+            ],
+            [
+              78.700523,
+              20.830542
+            ],
+            [
+              78.702736,
+              20.833372
+            ],
+            [
+              78.704006,
+              20.835028
+            ],
+            [
+              78.706382,
+              20.83436
+            ],
+            [
+              78.706525,
+              20.83547
+            ],
+            [
+              78.706688,
+              20.836945
+            ],
+            [
+              78.705502,
+              20.836635
+            ],
+            [
+              78.704901,
+              20.836015
+            ],
+            [
+              78.704221,
+              20.836712
+            ],
+            [
+              78.702984,
+              20.83673
+            ],
+            [
+              78.700805,
+              20.836728
+            ],
+            [
+              78.696925,
+              20.836731
+            ],
+            [
+              78.697018,
+              20.833124
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Ward 15",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Selu",
+        "parent_municipality_local": "Selu",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0696,
+        "perimeter_km": 1.1348,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900310",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Selu",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.706788,
+              20.835959
+            ],
+            [
+              78.706326,
+              20.833585
+            ],
+            [
+              78.70771,
+              20.833924
+            ],
+            [
+              78.708844,
+              20.834251
+            ],
+            [
+              78.709075,
+              20.834296
+            ],
+            [
+              78.708767,
+              20.83503
+            ],
+            [
+              78.708884,
+              20.835677
+            ],
+            [
+              78.709014,
+              20.836134
+            ],
+            [
+              78.708931,
+              20.836241
+            ],
+            [
+              78.709009,
+              20.836543
+            ],
+            [
+              78.708838,
+              20.836572
+            ],
+            [
+              78.708503,
+              20.8366
+            ],
+            [
+              78.707753,
+              20.836507
+            ],
+            [
+              78.706944,
+              20.836751
+            ],
+            [
+              78.706788,
+              20.835959
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Ward 16",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Selu",
+        "parent_municipality_local": "Selu",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1369,
+        "perimeter_km": 1.6936,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900310",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Selu",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.709082,
+              20.836161
+            ],
+            [
+              78.708928,
+              20.835475
+            ],
+            [
+              78.708892,
+              20.835242
+            ],
+            [
+              78.708885,
+              20.834982
+            ],
+            [
+              78.709016,
+              20.83453
+            ],
+            [
+              78.709389,
+              20.833625
+            ],
+            [
+              78.710296,
+              20.831046
+            ],
+            [
+              78.712003,
+              20.831389
+            ],
+            [
+              78.712226,
+              20.831604
+            ],
+            [
+              78.711814,
+              20.832767
+            ],
+            [
+              78.711319,
+              20.834849
+            ],
+            [
+              78.711711,
+              20.836321
+            ],
+            [
+              78.711072,
+              20.836589
+            ],
+            [
+              78.710332,
+              20.836376
+            ],
+            [
+              78.709755,
+              20.836233
+            ],
+            [
+              78.70962,
+              20.836247
+            ],
+            [
+              78.709394,
+              20.83629
+            ],
+            [
+              78.709349,
+              20.836312
+            ],
+            [
+              78.709302,
+              20.836331
+            ],
+            [
+              78.709179,
+              20.836428
+            ],
+            [
+              78.709012,
+              20.836511
+            ],
+            [
+              78.70903,
+              20.836498
+            ],
+            [
+              78.709004,
+              20.836393
+            ],
+            [
+              78.708972,
+              20.836248
+            ],
+            [
+              78.709082,
+              20.836161
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "Ward 17",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Selu",
+        "parent_municipality_local": "Selu",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.8682,
+        "perimeter_km": 4.1276,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900310",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Selu",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.697476,
+              20.826305
+            ],
+            [
+              78.697595,
+              20.826314
+            ],
+            [
+              78.697975,
+              20.826446
+            ],
+            [
+              78.699026,
+              20.82681
+            ],
+            [
+              78.699802,
+              20.826922
+            ],
+            [
+              78.700799,
+              20.826786
+            ],
+            [
+              78.702213,
+              20.826576
+            ],
+            [
+              78.704394,
+              20.826308
+            ],
+            [
+              78.706308,
+              20.826108
+            ],
+            [
+              78.708572,
+              20.825812
+            ],
+            [
+              78.708721,
+              20.825805
+            ],
+            [
+              78.70961,
+              20.826296
+            ],
+            [
+              78.710218,
+              20.826636
+            ],
+            [
+              78.710629,
+              20.826917
+            ],
+            [
+              78.711208,
+              20.827729
+            ],
+            [
+              78.711527,
+              20.828197
+            ],
+            [
+              78.711022,
+              20.828644
+            ],
+            [
+              78.709128,
+              20.834003
+            ],
+            [
+              78.706172,
+              20.833229
+            ],
+            [
+              78.706193,
+              20.8343
+            ],
+            [
+              78.704125,
+              20.834878
+            ],
+            [
+              78.697476,
+              20.826305
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

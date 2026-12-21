@@ -1,0 +1,51 @@
+{
+  "name": "Jammu Municipal Corporation",
+  "name_local": "Jammu Municipal Corporation",
+  "type": "municipal_corporation",
+  "parent": {
+    "district": "Jammu",
+    "state": "Jammu and Kashmir",
+    "country": "India"
+  },
+  "location": {
+    "lat": 32.72806,
+    "lng": 74.84024
+  },
+  "units": {
+    "wards": 76
+  },
+  "sources": [
+    {
+      "title": "Esri India Living Atlas — Jammu Ward Boundary",
+      "type": "official_gis_archive",
+      "url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+      "accessed": "2026-12-22",
+      "department": "Jammu Municipal Corporation / Esri India Living Atlas"
+    }
+  ],
+  "data_files": {
+    "wards": {
+      "geojson": "wards/wards.geojson",
+      "kml": "wards/wards.kml",
+      "topojson": "wards/wards.topojson"
+    }
+  },
+  "contributors": [
+    "@mahanvyakti",
+    "BhugolForge"
+  ],
+  "created": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "quality_metrics": {
+    "wards": {
+      "ward_count": 76,
+      "area_sq_km": 145.2132,
+      "overlap_ratio_pct": 0.0021,
+      "invalid_geometries": 0,
+      "ward_system": "electoral",
+      "data_year": 2020
+    }
+  },
+  "notes": "Official geographic ward & municipal boundary data for Jammu Municipal Corporation, topology-validated for OS-Bhugol.",
+  "known_issues": []
+}

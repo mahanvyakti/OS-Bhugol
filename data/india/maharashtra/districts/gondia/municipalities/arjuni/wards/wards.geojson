@@ -1,0 +1,1717 @@
+{
+  "type": "FeatureCollection",
+  "name": "Arjuni Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Ward 1",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Arjuni",
+        "parent_municipality_local": "Arjuni",
+        "district": "Gondia",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.0044,
+        "perimeter_km": 4.978,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900305",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Arjuni",
+        "district_mr": "गोंदिया",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.018617,
+              20.829513
+            ],
+            [
+              80.015117,
+              20.827621
+            ],
+            [
+              80.014127,
+              20.824898
+            ],
+            [
+              80.014509,
+              20.823124
+            ],
+            [
+              80.022197,
+              20.824732
+            ],
+            [
+              80.024746,
+              20.824057
+            ],
+            [
+              80.025475,
+              20.825575
+            ],
+            [
+              80.026723,
+              20.826917
+            ],
+            [
+              80.028372,
+              20.825989
+            ],
+            [
+              80.029348,
+              20.826682
+            ],
+            [
+              80.027979,
+              20.827805
+            ],
+            [
+              80.030078,
+              20.830196
+            ],
+            [
+              80.030273,
+              20.830687
+            ],
+            [
+              80.024241,
+              20.830694
+            ],
+            [
+              80.022931,
+              20.833249
+            ],
+            [
+              80.021244,
+              20.83354
+            ],
+            [
+              80.018617,
+              20.829513
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Ward 2",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Arjuni",
+        "parent_municipality_local": "Arjuni",
+        "district": "Gondia",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0498,
+        "perimeter_km": 0.984,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900305",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Arjuni",
+        "district_mr": "गोंदिया",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.025672,
+              20.825473
+            ],
+            [
+              80.025123,
+              20.824165
+            ],
+            [
+              80.025147,
+              20.823769
+            ],
+            [
+              80.025735,
+              20.82365
+            ],
+            [
+              80.026584,
+              20.824481
+            ],
+            [
+              80.028277,
+              20.825853
+            ],
+            [
+              80.026749,
+              20.826705
+            ],
+            [
+              80.025672,
+              20.825473
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Ward 3",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Arjuni",
+        "parent_municipality_local": "Arjuni",
+        "district": "Gondia",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.4757,
+        "perimeter_km": 3.8221,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900305",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Arjuni",
+        "district_mr": "गोंदिया",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.030598,
+              20.830266
+            ],
+            [
+              80.028397,
+              20.827856
+            ],
+            [
+              80.029796,
+              20.826765
+            ],
+            [
+              80.025975,
+              20.823654
+            ],
+            [
+              80.031195,
+              20.82266
+            ],
+            [
+              80.031566,
+              20.82709
+            ],
+            [
+              80.033598,
+              20.826692
+            ],
+            [
+              80.034877,
+              20.825586
+            ],
+            [
+              80.036301,
+              20.827408
+            ],
+            [
+              80.037392,
+              20.828024
+            ],
+            [
+              80.037588,
+              20.828975
+            ],
+            [
+              80.032911,
+              20.830783
+            ],
+            [
+              80.030619,
+              20.830778
+            ],
+            [
+              80.030598,
+              20.830266
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Ward 4",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Arjuni",
+        "parent_municipality_local": "Arjuni",
+        "district": "Gondia",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1019,
+        "perimeter_km": 1.3175,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900305",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Arjuni",
+        "district_mr": "गोंदिया",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.031954,
+              20.822581
+            ],
+            [
+              80.032797,
+              20.822912
+            ],
+            [
+              80.033625,
+              20.823627
+            ],
+            [
+              80.034702,
+              20.825326
+            ],
+            [
+              80.034344,
+              20.825462
+            ],
+            [
+              80.034031,
+              20.825936
+            ],
+            [
+              80.033424,
+              20.826529
+            ],
+            [
+              80.031784,
+              20.826757
+            ],
+            [
+              80.031435,
+              20.822555
+            ],
+            [
+              80.031954,
+              20.822581
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Ward 5",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Arjuni",
+        "parent_municipality_local": "Arjuni",
+        "district": "Gondia",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.6509,
+        "perimeter_km": 4.9395,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900305",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Arjuni",
+        "district_mr": "गोंदिया",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.022859,
+              20.822585
+            ],
+            [
+              80.024027,
+              20.821088
+            ],
+            [
+              80.024732,
+              20.820224
+            ],
+            [
+              80.027388,
+              20.818753
+            ],
+            [
+              80.029999,
+              20.818739
+            ],
+            [
+              80.030327,
+              20.817193
+            ],
+            [
+              80.033203,
+              20.816864
+            ],
+            [
+              80.033525,
+              20.817995
+            ],
+            [
+              80.033204,
+              20.818736
+            ],
+            [
+              80.033461,
+              20.819679
+            ],
+            [
+              80.033986,
+              20.819687
+            ],
+            [
+              80.034295,
+              20.821714
+            ],
+            [
+              80.03619,
+              20.821501
+            ],
+            [
+              80.037315,
+              20.827614
+            ],
+            [
+              80.036262,
+              20.826843
+            ],
+            [
+              80.033838,
+              20.823279
+            ],
+            [
+              80.031325,
+              20.822117
+            ],
+            [
+              80.022251,
+              20.824129
+            ],
+            [
+              80.022859,
+              20.822585
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Ward 6",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Arjuni",
+        "parent_municipality_local": "Arjuni",
+        "district": "Gondia",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1579,
+        "perimeter_km": 1.7929,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900305",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Arjuni",
+        "district_mr": "गोंदिया",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.019154,
+              20.823088
+            ],
+            [
+              80.018261,
+              20.822776
+            ],
+            [
+              80.018138,
+              20.822397
+            ],
+            [
+              80.018027,
+              20.821614
+            ],
+            [
+              80.018818,
+              20.82162
+            ],
+            [
+              80.018703,
+              20.820928
+            ],
+            [
+              80.021563,
+              20.820164
+            ],
+            [
+              80.021761,
+              20.820677
+            ],
+            [
+              80.022936,
+              20.820958
+            ],
+            [
+              80.023352,
+              20.820971
+            ],
+            [
+              80.023839,
+              20.820774
+            ],
+            [
+              80.02386,
+              20.820935
+            ],
+            [
+              80.023482,
+              20.821271
+            ],
+            [
+              80.022505,
+              20.822514
+            ],
+            [
+              80.021938,
+              20.82419
+            ],
+            [
+              80.020484,
+              20.823927
+            ],
+            [
+              80.018997,
+              20.823572
+            ],
+            [
+              80.019154,
+              20.823088
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Ward 7",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Arjuni",
+        "parent_municipality_local": "Arjuni",
+        "district": "Gondia",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.053,
+        "perimeter_km": 0.9499,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900305",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Arjuni",
+        "district_mr": "गोंदिया",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.018385,
+              20.819837
+            ],
+            [
+              80.018645,
+              20.819715
+            ],
+            [
+              80.018585,
+              20.819076
+            ],
+            [
+              80.018602,
+              20.818797
+            ],
+            [
+              80.020152,
+              20.818765
+            ],
+            [
+              80.020713,
+              20.818815
+            ],
+            [
+              80.021229,
+              20.819039
+            ],
+            [
+              80.021548,
+              20.820026
+            ],
+            [
+              80.018651,
+              20.820805
+            ],
+            [
+              80.018385,
+              20.819837
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Ward 8",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Arjuni",
+        "parent_municipality_local": "Arjuni",
+        "district": "Gondia",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0701,
+        "perimeter_km": 1.4585,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900305",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Arjuni",
+        "district_mr": "गोंदिया",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.017312,
+              20.823061
+            ],
+            [
+              80.017146,
+              20.822808
+            ],
+            [
+              80.016803,
+              20.820941
+            ],
+            [
+              80.016859,
+              20.8195
+            ],
+            [
+              80.016944,
+              20.819122
+            ],
+            [
+              80.016927,
+              20.818862
+            ],
+            [
+              80.018476,
+              20.818833
+            ],
+            [
+              80.018519,
+              20.819632
+            ],
+            [
+              80.018197,
+              20.819837
+            ],
+            [
+              80.01861,
+              20.820887
+            ],
+            [
+              80.018612,
+              20.821439
+            ],
+            [
+              80.017862,
+              20.821551
+            ],
+            [
+              80.017973,
+              20.822466
+            ],
+            [
+              80.018183,
+              20.822914
+            ],
+            [
+              80.018894,
+              20.823225
+            ],
+            [
+              80.018782,
+              20.823494
+            ],
+            [
+              80.017312,
+              20.823061
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Ward 9",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Arjuni",
+        "parent_municipality_local": "Arjuni",
+        "district": "Gondia",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.4443,
+        "perimeter_km": 3.0888,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900305",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Arjuni",
+        "district_mr": "गोंदिया",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.016855,
+              20.818675
+            ],
+            [
+              80.016604,
+              20.819465
+            ],
+            [
+              80.0166,
+              20.821079
+            ],
+            [
+              80.01693,
+              20.822943
+            ],
+            [
+              80.014436,
+              20.822582
+            ],
+            [
+              80.014098,
+              20.821928
+            ],
+            [
+              80.012587,
+              20.820786
+            ],
+            [
+              80.011814,
+              20.819432
+            ],
+            [
+              80.011061,
+              20.817461
+            ],
+            [
+              80.011869,
+              20.81715
+            ],
+            [
+              80.014465,
+              20.816157
+            ],
+            [
+              80.016128,
+              20.815558
+            ],
+            [
+              80.019173,
+              20.814417
+            ],
+            [
+              80.01924,
+              20.81577
+            ],
+            [
+              80.019636,
+              20.817923
+            ],
+            [
+              80.019561,
+              20.81864
+            ],
+            [
+              80.016855,
+              20.818675
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Ward 10",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Arjuni",
+        "parent_municipality_local": "Arjuni",
+        "district": "Gondia",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0829,
+        "perimeter_km": 1.3639,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900305",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Arjuni",
+        "district_mr": "गोंदिया",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.019817,
+              20.81798
+            ],
+            [
+              80.019439,
+              20.816052
+            ],
+            [
+              80.019366,
+              20.815395
+            ],
+            [
+              80.019415,
+              20.814156
+            ],
+            [
+              80.02009,
+              20.813891
+            ],
+            [
+              80.020315,
+              20.813806
+            ],
+            [
+              80.020705,
+              20.813668
+            ],
+            [
+              80.021041,
+              20.814717
+            ],
+            [
+              80.021331,
+              20.817119
+            ],
+            [
+              80.020945,
+              20.817169
+            ],
+            [
+              80.020876,
+              20.81873
+            ],
+            [
+              80.019752,
+              20.818622
+            ],
+            [
+              80.019817,
+              20.81798
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Ward 11",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Arjuni",
+        "parent_municipality_local": "Arjuni",
+        "district": "Gondia",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1196,
+        "perimeter_km": 1.9522,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900305",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Arjuni",
+        "district_mr": "गोंदिया",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.024124,
+              20.820569
+            ],
+            [
+              80.023286,
+              20.820704
+            ],
+            [
+              80.021837,
+              20.820412
+            ],
+            [
+              80.021302,
+              20.818994
+            ],
+            [
+              80.020983,
+              20.818794
+            ],
+            [
+              80.021044,
+              20.817321
+            ],
+            [
+              80.021463,
+              20.817268
+            ],
+            [
+              80.021119,
+              20.814698
+            ],
+            [
+              80.020826,
+              20.813631
+            ],
+            [
+              80.021289,
+              20.8135
+            ],
+            [
+              80.024124,
+              20.820569
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Ward 12",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Arjuni",
+        "parent_municipality_local": "Arjuni",
+        "district": "Gondia",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2647,
+        "perimeter_km": 2.3814,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900305",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Arjuni",
+        "district_mr": "गोंदिया",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.021388,
+              20.813484
+            ],
+            [
+              80.022172,
+              20.813284
+            ],
+            [
+              80.0227,
+              20.812966
+            ],
+            [
+              80.023081,
+              20.812795
+            ],
+            [
+              80.023945,
+              20.812461
+            ],
+            [
+              80.024442,
+              20.812272
+            ],
+            [
+              80.025198,
+              20.812964
+            ],
+            [
+              80.025522,
+              20.813769
+            ],
+            [
+              80.025821,
+              20.813991
+            ],
+            [
+              80.025771,
+              20.815238
+            ],
+            [
+              80.025416,
+              20.815765
+            ],
+            [
+              80.02557,
+              20.817192
+            ],
+            [
+              80.026289,
+              20.81711
+            ],
+            [
+              80.026905,
+              20.818696
+            ],
+            [
+              80.024701,
+              20.819803
+            ],
+            [
+              80.024226,
+              20.82039
+            ],
+            [
+              80.021388,
+              20.813484
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Ward 13",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Arjuni",
+        "parent_municipality_local": "Arjuni",
+        "district": "Gondia",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0249,
+        "perimeter_km": 0.7162,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900305",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Arjuni",
+        "district_mr": "गोंदिया",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.027899,
+              20.818172
+            ],
+            [
+              80.027018,
+              20.818618
+            ],
+            [
+              80.026771,
+              20.818087
+            ],
+            [
+              80.027166,
+              20.817977
+            ],
+            [
+              80.027167,
+              20.817339
+            ],
+            [
+              80.027315,
+              20.816909
+            ],
+            [
+              80.027674,
+              20.816841
+            ],
+            [
+              80.028118,
+              20.816682
+            ],
+            [
+              80.028556,
+              20.817299
+            ],
+            [
+              80.029139,
+              20.817705
+            ],
+            [
+              80.027899,
+              20.818172
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Ward 14",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Arjuni",
+        "parent_municipality_local": "Arjuni",
+        "district": "Gondia",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0191,
+        "perimeter_km": 0.7499,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900305",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Arjuni",
+        "district_mr": "गोंदिया",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.029617,
+              20.818451
+            ],
+            [
+              80.029437,
+              20.818582
+            ],
+            [
+              80.02903,
+              20.81863
+            ],
+            [
+              80.028297,
+              20.818557
+            ],
+            [
+              80.027491,
+              20.818516
+            ],
+            [
+              80.027603,
+              20.818395
+            ],
+            [
+              80.027929,
+              20.818221
+            ],
+            [
+              80.028141,
+              20.818158
+            ],
+            [
+              80.028536,
+              20.818038
+            ],
+            [
+              80.029122,
+              20.817768
+            ],
+            [
+              80.029475,
+              20.817721
+            ],
+            [
+              80.029898,
+              20.817154
+            ],
+            [
+              80.03016,
+              20.817117
+            ],
+            [
+              80.029859,
+              20.818558
+            ],
+            [
+              80.029617,
+              20.818451
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Ward 15",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Arjuni",
+        "parent_municipality_local": "Arjuni",
+        "district": "Gondia",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0617,
+        "perimeter_km": 1.2731,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900305",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Arjuni",
+        "district_mr": "गोंदिया",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.026948,
+              20.814561
+            ],
+            [
+              80.026954,
+              20.814757
+            ],
+            [
+              80.027074,
+              20.814987
+            ],
+            [
+              80.027083,
+              20.815227
+            ],
+            [
+              80.027145,
+              20.815376
+            ],
+            [
+              80.027186,
+              20.815801
+            ],
+            [
+              80.027317,
+              20.815921
+            ],
+            [
+              80.02768,
+              20.815846
+            ],
+            [
+              80.027919,
+              20.815712
+            ],
+            [
+              80.028003,
+              20.816115
+            ],
+            [
+              80.028131,
+              20.8166
+            ],
+            [
+              80.027313,
+              20.816838
+            ],
+            [
+              80.027118,
+              20.817337
+            ],
+            [
+              80.027118,
+              20.817916
+            ],
+            [
+              80.026775,
+              20.818006
+            ],
+            [
+              80.026602,
+              20.817401
+            ],
+            [
+              80.026472,
+              20.817359
+            ],
+            [
+              80.026343,
+              20.817018
+            ],
+            [
+              80.02564,
+              20.817039
+            ],
+            [
+              80.025503,
+              20.81581
+            ],
+            [
+              80.025877,
+              20.815293
+            ],
+            [
+              80.02586,
+              20.814612
+            ],
+            [
+              80.025929,
+              20.814009
+            ],
+            [
+              80.026223,
+              20.814091
+            ],
+            [
+              80.026732,
+              20.81417
+            ],
+            [
+              80.027014,
+              20.81428
+            ],
+            [
+              80.026948,
+              20.814561
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Ward 16",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Arjuni",
+        "parent_municipality_local": "Arjuni",
+        "district": "Gondia",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.4121,
+        "perimeter_km": 3.1455,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900305",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Arjuni",
+        "district_mr": "गोंदिया",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.032705,
+              20.807511
+            ],
+            [
+              80.032739,
+              20.807753
+            ],
+            [
+              80.032659,
+              20.808046
+            ],
+            [
+              80.032832,
+              20.80857
+            ],
+            [
+              80.0323,
+              20.809117
+            ],
+            [
+              80.032268,
+              20.809586
+            ],
+            [
+              80.032759,
+              20.81003
+            ],
+            [
+              80.032989,
+              20.81045
+            ],
+            [
+              80.033018,
+              20.811398
+            ],
+            [
+              80.032964,
+              20.811665
+            ],
+            [
+              80.03278,
+              20.811987
+            ],
+            [
+              80.03301,
+              20.812218
+            ],
+            [
+              80.033261,
+              20.812248
+            ],
+            [
+              80.03328,
+              20.812393
+            ],
+            [
+              80.033294,
+              20.81255
+            ],
+            [
+              80.033293,
+              20.812719
+            ],
+            [
+              80.033409,
+              20.813577
+            ],
+            [
+              80.033496,
+              20.814419
+            ],
+            [
+              80.033541,
+              20.814856
+            ],
+            [
+              80.03357,
+              20.815133
+            ],
+            [
+              80.033615,
+              20.815418
+            ],
+            [
+              80.033582,
+              20.815631
+            ],
+            [
+              80.03368,
+              20.816008
+            ],
+            [
+              80.033259,
+              20.816608
+            ],
+            [
+              80.029953,
+              20.816993
+            ],
+            [
+              80.029456,
+              20.815615
+            ],
+            [
+              80.028787,
+              20.815797
+            ],
+            [
+              80.0287,
+              20.815385
+            ],
+            [
+              80.028057,
+              20.815528
+            ],
+            [
+              80.028062,
+              20.815011
+            ],
+            [
+              80.028281,
+              20.814634
+            ],
+            [
+              80.028571,
+              20.81455
+            ],
+            [
+              80.029042,
+              20.814614
+            ],
+            [
+              80.029477,
+              20.811551
+            ],
+            [
+              80.029425,
+              20.807716
+            ],
+            [
+              80.032658,
+              20.807153
+            ],
+            [
+              80.032705,
+              20.807511
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "Ward 17",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Arjuni",
+        "parent_municipality_local": "Arjuni",
+        "district": "Gondia",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0993,
+        "perimeter_km": 1.5908,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900305",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Arjuni",
+        "district_mr": "गोंदिया",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.025312,
+              20.811941
+            ],
+            [
+              80.025565,
+              20.811873
+            ],
+            [
+              80.026113,
+              20.811689
+            ],
+            [
+              80.026212,
+              20.811184
+            ],
+            [
+              80.026449,
+              20.810285
+            ],
+            [
+              80.02668,
+              20.810201
+            ],
+            [
+              80.028854,
+              20.81389
+            ],
+            [
+              80.028701,
+              20.814325
+            ],
+            [
+              80.028149,
+              20.814323
+            ],
+            [
+              80.027909,
+              20.814847
+            ],
+            [
+              80.027811,
+              20.815462
+            ],
+            [
+              80.027396,
+              20.815448
+            ],
+            [
+              80.027323,
+              20.814246
+            ],
+            [
+              80.025873,
+              20.813738
+            ],
+            [
+              80.025616,
+              20.812904
+            ],
+            [
+              80.024806,
+              20.812133
+            ],
+            [
+              80.02505,
+              20.812023
+            ],
+            [
+              80.025312,
+              20.811941
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

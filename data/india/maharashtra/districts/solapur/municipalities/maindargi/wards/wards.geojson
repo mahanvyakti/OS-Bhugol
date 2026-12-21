@@ -1,0 +1,1697 @@
+{
+  "type": "FeatureCollection",
+  "name": "Maindargi Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Ward No. 01",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Maindargi",
+        "parent_municipality_local": "Maindargi",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0238,
+        "perimeter_km": 0.6773,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802861",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Maindargi",
+        "district_mr": "सोलापूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.293386,
+              17.460193
+            ],
+            [
+              76.293741,
+              17.460038
+            ],
+            [
+              76.293971,
+              17.459894
+            ],
+            [
+              76.294291,
+              17.459712
+            ],
+            [
+              76.294401,
+              17.45991
+            ],
+            [
+              76.294489,
+              17.460135
+            ],
+            [
+              76.294578,
+              17.460223
+            ],
+            [
+              76.294599,
+              17.460287
+            ],
+            [
+              76.294648,
+              17.460433
+            ],
+            [
+              76.294685,
+              17.460578
+            ],
+            [
+              76.294753,
+              17.460723
+            ],
+            [
+              76.294847,
+              17.460836
+            ],
+            [
+              76.294954,
+              17.461087
+            ],
+            [
+              76.294786,
+              17.461132
+            ],
+            [
+              76.294696,
+              17.46114
+            ],
+            [
+              76.294555,
+              17.461161
+            ],
+            [
+              76.294371,
+              17.461159
+            ],
+            [
+              76.294186,
+              17.461138
+            ],
+            [
+              76.293924,
+              17.46104
+            ],
+            [
+              76.293802,
+              17.461078
+            ],
+            [
+              76.293691,
+              17.461122
+            ],
+            [
+              76.293609,
+              17.461153
+            ],
+            [
+              76.293495,
+              17.461209
+            ],
+            [
+              76.293357,
+              17.4613
+            ],
+            [
+              76.293331,
+              17.461272
+            ],
+            [
+              76.293298,
+              17.461152
+            ],
+            [
+              76.29312,
+              17.461193
+            ],
+            [
+              76.293014,
+              17.461188
+            ],
+            [
+              76.29287,
+              17.460881
+            ],
+            [
+              76.292812,
+              17.460704
+            ],
+            [
+              76.292658,
+              17.460514
+            ],
+            [
+              76.293386,
+              17.460193
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Ward No. 02",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Maindargi",
+        "parent_municipality_local": "Maindargi",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0872,
+        "perimeter_km": 1.3501,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802861",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Maindargi",
+        "district_mr": "सोलापूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.293151,
+              17.461196
+            ],
+            [
+              76.293293,
+              17.46116
+            ],
+            [
+              76.293339,
+              17.461328
+            ],
+            [
+              76.293367,
+              17.461305
+            ],
+            [
+              76.293498,
+              17.461219
+            ],
+            [
+              76.293652,
+              17.461151
+            ],
+            [
+              76.293921,
+              17.461051
+            ],
+            [
+              76.294163,
+              17.461143
+            ],
+            [
+              76.294173,
+              17.461147
+            ],
+            [
+              76.294183,
+              17.461148
+            ],
+            [
+              76.294183,
+              17.46115
+            ],
+            [
+              76.294233,
+              17.461156
+            ],
+            [
+              76.294538,
+              17.461178
+            ],
+            [
+              76.294785,
+              17.46114
+            ],
+            [
+              76.294952,
+              17.461095
+            ],
+            [
+              76.295006,
+              17.46124
+            ],
+            [
+              76.295052,
+              17.46137
+            ],
+            [
+              76.29511,
+              17.461491
+            ],
+            [
+              76.295174,
+              17.461622
+            ],
+            [
+              76.295288,
+              17.461831
+            ],
+            [
+              76.295488,
+              17.462262
+            ],
+            [
+              76.295817,
+              17.463259
+            ],
+            [
+              76.296145,
+              17.464189
+            ],
+            [
+              76.296509,
+              17.465129
+            ],
+            [
+              76.295657,
+              17.464899
+            ],
+            [
+              76.294939,
+              17.464864
+            ],
+            [
+              76.294529,
+              17.46481
+            ],
+            [
+              76.292997,
+              17.461282
+            ],
+            [
+              76.293151,
+              17.461196
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Ward No. 03",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Maindargi",
+        "parent_municipality_local": "Maindargi",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1085,
+        "perimeter_km": 1.5144,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802861",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Maindargi",
+        "district_mr": "सोलापूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.296033,
+              17.461265
+            ],
+            [
+              76.297133,
+              17.460609
+            ],
+            [
+              76.297522,
+              17.460493
+            ],
+            [
+              76.298018,
+              17.460297
+            ],
+            [
+              76.29812,
+              17.460418
+            ],
+            [
+              76.297969,
+              17.460809
+            ],
+            [
+              76.298263,
+              17.460874
+            ],
+            [
+              76.298359,
+              17.460986
+            ],
+            [
+              76.299216,
+              17.46119
+            ],
+            [
+              76.296553,
+              17.465176
+            ],
+            [
+              76.296234,
+              17.46431
+            ],
+            [
+              76.295507,
+              17.462254
+            ],
+            [
+              76.295091,
+              17.461403
+            ],
+            [
+              76.296033,
+              17.461265
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Ward No. 04",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Maindargi",
+        "parent_municipality_local": "Maindargi",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3448,
+        "perimeter_km": 2.6955,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802861",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Maindargi",
+        "district_mr": "सोलापूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.295576,
+              17.456687
+            ],
+            [
+              76.296618,
+              17.456382
+            ],
+            [
+              76.296449,
+              17.454953
+            ],
+            [
+              76.297936,
+              17.454391
+            ],
+            [
+              76.299265,
+              17.453314
+            ],
+            [
+              76.299529,
+              17.455581
+            ],
+            [
+              76.301949,
+              17.456219
+            ],
+            [
+              76.30099,
+              17.457961
+            ],
+            [
+              76.299294,
+              17.461137
+            ],
+            [
+              76.298355,
+              17.460962
+            ],
+            [
+              76.298281,
+              17.460851
+            ],
+            [
+              76.298016,
+              17.460784
+            ],
+            [
+              76.298148,
+              17.46042
+            ],
+            [
+              76.298028,
+              17.460262
+            ],
+            [
+              76.297125,
+              17.460584
+            ],
+            [
+              76.2963,
+              17.461072
+            ],
+            [
+              76.29578,
+              17.460029
+            ],
+            [
+              76.295624,
+              17.459203
+            ],
+            [
+              76.295707,
+              17.458362
+            ],
+            [
+              76.295433,
+              17.458239
+            ],
+            [
+              76.295576,
+              17.456687
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Ward No. 01",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Maindargi",
+        "parent_municipality_local": "Maindargi",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0349,
+        "perimeter_km": 0.8836,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802861",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Maindargi",
+        "district_mr": "सोलापूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.294732,
+              17.459363
+            ],
+            [
+              76.29513,
+              17.458871
+            ],
+            [
+              76.295432,
+              17.458272
+            ],
+            [
+              76.295687,
+              17.458378
+            ],
+            [
+              76.295581,
+              17.459137
+            ],
+            [
+              76.295748,
+              17.460021
+            ],
+            [
+              76.296284,
+              17.461083
+            ],
+            [
+              76.296018,
+              17.461249
+            ],
+            [
+              76.295083,
+              17.461377
+            ],
+            [
+              76.294871,
+              17.460808
+            ],
+            [
+              76.294788,
+              17.460714
+            ],
+            [
+              76.294589,
+              17.460221
+            ],
+            [
+              76.294306,
+              17.459704
+            ],
+            [
+              76.294732,
+              17.459363
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Ward No. 06",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Maindargi",
+        "parent_municipality_local": "Maindargi",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0548,
+        "perimeter_km": 1.6731,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802861",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Maindargi",
+        "district_mr": "सोलापूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.294479,
+              17.458755
+            ],
+            [
+              76.294748,
+              17.459312
+            ],
+            [
+              76.293742,
+              17.460007
+            ],
+            [
+              76.292575,
+              17.460518
+            ],
+            [
+              76.290948,
+              17.460604
+            ],
+            [
+              76.289727,
+              17.460651
+            ],
+            [
+              76.289672,
+              17.460416
+            ],
+            [
+              76.289967,
+              17.460141
+            ],
+            [
+              76.291025,
+              17.460349
+            ],
+            [
+              76.291778,
+              17.460196
+            ],
+            [
+              76.292176,
+              17.460039
+            ],
+            [
+              76.29148,
+              17.459238
+            ],
+            [
+              76.291961,
+              17.459214
+            ],
+            [
+              76.292427,
+              17.459096
+            ],
+            [
+              76.292402,
+              17.457746
+            ],
+            [
+              76.292625,
+              17.457649
+            ],
+            [
+              76.292733,
+              17.458175
+            ],
+            [
+              76.292853,
+              17.45816
+            ],
+            [
+              76.293151,
+              17.458488
+            ],
+            [
+              76.293336,
+              17.459169
+            ],
+            [
+              76.293397,
+              17.459174
+            ],
+            [
+              76.294479,
+              17.458755
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Ward No. 07",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Maindargi",
+        "parent_municipality_local": "Maindargi",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0649,
+        "perimeter_km": 1.7572,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802861",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Maindargi",
+        "district_mr": "सोलापूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.289869,
+              17.460095
+            ],
+            [
+              76.289924,
+              17.459243
+            ],
+            [
+              76.291532,
+              17.458457
+            ],
+            [
+              76.291444,
+              17.457891
+            ],
+            [
+              76.293853,
+              17.457092
+            ],
+            [
+              76.29393,
+              17.457495
+            ],
+            [
+              76.293785,
+              17.458025
+            ],
+            [
+              76.294098,
+              17.458166
+            ],
+            [
+              76.293982,
+              17.458917
+            ],
+            [
+              76.293347,
+              17.459144
+            ],
+            [
+              76.293163,
+              17.458458
+            ],
+            [
+              76.292875,
+              17.458135
+            ],
+            [
+              76.292763,
+              17.458141
+            ],
+            [
+              76.292645,
+              17.457614
+            ],
+            [
+              76.292369,
+              17.457729
+            ],
+            [
+              76.292391,
+              17.459063
+            ],
+            [
+              76.291934,
+              17.459149
+            ],
+            [
+              76.291437,
+              17.45922
+            ],
+            [
+              76.292112,
+              17.460018
+            ],
+            [
+              76.29103,
+              17.460313
+            ],
+            [
+              76.289869,
+              17.460095
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Ward No. 08",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Maindargi",
+        "parent_municipality_local": "Maindargi",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0351,
+        "perimeter_km": 0.8535,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802861",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Maindargi",
+        "district_mr": "सोलापूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.29488,
+              17.456824
+            ],
+            [
+              76.295458,
+              17.45655
+            ],
+            [
+              76.295538,
+              17.456663
+            ],
+            [
+              76.295412,
+              17.458234
+            ],
+            [
+              76.295115,
+              17.458829
+            ],
+            [
+              76.294768,
+              17.459271
+            ],
+            [
+              76.294488,
+              17.458724
+            ],
+            [
+              76.294004,
+              17.458915
+            ],
+            [
+              76.294133,
+              17.458163
+            ],
+            [
+              76.293811,
+              17.458015
+            ],
+            [
+              76.293951,
+              17.457509
+            ],
+            [
+              76.293873,
+              17.457091
+            ],
+            [
+              76.29488,
+              17.456824
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Ward No. 09",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Maindargi",
+        "parent_municipality_local": "Maindargi",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0495,
+        "perimeter_km": 0.9169,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802861",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Maindargi",
+        "district_mr": "सोलापूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.294479,
+              17.455319
+            ],
+            [
+              76.29452,
+              17.454905
+            ],
+            [
+              76.295637,
+              17.454662
+            ],
+            [
+              76.296423,
+              17.454928
+            ],
+            [
+              76.296597,
+              17.456354
+            ],
+            [
+              76.295572,
+              17.456665
+            ],
+            [
+              76.295461,
+              17.456534
+            ],
+            [
+              76.294606,
+              17.456893
+            ],
+            [
+              76.293732,
+              17.455394
+            ],
+            [
+              76.294479,
+              17.455319
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Ward No. 10",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Maindargi",
+        "parent_municipality_local": "Maindargi",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0316,
+        "perimeter_km": 0.7728,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802861",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Maindargi",
+        "district_mr": "सोलापूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.293769,
+              17.455505
+            ],
+            [
+              76.294568,
+              17.456864
+            ],
+            [
+              76.292592,
+              17.457469
+            ],
+            [
+              76.292733,
+              17.457104
+            ],
+            [
+              76.292534,
+              17.456545
+            ],
+            [
+              76.292315,
+              17.456573
+            ],
+            [
+              76.292103,
+              17.456069
+            ],
+            [
+              76.293769,
+              17.455505
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Ward No. 11",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Maindargi",
+        "parent_municipality_local": "Maindargi",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0156,
+        "perimeter_km": 0.7306,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802861",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Maindargi",
+        "district_mr": "सोलापूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.291147,
+              17.455222
+            ],
+            [
+              76.291611,
+              17.455028
+            ],
+            [
+              76.291954,
+              17.455562
+            ],
+            [
+              76.292075,
+              17.45607
+            ],
+            [
+              76.292292,
+              17.456599
+            ],
+            [
+              76.292517,
+              17.456585
+            ],
+            [
+              76.292702,
+              17.457098
+            ],
+            [
+              76.292608,
+              17.45735
+            ],
+            [
+              76.292445,
+              17.457415
+            ],
+            [
+              76.292312,
+              17.456761
+            ],
+            [
+              76.292108,
+              17.456785
+            ],
+            [
+              76.292072,
+              17.456607
+            ],
+            [
+              76.291795,
+              17.456652
+            ],
+            [
+              76.291641,
+              17.456222
+            ],
+            [
+              76.291116,
+              17.456142
+            ],
+            [
+              76.291147,
+              17.455222
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Ward No. 12",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Maindargi",
+        "parent_municipality_local": "Maindargi",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0629,
+        "perimeter_km": 1.2121,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802861",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Maindargi",
+        "district_mr": "सोलापूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.291262,
+              17.45673
+            ],
+            [
+              76.292047,
+              17.456642
+            ],
+            [
+              76.292105,
+              17.45681
+            ],
+            [
+              76.292289,
+              17.456779
+            ],
+            [
+              76.292431,
+              17.457435
+            ],
+            [
+              76.292571,
+              17.457494
+            ],
+            [
+              76.291417,
+              17.457892
+            ],
+            [
+              76.291499,
+              17.458453
+            ],
+            [
+              76.290012,
+              17.459142
+            ],
+            [
+              76.290155,
+              17.458422
+            ],
+            [
+              76.288826,
+              17.458477
+            ],
+            [
+              76.288773,
+              17.457238
+            ],
+            [
+              76.291262,
+              17.45673
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Ward No. 13",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Maindargi",
+        "parent_municipality_local": "Maindargi",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1085,
+        "perimeter_km": 1.5239,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802861",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Maindargi",
+        "district_mr": "सोलापूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.291757,
+              17.45664
+            ],
+            [
+              76.291342,
+              17.456654
+            ],
+            [
+              76.287743,
+              17.457197
+            ],
+            [
+              76.287333,
+              17.454674
+            ],
+            [
+              76.288959,
+              17.45421
+            ],
+            [
+              76.288987,
+              17.453668
+            ],
+            [
+              76.289466,
+              17.453753
+            ],
+            [
+              76.290038,
+              17.455019
+            ],
+            [
+              76.290618,
+              17.454731
+            ],
+            [
+              76.290847,
+              17.454721
+            ],
+            [
+              76.291127,
+              17.45522
+            ],
+            [
+              76.291074,
+              17.456161
+            ],
+            [
+              76.29162,
+              17.456245
+            ],
+            [
+              76.291757,
+              17.45664
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Ward No. 14",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Maindargi",
+        "parent_municipality_local": "Maindargi",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.028,
+        "perimeter_km": 0.697,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802861",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Maindargi",
+        "district_mr": "सोलापूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.292051,
+              17.454154
+            ],
+            [
+              76.292783,
+              17.454199
+            ],
+            [
+              76.293097,
+              17.45488
+            ],
+            [
+              76.293327,
+              17.454877
+            ],
+            [
+              76.293434,
+              17.455081
+            ],
+            [
+              76.293741,
+              17.455368
+            ],
+            [
+              76.293704,
+              17.455382
+            ],
+            [
+              76.293762,
+              17.455485
+            ],
+            [
+              76.292093,
+              17.456042
+            ],
+            [
+              76.291987,
+              17.455577
+            ],
+            [
+              76.291572,
+              17.45487
+            ],
+            [
+              76.292051,
+              17.454154
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Ward No. 15",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Maindargi",
+        "parent_municipality_local": "Maindargi",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0133,
+        "perimeter_km": 0.8373,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802861",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Maindargi",
+        "district_mr": "सोलापूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.292249,
+              17.453302
+            ],
+            [
+              76.292438,
+              17.453462
+            ],
+            [
+              76.292373,
+              17.453766
+            ],
+            [
+              76.29304,
+              17.454133
+            ],
+            [
+              76.29334,
+              17.454407
+            ],
+            [
+              76.293645,
+              17.454697
+            ],
+            [
+              76.294399,
+              17.455269
+            ],
+            [
+              76.293768,
+              17.455359
+            ],
+            [
+              76.293333,
+              17.454855
+            ],
+            [
+              76.293118,
+              17.454853
+            ],
+            [
+              76.292803,
+              17.454185
+            ],
+            [
+              76.292019,
+              17.454114
+            ],
+            [
+              76.291864,
+              17.454386
+            ],
+            [
+              76.29179,
+              17.454368
+            ],
+            [
+              76.291757,
+              17.454099
+            ],
+            [
+              76.292249,
+              17.453302
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Ward No. 16",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Maindargi",
+        "parent_municipality_local": "Maindargi",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0098,
+        "perimeter_km": 0.413,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802861",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Maindargi",
+        "district_mr": "सोलापूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.290797,
+              17.454088
+            ],
+            [
+              76.291733,
+              17.454127
+            ],
+            [
+              76.291764,
+              17.454403
+            ],
+            [
+              76.291861,
+              17.454407
+            ],
+            [
+              76.291553,
+              17.454856
+            ],
+            [
+              76.29162,
+              17.454991
+            ],
+            [
+              76.291144,
+              17.455197
+            ],
+            [
+              76.290865,
+              17.454712
+            ],
+            [
+              76.290764,
+              17.454709
+            ],
+            [
+              76.290797,
+              17.454088
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "Ward No. 17",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Maindargi",
+        "parent_municipality_local": "Maindargi",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0245,
+        "perimeter_km": 0.743,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802861",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Maindargi",
+        "district_mr": "सोलापूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.289762,
+              17.453246
+            ],
+            [
+              76.291604,
+              17.45345
+            ],
+            [
+              76.291994,
+              17.453581
+            ],
+            [
+              76.291714,
+              17.454075
+            ],
+            [
+              76.290779,
+              17.454034
+            ],
+            [
+              76.290727,
+              17.45464
+            ],
+            [
+              76.290064,
+              17.454955
+            ],
+            [
+              76.289703,
+              17.453699
+            ],
+            [
+              76.289762,
+              17.453246
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

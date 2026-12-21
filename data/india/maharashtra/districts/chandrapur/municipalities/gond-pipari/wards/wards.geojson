@@ -1,0 +1,2161 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gond Pipari Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Shivaji Ward",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Gond Pipari",
+        "parent_municipality_local": "Gond Pipari",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3877,
+        "perimeter_km": 3.4076,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900294",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Gond Pipari",
+        "district_mr": "चंद्रपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.683472,
+              19.718484
+            ],
+            [
+              79.684168,
+              19.718409
+            ],
+            [
+              79.684892,
+              19.718354
+            ],
+            [
+              79.685606,
+              19.71831
+            ],
+            [
+              79.685666,
+              19.71865
+            ],
+            [
+              79.685638,
+              19.718729
+            ],
+            [
+              79.685568,
+              19.71924
+            ],
+            [
+              79.685493,
+              19.719776
+            ],
+            [
+              79.685398,
+              19.720522
+            ],
+            [
+              79.686912,
+              19.720495
+            ],
+            [
+              79.688023,
+              19.720382
+            ],
+            [
+              79.69004,
+              19.719741
+            ],
+            [
+              79.690925,
+              19.719397
+            ],
+            [
+              79.691218,
+              19.719724
+            ],
+            [
+              79.690362,
+              19.720105
+            ],
+            [
+              79.690392,
+              19.72028
+            ],
+            [
+              79.690089,
+              19.720502
+            ],
+            [
+              79.690154,
+              19.720782
+            ],
+            [
+              79.689745,
+              19.721014
+            ],
+            [
+              79.689984,
+              19.721752
+            ],
+            [
+              79.690182,
+              19.722299
+            ],
+            [
+              79.690758,
+              19.722605
+            ],
+            [
+              79.691242,
+              19.722845
+            ],
+            [
+              79.69191,
+              19.722893
+            ],
+            [
+              79.691573,
+              19.723044
+            ],
+            [
+              79.691168,
+              19.723136
+            ],
+            [
+              79.690771,
+              19.72332
+            ],
+            [
+              79.690277,
+              19.723427
+            ],
+            [
+              79.689721,
+              19.723528
+            ],
+            [
+              79.688981,
+              19.723718
+            ],
+            [
+              79.68818,
+              19.723823
+            ],
+            [
+              79.687396,
+              19.723943
+            ],
+            [
+              79.686725,
+              19.724031
+            ],
+            [
+              79.68609,
+              19.724115
+            ],
+            [
+              79.685645,
+              19.724184
+            ],
+            [
+              79.684141,
+              19.724232
+            ],
+            [
+              79.682184,
+              19.724349
+            ],
+            [
+              79.683472,
+              19.718484
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "By Pass Road",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Gond Pipari",
+        "parent_municipality_local": "Gond Pipari",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0627,
+        "perimeter_km": 1.0408,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900294",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Gond Pipari",
+        "district_mr": "चंद्रपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.689864,
+              19.721063
+            ],
+            [
+              79.690257,
+              19.720839
+            ],
+            [
+              79.690193,
+              19.720537
+            ],
+            [
+              79.690505,
+              19.720374
+            ],
+            [
+              79.690456,
+              19.720141
+            ],
+            [
+              79.691298,
+              19.719833
+            ],
+            [
+              79.691715,
+              19.720499
+            ],
+            [
+              79.692047,
+              19.721023
+            ],
+            [
+              79.692441,
+              19.721612
+            ],
+            [
+              79.693089,
+              19.722522
+            ],
+            [
+              79.692244,
+              19.722826
+            ],
+            [
+              79.691221,
+              19.72265
+            ],
+            [
+              79.690281,
+              19.722215
+            ],
+            [
+              79.689864,
+              19.721063
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Goveri Heti",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Gond Pipari",
+        "parent_municipality_local": "Gond Pipari",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2336,
+        "perimeter_km": 2.3485,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900294",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Gond Pipari",
+        "district_mr": "चंद्रपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.692341,
+              19.721242
+            ],
+            [
+              79.691718,
+              19.720234
+            ],
+            [
+              79.690995,
+              19.7193
+            ],
+            [
+              79.690056,
+              19.719097
+            ],
+            [
+              79.689018,
+              19.718896
+            ],
+            [
+              79.688604,
+              19.718626
+            ],
+            [
+              79.689022,
+              19.718335
+            ],
+            [
+              79.689278,
+              19.718136
+            ],
+            [
+              79.689369,
+              19.717967
+            ],
+            [
+              79.689396,
+              19.717523
+            ],
+            [
+              79.689903,
+              19.717541
+            ],
+            [
+              79.690199,
+              19.71761
+            ],
+            [
+              79.690709,
+              19.717779
+            ],
+            [
+              79.691694,
+              19.718076
+            ],
+            [
+              79.692232,
+              19.718235
+            ],
+            [
+              79.692833,
+              19.718407
+            ],
+            [
+              79.693408,
+              19.718583
+            ],
+            [
+              79.694086,
+              19.718781
+            ],
+            [
+              79.694825,
+              19.718899
+            ],
+            [
+              79.695664,
+              19.719035
+            ],
+            [
+              79.696564,
+              19.719163
+            ],
+            [
+              79.697292,
+              19.719305
+            ],
+            [
+              79.697314,
+              19.7197
+            ],
+            [
+              79.69732,
+              19.720094
+            ],
+            [
+              79.697333,
+              19.720477
+            ],
+            [
+              79.697339,
+              19.720941
+            ],
+            [
+              79.697035,
+              19.720983
+            ],
+            [
+              79.696624,
+              19.72115
+            ],
+            [
+              79.696126,
+              19.721366
+            ],
+            [
+              79.69564,
+              19.721551
+            ],
+            [
+              79.695316,
+              19.721706
+            ],
+            [
+              79.694595,
+              19.722079
+            ],
+            [
+              79.693836,
+              19.722411
+            ],
+            [
+              79.693268,
+              19.722486
+            ],
+            [
+              79.692341,
+              19.721242
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Indira Nagar",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Gond Pipari",
+        "parent_municipality_local": "Gond Pipari",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0449,
+        "perimeter_km": 1.2285,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900294",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Gond Pipari",
+        "district_mr": "चंद्रपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.686096,
+              19.71951
+            ],
+            [
+              79.686744,
+              19.7195
+            ],
+            [
+              79.68732,
+              19.719511
+            ],
+            [
+              79.687425,
+              19.719489
+            ],
+            [
+              79.687744,
+              19.719423
+            ],
+            [
+              79.688206,
+              19.719275
+            ],
+            [
+              79.688435,
+              19.719158
+            ],
+            [
+              79.688617,
+              19.719012
+            ],
+            [
+              79.688815,
+              19.718877
+            ],
+            [
+              79.688984,
+              19.718991
+            ],
+            [
+              79.689259,
+              19.719041
+            ],
+            [
+              79.6896,
+              19.719113
+            ],
+            [
+              79.690313,
+              19.719254
+            ],
+            [
+              79.690806,
+              19.719341
+            ],
+            [
+              79.690568,
+              19.719447
+            ],
+            [
+              79.690312,
+              19.719528
+            ],
+            [
+              79.689969,
+              19.719639
+            ],
+            [
+              79.689709,
+              19.719698
+            ],
+            [
+              79.689332,
+              19.719816
+            ],
+            [
+              79.688777,
+              19.719999
+            ],
+            [
+              79.688334,
+              19.72013
+            ],
+            [
+              79.687864,
+              19.720267
+            ],
+            [
+              79.687624,
+              19.720283
+            ],
+            [
+              79.687321,
+              19.720318
+            ],
+            [
+              79.687056,
+              19.720336
+            ],
+            [
+              79.68682,
+              19.720353
+            ],
+            [
+              79.6866,
+              19.720361
+            ],
+            [
+              79.686215,
+              19.720374
+            ],
+            [
+              79.685543,
+              19.720358
+            ],
+            [
+              79.685654,
+              19.71952
+            ],
+            [
+              79.686096,
+              19.71951
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Indira Nagar Area",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Gond Pipari",
+        "parent_municipality_local": "Gond Pipari",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0197,
+        "perimeter_km": 0.8135,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900294",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Gond Pipari",
+        "district_mr": "चंद्रपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.6857,
+              19.718948
+            ],
+            [
+              79.68594,
+              19.718889
+            ],
+            [
+              79.68614,
+              19.718868
+            ],
+            [
+              79.686353,
+              19.718828
+            ],
+            [
+              79.686582,
+              19.718799
+            ],
+            [
+              79.686756,
+              19.718749
+            ],
+            [
+              79.686798,
+              19.718863
+            ],
+            [
+              79.686851,
+              19.718982
+            ],
+            [
+              79.686961,
+              19.719041
+            ],
+            [
+              79.687128,
+              19.719029
+            ],
+            [
+              79.687437,
+              19.718992
+            ],
+            [
+              79.687741,
+              19.718887
+            ],
+            [
+              79.687671,
+              19.718569
+            ],
+            [
+              79.687859,
+              19.718432
+            ],
+            [
+              79.68809,
+              19.718295
+            ],
+            [
+              79.688203,
+              19.718379
+            ],
+            [
+              79.688346,
+              19.718519
+            ],
+            [
+              79.688524,
+              19.718679
+            ],
+            [
+              79.688757,
+              19.718835
+            ],
+            [
+              79.688664,
+              19.718911
+            ],
+            [
+              79.688549,
+              19.719001
+            ],
+            [
+              79.688361,
+              19.719127
+            ],
+            [
+              79.688207,
+              19.71918
+            ],
+            [
+              79.687968,
+              19.719279
+            ],
+            [
+              79.687712,
+              19.71936
+            ],
+            [
+              79.687544,
+              19.719408
+            ],
+            [
+              79.687404,
+              19.719421
+            ],
+            [
+              79.687174,
+              19.719437
+            ],
+            [
+              79.686774,
+              19.719413
+            ],
+            [
+              79.686494,
+              19.719424
+            ],
+            [
+              79.686069,
+              19.71944
+            ],
+            [
+              79.685662,
+              19.719417
+            ],
+            [
+              79.6857,
+              19.718948
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Vyankatpur Road",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Gond Pipari",
+        "parent_municipality_local": "Gond Pipari",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1163,
+        "perimeter_km": 1.5909,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900294",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Gond Pipari",
+        "district_mr": "चंद्रपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.683486,
+              19.717223
+            ],
+            [
+              79.683527,
+              19.716278
+            ],
+            [
+              79.683575,
+              19.715298
+            ],
+            [
+              79.684045,
+              19.715176
+            ],
+            [
+              79.684058,
+              19.71495
+            ],
+            [
+              79.684389,
+              19.714844
+            ],
+            [
+              79.684631,
+              19.715049
+            ],
+            [
+              79.685068,
+              19.715463
+            ],
+            [
+              79.685653,
+              19.716032
+            ],
+            [
+              79.686095,
+              19.716465
+            ],
+            [
+              79.686618,
+              19.716945
+            ],
+            [
+              79.687226,
+              19.717514
+            ],
+            [
+              79.687987,
+              19.718234
+            ],
+            [
+              79.687586,
+              19.718536
+            ],
+            [
+              79.687609,
+              19.718825
+            ],
+            [
+              79.687377,
+              19.718908
+            ],
+            [
+              79.68717,
+              19.718912
+            ],
+            [
+              79.686953,
+              19.718913
+            ],
+            [
+              79.686886,
+              19.718889
+            ],
+            [
+              79.686784,
+              19.71864
+            ],
+            [
+              79.685774,
+              19.718821
+            ],
+            [
+              79.6858,
+              19.718606
+            ],
+            [
+              79.68567,
+              19.718178
+            ],
+            [
+              79.684501,
+              19.71827
+            ],
+            [
+              79.683472,
+              19.71837
+            ],
+            [
+              79.683486,
+              19.717223
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Gandhi Chowk",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Gond Pipari",
+        "parent_municipality_local": "Gond Pipari",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0931,
+        "perimeter_km": 1.2937,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900294",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Gond Pipari",
+        "district_mr": "चंद्रपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.687735,
+              19.717834
+            ],
+            [
+              79.68639,
+              19.716587
+            ],
+            [
+              79.685214,
+              19.71548
+            ],
+            [
+              79.685388,
+              19.715312
+            ],
+            [
+              79.686191,
+              19.715167
+            ],
+            [
+              79.686484,
+              19.715116
+            ],
+            [
+              79.686775,
+              19.715061
+            ],
+            [
+              79.687136,
+              19.715054
+            ],
+            [
+              79.687322,
+              19.714932
+            ],
+            [
+              79.688921,
+              19.715335
+            ],
+            [
+              79.688924,
+              19.715795
+            ],
+            [
+              79.689079,
+              19.716592
+            ],
+            [
+              79.689151,
+              19.717018
+            ],
+            [
+              79.689301,
+              19.717487
+            ],
+            [
+              79.689271,
+              19.717983
+            ],
+            [
+              79.689136,
+              19.718138
+            ],
+            [
+              79.688848,
+              19.718307
+            ],
+            [
+              79.688559,
+              19.718553
+            ],
+            [
+              79.687735,
+              19.717834
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Mata Ward",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Gond Pipari",
+        "parent_municipality_local": "Gond Pipari",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0432,
+        "perimeter_km": 1.0577,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900294",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Gond Pipari",
+        "district_mr": "चंद्रपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.686666,
+              19.714757
+            ],
+            [
+              79.686601,
+              19.714471
+            ],
+            [
+              79.68652,
+              19.714145
+            ],
+            [
+              79.686209,
+              19.71422
+            ],
+            [
+              79.685952,
+              19.714345
+            ],
+            [
+              79.685632,
+              19.714459
+            ],
+            [
+              79.685293,
+              19.714437
+            ],
+            [
+              79.685389,
+              19.714126
+            ],
+            [
+              79.685663,
+              19.714036
+            ],
+            [
+              79.685873,
+              19.713871
+            ],
+            [
+              79.686173,
+              19.713755
+            ],
+            [
+              79.686392,
+              19.713645
+            ],
+            [
+              79.686626,
+              19.71354
+            ],
+            [
+              79.686869,
+              19.713542
+            ],
+            [
+              79.687141,
+              19.713594
+            ],
+            [
+              79.688205,
+              19.713685
+            ],
+            [
+              79.688812,
+              19.713619
+            ],
+            [
+              79.688901,
+              19.715223
+            ],
+            [
+              79.687294,
+              19.71487
+            ],
+            [
+              79.687117,
+              19.714976
+            ],
+            [
+              79.68673,
+              19.714992
+            ],
+            [
+              79.686666,
+              19.714757
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Panchshil Ward",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Gond Pipari",
+        "parent_municipality_local": "Gond Pipari",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0108,
+        "perimeter_km": 0.439,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900294",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Gond Pipari",
+        "district_mr": "चंद्रपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.685304,
+              19.714501
+            ],
+            [
+              79.685644,
+              19.714513
+            ],
+            [
+              79.685999,
+              19.714377
+            ],
+            [
+              79.686237,
+              19.714268
+            ],
+            [
+              79.686504,
+              19.714201
+            ],
+            [
+              79.686666,
+              19.714988
+            ],
+            [
+              79.68637,
+              19.715048
+            ],
+            [
+              79.685993,
+              19.715116
+            ],
+            [
+              79.685708,
+              19.715164
+            ],
+            [
+              79.685367,
+              19.715214
+            ],
+            [
+              79.685304,
+              19.714501
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Old Bus Stop",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Gond Pipari",
+        "parent_municipality_local": "Gond Pipari",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0221,
+        "perimeter_km": 0.688,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900294",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Gond Pipari",
+        "district_mr": "चंद्रपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.684705,
+              19.715006
+            ],
+            [
+              79.684435,
+              19.714777
+            ],
+            [
+              79.684265,
+              19.714613
+            ],
+            [
+              79.68401,
+              19.714344
+            ],
+            [
+              79.683713,
+              19.714043
+            ],
+            [
+              79.684136,
+              19.713873
+            ],
+            [
+              79.684287,
+              19.713867
+            ],
+            [
+              79.6846,
+              19.71371
+            ],
+            [
+              79.684818,
+              19.713614
+            ],
+            [
+              79.68488,
+              19.713388
+            ],
+            [
+              79.685329,
+              19.713177
+            ],
+            [
+              79.685493,
+              19.713367
+            ],
+            [
+              79.685507,
+              19.7136
+            ],
+            [
+              79.68536,
+              19.714064
+            ],
+            [
+              79.685243,
+              19.714484
+            ],
+            [
+              79.685319,
+              19.715278
+            ],
+            [
+              79.685167,
+              19.715434
+            ],
+            [
+              79.684705,
+              19.715006
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Mata Ward",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Gond Pipari",
+        "parent_municipality_local": "Gond Pipari",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0377,
+        "perimeter_km": 1.0882,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900294",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Gond Pipari",
+        "district_mr": "चंद्रपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.685555,
+              19.713611
+            ],
+            [
+              79.68555,
+              19.713388
+            ],
+            [
+              79.685983,
+              19.713307
+            ],
+            [
+              79.686373,
+              19.713265
+            ],
+            [
+              79.686443,
+              19.713107
+            ],
+            [
+              79.686956,
+              19.713037
+            ],
+            [
+              79.687391,
+              19.712982
+            ],
+            [
+              79.687569,
+              19.71258
+            ],
+            [
+              79.688345,
+              19.712144
+            ],
+            [
+              79.688676,
+              19.712105
+            ],
+            [
+              79.689178,
+              19.712072
+            ],
+            [
+              79.689198,
+              19.712322
+            ],
+            [
+              79.689214,
+              19.712613
+            ],
+            [
+              79.68924,
+              19.712997
+            ],
+            [
+              79.689288,
+              19.713435
+            ],
+            [
+              79.688953,
+              19.713498
+            ],
+            [
+              79.68864,
+              19.71355
+            ],
+            [
+              79.688212,
+              19.713625
+            ],
+            [
+              79.687966,
+              19.713604
+            ],
+            [
+              79.687569,
+              19.713576
+            ],
+            [
+              79.687282,
+              19.713559
+            ],
+            [
+              79.686914,
+              19.713496
+            ],
+            [
+              79.686606,
+              19.713478
+            ],
+            [
+              79.686154,
+              19.7137
+            ],
+            [
+              79.686037,
+              19.713745
+            ],
+            [
+              79.685841,
+              19.713822
+            ],
+            [
+              79.685632,
+              19.71398
+            ],
+            [
+              79.685425,
+              19.714053
+            ],
+            [
+              79.685555,
+              19.713611
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Bhagat Singh Ward",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Gond Pipari",
+        "parent_municipality_local": "Gond Pipari",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0166,
+        "perimeter_km": 0.6333,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900294",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Gond Pipari",
+        "district_mr": "चंद्रपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.683105,
+              19.713469
+            ],
+            [
+              79.683615,
+              19.713282
+            ],
+            [
+              79.683926,
+              19.713176
+            ],
+            [
+              79.684222,
+              19.713061
+            ],
+            [
+              79.684413,
+              19.712792
+            ],
+            [
+              79.684553,
+              19.712268
+            ],
+            [
+              79.68478,
+              19.712531
+            ],
+            [
+              79.684999,
+              19.712806
+            ],
+            [
+              79.685298,
+              19.713137
+            ],
+            [
+              79.684851,
+              19.713352
+            ],
+            [
+              79.684764,
+              19.713593
+            ],
+            [
+              79.684397,
+              19.71372
+            ],
+            [
+              79.684267,
+              19.713809
+            ],
+            [
+              79.684123,
+              19.713819
+            ],
+            [
+              79.683668,
+              19.713995
+            ],
+            [
+              79.683105,
+              19.713469
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Mahadevguda",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Gond Pipari",
+        "parent_municipality_local": "Gond Pipari",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2905,
+        "perimeter_km": 2.7676,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900294",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Gond Pipari",
+        "district_mr": "चंद्रपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.672818,
+              19.715263
+            ],
+            [
+              79.674261,
+              19.714948
+            ],
+            [
+              79.675831,
+              19.714612
+            ],
+            [
+              79.677629,
+              19.714277
+            ],
+            [
+              79.680156,
+              19.713679
+            ],
+            [
+              79.682472,
+              19.713198
+            ],
+            [
+              79.682863,
+              19.713407
+            ],
+            [
+              79.683057,
+              19.713593
+            ],
+            [
+              79.684181,
+              19.714753
+            ],
+            [
+              79.683907,
+              19.714832
+            ],
+            [
+              79.683914,
+              19.715059
+            ],
+            [
+              79.681891,
+              19.715535
+            ],
+            [
+              79.679687,
+              19.716049
+            ],
+            [
+              79.679692,
+              19.71646
+            ],
+            [
+              79.679027,
+              19.716698
+            ],
+            [
+              79.676258,
+              19.717052
+            ],
+            [
+              79.673274,
+              19.717388
+            ],
+            [
+              79.672818,
+              19.715263
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Dhanwantri Nagar",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Gond Pipari",
+        "parent_municipality_local": "Gond Pipari",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1214,
+        "perimeter_km": 1.5982,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900294",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Gond Pipari",
+        "district_mr": "चंद्रपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.684795,
+              19.712437
+            ],
+            [
+              79.685328,
+              19.712161
+            ],
+            [
+              79.684977,
+              19.711507
+            ],
+            [
+              79.684415,
+              19.711694
+            ],
+            [
+              79.684072,
+              19.711037
+            ],
+            [
+              79.684028,
+              19.710607
+            ],
+            [
+              79.684798,
+              19.710509
+            ],
+            [
+              79.685729,
+              19.710389
+            ],
+            [
+              79.686429,
+              19.710316
+            ],
+            [
+              79.687712,
+              19.710183
+            ],
+            [
+              79.688605,
+              19.710114
+            ],
+            [
+              79.688837,
+              19.710849
+            ],
+            [
+              79.688971,
+              19.71144
+            ],
+            [
+              79.689154,
+              19.711979
+            ],
+            [
+              79.688329,
+              19.712095
+            ],
+            [
+              79.687945,
+              19.712293
+            ],
+            [
+              79.687479,
+              19.712554
+            ],
+            [
+              79.687343,
+              19.71294
+            ],
+            [
+              79.686402,
+              19.713035
+            ],
+            [
+              79.686341,
+              19.71321
+            ],
+            [
+              79.686148,
+              19.713194
+            ],
+            [
+              79.685536,
+              19.713311
+            ],
+            [
+              79.684795,
+              19.712437
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Mahadev Ward",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Gond Pipari",
+        "parent_municipality_local": "Gond Pipari",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0135,
+        "perimeter_km": 0.6421,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900294",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Gond Pipari",
+        "district_mr": "चंद्रपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.683433,
+              19.711837
+            ],
+            [
+              79.683564,
+              19.711691
+            ],
+            [
+              79.683597,
+              19.711251
+            ],
+            [
+              79.683965,
+              19.710964
+            ],
+            [
+              79.684166,
+              19.711352
+            ],
+            [
+              79.684383,
+              19.711786
+            ],
+            [
+              79.684954,
+              19.711604
+            ],
+            [
+              79.685249,
+              19.712149
+            ],
+            [
+              79.684736,
+              19.712394
+            ],
+            [
+              79.684568,
+              19.712172
+            ],
+            [
+              79.684517,
+              19.712041
+            ],
+            [
+              79.684258,
+              19.712107
+            ],
+            [
+              79.683985,
+              19.712076
+            ],
+            [
+              79.683604,
+              19.71208
+            ],
+            [
+              79.683209,
+              19.71218
+            ],
+            [
+              79.683433,
+              19.711837
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Azad Hind Square",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Gond Pipari",
+        "parent_municipality_local": "Gond Pipari",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.024,
+        "perimeter_km": 0.7077,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900294",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Gond Pipari",
+        "district_mr": "चंद्रपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.682029,
+              19.712838
+            ],
+            [
+              79.681811,
+              19.712737
+            ],
+            [
+              79.681792,
+              19.712611
+            ],
+            [
+              79.682062,
+              19.712591
+            ],
+            [
+              79.682395,
+              19.712545
+            ],
+            [
+              79.682681,
+              19.712434
+            ],
+            [
+              79.683186,
+              19.712241
+            ],
+            [
+              79.683619,
+              19.712138
+            ],
+            [
+              79.683866,
+              19.712138
+            ],
+            [
+              79.684269,
+              19.712177
+            ],
+            [
+              79.684489,
+              19.712113
+            ],
+            [
+              79.684493,
+              19.712172
+            ],
+            [
+              79.684351,
+              19.712741
+            ],
+            [
+              79.684159,
+              19.71301
+            ],
+            [
+              79.683828,
+              19.713135
+            ],
+            [
+              79.683468,
+              19.71325
+            ],
+            [
+              79.683045,
+              19.713411
+            ],
+            [
+              79.682857,
+              19.71326
+            ],
+            [
+              79.682453,
+              19.713064
+            ],
+            [
+              79.682333,
+              19.713096
+            ],
+            [
+              79.682115,
+              19.713133
+            ],
+            [
+              79.682029,
+              19.712838
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "Ram Mandir Ward",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Gond Pipari",
+        "parent_municipality_local": "Gond Pipari",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1714,
+        "perimeter_km": 2.2499,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900294",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Gond Pipari",
+        "district_mr": "चंद्रपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.672619,
+              19.713533
+            ],
+            [
+              79.673334,
+              19.71243
+            ],
+            [
+              79.674744,
+              19.712427
+            ],
+            [
+              79.676097,
+              19.712416
+            ],
+            [
+              79.677628,
+              19.712455
+            ],
+            [
+              79.679074,
+              19.712495
+            ],
+            [
+              79.680362,
+              19.712567
+            ],
+            [
+              79.681693,
+              19.712631
+            ],
+            [
+              79.681733,
+              19.712791
+            ],
+            [
+              79.681936,
+              19.712893
+            ],
+            [
+              79.682013,
+              19.71312
+            ],
+            [
+              79.680588,
+              19.713416
+            ],
+            [
+              79.679624,
+              19.71365
+            ],
+            [
+              79.678676,
+              19.713852
+            ],
+            [
+              79.677788,
+              19.714037
+            ],
+            [
+              79.676946,
+              19.714211
+            ],
+            [
+              79.675087,
+              19.714568
+            ],
+            [
+              79.672783,
+              19.715059
+            ],
+            [
+              79.672619,
+              19.713533
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

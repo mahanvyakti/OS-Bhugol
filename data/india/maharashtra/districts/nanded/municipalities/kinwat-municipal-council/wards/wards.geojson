@@ -1,0 +1,2144 @@
+{
+  "type": "FeatureCollection",
+  "name": "Kinwat Municipal Council Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Siddharth Nagar, Velmapura",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kinwat Municipal Council",
+        "parent_municipality_local": "Kinwat Municipal Council",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0115,
+        "perimeter_km": 0.5874,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802735",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Kinwat Municipal Council",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.19794,
+              19.62615
+            ],
+            [
+              78.199251,
+              19.625948
+            ],
+            [
+              78.200262,
+              19.625783
+            ],
+            [
+              78.200364,
+              19.626227
+            ],
+            [
+              78.199289,
+              19.626361
+            ],
+            [
+              78.198059,
+              19.626547
+            ],
+            [
+              78.19794,
+              19.62615
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Sathe Nagar",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kinwat Municipal Council",
+        "parent_municipality_local": "Kinwat Municipal Council",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0467,
+        "perimeter_km": 1.1974,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802735",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Kinwat Municipal Council",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.200401,
+              19.626253
+            ],
+            [
+              78.200279,
+              19.625728
+            ],
+            [
+              78.201562,
+              19.625335
+            ],
+            [
+              78.201487,
+              19.626759
+            ],
+            [
+              78.201392,
+              19.628013
+            ],
+            [
+              78.201191,
+              19.628021
+            ],
+            [
+              78.20085,
+              19.627766
+            ],
+            [
+              78.200534,
+              19.627521
+            ],
+            [
+              78.200297,
+              19.627244
+            ],
+            [
+              78.199732,
+              19.626995
+            ],
+            [
+              78.199148,
+              19.626938
+            ],
+            [
+              78.198787,
+              19.627071
+            ],
+            [
+              78.198238,
+              19.627254
+            ],
+            [
+              78.198097,
+              19.626563
+            ],
+            [
+              78.200401,
+              19.626253
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Mominpura, Mamidguda",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kinwat Municipal Council",
+        "parent_municipality_local": "Kinwat Municipal Council",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0364,
+        "perimeter_km": 0.86,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802735",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Kinwat Municipal Council",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.19638,
+              19.628088
+            ],
+            [
+              78.196522,
+              19.628052
+            ],
+            [
+              78.196888,
+              19.62796
+            ],
+            [
+              78.197195,
+              19.627886
+            ],
+            [
+              78.197916,
+              19.627762
+            ],
+            [
+              78.198156,
+              19.627597
+            ],
+            [
+              78.198251,
+              19.627328
+            ],
+            [
+              78.198695,
+              19.627152
+            ],
+            [
+              78.19876,
+              19.627436
+            ],
+            [
+              78.198556,
+              19.627476
+            ],
+            [
+              78.198745,
+              19.628295
+            ],
+            [
+              78.198218,
+              19.629378
+            ],
+            [
+              78.197691,
+              19.629267
+            ],
+            [
+              78.196779,
+              19.629273
+            ],
+            [
+              78.196697,
+              19.628686
+            ],
+            [
+              78.196519,
+              19.628641
+            ],
+            [
+              78.196356,
+              19.628372
+            ],
+            [
+              78.19638,
+              19.628088
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Ram Nagar",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kinwat Municipal Council",
+        "parent_municipality_local": "Kinwat Municipal Council",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0652,
+        "perimeter_km": 1.7215,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802735",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Kinwat Municipal Council",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.195018,
+              19.630928
+            ],
+            [
+              78.194314,
+              19.633093
+            ],
+            [
+              78.191986,
+              19.633076
+            ],
+            [
+              78.191964,
+              19.631936
+            ],
+            [
+              78.194495,
+              19.63202
+            ],
+            [
+              78.194834,
+              19.630903
+            ],
+            [
+              78.193452,
+              19.63083
+            ],
+            [
+              78.193481,
+              19.630172
+            ],
+            [
+              78.193733,
+              19.630149
+            ],
+            [
+              78.193809,
+              19.629219
+            ],
+            [
+              78.19469,
+              19.629263
+            ],
+            [
+              78.195514,
+              19.62939
+            ],
+            [
+              78.195018,
+              19.630928
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Babaramajan",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kinwat Municipal Council",
+        "parent_municipality_local": "Kinwat Municipal Council",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0396,
+        "perimeter_km": 0.9083,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802735",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Kinwat Municipal Council",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.193702,
+              19.629749
+            ],
+            [
+              78.193079,
+              19.629752
+            ],
+            [
+              78.193166,
+              19.628622
+            ],
+            [
+              78.193218,
+              19.628228
+            ],
+            [
+              78.19329,
+              19.627832
+            ],
+            [
+              78.193799,
+              19.62784
+            ],
+            [
+              78.194494,
+              19.62781
+            ],
+            [
+              78.194514,
+              19.627913
+            ],
+            [
+              78.195153,
+              19.627971
+            ],
+            [
+              78.195394,
+              19.628351
+            ],
+            [
+              78.195484,
+              19.628435
+            ],
+            [
+              78.195539,
+              19.6286
+            ],
+            [
+              78.195637,
+              19.62891
+            ],
+            [
+              78.195674,
+              19.629003
+            ],
+            [
+              78.195652,
+              19.629074
+            ],
+            [
+              78.195529,
+              19.629336
+            ],
+            [
+              78.194938,
+              19.629254
+            ],
+            [
+              78.194484,
+              19.629197
+            ],
+            [
+              78.193746,
+              19.629142
+            ],
+            [
+              78.193702,
+              19.629749
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Dhobigalli",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kinwat Municipal Council",
+        "parent_municipality_local": "Kinwat Municipal Council",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0287,
+        "perimeter_km": 0.9212,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802735",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Kinwat Municipal Council",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.19624,
+              19.62656
+            ],
+            [
+              78.196289,
+              19.626826
+            ],
+            [
+              78.195459,
+              19.626963
+            ],
+            [
+              78.19501,
+              19.627015
+            ],
+            [
+              78.195049,
+              19.627871
+            ],
+            [
+              78.194573,
+              19.627829
+            ],
+            [
+              78.194498,
+              19.62776
+            ],
+            [
+              78.193882,
+              19.627807
+            ],
+            [
+              78.193419,
+              19.627783
+            ],
+            [
+              78.193447,
+              19.627565
+            ],
+            [
+              78.193087,
+              19.627607
+            ],
+            [
+              78.193098,
+              19.626764
+            ],
+            [
+              78.19624,
+              19.62656
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Lohar Galli",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kinwat Municipal Council",
+        "parent_municipality_local": "Kinwat Municipal Council",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0212,
+        "perimeter_km": 0.6125,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802735",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Kinwat Municipal Council",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.195637,
+              19.628822
+            ],
+            [
+              78.195597,
+              19.628664
+            ],
+            [
+              78.195517,
+              19.628349
+            ],
+            [
+              78.195433,
+              19.628315
+            ],
+            [
+              78.195314,
+              19.62814
+            ],
+            [
+              78.195171,
+              19.627957
+            ],
+            [
+              78.195086,
+              19.627869
+            ],
+            [
+              78.195045,
+              19.627031
+            ],
+            [
+              78.195444,
+              19.62703
+            ],
+            [
+              78.196316,
+              19.626857
+            ],
+            [
+              78.196421,
+              19.627538
+            ],
+            [
+              78.196405,
+              19.62786
+            ],
+            [
+              78.196337,
+              19.628066
+            ],
+            [
+              78.196217,
+              19.628214
+            ],
+            [
+              78.196079,
+              19.628371
+            ],
+            [
+              78.195814,
+              19.628695
+            ],
+            [
+              78.195679,
+              19.628892
+            ],
+            [
+              78.195637,
+              19.628822
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Ganganagar, Jafarkhan Nagar",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kinwat Municipal Council",
+        "parent_municipality_local": "Kinwat Municipal Council",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1922,
+        "perimeter_km": 2.916,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802735",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Kinwat Municipal Council",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.198402,
+              19.618681
+            ],
+            [
+              78.198421,
+              19.618275
+            ],
+            [
+              78.198242,
+              19.618204
+            ],
+            [
+              78.19828,
+              19.618009
+            ],
+            [
+              78.198447,
+              19.618026
+            ],
+            [
+              78.198485,
+              19.61791
+            ],
+            [
+              78.198772,
+              19.617932
+            ],
+            [
+              78.19883,
+              19.617243
+            ],
+            [
+              78.198866,
+              19.616617
+            ],
+            [
+              78.198169,
+              19.616653
+            ],
+            [
+              78.197779,
+              19.616619
+            ],
+            [
+              78.197784,
+              19.616056
+            ],
+            [
+              78.197733,
+              19.616034
+            ],
+            [
+              78.197798,
+              19.61533
+            ],
+            [
+              78.198499,
+              19.615353
+            ],
+            [
+              78.200043,
+              19.615354
+            ],
+            [
+              78.199895,
+              19.616248
+            ],
+            [
+              78.199779,
+              19.616879
+            ],
+            [
+              78.199719,
+              19.617239
+            ],
+            [
+              78.199734,
+              19.617635
+            ],
+            [
+              78.199633,
+              19.618318
+            ],
+            [
+              78.19952,
+              19.618863
+            ],
+            [
+              78.199323,
+              19.619869
+            ],
+            [
+              78.199028,
+              19.62114
+            ],
+            [
+              78.198929,
+              19.621332
+            ],
+            [
+              78.198795,
+              19.621651
+            ],
+            [
+              78.198646,
+              19.621996
+            ],
+            [
+              78.198486,
+              19.622366
+            ],
+            [
+              78.1983,
+              19.62305
+            ],
+            [
+              78.198227,
+              19.623525
+            ],
+            [
+              78.198143,
+              19.624273
+            ],
+            [
+              78.197979,
+              19.624671
+            ],
+            [
+              78.197637,
+              19.624723
+            ],
+            [
+              78.197471,
+              19.624479
+            ],
+            [
+              78.197273,
+              19.623881
+            ],
+            [
+              78.197052,
+              19.623848
+            ],
+            [
+              78.196651,
+              19.623789
+            ],
+            [
+              78.196348,
+              19.623631
+            ],
+            [
+              78.19605,
+              19.623399
+            ],
+            [
+              78.19593,
+              19.623285
+            ],
+            [
+              78.196444,
+              19.62233
+            ],
+            [
+              78.196567,
+              19.622102
+            ],
+            [
+              78.196383,
+              19.622021
+            ],
+            [
+              78.196871,
+              19.620962
+            ],
+            [
+              78.196396,
+              19.620718
+            ],
+            [
+              78.196445,
+              19.620048
+            ],
+            [
+              78.196961,
+              19.619757
+            ],
+            [
+              78.197669,
+              19.619996
+            ],
+            [
+              78.197684,
+              19.61969
+            ],
+            [
+              78.197832,
+              19.619318
+            ],
+            [
+              78.197909,
+              19.619117
+            ],
+            [
+              78.198028,
+              19.618616
+            ],
+            [
+              78.198402,
+              19.618681
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Juni Kapad Bazar",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kinwat Municipal Council",
+        "parent_municipality_local": "Kinwat Municipal Council",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.022,
+        "perimeter_km": 0.6992,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802735",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Kinwat Municipal Council",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.196259,
+              19.626471
+            ],
+            [
+              78.196132,
+              19.626456
+            ],
+            [
+              78.196091,
+              19.626153
+            ],
+            [
+              78.19603,
+              19.626133
+            ],
+            [
+              78.196031,
+              19.625801
+            ],
+            [
+              78.196093,
+              19.625767
+            ],
+            [
+              78.196094,
+              19.625626
+            ],
+            [
+              78.196366,
+              19.625518
+            ],
+            [
+              78.19682,
+              19.625479
+            ],
+            [
+              78.197735,
+              19.625435
+            ],
+            [
+              78.197794,
+              19.625793
+            ],
+            [
+              78.197892,
+              19.62617
+            ],
+            [
+              78.196863,
+              19.626343
+            ],
+            [
+              78.196974,
+              19.627009
+            ],
+            [
+              78.196412,
+              19.627189
+            ],
+            [
+              78.196259,
+              19.626471
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Bhoi Galli",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kinwat Municipal Council",
+        "parent_municipality_local": "Kinwat Municipal Council",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.024,
+        "perimeter_km": 0.6234,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802735",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Kinwat Municipal Council",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.196081,
+              19.626466
+            ],
+            [
+              78.195494,
+              19.62657
+            ],
+            [
+              78.194725,
+              19.626586
+            ],
+            [
+              78.194188,
+              19.626568
+            ],
+            [
+              78.194489,
+              19.625664
+            ],
+            [
+              78.194655,
+              19.625237
+            ],
+            [
+              78.1949,
+              19.625
+            ],
+            [
+              78.195355,
+              19.625237
+            ],
+            [
+              78.195741,
+              19.625515
+            ],
+            [
+              78.19599,
+              19.625636
+            ],
+            [
+              78.196008,
+              19.625723
+            ],
+            [
+              78.195995,
+              19.625811
+            ],
+            [
+              78.19599,
+              19.626154
+            ],
+            [
+              78.196063,
+              19.626188
+            ],
+            [
+              78.196081,
+              19.626466
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Rajendra Nagar",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kinwat Municipal Council",
+        "parent_municipality_local": "Kinwat Municipal Council",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1007,
+        "perimeter_km": 1.2743,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802735",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Kinwat Municipal Council",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.201505,
+              19.623166
+            ],
+            [
+              78.201478,
+              19.62525
+            ],
+            [
+              78.201367,
+              19.625282
+            ],
+            [
+              78.200711,
+              19.625515
+            ],
+            [
+              78.199595,
+              19.625808
+            ],
+            [
+              78.1988,
+              19.625905
+            ],
+            [
+              78.197932,
+              19.626077
+            ],
+            [
+              78.197894,
+              19.625957
+            ],
+            [
+              78.197844,
+              19.625718
+            ],
+            [
+              78.19786,
+              19.625212
+            ],
+            [
+              78.198108,
+              19.624562
+            ],
+            [
+              78.198223,
+              19.624253
+            ],
+            [
+              78.198283,
+              19.623879
+            ],
+            [
+              78.198333,
+              19.623413
+            ],
+            [
+              78.198389,
+              19.623155
+            ],
+            [
+              78.201505,
+              19.623166
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Islamapura, Khasab Galli",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kinwat Municipal Council",
+        "parent_municipality_local": "Kinwat Municipal Council",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0368,
+        "perimeter_km": 0.8391,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802735",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Kinwat Municipal Council",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.196627,
+              19.623824
+            ],
+            [
+              78.197254,
+              19.623887
+            ],
+            [
+              78.197442,
+              19.624476
+            ],
+            [
+              78.197614,
+              19.624755
+            ],
+            [
+              78.197993,
+              19.624729
+            ],
+            [
+              78.197773,
+              19.625364
+            ],
+            [
+              78.197206,
+              19.62541
+            ],
+            [
+              78.196797,
+              19.62544
+            ],
+            [
+              78.196349,
+              19.625481
+            ],
+            [
+              78.196039,
+              19.625616
+            ],
+            [
+              78.195729,
+              19.625459
+            ],
+            [
+              78.195355,
+              19.625173
+            ],
+            [
+              78.195095,
+              19.625031
+            ],
+            [
+              78.195488,
+              19.624698
+            ],
+            [
+              78.195956,
+              19.624337
+            ],
+            [
+              78.196169,
+              19.623976
+            ],
+            [
+              78.196257,
+              19.623615
+            ],
+            [
+              78.196627,
+              19.623824
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Shivaji Nagar, Bhagatsing Nagar",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kinwat Municipal Council",
+        "parent_municipality_local": "Kinwat Municipal Council",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.065,
+        "perimeter_km": 1.2057,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802735",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Kinwat Municipal Council",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.201671,
+              19.623154
+            ],
+            [
+              78.202942,
+              19.623085
+            ],
+            [
+              78.202958,
+              19.624228
+            ],
+            [
+              78.202974,
+              19.625885
+            ],
+            [
+              78.202988,
+              19.627236
+            ],
+            [
+              78.201496,
+              19.627264
+            ],
+            [
+              78.201625,
+              19.62536
+            ],
+            [
+              78.201627,
+              19.625237
+            ],
+            [
+              78.20163,
+              19.625167
+            ],
+            [
+              78.201621,
+              19.625148
+            ],
+            [
+              78.201631,
+              19.625067
+            ],
+            [
+              78.201644,
+              19.625041
+            ],
+            [
+              78.201634,
+              19.624943
+            ],
+            [
+              78.201651,
+              19.624805
+            ],
+            [
+              78.20166,
+              19.624701
+            ],
+            [
+              78.201643,
+              19.624522
+            ],
+            [
+              78.201656,
+              19.62441
+            ],
+            [
+              78.201671,
+              19.623154
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Sai Nagar, Sardar Nagar, Khoja Colony",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kinwat Municipal Council",
+        "parent_municipality_local": "Kinwat Municipal Council",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1147,
+        "perimeter_km": 1.4599,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802735",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Kinwat Municipal Council",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.198348,
+              19.623053
+            ],
+            [
+              78.198436,
+              19.62271
+            ],
+            [
+              78.198523,
+              19.622384
+            ],
+            [
+              78.198688,
+              19.621977
+            ],
+            [
+              78.198905,
+              19.621479
+            ],
+            [
+              78.199027,
+              19.621188
+            ],
+            [
+              78.199194,
+              19.621
+            ],
+            [
+              78.199476,
+              19.620752
+            ],
+            [
+              78.199714,
+              19.620513
+            ],
+            [
+              78.20013,
+              19.620151
+            ],
+            [
+              78.200462,
+              19.619806
+            ],
+            [
+              78.201071,
+              19.619231
+            ],
+            [
+              78.201238,
+              19.619076
+            ],
+            [
+              78.201382,
+              19.618976
+            ],
+            [
+              78.201591,
+              19.618915
+            ],
+            [
+              78.201805,
+              19.618908
+            ],
+            [
+              78.201891,
+              19.61891
+            ],
+            [
+              78.201876,
+              19.620561
+            ],
+            [
+              78.201872,
+              19.620961
+            ],
+            [
+              78.201876,
+              19.621339
+            ],
+            [
+              78.20186,
+              19.622041
+            ],
+            [
+              78.201905,
+              19.622705
+            ],
+            [
+              78.201938,
+              19.623078
+            ],
+            [
+              78.200725,
+              19.623077
+            ],
+            [
+              78.200089,
+              19.623075
+            ],
+            [
+              78.199063,
+              19.623056
+            ],
+            [
+              78.198348,
+              19.623053
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Subhash Nagar",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kinwat Municipal Council",
+        "parent_municipality_local": "Kinwat Municipal Council",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1045,
+        "perimeter_km": 1.701,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802735",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Kinwat Municipal Council",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.203151,
+              19.610799
+            ],
+            [
+              78.204242,
+              19.611084
+            ],
+            [
+              78.204343,
+              19.61134
+            ],
+            [
+              78.203628,
+              19.612737
+            ],
+            [
+              78.20542,
+              19.612659
+            ],
+            [
+              78.206602,
+              19.612633
+            ],
+            [
+              78.20701,
+              19.612629
+            ],
+            [
+              78.206938,
+              19.614429
+            ],
+            [
+              78.206176,
+              19.614513
+            ],
+            [
+              78.205299,
+              19.614594
+            ],
+            [
+              78.204358,
+              19.614663
+            ],
+            [
+              78.20314,
+              19.614647
+            ],
+            [
+              78.203129,
+              19.614266
+            ],
+            [
+              78.203094,
+              19.613135
+            ],
+            [
+              78.20314,
+              19.611967
+            ],
+            [
+              78.203151,
+              19.610799
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Samata Nagar, Hamal Colony",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kinwat Municipal Council",
+        "parent_municipality_local": "Kinwat Municipal Council",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.121,
+        "perimeter_km": 1.6253,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802735",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Kinwat Municipal Council",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.207036,
+              19.612595
+            ],
+            [
+              78.206678,
+              19.612608
+            ],
+            [
+              78.206795,
+              19.610937
+            ],
+            [
+              78.207967,
+              19.610878
+            ],
+            [
+              78.20832,
+              19.610894
+            ],
+            [
+              78.208603,
+              19.610937
+            ],
+            [
+              78.208774,
+              19.611111
+            ],
+            [
+              78.209072,
+              19.611109
+            ],
+            [
+              78.209247,
+              19.611112
+            ],
+            [
+              78.209445,
+              19.611091
+            ],
+            [
+              78.209555,
+              19.611089
+            ],
+            [
+              78.209678,
+              19.611077
+            ],
+            [
+              78.209819,
+              19.61108
+            ],
+            [
+              78.209976,
+              19.611091
+            ],
+            [
+              78.21007,
+              19.611138
+            ],
+            [
+              78.210072,
+              19.611284
+            ],
+            [
+              78.210047,
+              19.611451
+            ],
+            [
+              78.210047,
+              19.611595
+            ],
+            [
+              78.210144,
+              19.611776
+            ],
+            [
+              78.210073,
+              19.612002
+            ],
+            [
+              78.209937,
+              19.61215
+            ],
+            [
+              78.209878,
+              19.612329
+            ],
+            [
+              78.209983,
+              19.612353
+            ],
+            [
+              78.210055,
+              19.612444
+            ],
+            [
+              78.210042,
+              19.612561
+            ],
+            [
+              78.209945,
+              19.612646
+            ],
+            [
+              78.209872,
+              19.612778
+            ],
+            [
+              78.209583,
+              19.613033
+            ],
+            [
+              78.209216,
+              19.613256
+            ],
+            [
+              78.209426,
+              19.614796
+            ],
+            [
+              78.208764,
+              19.614902
+            ],
+            [
+              78.208623,
+              19.61496
+            ],
+            [
+              78.208633,
+              19.615153
+            ],
+            [
+              78.208435,
+              19.615183
+            ],
+            [
+              78.208414,
+              19.614957
+            ],
+            [
+              78.208072,
+              19.615044
+            ],
+            [
+              78.208035,
+              19.61436
+            ],
+            [
+              78.206978,
+              19.614418
+            ],
+            [
+              78.207036,
+              19.612595
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "S.V.M. Colony",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kinwat Municipal Council",
+        "parent_municipality_local": "Kinwat Municipal Council",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.4896,
+        "perimeter_km": 3.1029,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802735",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Kinwat Municipal Council",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.204351,
+              19.620757
+            ],
+            [
+              78.204401,
+              19.618467
+            ],
+            [
+              78.204361,
+              19.614664
+            ],
+            [
+              78.206155,
+              19.614521
+            ],
+            [
+              78.208007,
+              19.614388
+            ],
+            [
+              78.208056,
+              19.615074
+            ],
+            [
+              78.208404,
+              19.61498
+            ],
+            [
+              78.208416,
+              19.615205
+            ],
+            [
+              78.208646,
+              19.615175
+            ],
+            [
+              78.208702,
+              19.615426
+            ],
+            [
+              78.209694,
+              19.615436
+            ],
+            [
+              78.209696,
+              19.617453
+            ],
+            [
+              78.209682,
+              19.618245
+            ],
+            [
+              78.211288,
+              19.617959
+            ],
+            [
+              78.211352,
+              19.618979
+            ],
+            [
+              78.211333,
+              19.619711
+            ],
+            [
+              78.210935,
+              19.620513
+            ],
+            [
+              78.209447,
+              19.620714
+            ],
+            [
+              78.20932,
+              19.620825
+            ],
+            [
+              78.209242,
+              19.621197
+            ],
+            [
+              78.209124,
+              19.621365
+            ],
+            [
+              78.208943,
+              19.621475
+            ],
+            [
+              78.208608,
+              19.621601
+            ],
+            [
+              78.208283,
+              19.621702
+            ],
+            [
+              78.207965,
+              19.621782
+            ],
+            [
+              78.207432,
+              19.621913
+            ],
+            [
+              78.207126,
+              19.621995
+            ],
+            [
+              78.206753,
+              19.622041
+            ],
+            [
+              78.206602,
+              19.622166
+            ],
+            [
+              78.206258,
+              19.622282
+            ],
+            [
+              78.205835,
+              19.622377
+            ],
+            [
+              78.205265,
+              19.622465
+            ],
+            [
+              78.204777,
+              19.622545
+            ],
+            [
+              78.20437,
+              19.622659
+            ],
+            [
+              78.204351,
+              19.620757
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 18,
+        "ward_name_en": "Bellori",
+        "ward_name_mr": "प्रभाग १८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kinwat Municipal Council",
+        "parent_municipality_local": "Kinwat Municipal Council",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.058,
+        "perimeter_km": 0.9936,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802735",
+        "sbm_ward_code": "18",
+        "name": "Ward18",
+        "parent_municipality_mr": "Kinwat Municipal Council",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.220161,
+              19.625548
+            ],
+            [
+              78.221624,
+              19.625182
+            ],
+            [
+              78.221658,
+              19.625219
+            ],
+            [
+              78.221796,
+              19.625172
+            ],
+            [
+              78.222635,
+              19.624957
+            ],
+            [
+              78.22286,
+              19.625844
+            ],
+            [
+              78.223016,
+              19.62583
+            ],
+            [
+              78.223051,
+              19.626046
+            ],
+            [
+              78.222936,
+              19.626077
+            ],
+            [
+              78.223098,
+              19.626916
+            ],
+            [
+              78.222871,
+              19.626965
+            ],
+            [
+              78.222845,
+              19.627102
+            ],
+            [
+              78.222492,
+              19.627315
+            ],
+            [
+              78.22185,
+              19.627332
+            ],
+            [
+              78.220518,
+              19.626808
+            ],
+            [
+              78.220338,
+              19.626289
+            ],
+            [
+              78.220165,
+              19.626271
+            ],
+            [
+              78.220153,
+              19.626123
+            ],
+            [
+              78.2203,
+              19.62608
+            ],
+            [
+              78.220161,
+              19.625548
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

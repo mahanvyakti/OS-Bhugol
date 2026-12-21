@@ -1,0 +1,2613 @@
+{
+  "type": "FeatureCollection",
+  "name": "Vaibhavwadi Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Ps Office And A.R.School Area",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Vaibhavwadi",
+        "parent_municipality_local": "Vaibhavwadi",
+        "district": "Sindhudurg",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2536,
+        "perimeter_km": 3.3672,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900285",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Vaibhavwadi",
+        "district_mr": "सिंधुदुर्ग",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.745924,
+              16.4993
+            ],
+            [
+              73.746233,
+              16.499719
+            ],
+            [
+              73.746392,
+              16.499613
+            ],
+            [
+              73.746513,
+              16.499824
+            ],
+            [
+              73.746694,
+              16.499991
+            ],
+            [
+              73.746488,
+              16.500339
+            ],
+            [
+              73.746361,
+              16.500816
+            ],
+            [
+              73.74611,
+              16.501405
+            ],
+            [
+              73.74526,
+              16.502197
+            ],
+            [
+              73.744852,
+              16.50254
+            ],
+            [
+              73.743624,
+              16.503577
+            ],
+            [
+              73.742395,
+              16.504537
+            ],
+            [
+              73.741246,
+              16.50542
+            ],
+            [
+              73.740278,
+              16.506135
+            ],
+            [
+              73.739454,
+              16.507114
+            ],
+            [
+              73.737974,
+              16.508788
+            ],
+            [
+              73.737088,
+              16.509663
+            ],
+            [
+              73.737054,
+              16.509461
+            ],
+            [
+              73.737007,
+              16.509169
+            ],
+            [
+              73.73698,
+              16.508964
+            ],
+            [
+              73.736949,
+              16.508744
+            ],
+            [
+              73.736908,
+              16.508508
+            ],
+            [
+              73.736891,
+              16.508342
+            ],
+            [
+              73.737082,
+              16.508139
+            ],
+            [
+              73.73751,
+              16.507734
+            ],
+            [
+              73.737893,
+              16.507365
+            ],
+            [
+              73.738471,
+              16.50683
+            ],
+            [
+              73.738843,
+              16.506022
+            ],
+            [
+              73.739122,
+              16.505489
+            ],
+            [
+              73.739455,
+              16.504855
+            ],
+            [
+              73.741277,
+              16.504338
+            ],
+            [
+              73.742305,
+              16.502757
+            ],
+            [
+              73.742572,
+              16.502325
+            ],
+            [
+              73.742506,
+              16.501032
+            ],
+            [
+              73.742498,
+              16.500859
+            ],
+            [
+              73.743174,
+              16.500387
+            ],
+            [
+              73.743463,
+              16.500094
+            ],
+            [
+              73.743529,
+              16.49988
+            ],
+            [
+              73.743595,
+              16.499638
+            ],
+            [
+              73.743851,
+              16.499367
+            ],
+            [
+              73.74423,
+              16.499206
+            ],
+            [
+              73.744807,
+              16.499221
+            ],
+            [
+              73.745873,
+              16.499027
+            ],
+            [
+              73.745924,
+              16.4993
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Mainkarwadi",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Vaibhavwadi",
+        "parent_municipality_local": "Vaibhavwadi",
+        "district": "Sindhudurg",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0319,
+        "perimeter_km": 0.9786,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900285",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Vaibhavwadi",
+        "district_mr": "सिंधुदुर्ग",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.747253,
+              16.498473
+            ],
+            [
+              73.746801,
+              16.499665
+            ],
+            [
+              73.746708,
+              16.499891
+            ],
+            [
+              73.746557,
+              16.499734
+            ],
+            [
+              73.746408,
+              16.499523
+            ],
+            [
+              73.746208,
+              16.49951
+            ],
+            [
+              73.74617,
+              16.499403
+            ],
+            [
+              73.746044,
+              16.499033
+            ],
+            [
+              73.746013,
+              16.498905
+            ],
+            [
+              73.745953,
+              16.498488
+            ],
+            [
+              73.745988,
+              16.497785
+            ],
+            [
+              73.746398,
+              16.497867
+            ],
+            [
+              73.746685,
+              16.497847
+            ],
+            [
+              73.746953,
+              16.497888
+            ],
+            [
+              73.747044,
+              16.497959
+            ],
+            [
+              73.747742,
+              16.498003
+            ],
+            [
+              73.748139,
+              16.497954
+            ],
+            [
+              73.748849,
+              16.497993
+            ],
+            [
+              73.748965,
+              16.498432
+            ],
+            [
+              73.748338,
+              16.498454
+            ],
+            [
+              73.747253,
+              16.498473
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Post Office Area",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Vaibhavwadi",
+        "parent_municipality_local": "Vaibhavwadi",
+        "district": "Sindhudurg",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0428,
+        "perimeter_km": 1.0739,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900285",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Vaibhavwadi",
+        "district_mr": "सिंधुदुर्ग",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.742586,
+              16.500285
+            ],
+            [
+              73.742599,
+              16.500166
+            ],
+            [
+              73.742588,
+              16.499706
+            ],
+            [
+              73.742639,
+              16.499498
+            ],
+            [
+              73.743027,
+              16.498913
+            ],
+            [
+              73.743543,
+              16.498249
+            ],
+            [
+              73.743959,
+              16.497778
+            ],
+            [
+              73.744377,
+              16.497984
+            ],
+            [
+              73.744367,
+              16.498075
+            ],
+            [
+              73.744716,
+              16.498152
+            ],
+            [
+              73.744905,
+              16.498187
+            ],
+            [
+              73.745157,
+              16.498168
+            ],
+            [
+              73.745847,
+              16.498219
+            ],
+            [
+              73.745824,
+              16.498493
+            ],
+            [
+              73.745876,
+              16.498684
+            ],
+            [
+              73.745841,
+              16.498794
+            ],
+            [
+              73.74584,
+              16.498877
+            ],
+            [
+              73.745319,
+              16.499014
+            ],
+            [
+              73.744673,
+              16.499077
+            ],
+            [
+              73.744175,
+              16.49915
+            ],
+            [
+              73.743771,
+              16.499279
+            ],
+            [
+              73.743544,
+              16.499543
+            ],
+            [
+              73.743415,
+              16.499879
+            ],
+            [
+              73.743263,
+              16.500105
+            ],
+            [
+              73.742998,
+              16.500396
+            ],
+            [
+              73.742824,
+              16.500509
+            ],
+            [
+              73.742586,
+              16.500555
+            ],
+            [
+              73.742586,
+              16.500285
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Old P.S Office Area",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Vaibhavwadi",
+        "parent_municipality_local": "Vaibhavwadi",
+        "district": "Sindhudurg",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0182,
+        "perimeter_km": 0.6217,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900285",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Vaibhavwadi",
+        "district_mr": "सिंधुदुर्ग",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.746059,
+              16.497589
+            ],
+            [
+              73.746056,
+              16.497635
+            ],
+            [
+              73.746046,
+              16.497797
+            ],
+            [
+              73.745988,
+              16.497785
+            ],
+            [
+              73.745968,
+              16.498184
+            ],
+            [
+              73.745157,
+              16.498168
+            ],
+            [
+              73.744905,
+              16.498187
+            ],
+            [
+              73.744716,
+              16.498152
+            ],
+            [
+              73.744367,
+              16.498075
+            ],
+            [
+              73.744377,
+              16.497984
+            ],
+            [
+              73.743959,
+              16.497778
+            ],
+            [
+              73.744326,
+              16.497405
+            ],
+            [
+              73.744401,
+              16.497176
+            ],
+            [
+              73.744476,
+              16.496945
+            ],
+            [
+              73.745029,
+              16.497102
+            ],
+            [
+              73.745016,
+              16.49737
+            ],
+            [
+              73.746059,
+              16.497589
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Police Station Area",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Vaibhavwadi",
+        "parent_municipality_local": "Vaibhavwadi",
+        "district": "Sindhudurg",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0288,
+        "perimeter_km": 0.7913,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900285",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Vaibhavwadi",
+        "district_mr": "सिंधुदुर्ग",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.746346,
+              16.496171
+            ],
+            [
+              73.746108,
+              16.496833
+            ],
+            [
+              73.746054,
+              16.497473
+            ],
+            [
+              73.745068,
+              16.49732
+            ],
+            [
+              73.745085,
+              16.497042
+            ],
+            [
+              73.744687,
+              16.496969
+            ],
+            [
+              73.744614,
+              16.496873
+            ],
+            [
+              73.744758,
+              16.496599
+            ],
+            [
+              73.744933,
+              16.496615
+            ],
+            [
+              73.745649,
+              16.495659
+            ],
+            [
+              73.745743,
+              16.495346
+            ],
+            [
+              73.746331,
+              16.495086
+            ],
+            [
+              73.746758,
+              16.495245
+            ],
+            [
+              73.746346,
+              16.496171
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Taluka School Area",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Vaibhavwadi",
+        "parent_municipality_local": "Vaibhavwadi",
+        "district": "Sindhudurg",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0959,
+        "perimeter_km": 1.3836,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900285",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Vaibhavwadi",
+        "district_mr": "सिंधुदुर्ग",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.750406,
+              16.498387
+            ],
+            [
+              73.750019,
+              16.498378
+            ],
+            [
+              73.749664,
+              16.498379
+            ],
+            [
+              73.749064,
+              16.498427
+            ],
+            [
+              73.74889,
+              16.497871
+            ],
+            [
+              73.748125,
+              16.497796
+            ],
+            [
+              73.747674,
+              16.497878
+            ],
+            [
+              73.74705,
+              16.497808
+            ],
+            [
+              73.746805,
+              16.497746
+            ],
+            [
+              73.746584,
+              16.497755
+            ],
+            [
+              73.746343,
+              16.497734
+            ],
+            [
+              73.746143,
+              16.497656
+            ],
+            [
+              73.746169,
+              16.496861
+            ],
+            [
+              73.746385,
+              16.4962
+            ],
+            [
+              73.746798,
+              16.495337
+            ],
+            [
+              73.747517,
+              16.495601
+            ],
+            [
+              73.748096,
+              16.49587
+            ],
+            [
+              73.748519,
+              16.495927
+            ],
+            [
+              73.749185,
+              16.496036
+            ],
+            [
+              73.749905,
+              16.496912
+            ],
+            [
+              73.750314,
+              16.497735
+            ],
+            [
+              73.750718,
+              16.498361
+            ],
+            [
+              73.750406,
+              16.498387
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Old Kokisare Street Area",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Vaibhavwadi",
+        "parent_municipality_local": "Vaibhavwadi",
+        "district": "Sindhudurg",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0168,
+        "perimeter_km": 0.8896,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900285",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Vaibhavwadi",
+        "district_mr": "सिंधुदुर्ग",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.744871,
+              16.495956
+            ],
+            [
+              73.745105,
+              16.494966
+            ],
+            [
+              73.745236,
+              16.494576
+            ],
+            [
+              73.745355,
+              16.493773
+            ],
+            [
+              73.745357,
+              16.493742
+            ],
+            [
+              73.74537,
+              16.493699
+            ],
+            [
+              73.745445,
+              16.493723
+            ],
+            [
+              73.745486,
+              16.493793
+            ],
+            [
+              73.745498,
+              16.493858
+            ],
+            [
+              73.745491,
+              16.493898
+            ],
+            [
+              73.745443,
+              16.494049
+            ],
+            [
+              73.745436,
+              16.494229
+            ],
+            [
+              73.745468,
+              16.49437
+            ],
+            [
+              73.745591,
+              16.494576
+            ],
+            [
+              73.745726,
+              16.494685
+            ],
+            [
+              73.746048,
+              16.494896
+            ],
+            [
+              73.746408,
+              16.495044
+            ],
+            [
+              73.746792,
+              16.495173
+            ],
+            [
+              73.74679,
+              16.495226
+            ],
+            [
+              73.746326,
+              16.495061
+            ],
+            [
+              73.745703,
+              16.495331
+            ],
+            [
+              73.745612,
+              16.49563
+            ],
+            [
+              73.744916,
+              16.496571
+            ],
+            [
+              73.744742,
+              16.496543
+            ],
+            [
+              73.744871,
+              16.495956
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "State Bank Area",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Vaibhavwadi",
+        "parent_municipality_local": "Vaibhavwadi",
+        "district": "Sindhudurg",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0128,
+        "perimeter_km": 0.5598,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900285",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Vaibhavwadi",
+        "district_mr": "सिंधुदुर्ग",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.746409,
+              16.495011
+            ],
+            [
+              73.746051,
+              16.494831
+            ],
+            [
+              73.745758,
+              16.494658
+            ],
+            [
+              73.745619,
+              16.494556
+            ],
+            [
+              73.745492,
+              16.494355
+            ],
+            [
+              73.745479,
+              16.494209
+            ],
+            [
+              73.74547,
+              16.494059
+            ],
+            [
+              73.745523,
+              16.493913
+            ],
+            [
+              73.74553,
+              16.493883
+            ],
+            [
+              73.745526,
+              16.493842
+            ],
+            [
+              73.745533,
+              16.493783
+            ],
+            [
+              73.745903,
+              16.493866
+            ],
+            [
+              73.745879,
+              16.494032
+            ],
+            [
+              73.745916,
+              16.494135
+            ],
+            [
+              73.74601,
+              16.494321
+            ],
+            [
+              73.746175,
+              16.494397
+            ],
+            [
+              73.746287,
+              16.494123
+            ],
+            [
+              73.747135,
+              16.494443
+            ],
+            [
+              73.747048,
+              16.494605
+            ],
+            [
+              73.746796,
+              16.495128
+            ],
+            [
+              73.746409,
+              16.495011
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Old Water Supply Well",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Vaibhavwadi",
+        "parent_municipality_local": "Vaibhavwadi",
+        "district": "Sindhudurg",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0066,
+        "perimeter_km": 0.3407,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900285",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Vaibhavwadi",
+        "district_mr": "सिंधुदुर्ग",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.745564,
+              16.49372
+            ],
+            [
+              73.745498,
+              16.493709
+            ],
+            [
+              73.745462,
+              16.493675
+            ],
+            [
+              73.745381,
+              16.493662
+            ],
+            [
+              73.745611,
+              16.492664
+            ],
+            [
+              73.745665,
+              16.492665
+            ],
+            [
+              73.745925,
+              16.492843
+            ],
+            [
+              73.746015,
+              16.493121
+            ],
+            [
+              73.746135,
+              16.493744
+            ],
+            [
+              73.746034,
+              16.493741
+            ],
+            [
+              73.745954,
+              16.49379
+            ],
+            [
+              73.745897,
+              16.493809
+            ],
+            [
+              73.745564,
+              16.49372
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Gopal Nagar Area",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Vaibhavwadi",
+        "parent_municipality_local": "Vaibhavwadi",
+        "district": "Sindhudurg",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0224,
+        "perimeter_km": 0.9004,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900285",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Vaibhavwadi",
+        "district_mr": "सिंधुदुर्ग",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.746288,
+              16.494095
+            ],
+            [
+              73.746165,
+              16.494369
+            ],
+            [
+              73.746024,
+              16.494296
+            ],
+            [
+              73.745936,
+              16.494134
+            ],
+            [
+              73.745899,
+              16.494025
+            ],
+            [
+              73.745919,
+              16.493886
+            ],
+            [
+              73.745969,
+              16.493807
+            ],
+            [
+              73.746037,
+              16.493776
+            ],
+            [
+              73.746126,
+              16.493765
+            ],
+            [
+              73.746537,
+              16.493842
+            ],
+            [
+              73.746684,
+              16.493582
+            ],
+            [
+              73.746739,
+              16.493346
+            ],
+            [
+              73.746688,
+              16.492948
+            ],
+            [
+              73.74639,
+              16.492403
+            ],
+            [
+              73.746219,
+              16.492168
+            ],
+            [
+              73.746112,
+              16.492051
+            ],
+            [
+              73.746262,
+              16.492034
+            ],
+            [
+              73.74671,
+              16.491871
+            ],
+            [
+              73.747093,
+              16.491702
+            ],
+            [
+              73.747244,
+              16.492248
+            ],
+            [
+              73.747233,
+              16.492931
+            ],
+            [
+              73.747179,
+              16.493994
+            ],
+            [
+              73.747124,
+              16.494395
+            ],
+            [
+              73.746288,
+              16.494095
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Ganesh Nagar Area",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Vaibhavwadi",
+        "parent_municipality_local": "Vaibhavwadi",
+        "district": "Sindhudurg",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0141,
+        "perimeter_km": 0.4738,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900285",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Vaibhavwadi",
+        "district_mr": "सिंधुदुर्ग",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.747625,
+              16.495586
+            ],
+            [
+              73.747508,
+              16.495566
+            ],
+            [
+              73.746818,
+              16.49527
+            ],
+            [
+              73.746818,
+              16.495216
+            ],
+            [
+              73.746818,
+              16.495159
+            ],
+            [
+              73.74708,
+              16.494609
+            ],
+            [
+              73.74716,
+              16.494447
+            ],
+            [
+              73.747142,
+              16.494365
+            ],
+            [
+              73.747771,
+              16.4945
+            ],
+            [
+              73.748042,
+              16.494696
+            ],
+            [
+              73.747991,
+              16.494901
+            ],
+            [
+              73.748284,
+              16.495326
+            ],
+            [
+              73.74781,
+              16.495688
+            ],
+            [
+              73.747625,
+              16.495586
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Sadure Road Area",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Vaibhavwadi",
+        "parent_municipality_local": "Vaibhavwadi",
+        "district": "Sindhudurg",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0822,
+        "perimeter_km": 1.2529,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900285",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Vaibhavwadi",
+        "district_mr": "सिंधुदुर्ग",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.74812,
+              16.495835
+            ],
+            [
+              73.747881,
+              16.495722
+            ],
+            [
+              73.748336,
+              16.495373
+            ],
+            [
+              73.748066,
+              16.49489
+            ],
+            [
+              73.748111,
+              16.494676
+            ],
+            [
+              73.747823,
+              16.494486
+            ],
+            [
+              73.747945,
+              16.494249
+            ],
+            [
+              73.748066,
+              16.494064
+            ],
+            [
+              73.748171,
+              16.493859
+            ],
+            [
+              73.748244,
+              16.493565
+            ],
+            [
+              73.74837,
+              16.493252
+            ],
+            [
+              73.748543,
+              16.493059
+            ],
+            [
+              73.748675,
+              16.492853
+            ],
+            [
+              73.748742,
+              16.492557
+            ],
+            [
+              73.748859,
+              16.49232
+            ],
+            [
+              73.748997,
+              16.492084
+            ],
+            [
+              73.749125,
+              16.491947
+            ],
+            [
+              73.749351,
+              16.491783
+            ],
+            [
+              73.749701,
+              16.491716
+            ],
+            [
+              73.749852,
+              16.49182
+            ],
+            [
+              73.750268,
+              16.492301
+            ],
+            [
+              73.750526,
+              16.492715
+            ],
+            [
+              73.750612,
+              16.493098
+            ],
+            [
+              73.750472,
+              16.49364
+            ],
+            [
+              73.750108,
+              16.494027
+            ],
+            [
+              73.750116,
+              16.494267
+            ],
+            [
+              73.750236,
+              16.494833
+            ],
+            [
+              73.748457,
+              16.495875
+            ],
+            [
+              73.74812,
+              16.495835
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Gango Mandir Kondvadi Area",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Vaibhavwadi",
+        "parent_municipality_local": "Vaibhavwadi",
+        "district": "Sindhudurg",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 2.2942,
+        "perimeter_km": 7.0326,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900285",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Vaibhavwadi",
+        "district_mr": "सिंधुदुर्ग",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.763757,
+              16.475247
+            ],
+            [
+              73.764333,
+              16.47637
+            ],
+            [
+              73.764842,
+              16.476432
+            ],
+            [
+              73.765807,
+              16.476542
+            ],
+            [
+              73.765912,
+              16.477408
+            ],
+            [
+              73.766012,
+              16.478383
+            ],
+            [
+              73.766127,
+              16.479072
+            ],
+            [
+              73.766165,
+              16.479518
+            ],
+            [
+              73.766603,
+              16.481195
+            ],
+            [
+              73.766732,
+              16.481887
+            ],
+            [
+              73.766575,
+              16.482163
+            ],
+            [
+              73.766445,
+              16.482724
+            ],
+            [
+              73.766293,
+              16.483179
+            ],
+            [
+              73.766041,
+              16.483589
+            ],
+            [
+              73.76601,
+              16.484135
+            ],
+            [
+              73.765884,
+              16.484329
+            ],
+            [
+              73.765745,
+              16.484641
+            ],
+            [
+              73.765435,
+              16.486044
+            ],
+            [
+              73.764648,
+              16.487627
+            ],
+            [
+              73.764263,
+              16.488099
+            ],
+            [
+              73.764001,
+              16.488543
+            ],
+            [
+              73.762686,
+              16.489008
+            ],
+            [
+              73.762046,
+              16.48917
+            ],
+            [
+              73.761467,
+              16.489403
+            ],
+            [
+              73.760336,
+              16.489732
+            ],
+            [
+              73.759662,
+              16.490321
+            ],
+            [
+              73.758504,
+              16.491973
+            ],
+            [
+              73.757109,
+              16.49382
+            ],
+            [
+              73.756704,
+              16.494689
+            ],
+            [
+              73.755812,
+              16.495162
+            ],
+            [
+              73.754807,
+              16.495583
+            ],
+            [
+              73.754071,
+              16.495822
+            ],
+            [
+              73.752943,
+              16.496565
+            ],
+            [
+              73.752265,
+              16.497098
+            ],
+            [
+              73.750847,
+              16.498123
+            ],
+            [
+              73.750279,
+              16.496995
+            ],
+            [
+              73.749633,
+              16.496143
+            ],
+            [
+              73.74925,
+              16.495921
+            ],
+            [
+              73.748653,
+              16.495825
+            ],
+            [
+              73.750303,
+              16.494958
+            ],
+            [
+              73.750186,
+              16.494052
+            ],
+            [
+              73.750517,
+              16.493731
+            ],
+            [
+              73.750703,
+              16.493128
+            ],
+            [
+              73.750605,
+              16.492704
+            ],
+            [
+              73.750203,
+              16.492123
+            ],
+            [
+              73.750546,
+              16.491772
+            ],
+            [
+              73.750714,
+              16.491491
+            ],
+            [
+              73.751013,
+              16.491056
+            ],
+            [
+              73.751709,
+              16.489746
+            ],
+            [
+              73.752109,
+              16.488205
+            ],
+            [
+              73.752269,
+              16.487348
+            ],
+            [
+              73.752204,
+              16.486319
+            ],
+            [
+              73.75233,
+              16.485246
+            ],
+            [
+              73.752897,
+              16.48358
+            ],
+            [
+              73.753709,
+              16.48259
+            ],
+            [
+              73.763709,
+              16.474697
+            ],
+            [
+              73.763757,
+              16.475247
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Tambewadi Area",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Vaibhavwadi",
+        "parent_municipality_local": "Vaibhavwadi",
+        "district": "Sindhudurg",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0154,
+        "perimeter_km": 0.6285,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900285",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Vaibhavwadi",
+        "district_mr": "सिंधुदुर्ग",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.746039,
+              16.493104
+            ],
+            [
+              73.745949,
+              16.492804
+            ],
+            [
+              73.745665,
+              16.49261
+            ],
+            [
+              73.745689,
+              16.49245
+            ],
+            [
+              73.745506,
+              16.492227
+            ],
+            [
+              73.745319,
+              16.491936
+            ],
+            [
+              73.745163,
+              16.491715
+            ],
+            [
+              73.745553,
+              16.49169
+            ],
+            [
+              73.745914,
+              16.491835
+            ],
+            [
+              73.746151,
+              16.492207
+            ],
+            [
+              73.746369,
+              16.49243
+            ],
+            [
+              73.74666,
+              16.492945
+            ],
+            [
+              73.746707,
+              16.493343
+            ],
+            [
+              73.746653,
+              16.493566
+            ],
+            [
+              73.746522,
+              16.493803
+            ],
+            [
+              73.746162,
+              16.49373
+            ],
+            [
+              73.746039,
+              16.493104
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Government Rest House Area",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Vaibhavwadi",
+        "parent_municipality_local": "Vaibhavwadi",
+        "district": "Sindhudurg",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2184,
+        "perimeter_km": 2.3967,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900285",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Vaibhavwadi",
+        "district_mr": "सिंधुदुर्ग",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.746675,
+              16.491788
+            ],
+            [
+              73.746219,
+              16.491903
+            ],
+            [
+              73.746116,
+              16.491927
+            ],
+            [
+              73.745911,
+              16.491745
+            ],
+            [
+              73.745593,
+              16.491619
+            ],
+            [
+              73.745114,
+              16.491617
+            ],
+            [
+              73.744237,
+              16.490258
+            ],
+            [
+              73.743877,
+              16.48981
+            ],
+            [
+              73.743366,
+              16.488607
+            ],
+            [
+              73.743121,
+              16.488038
+            ],
+            [
+              73.743202,
+              16.487684
+            ],
+            [
+              73.74382,
+              16.486481
+            ],
+            [
+              73.743987,
+              16.486029
+            ],
+            [
+              73.744108,
+              16.485825
+            ],
+            [
+              73.744592,
+              16.484882
+            ],
+            [
+              73.744892,
+              16.484297
+            ],
+            [
+              73.745187,
+              16.483831
+            ],
+            [
+              73.745578,
+              16.483086
+            ],
+            [
+              73.745845,
+              16.483036
+            ],
+            [
+              73.746222,
+              16.482985
+            ],
+            [
+              73.74644,
+              16.482943
+            ],
+            [
+              73.746622,
+              16.48292
+            ],
+            [
+              73.746607,
+              16.48302
+            ],
+            [
+              73.746614,
+              16.483346
+            ],
+            [
+              73.746622,
+              16.483926
+            ],
+            [
+              73.746605,
+              16.484266
+            ],
+            [
+              73.746583,
+              16.4844
+            ],
+            [
+              73.746336,
+              16.485133
+            ],
+            [
+              73.745962,
+              16.486131
+            ],
+            [
+              73.745815,
+              16.486861
+            ],
+            [
+              73.745804,
+              16.48763
+            ],
+            [
+              73.745847,
+              16.487842
+            ],
+            [
+              73.746078,
+              16.488784
+            ],
+            [
+              73.746234,
+              16.489459
+            ],
+            [
+              73.746408,
+              16.489971
+            ],
+            [
+              73.746677,
+              16.49057
+            ],
+            [
+              73.746925,
+              16.491163
+            ],
+            [
+              73.747067,
+              16.491622
+            ],
+            [
+              73.746675,
+              16.491788
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Primary School Gavthanwadi",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Vaibhavwadi",
+        "parent_municipality_local": "Vaibhavwadi",
+        "district": "Sindhudurg",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2249,
+        "perimeter_km": 2.2193,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900285",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Vaibhavwadi",
+        "district_mr": "सिंधुदुर्ग",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.748887,
+              16.492064
+            ],
+            [
+              73.748786,
+              16.492334
+            ],
+            [
+              73.748674,
+              16.492588
+            ],
+            [
+              73.748551,
+              16.49286
+            ],
+            [
+              73.748448,
+              16.493063
+            ],
+            [
+              73.748333,
+              16.493245
+            ],
+            [
+              73.748217,
+              16.493555
+            ],
+            [
+              73.748139,
+              16.493845
+            ],
+            [
+              73.748031,
+              16.49404
+            ],
+            [
+              73.747914,
+              16.494211
+            ],
+            [
+              73.747767,
+              16.494461
+            ],
+            [
+              73.747174,
+              16.494335
+            ],
+            [
+              73.747159,
+              16.49433
+            ],
+            [
+              73.747205,
+              16.49399
+            ],
+            [
+              73.747261,
+              16.492947
+            ],
+            [
+              73.74727,
+              16.492251
+            ],
+            [
+              73.747112,
+              16.491696
+            ],
+            [
+              73.746951,
+              16.491149
+            ],
+            [
+              73.74671,
+              16.490557
+            ],
+            [
+              73.746429,
+              16.489952
+            ],
+            [
+              73.746268,
+              16.489459
+            ],
+            [
+              73.74611,
+              16.488772
+            ],
+            [
+              73.745868,
+              16.487854
+            ],
+            [
+              73.745852,
+              16.487635
+            ],
+            [
+              73.745837,
+              16.486858
+            ],
+            [
+              73.745979,
+              16.486138
+            ],
+            [
+              73.746004,
+              16.486085
+            ],
+            [
+              73.746498,
+              16.485985
+            ],
+            [
+              73.746636,
+              16.486034
+            ],
+            [
+              73.746917,
+              16.486182
+            ],
+            [
+              73.747259,
+              16.486427
+            ],
+            [
+              73.747851,
+              16.486399
+            ],
+            [
+              73.748478,
+              16.48666
+            ],
+            [
+              73.748818,
+              16.487107
+            ],
+            [
+              73.74948,
+              16.488289
+            ],
+            [
+              73.749435,
+              16.48982
+            ],
+            [
+              73.748987,
+              16.491934
+            ],
+            [
+              73.748887,
+              16.492064
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "Ranewadi And Dhangarwada",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Vaibhavwadi",
+        "parent_municipality_local": "Vaibhavwadi",
+        "district": "Sindhudurg",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.7735,
+        "perimeter_km": 7.2169,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900285",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Vaibhavwadi",
+        "district_mr": "सिंधुदुर्ग",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.749989,
+              16.491619
+            ],
+            [
+              73.749815,
+              16.491564
+            ],
+            [
+              73.749468,
+              16.491445
+            ],
+            [
+              73.749228,
+              16.491656
+            ],
+            [
+              73.749131,
+              16.491712
+            ],
+            [
+              73.749509,
+              16.489847
+            ],
+            [
+              73.749582,
+              16.488289
+            ],
+            [
+              73.748916,
+              16.487014
+            ],
+            [
+              73.748544,
+              16.48657
+            ],
+            [
+              73.747878,
+              16.48626
+            ],
+            [
+              73.747312,
+              16.486266
+            ],
+            [
+              73.747003,
+              16.486038
+            ],
+            [
+              73.746655,
+              16.485981
+            ],
+            [
+              73.746516,
+              16.485915
+            ],
+            [
+              73.746098,
+              16.485975
+            ],
+            [
+              73.746393,
+              16.485177
+            ],
+            [
+              73.746663,
+              16.484412
+            ],
+            [
+              73.746707,
+              16.484262
+            ],
+            [
+              73.746702,
+              16.483929
+            ],
+            [
+              73.74673,
+              16.483351
+            ],
+            [
+              73.746713,
+              16.483029
+            ],
+            [
+              73.746809,
+              16.482929
+            ],
+            [
+              73.747013,
+              16.482966
+            ],
+            [
+              73.7478,
+              16.482767
+            ],
+            [
+              73.748499,
+              16.481381
+            ],
+            [
+              73.748953,
+              16.480629
+            ],
+            [
+              73.749285,
+              16.480445
+            ],
+            [
+              73.749579,
+              16.480152
+            ],
+            [
+              73.749535,
+              16.479852
+            ],
+            [
+              73.749409,
+              16.479244
+            ],
+            [
+              73.749603,
+              16.479012
+            ],
+            [
+              73.749729,
+              16.478771
+            ],
+            [
+              73.750413,
+              16.478234
+            ],
+            [
+              73.750292,
+              16.477558
+            ],
+            [
+              73.750029,
+              16.476696
+            ],
+            [
+              73.750314,
+              16.476426
+            ],
+            [
+              73.750494,
+              16.476205
+            ],
+            [
+              73.75125,
+              16.475609
+            ],
+            [
+              73.751627,
+              16.475103
+            ],
+            [
+              73.751807,
+              16.474691
+            ],
+            [
+              73.752003,
+              16.473894
+            ],
+            [
+              73.752548,
+              16.473226
+            ],
+            [
+              73.753849,
+              16.4721
+            ],
+            [
+              73.753859,
+              16.471603
+            ],
+            [
+              73.75411,
+              16.471032
+            ],
+            [
+              73.754277,
+              16.470553
+            ],
+            [
+              73.754488,
+              16.469834
+            ],
+            [
+              73.754918,
+              16.469602
+            ],
+            [
+              73.755518,
+              16.469212
+            ],
+            [
+              73.755816,
+              16.469057
+            ],
+            [
+              73.756003,
+              16.468934
+            ],
+            [
+              73.756164,
+              16.468859
+            ],
+            [
+              73.757,
+              16.468468
+            ],
+            [
+              73.757335,
+              16.468334
+            ],
+            [
+              73.757514,
+              16.468262
+            ],
+            [
+              73.758184,
+              16.468061
+            ],
+            [
+              73.75859,
+              16.468294
+            ],
+            [
+              73.759066,
+              16.468877
+            ],
+            [
+              73.76001,
+              16.469509
+            ],
+            [
+              73.760416,
+              16.469811
+            ],
+            [
+              73.760762,
+              16.470131
+            ],
+            [
+              73.760783,
+              16.470479
+            ],
+            [
+              73.760755,
+              16.471224
+            ],
+            [
+              73.760792,
+              16.471784
+            ],
+            [
+              73.761574,
+              16.471998
+            ],
+            [
+              73.76201,
+              16.472151
+            ],
+            [
+              73.762749,
+              16.472272
+            ],
+            [
+              73.763633,
+              16.474077
+            ],
+            [
+              73.763632,
+              16.474552
+            ],
+            [
+              73.753499,
+              16.482433
+            ],
+            [
+              73.752594,
+              16.483573
+            ],
+            [
+              73.752101,
+              16.485282
+            ],
+            [
+              73.752032,
+              16.486445
+            ],
+            [
+              73.752141,
+              16.487437
+            ],
+            [
+              73.751956,
+              16.488236
+            ],
+            [
+              73.751619,
+              16.489696
+            ],
+            [
+              73.750931,
+              16.490942
+            ],
+            [
+              73.750333,
+              16.491917
+            ],
+            [
+              73.749989,
+              16.491619
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

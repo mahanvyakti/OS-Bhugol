@@ -1,0 +1,2715 @@
+{
+  "type": "FeatureCollection",
+  "name": "Hinganghat Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Bhimnagarwardkhandobawardnannashahward",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Hinganghat",
+        "parent_municipality_local": "Hinganghat",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.4472,
+        "perimeter_km": 3.8017,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802699",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Hinganghat",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.839232,
+              20.564961
+            ],
+            [
+              78.837994,
+              20.5651
+            ],
+            [
+              78.837205,
+              20.561284
+            ],
+            [
+              78.837459,
+              20.560307
+            ],
+            [
+              78.837136,
+              20.559817
+            ],
+            [
+              78.837754,
+              20.558901
+            ],
+            [
+              78.837437,
+              20.557687
+            ],
+            [
+              78.83783,
+              20.55751
+            ],
+            [
+              78.838405,
+              20.557436
+            ],
+            [
+              78.839068,
+              20.556845
+            ],
+            [
+              78.838878,
+              20.556398
+            ],
+            [
+              78.838829,
+              20.556092
+            ],
+            [
+              78.838857,
+              20.555758
+            ],
+            [
+              78.838493,
+              20.555647
+            ],
+            [
+              78.838154,
+              20.55568
+            ],
+            [
+              78.837798,
+              20.555786
+            ],
+            [
+              78.837339,
+              20.555515
+            ],
+            [
+              78.837224,
+              20.555329
+            ],
+            [
+              78.837538,
+              20.555386
+            ],
+            [
+              78.83841,
+              20.554895
+            ],
+            [
+              78.839296,
+              20.554654
+            ],
+            [
+              78.839264,
+              20.553851
+            ],
+            [
+              78.839179,
+              20.553202
+            ],
+            [
+              78.838992,
+              20.551929
+            ],
+            [
+              78.839022,
+              20.551903
+            ],
+            [
+              78.840196,
+              20.551858
+            ],
+            [
+              78.84059,
+              20.553861
+            ],
+            [
+              78.840641,
+              20.554309
+            ],
+            [
+              78.840647,
+              20.554308
+            ],
+            [
+              78.840777,
+              20.554973
+            ],
+            [
+              78.841552,
+              20.555461
+            ],
+            [
+              78.841688,
+              20.556865
+            ],
+            [
+              78.8416,
+              20.558284
+            ],
+            [
+              78.841145,
+              20.561619
+            ],
+            [
+              78.840258,
+              20.564953
+            ],
+            [
+              78.839232,
+              20.564961
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Matamandirwardsantchokhobaward",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Hinganghat",
+        "parent_municipality_local": "Hinganghat",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.4863,
+        "perimeter_km": 3.9004,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802699",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Hinganghat",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.841339,
+              20.563485
+            ],
+            [
+              78.841632,
+              20.55929
+            ],
+            [
+              78.842033,
+              20.555534
+            ],
+            [
+              78.840974,
+              20.554676
+            ],
+            [
+              78.840431,
+              20.552014
+            ],
+            [
+              78.843581,
+              20.551897
+            ],
+            [
+              78.844381,
+              20.551953
+            ],
+            [
+              78.845604,
+              20.552128
+            ],
+            [
+              78.846483,
+              20.552699
+            ],
+            [
+              78.84617,
+              20.553371
+            ],
+            [
+              78.845505,
+              20.55382
+            ],
+            [
+              78.845677,
+              20.555033
+            ],
+            [
+              78.845716,
+              20.555217
+            ],
+            [
+              78.847625,
+              20.554844
+            ],
+            [
+              78.847632,
+              20.555157
+            ],
+            [
+              78.847598,
+              20.55573
+            ],
+            [
+              78.845741,
+              20.555791
+            ],
+            [
+              78.84567,
+              20.557725
+            ],
+            [
+              78.844829,
+              20.561284
+            ],
+            [
+              78.844254,
+              20.561517
+            ],
+            [
+              78.843502,
+              20.561505
+            ],
+            [
+              78.843054,
+              20.561452
+            ],
+            [
+              78.841959,
+              20.562393
+            ],
+            [
+              78.841339,
+              20.563485
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Santdnyaneshwarward",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Hinganghat",
+        "parent_municipality_local": "Hinganghat",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.4862,
+        "perimeter_km": 4.0463,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802699",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Hinganghat",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.845937,
+              20.557624
+            ],
+            [
+              78.845891,
+              20.555938
+            ],
+            [
+              78.84734,
+              20.555978
+            ],
+            [
+              78.847751,
+              20.555982
+            ],
+            [
+              78.847849,
+              20.55519
+            ],
+            [
+              78.847746,
+              20.554639
+            ],
+            [
+              78.845893,
+              20.554941
+            ],
+            [
+              78.845756,
+              20.554089
+            ],
+            [
+              78.84631,
+              20.553732
+            ],
+            [
+              78.847222,
+              20.552664
+            ],
+            [
+              78.848059,
+              20.553252
+            ],
+            [
+              78.849289,
+              20.554097
+            ],
+            [
+              78.85016,
+              20.554637
+            ],
+            [
+              78.851618,
+              20.55574
+            ],
+            [
+              78.851457,
+              20.555951
+            ],
+            [
+              78.850344,
+              20.555926
+            ],
+            [
+              78.850319,
+              20.557015
+            ],
+            [
+              78.850325,
+              20.557082
+            ],
+            [
+              78.849415,
+              20.55707
+            ],
+            [
+              78.849594,
+              20.558481
+            ],
+            [
+              78.850585,
+              20.558384
+            ],
+            [
+              78.851675,
+              20.557868
+            ],
+            [
+              78.851733,
+              20.557808
+            ],
+            [
+              78.852228,
+              20.55885
+            ],
+            [
+              78.852084,
+              20.559653
+            ],
+            [
+              78.852053,
+              20.561539
+            ],
+            [
+              78.849825,
+              20.561809
+            ],
+            [
+              78.847817,
+              20.561904
+            ],
+            [
+              78.846213,
+              20.562141
+            ],
+            [
+              78.845122,
+              20.562195
+            ],
+            [
+              78.845937,
+              20.557624
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Santnyaneswarward",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Hinganghat",
+        "parent_municipality_local": "Hinganghat",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2034,
+        "perimeter_km": 2.3332,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802699",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Hinganghat",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.852464,
+              20.560426
+            ],
+            [
+              78.852689,
+              20.558916
+            ],
+            [
+              78.852018,
+              20.557693
+            ],
+            [
+              78.850967,
+              20.557352
+            ],
+            [
+              78.851648,
+              20.556157
+            ],
+            [
+              78.855021,
+              20.558507
+            ],
+            [
+              78.857171,
+              20.559692
+            ],
+            [
+              78.85891,
+              20.560938
+            ],
+            [
+              78.858618,
+              20.562248
+            ],
+            [
+              78.852464,
+              20.560426
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Santtukadojiward",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Hinganghat",
+        "parent_municipality_local": "Hinganghat",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.7198,
+        "perimeter_km": 3.9917,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802699",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Hinganghat",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.859269,
+              20.560647
+            ],
+            [
+              78.851305,
+              20.554857
+            ],
+            [
+              78.848979,
+              20.55173
+            ],
+            [
+              78.856734,
+              20.550433
+            ],
+            [
+              78.857718,
+              20.549986
+            ],
+            [
+              78.857836,
+              20.551012
+            ],
+            [
+              78.859199,
+              20.550946
+            ],
+            [
+              78.859788,
+              20.551553
+            ],
+            [
+              78.859592,
+              20.553304
+            ],
+            [
+              78.859947,
+              20.554963
+            ],
+            [
+              78.85994,
+              20.55554
+            ],
+            [
+              78.860492,
+              20.55564
+            ],
+            [
+              78.86076,
+              20.556833
+            ],
+            [
+              78.858642,
+              20.557369
+            ],
+            [
+              78.859269,
+              20.560647
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Santtukadojiward",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Hinganghat",
+        "parent_municipality_local": "Hinganghat",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.7115,
+        "perimeter_km": 3.5375,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802699",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Hinganghat",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.848666,
+              20.55157
+            ],
+            [
+              78.846391,
+              20.548586
+            ],
+            [
+              78.845891,
+              20.54803
+            ],
+            [
+              78.84528,
+              20.547145
+            ],
+            [
+              78.847207,
+              20.54617
+            ],
+            [
+              78.84746,
+              20.545649
+            ],
+            [
+              78.848154,
+              20.545338
+            ],
+            [
+              78.848477,
+              20.545291
+            ],
+            [
+              78.849739,
+              20.54502
+            ],
+            [
+              78.851124,
+              20.544476
+            ],
+            [
+              78.853226,
+              20.543853
+            ],
+            [
+              78.855762,
+              20.543661
+            ],
+            [
+              78.855876,
+              20.544394
+            ],
+            [
+              78.855858,
+              20.545035
+            ],
+            [
+              78.855909,
+              20.546144
+            ],
+            [
+              78.855974,
+              20.547835
+            ],
+            [
+              78.856286,
+              20.548348
+            ],
+            [
+              78.856713,
+              20.549035
+            ],
+            [
+              78.857832,
+              20.549688
+            ],
+            [
+              78.856848,
+              20.550274
+            ],
+            [
+              78.855178,
+              20.550531
+            ],
+            [
+              78.85249,
+              20.550924
+            ],
+            [
+              78.850534,
+              20.551211
+            ],
+            [
+              78.848666,
+              20.55157
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Dattamandirwardramnagarward",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Hinganghat",
+        "parent_municipality_local": "Hinganghat",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2644,
+        "perimeter_km": 3.2697,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802699",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Hinganghat",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.839002,
+              20.551917
+            ],
+            [
+              78.838893,
+              20.551322
+            ],
+            [
+              78.839234,
+              20.551084
+            ],
+            [
+              78.83925,
+              20.550849
+            ],
+            [
+              78.839422,
+              20.550628
+            ],
+            [
+              78.839855,
+              20.550429
+            ],
+            [
+              78.839898,
+              20.550763
+            ],
+            [
+              78.840749,
+              20.550706
+            ],
+            [
+              78.840725,
+              20.550373
+            ],
+            [
+              78.840645,
+              20.549486
+            ],
+            [
+              78.842827,
+              20.549361
+            ],
+            [
+              78.843504,
+              20.549305
+            ],
+            [
+              78.843845,
+              20.549273
+            ],
+            [
+              78.844853,
+              20.548963
+            ],
+            [
+              78.845499,
+              20.548786
+            ],
+            [
+              78.845876,
+              20.548597
+            ],
+            [
+              78.847027,
+              20.55032
+            ],
+            [
+              78.848051,
+              20.551574
+            ],
+            [
+              78.848191,
+              20.551739
+            ],
+            [
+              78.850829,
+              20.555035
+            ],
+            [
+              78.850767,
+              20.555106
+            ],
+            [
+              78.84806,
+              20.553192
+            ],
+            [
+              78.84726,
+              20.552613
+            ],
+            [
+              78.846678,
+              20.55247
+            ],
+            [
+              78.846449,
+              20.552327
+            ],
+            [
+              78.8455,
+              20.551989
+            ],
+            [
+              78.844391,
+              20.551659
+            ],
+            [
+              78.839002,
+              20.551917
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Shiwajiwardgurunanakwardtahashilwardfuleward",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Hinganghat",
+        "parent_municipality_local": "Hinganghat",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1107,
+        "perimeter_km": 1.5248,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802699",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Hinganghat",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.837621,
+              20.552164
+            ],
+            [
+              78.837529,
+              20.551692
+            ],
+            [
+              78.836546,
+              20.551695
+            ],
+            [
+              78.836396,
+              20.550072
+            ],
+            [
+              78.836372,
+              20.549425
+            ],
+            [
+              78.837908,
+              20.549079
+            ],
+            [
+              78.838083,
+              20.549216
+            ],
+            [
+              78.839307,
+              20.549093
+            ],
+            [
+              78.840587,
+              20.548938
+            ],
+            [
+              78.840698,
+              20.549996
+            ],
+            [
+              78.840721,
+              20.550658
+            ],
+            [
+              78.839917,
+              20.550747
+            ],
+            [
+              78.839882,
+              20.550428
+            ],
+            [
+              78.839445,
+              20.550626
+            ],
+            [
+              78.839285,
+              20.550799
+            ],
+            [
+              78.839247,
+              20.551098
+            ],
+            [
+              78.83892,
+              20.551296
+            ],
+            [
+              78.838962,
+              20.551842
+            ],
+            [
+              78.837621,
+              20.552164
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Hanumanwardgautamward",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Hinganghat",
+        "parent_municipality_local": "Hinganghat",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1278,
+        "perimeter_km": 1.9681,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802699",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Hinganghat",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.837441,
+              20.555598
+            ],
+            [
+              78.838293,
+              20.555642
+            ],
+            [
+              78.838547,
+              20.555661
+            ],
+            [
+              78.838859,
+              20.555762
+            ],
+            [
+              78.838848,
+              20.556193
+            ],
+            [
+              78.838869,
+              20.556361
+            ],
+            [
+              78.839072,
+              20.556857
+            ],
+            [
+              78.838561,
+              20.557287
+            ],
+            [
+              78.83842,
+              20.557414
+            ],
+            [
+              78.837873,
+              20.557515
+            ],
+            [
+              78.837449,
+              20.557675
+            ],
+            [
+              78.837254,
+              20.557453
+            ],
+            [
+              78.837189,
+              20.557202
+            ],
+            [
+              78.837196,
+              20.556874
+            ],
+            [
+              78.836974,
+              20.556302
+            ],
+            [
+              78.83692,
+              20.556007
+            ],
+            [
+              78.837058,
+              20.555774
+            ],
+            [
+              78.83714,
+              20.555492
+            ],
+            [
+              78.836982,
+              20.554897
+            ],
+            [
+              78.836911,
+              20.554678
+            ],
+            [
+              78.836794,
+              20.554625
+            ],
+            [
+              78.836792,
+              20.554517
+            ],
+            [
+              78.836633,
+              20.554502
+            ],
+            [
+              78.836564,
+              20.554261
+            ],
+            [
+              78.835944,
+              20.553242
+            ],
+            [
+              78.836871,
+              20.552633
+            ],
+            [
+              78.837621,
+              20.552172
+            ],
+            [
+              78.838323,
+              20.551963
+            ],
+            [
+              78.839006,
+              20.551871
+            ],
+            [
+              78.839168,
+              20.553176
+            ],
+            [
+              78.839257,
+              20.553723
+            ],
+            [
+              78.839304,
+              20.554655
+            ],
+            [
+              78.838412,
+              20.554886
+            ],
+            [
+              78.837825,
+              20.555231
+            ],
+            [
+              78.837547,
+              20.555385
+            ],
+            [
+              78.837227,
+              20.555332
+            ],
+            [
+              78.837441,
+              20.555598
+            ]
+          ],
+          [
+            [
+              78.83742,
+              20.555597
+            ],
+            [
+              78.837818,
+              20.555808
+            ],
+            [
+              78.837445,
+              20.555603
+            ],
+            [
+              78.837441,
+              20.555598
+            ],
+            [
+              78.83742,
+              20.555597
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Tilakwardcentralwardnetajiwar",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Hinganghat",
+        "parent_municipality_local": "Hinganghat",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.5292,
+        "perimeter_km": 3.6269,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802699",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Hinganghat",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.831625,
+              20.562527
+            ],
+            [
+              78.831958,
+              20.560222
+            ],
+            [
+              78.832137,
+              20.560169
+            ],
+            [
+              78.832325,
+              20.559718
+            ],
+            [
+              78.832689,
+              20.559106
+            ],
+            [
+              78.832545,
+              20.558603
+            ],
+            [
+              78.833396,
+              20.558489
+            ],
+            [
+              78.833577,
+              20.558464
+            ],
+            [
+              78.833754,
+              20.558446
+            ],
+            [
+              78.833794,
+              20.558297
+            ],
+            [
+              78.83395,
+              20.557537
+            ],
+            [
+              78.834267,
+              20.556667
+            ],
+            [
+              78.83462,
+              20.555636
+            ],
+            [
+              78.83543,
+              20.555341
+            ],
+            [
+              78.834808,
+              20.553911
+            ],
+            [
+              78.835939,
+              20.553231
+            ],
+            [
+              78.836545,
+              20.554196
+            ],
+            [
+              78.836625,
+              20.554476
+            ],
+            [
+              78.836765,
+              20.554517
+            ],
+            [
+              78.836772,
+              20.554616
+            ],
+            [
+              78.836909,
+              20.554708
+            ],
+            [
+              78.837081,
+              20.555479
+            ],
+            [
+              78.837108,
+              20.555479
+            ],
+            [
+              78.837144,
+              20.555479
+            ],
+            [
+              78.837087,
+              20.555762
+            ],
+            [
+              78.836921,
+              20.556015
+            ],
+            [
+              78.836986,
+              20.556313
+            ],
+            [
+              78.837192,
+              20.556849
+            ],
+            [
+              78.837198,
+              20.557194
+            ],
+            [
+              78.837237,
+              20.557426
+            ],
+            [
+              78.837439,
+              20.557673
+            ],
+            [
+              78.837738,
+              20.558894
+            ],
+            [
+              78.837143,
+              20.559825
+            ],
+            [
+              78.836861,
+              20.560365
+            ],
+            [
+              78.836684,
+              20.561319
+            ],
+            [
+              78.836913,
+              20.562654
+            ],
+            [
+              78.837513,
+              20.566245
+            ],
+            [
+              78.83554,
+              20.565818
+            ],
+            [
+              78.833507,
+              20.564745
+            ],
+            [
+              78.831625,
+              20.562527
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Nishanpuraward",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Hinganghat",
+        "parent_municipality_local": "Hinganghat",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2372,
+        "perimeter_km": 2.631,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802699",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Hinganghat",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.829274,
+              20.561097
+            ],
+            [
+              78.828976,
+              20.561005
+            ],
+            [
+              78.829244,
+              20.559572
+            ],
+            [
+              78.830403,
+              20.559488
+            ],
+            [
+              78.830419,
+              20.558909
+            ],
+            [
+              78.830303,
+              20.558868
+            ],
+            [
+              78.830332,
+              20.558672
+            ],
+            [
+              78.830546,
+              20.558489
+            ],
+            [
+              78.830575,
+              20.558214
+            ],
+            [
+              78.829895,
+              20.558288
+            ],
+            [
+              78.829804,
+              20.55814
+            ],
+            [
+              78.830778,
+              20.556271
+            ],
+            [
+              78.832548,
+              20.555193
+            ],
+            [
+              78.834042,
+              20.554334
+            ],
+            [
+              78.834088,
+              20.555837
+            ],
+            [
+              78.834607,
+              20.555646
+            ],
+            [
+              78.834205,
+              20.556858
+            ],
+            [
+              78.833949,
+              20.557581
+            ],
+            [
+              78.833763,
+              20.558443
+            ],
+            [
+              78.832534,
+              20.5586
+            ],
+            [
+              78.832687,
+              20.5591
+            ],
+            [
+              78.832357,
+              20.559662
+            ],
+            [
+              78.832132,
+              20.560168
+            ],
+            [
+              78.831947,
+              20.560241
+            ],
+            [
+              78.831847,
+              20.561127
+            ],
+            [
+              78.831749,
+              20.561823
+            ],
+            [
+              78.831586,
+              20.562538
+            ],
+            [
+              78.831024,
+              20.562149
+            ],
+            [
+              78.829274,
+              20.561097
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Ramnagarwardmajumdarward",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Hinganghat",
+        "parent_municipality_local": "Hinganghat",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.5974,
+        "perimeter_km": 6.1906,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802699",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Hinganghat",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.828362,
+              20.54776
+            ],
+            [
+              78.828918,
+              20.547048
+            ],
+            [
+              78.830083,
+              20.545949
+            ],
+            [
+              78.830409,
+              20.546416
+            ],
+            [
+              78.830515,
+              20.547219
+            ],
+            [
+              78.831678,
+              20.547102
+            ],
+            [
+              78.831888,
+              20.548785
+            ],
+            [
+              78.833983,
+              20.54857
+            ],
+            [
+              78.834137,
+              20.550008
+            ],
+            [
+              78.834399,
+              20.55185
+            ],
+            [
+              78.834656,
+              20.5539
+            ],
+            [
+              78.83477,
+              20.553964
+            ],
+            [
+              78.83482,
+              20.553903
+            ],
+            [
+              78.835404,
+              20.555324
+            ],
+            [
+              78.834089,
+              20.555859
+            ],
+            [
+              78.834046,
+              20.554318
+            ],
+            [
+              78.832684,
+              20.55511
+            ],
+            [
+              78.830752,
+              20.556292
+            ],
+            [
+              78.82982,
+              20.558165
+            ],
+            [
+              78.829874,
+              20.558299
+            ],
+            [
+              78.830563,
+              20.558224
+            ],
+            [
+              78.830581,
+              20.558468
+            ],
+            [
+              78.830315,
+              20.558673
+            ],
+            [
+              78.830307,
+              20.558882
+            ],
+            [
+              78.830419,
+              20.558909
+            ],
+            [
+              78.830413,
+              20.559497
+            ],
+            [
+              78.82922,
+              20.559586
+            ],
+            [
+              78.828946,
+              20.561029
+            ],
+            [
+              78.826834,
+              20.560976
+            ],
+            [
+              78.822893,
+              20.560127
+            ],
+            [
+              78.821031,
+              20.559091
+            ],
+            [
+              78.818617,
+              20.557671
+            ],
+            [
+              78.816995,
+              20.55607
+            ],
+            [
+              78.817054,
+              20.55537
+            ],
+            [
+              78.822603,
+              20.553078
+            ],
+            [
+              78.828362,
+              20.54776
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Neharuwardjagannathwardjainmandirward",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Hinganghat",
+        "parent_municipality_local": "Hinganghat",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3037,
+        "perimeter_km": 3.0449,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802699",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Hinganghat",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.8304,
+              20.546376
+            ],
+            [
+              78.830826,
+              20.54605
+            ],
+            [
+              78.831505,
+              20.54589
+            ],
+            [
+              78.832584,
+              20.545673
+            ],
+            [
+              78.833695,
+              20.545433
+            ],
+            [
+              78.835751,
+              20.545098
+            ],
+            [
+              78.836012,
+              20.546528
+            ],
+            [
+              78.836225,
+              20.548296
+            ],
+            [
+              78.836388,
+              20.549361
+            ],
+            [
+              78.836429,
+              20.550102
+            ],
+            [
+              78.836577,
+              20.551737
+            ],
+            [
+              78.837436,
+              20.55167
+            ],
+            [
+              78.837587,
+              20.552152
+            ],
+            [
+              78.835917,
+              20.553187
+            ],
+            [
+              78.834693,
+              20.553916
+            ],
+            [
+              78.834464,
+              20.551945
+            ],
+            [
+              78.834182,
+              20.550346
+            ],
+            [
+              78.834055,
+              20.54859
+            ],
+            [
+              78.83194,
+              20.548814
+            ],
+            [
+              78.831687,
+              20.547128
+            ],
+            [
+              78.830532,
+              20.547203
+            ],
+            [
+              78.8304,
+              20.546376
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Chaudhariwardmarotiward",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Hinganghat",
+        "parent_municipality_local": "Hinganghat",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.4286,
+        "perimeter_km": 3.9724,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802699",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Hinganghat",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.835502,
+              20.543977
+            ],
+            [
+              78.836892,
+              20.543772
+            ],
+            [
+              78.837667,
+              20.543649
+            ],
+            [
+              78.838059,
+              20.54185
+            ],
+            [
+              78.838069,
+              20.541826
+            ],
+            [
+              78.839513,
+              20.54177
+            ],
+            [
+              78.839763,
+              20.543922
+            ],
+            [
+              78.84116,
+              20.543863
+            ],
+            [
+              78.840743,
+              20.544346
+            ],
+            [
+              78.840463,
+              20.545158
+            ],
+            [
+              78.840781,
+              20.546542
+            ],
+            [
+              78.840181,
+              20.546722
+            ],
+            [
+              78.840412,
+              20.547486
+            ],
+            [
+              78.840523,
+              20.548257
+            ],
+            [
+              78.840547,
+              20.548924
+            ],
+            [
+              78.83935,
+              20.549063
+            ],
+            [
+              78.838065,
+              20.549161
+            ],
+            [
+              78.837803,
+              20.549085
+            ],
+            [
+              78.836404,
+              20.549388
+            ],
+            [
+              78.836221,
+              20.548308
+            ],
+            [
+              78.83605,
+              20.546917
+            ],
+            [
+              78.835754,
+              20.545052
+            ],
+            [
+              78.833703,
+              20.545435
+            ],
+            [
+              78.832125,
+              20.545781
+            ],
+            [
+              78.830811,
+              20.546067
+            ],
+            [
+              78.830375,
+              20.546391
+            ],
+            [
+              78.830061,
+              20.545952
+            ],
+            [
+              78.831364,
+              20.544797
+            ],
+            [
+              78.833287,
+              20.543413
+            ],
+            [
+              78.833476,
+              20.543117
+            ],
+            [
+              78.834138,
+              20.542446
+            ],
+            [
+              78.835502,
+              20.543977
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Yashavantnagarwardchaudhariwardsantgomajiward",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Hinganghat",
+        "parent_municipality_local": "Hinganghat",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3155,
+        "perimeter_km": 2.8185,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802699",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Hinganghat",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.840441,
+              20.545202
+            ],
+            [
+              78.840601,
+              20.544696
+            ],
+            [
+              78.840721,
+              20.54438
+            ],
+            [
+              78.841165,
+              20.543862
+            ],
+            [
+              78.839759,
+              20.543905
+            ],
+            [
+              78.839631,
+              20.542677
+            ],
+            [
+              78.839491,
+              20.541415
+            ],
+            [
+              78.840589,
+              20.541465
+            ],
+            [
+              78.84059,
+              20.541608
+            ],
+            [
+              78.841689,
+              20.541611
+            ],
+            [
+              78.842046,
+              20.54227
+            ],
+            [
+              78.842837,
+              20.543689
+            ],
+            [
+              78.843862,
+              20.545612
+            ],
+            [
+              78.845842,
+              20.548595
+            ],
+            [
+              78.844874,
+              20.549006
+            ],
+            [
+              78.843854,
+              20.549235
+            ],
+            [
+              78.842823,
+              20.549359
+            ],
+            [
+              78.840655,
+              20.549489
+            ],
+            [
+              78.840509,
+              20.548291
+            ],
+            [
+              78.840407,
+              20.547459
+            ],
+            [
+              78.840166,
+              20.546694
+            ],
+            [
+              78.840791,
+              20.546586
+            ],
+            [
+              78.840441,
+              20.545202
+            ]
+          ],
+          [
+            [
+              78.840791,
+              20.546586
+            ],
+            [
+              78.840792,
+              20.546589
+            ],
+            [
+              78.840794,
+              20.546585
+            ],
+            [
+              78.840791,
+              20.546586
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Santtukadojiward",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Hinganghat",
+        "parent_municipality_local": "Hinganghat",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.769,
+        "perimeter_km": 5.3369,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802699",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Hinganghat",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.845476,
+              20.546769
+            ],
+            [
+              78.844674,
+              20.545015
+            ],
+            [
+              78.843103,
+              20.542515
+            ],
+            [
+              78.842274,
+              20.541166
+            ],
+            [
+              78.841515,
+              20.539821
+            ],
+            [
+              78.840212,
+              20.537966
+            ],
+            [
+              78.839584,
+              20.537129
+            ],
+            [
+              78.840535,
+              20.535625
+            ],
+            [
+              78.841002,
+              20.534477
+            ],
+            [
+              78.841043,
+              20.531913
+            ],
+            [
+              78.842637,
+              20.53215
+            ],
+            [
+              78.843706,
+              20.532252
+            ],
+            [
+              78.845118,
+              20.531978
+            ],
+            [
+              78.846625,
+              20.531706
+            ],
+            [
+              78.849286,
+              20.531464
+            ],
+            [
+              78.849983,
+              20.532544
+            ],
+            [
+              78.850902,
+              20.533001
+            ],
+            [
+              78.851424,
+              20.533456
+            ],
+            [
+              78.851565,
+              20.534365
+            ],
+            [
+              78.852388,
+              20.534985
+            ],
+            [
+              78.853252,
+              20.536293
+            ],
+            [
+              78.854081,
+              20.538227
+            ],
+            [
+              78.854603,
+              20.539952
+            ],
+            [
+              78.855306,
+              20.542591
+            ],
+            [
+              78.855078,
+              20.543346
+            ],
+            [
+              78.853247,
+              20.54344
+            ],
+            [
+              78.85119,
+              20.544142
+            ],
+            [
+              78.849686,
+              20.544729
+            ],
+            [
+              78.848047,
+              20.545018
+            ],
+            [
+              78.847216,
+              20.545362
+            ],
+            [
+              78.846638,
+              20.545758
+            ],
+            [
+              78.845476,
+              20.546769
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "Gomajiwardstationfail",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Hinganghat",
+        "parent_municipality_local": "Hinganghat",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.185,
+        "perimeter_km": 2.2923,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802699",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Hinganghat",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.837227,
+              20.540346
+            ],
+            [
+              78.838174,
+              20.540271
+            ],
+            [
+              78.838831,
+              20.540269
+            ],
+            [
+              78.838841,
+              20.539449
+            ],
+            [
+              78.840386,
+              20.539424
+            ],
+            [
+              78.841689,
+              20.541603
+            ],
+            [
+              78.840577,
+              20.541611
+            ],
+            [
+              78.8406,
+              20.541464
+            ],
+            [
+              78.839465,
+              20.541405
+            ],
+            [
+              78.839499,
+              20.541743
+            ],
+            [
+              78.838085,
+              20.541824
+            ],
+            [
+              78.837667,
+              20.543662
+            ],
+            [
+              78.835528,
+              20.54398
+            ],
+            [
+              78.834917,
+              20.543265
+            ],
+            [
+              78.834136,
+              20.542436
+            ],
+            [
+              78.836347,
+              20.54017
+            ],
+            [
+              78.836472,
+              20.540233
+            ],
+            [
+              78.836487,
+              20.540746
+            ],
+            [
+              78.837227,
+              20.540346
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 18,
+        "ward_name_en": "Shastriward",
+        "ward_name_mr": "प्रभाग १८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Hinganghat",
+        "parent_municipality_local": "Hinganghat",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.5549,
+        "perimeter_km": 6.1652,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802699",
+        "sbm_ward_code": "18",
+        "name": "Ward18",
+        "parent_municipality_mr": "Hinganghat",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.830571,
+              20.544633
+            ],
+            [
+              78.827513,
+              20.547543
+            ],
+            [
+              78.825459,
+              20.54935
+            ],
+            [
+              78.821669,
+              20.551959
+            ],
+            [
+              78.816988,
+              20.55382
+            ],
+            [
+              78.816766,
+              20.552346
+            ],
+            [
+              78.816411,
+              20.549455
+            ],
+            [
+              78.816066,
+              20.547736
+            ],
+            [
+              78.81574,
+              20.5459
+            ],
+            [
+              78.815467,
+              20.544871
+            ],
+            [
+              78.815024,
+              20.543897
+            ],
+            [
+              78.816259,
+              20.543815
+            ],
+            [
+              78.817434,
+              20.543731
+            ],
+            [
+              78.819009,
+              20.54323
+            ],
+            [
+              78.821751,
+              20.542992
+            ],
+            [
+              78.82275,
+              20.541931
+            ],
+            [
+              78.822513,
+              20.541218
+            ],
+            [
+              78.822777,
+              20.539644
+            ],
+            [
+              78.822741,
+              20.538981
+            ],
+            [
+              78.822186,
+              20.538562
+            ],
+            [
+              78.821855,
+              20.538266
+            ],
+            [
+              78.822329,
+              20.537752
+            ],
+            [
+              78.824897,
+              20.536767
+            ],
+            [
+              78.824209,
+              20.535193
+            ],
+            [
+              78.824233,
+              20.534844
+            ],
+            [
+              78.824741,
+              20.534462
+            ],
+            [
+              78.825177,
+              20.535207
+            ],
+            [
+              78.825489,
+              20.53578
+            ],
+            [
+              78.82619,
+              20.537255
+            ],
+            [
+              78.827163,
+              20.53913
+            ],
+            [
+              78.828134,
+              20.54052
+            ],
+            [
+              78.828605,
+              20.541703
+            ],
+            [
+              78.829347,
+              20.54306
+            ],
+            [
+              78.829613,
+              20.543475
+            ],
+            [
+              78.830047,
+              20.543685
+            ],
+            [
+              78.830387,
+              20.544026
+            ],
+            [
+              78.830571,
+              20.544633
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 19,
+        "ward_name_en": "Indiragandhiwardsantkabirward",
+        "ward_name_mr": "प्रभाग १९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Hinganghat",
+        "parent_municipality_local": "Hinganghat",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.1394,
+        "perimeter_km": 4.4106,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802699",
+        "sbm_ward_code": "19",
+        "name": "Ward19",
+        "parent_municipality_mr": "Hinganghat",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.831327,
+              20.544227
+            ],
+            [
+              78.825048,
+              20.534224
+            ],
+            [
+              78.837204,
+              20.53191
+            ],
+            [
+              78.839907,
+              20.534145
+            ],
+            [
+              78.838649,
+              20.537306
+            ],
+            [
+              78.832554,
+              20.543119
+            ],
+            [
+              78.831327,
+              20.544227
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

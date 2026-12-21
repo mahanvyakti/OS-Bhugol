@@ -1,0 +1,787 @@
+{
+  "type": "FeatureCollection",
+  "name": "Ahmedpur Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Ward 01",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ahmedpur",
+        "parent_municipality_local": "Ahmedpur",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.0277,
+        "perimeter_km": 4.5586,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802841",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Ahmedpur",
+        "district_mr": "लातूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.933127,
+              18.724223
+            ],
+            [
+              76.933051,
+              18.710812
+            ],
+            [
+              76.936459,
+              18.70761
+            ],
+            [
+              76.941464,
+              18.721701
+            ],
+            [
+              76.933127,
+              18.724223
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Ward 2",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ahmedpur",
+        "parent_municipality_local": "Ahmedpur",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.8972,
+        "perimeter_km": 4.6309,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802841",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Ahmedpur",
+        "district_mr": "लातूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.940997,
+              18.721873
+            ],
+            [
+              76.937382,
+              18.711678
+            ],
+            [
+              76.937115,
+              18.709791
+            ],
+            [
+              76.9366,
+              18.708237
+            ],
+            [
+              76.936425,
+              18.706827
+            ],
+            [
+              76.937334,
+              18.706884
+            ],
+            [
+              76.937948,
+              18.708584
+            ],
+            [
+              76.947635,
+              18.716922
+            ],
+            [
+              76.948893,
+              18.719944
+            ],
+            [
+              76.940997,
+              18.721873
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "WARD 03",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ahmedpur",
+        "parent_municipality_local": "Ahmedpur",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.5308,
+        "perimeter_km": 3.1252,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802841",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Ahmedpur",
+        "district_mr": "लातूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.948289,
+              18.713565
+            ],
+            [
+              76.947202,
+              18.712847
+            ],
+            [
+              76.939788,
+              18.706966
+            ],
+            [
+              76.946876,
+              18.705289
+            ],
+            [
+              76.950712,
+              18.707359
+            ],
+            [
+              76.948289,
+              18.713565
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "WARD 04",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ahmedpur",
+        "parent_municipality_local": "Ahmedpur",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.047,
+        "perimeter_km": 4.4394,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802841",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Ahmedpur",
+        "district_mr": "लातूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.939454,
+              18.703141
+            ],
+            [
+              76.945055,
+              18.697888
+            ],
+            [
+              76.95477,
+              18.696116
+            ],
+            [
+              76.951855,
+              18.705397
+            ],
+            [
+              76.946787,
+              18.704601
+            ],
+            [
+              76.940239,
+              18.705344
+            ],
+            [
+              76.939454,
+              18.703141
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "WARD 05",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ahmedpur",
+        "parent_municipality_local": "Ahmedpur",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.8848,
+        "perimeter_km": 4.9429,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802841",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Ahmedpur",
+        "district_mr": "लातूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.93834,
+              18.699784
+            ],
+            [
+              76.943162,
+              18.694245
+            ],
+            [
+              76.95088,
+              18.687275
+            ],
+            [
+              76.95327,
+              18.691342
+            ],
+            [
+              76.954268,
+              18.694801
+            ],
+            [
+              76.950692,
+              18.695758
+            ],
+            [
+              76.944322,
+              18.6969
+            ],
+            [
+              76.939212,
+              18.701966
+            ],
+            [
+              76.93834,
+              18.699784
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "WARD 06",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ahmedpur",
+        "parent_municipality_local": "Ahmedpur",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.1454,
+        "perimeter_km": 5.1877,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802841",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Ahmedpur",
+        "district_mr": "लातूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.938024,
+              18.695271
+            ],
+            [
+              76.939629,
+              18.691187
+            ],
+            [
+              76.94365,
+              18.681368
+            ],
+            [
+              76.945197,
+              18.680988
+            ],
+            [
+              76.948783,
+              18.680613
+            ],
+            [
+              76.950099,
+              18.682837
+            ],
+            [
+              76.950459,
+              18.686675
+            ],
+            [
+              76.94253,
+              18.693552
+            ],
+            [
+              76.93807,
+              18.698856
+            ],
+            [
+              76.938024,
+              18.695271
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "WARD 7",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ahmedpur",
+        "parent_municipality_local": "Ahmedpur",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1726,
+        "perimeter_km": 1.5771,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802841",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Ahmedpur",
+        "district_mr": "लातूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.934189,
+              18.704767
+            ],
+            [
+              76.934095,
+              18.702596
+            ],
+            [
+              76.937328,
+              18.700834
+            ],
+            [
+              76.938678,
+              18.702002
+            ],
+            [
+              76.938637,
+              18.703846
+            ],
+            [
+              76.937262,
+              18.70531
+            ],
+            [
+              76.934189,
+              18.704767
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Indira Nagar",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ahmedpur",
+        "parent_municipality_local": "Ahmedpur",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 3.26,
+        "perimeter_km": 8.005,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802841",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Ahmedpur",
+        "district_mr": "लातूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.93149,
+              18.710898
+            ],
+            [
+              76.931443,
+              18.711444
+            ],
+            [
+              76.93109,
+              18.725089
+            ],
+            [
+              76.917941,
+              18.726295
+            ],
+            [
+              76.910095,
+              18.727667
+            ],
+            [
+              76.905964,
+              18.728587
+            ],
+            [
+              76.908019,
+              18.718503
+            ],
+            [
+              76.93149,
+              18.710898
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "WARD 9",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ahmedpur",
+        "parent_municipality_local": "Ahmedpur",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.7479,
+        "perimeter_km": 6.7661,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802841",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Ahmedpur",
+        "district_mr": "लातूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.910944,
+              18.702766
+            ],
+            [
+              76.916212,
+              18.704742
+            ],
+            [
+              76.922422,
+              18.705474
+            ],
+            [
+              76.929679,
+              18.70582
+            ],
+            [
+              76.933577,
+              18.706113
+            ],
+            [
+              76.929651,
+              18.70886
+            ],
+            [
+              76.908184,
+              18.715478
+            ],
+            [
+              76.910944,
+              18.702766
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "WARD 10",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ahmedpur",
+        "parent_municipality_local": "Ahmedpur",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.1231,
+        "perimeter_km": 6.1682,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802841",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Ahmedpur",
+        "district_mr": "लातूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.933414,
+              18.702635
+            ],
+            [
+              76.933377,
+              18.705099
+            ],
+            [
+              76.919841,
+              18.704862
+            ],
+            [
+              76.91161,
+              18.701243
+            ],
+            [
+              76.912598,
+              18.693678
+            ],
+            [
+              76.91561,
+              18.693756
+            ],
+            [
+              76.920056,
+              18.700113
+            ],
+            [
+              76.924436,
+              18.702917
+            ],
+            [
+              76.933414,
+              18.702635
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Ward 11",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ahmedpur",
+        "parent_municipality_local": "Ahmedpur",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 3.7701,
+        "perimeter_km": 7.8981,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802841",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Ahmedpur",
+        "district_mr": "लातूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.922441,
+              18.685824
+            ],
+            [
+              76.931132,
+              18.683731
+            ],
+            [
+              76.941019,
+              18.681534
+            ],
+            [
+              76.940895,
+              18.682483
+            ],
+            [
+              76.940791,
+              18.683694
+            ],
+            [
+              76.939828,
+              18.687267
+            ],
+            [
+              76.936576,
+              18.693275
+            ],
+            [
+              76.935955,
+              18.696135
+            ],
+            [
+              76.935715,
+              18.701291
+            ],
+            [
+              76.933282,
+              18.702432
+            ],
+            [
+              76.929319,
+              18.70201
+            ],
+            [
+              76.926491,
+              18.702264
+            ],
+            [
+              76.924085,
+              18.702564
+            ],
+            [
+              76.922732,
+              18.701765
+            ],
+            [
+              76.920869,
+              18.700168
+            ],
+            [
+              76.919019,
+              18.69746
+            ],
+            [
+              76.917919,
+              18.696177
+            ],
+            [
+              76.916791,
+              18.694723
+            ],
+            [
+              76.918947,
+              18.692019
+            ],
+            [
+              76.922441,
+              18.685824
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

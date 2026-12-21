@@ -1,0 +1,1821 @@
+{
+  "type": "FeatureCollection",
+  "name": "Ashti W Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Gondpura",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ashti W",
+        "parent_municipality_local": "Ashti W",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2035,
+        "perimeter_km": 2.0851,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900311",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Ashti W",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.185462,
+              21.206361
+            ],
+            [
+              78.185591,
+              21.206099
+            ],
+            [
+              78.185708,
+              21.205443
+            ],
+            [
+              78.185129,
+              21.204142
+            ],
+            [
+              78.184564,
+              21.203132
+            ],
+            [
+              78.184899,
+              21.203052
+            ],
+            [
+              78.185829,
+              21.202966
+            ],
+            [
+              78.185812,
+              21.202817
+            ],
+            [
+              78.185168,
+              21.202159
+            ],
+            [
+              78.185095,
+              21.201568
+            ],
+            [
+              78.185615,
+              21.201412
+            ],
+            [
+              78.185713,
+              21.201432
+            ],
+            [
+              78.185987,
+              21.201414
+            ],
+            [
+              78.186016,
+              21.20179
+            ],
+            [
+              78.186802,
+              21.202051
+            ],
+            [
+              78.187011,
+              21.201829
+            ],
+            [
+              78.18795,
+              21.201481
+            ],
+            [
+              78.18998,
+              21.203629
+            ],
+            [
+              78.190236,
+              21.204113
+            ],
+            [
+              78.19004,
+              21.204676
+            ],
+            [
+              78.189491,
+              21.20478
+            ],
+            [
+              78.188406,
+              21.206109
+            ],
+            [
+              78.187416,
+              21.205952
+            ],
+            [
+              78.186734,
+              21.206319
+            ],
+            [
+              78.186647,
+              21.206178
+            ],
+            [
+              78.186021,
+              21.206105
+            ],
+            [
+              78.185469,
+              21.206369
+            ],
+            [
+              78.185462,
+              21.206361
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Indira Nagar",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ashti W",
+        "parent_municipality_local": "Ashti W",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0474,
+        "perimeter_km": 1.1617,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900311",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Ashti W",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.188041,
+              21.201442
+            ],
+            [
+              78.188297,
+              21.20133
+            ],
+            [
+              78.188709,
+              21.201104
+            ],
+            [
+              78.188865,
+              21.200792
+            ],
+            [
+              78.188936,
+              21.20035
+            ],
+            [
+              78.189445,
+              21.200501
+            ],
+            [
+              78.190708,
+              21.200056
+            ],
+            [
+              78.190665,
+              21.200861
+            ],
+            [
+              78.19098,
+              21.200899
+            ],
+            [
+              78.191194,
+              21.200783
+            ],
+            [
+              78.191466,
+              21.201057
+            ],
+            [
+              78.191355,
+              21.202125
+            ],
+            [
+              78.19055,
+              21.201723
+            ],
+            [
+              78.189626,
+              21.201514
+            ],
+            [
+              78.189164,
+              21.202575
+            ],
+            [
+              78.188041,
+              21.201442
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Khadakpura",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ashti W",
+        "parent_municipality_local": "Ashti W",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0233,
+        "perimeter_km": 0.6439,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900311",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Ashti W",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.186993,
+              21.200917
+            ],
+            [
+              78.187066,
+              21.200827
+            ],
+            [
+              78.186889,
+              21.199876
+            ],
+            [
+              78.187091,
+              21.199833
+            ],
+            [
+              78.187478,
+              21.200028
+            ],
+            [
+              78.187931,
+              21.200141
+            ],
+            [
+              78.188704,
+              21.200259
+            ],
+            [
+              78.188695,
+              21.200644
+            ],
+            [
+              78.188516,
+              21.200998
+            ],
+            [
+              78.188034,
+              21.20125
+            ],
+            [
+              78.187066,
+              21.201602
+            ],
+            [
+              78.186993,
+              21.200917
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Kasaipura",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ashti W",
+        "parent_municipality_local": "Ashti W",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0223,
+        "perimeter_km": 0.8122,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900311",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Ashti W",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.18603,
+              21.201409
+            ],
+            [
+              78.186002,
+              21.200727
+            ],
+            [
+              78.186407,
+              21.200603
+            ],
+            [
+              78.186572,
+              21.20059
+            ],
+            [
+              78.186467,
+              21.200101
+            ],
+            [
+              78.186379,
+              21.199932
+            ],
+            [
+              78.18634,
+              21.19951
+            ],
+            [
+              78.186315,
+              21.199375
+            ],
+            [
+              78.186735,
+              21.199109
+            ],
+            [
+              78.186902,
+              21.199063
+            ],
+            [
+              78.186955,
+              21.199075
+            ],
+            [
+              78.187086,
+              21.19981
+            ],
+            [
+              78.186867,
+              21.199853
+            ],
+            [
+              78.187052,
+              21.200815
+            ],
+            [
+              78.186949,
+              21.200893
+            ],
+            [
+              78.187016,
+              21.201594
+            ],
+            [
+              78.186888,
+              21.201686
+            ],
+            [
+              78.186694,
+              21.201907
+            ],
+            [
+              78.186076,
+              21.201773
+            ],
+            [
+              78.18603,
+              21.201409
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Kumbharpura",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ashti W",
+        "parent_municipality_local": "Ashti W",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0355,
+        "perimeter_km": 0.9788,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900311",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Ashti W",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.184196,
+              21.202658
+            ],
+            [
+              78.183981,
+              21.202125
+            ],
+            [
+              78.183872,
+              21.20092
+            ],
+            [
+              78.184313,
+              21.200892
+            ],
+            [
+              78.184435,
+              21.200944
+            ],
+            [
+              78.18493,
+              21.200897
+            ],
+            [
+              78.184939,
+              21.200714
+            ],
+            [
+              78.185341,
+              21.2007
+            ],
+            [
+              78.185436,
+              21.200857
+            ],
+            [
+              78.185961,
+              21.20078
+            ],
+            [
+              78.185947,
+              21.20137
+            ],
+            [
+              78.185708,
+              21.201388
+            ],
+            [
+              78.185647,
+              21.20136
+            ],
+            [
+              78.185037,
+              21.201532
+            ],
+            [
+              78.185141,
+              21.202188
+            ],
+            [
+              78.185361,
+              21.202435
+            ],
+            [
+              78.185786,
+              21.202832
+            ],
+            [
+              78.185791,
+              21.202923
+            ],
+            [
+              78.185064,
+              21.202973
+            ],
+            [
+              78.184844,
+              21.202962
+            ],
+            [
+              78.184515,
+              21.203048
+            ],
+            [
+              78.184196,
+              21.202658
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Gaurkheda",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ashti W",
+        "parent_municipality_local": "Ashti W",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0294,
+        "perimeter_km": 1.0678,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900311",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Ashti W",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.182889,
+              21.203368
+            ],
+            [
+              78.183198,
+              21.203224
+            ],
+            [
+              78.183364,
+              21.203185
+            ],
+            [
+              78.183531,
+              21.203132
+            ],
+            [
+              78.183774,
+              21.203011
+            ],
+            [
+              78.184333,
+              21.202922
+            ],
+            [
+              78.184971,
+              21.204025
+            ],
+            [
+              78.185415,
+              21.204921
+            ],
+            [
+              78.185656,
+              21.205471
+            ],
+            [
+              78.185567,
+              21.206104
+            ],
+            [
+              78.18537,
+              21.206397
+            ],
+            [
+              78.185212,
+              21.206418
+            ],
+            [
+              78.185463,
+              21.205597
+            ],
+            [
+              78.184665,
+              21.204972
+            ],
+            [
+              78.184221,
+              21.204354
+            ],
+            [
+              78.183894,
+              21.203825
+            ],
+            [
+              78.182889,
+              21.203368
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Gajanan Nagari",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ashti W",
+        "parent_municipality_local": "Ashti W",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0463,
+        "perimeter_km": 0.9565,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900311",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Ashti W",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.182759,
+              21.205577
+            ],
+            [
+              78.182719,
+              21.204928
+            ],
+            [
+              78.182908,
+              21.204931
+            ],
+            [
+              78.183022,
+              21.204162
+            ],
+            [
+              78.183785,
+              21.203853
+            ],
+            [
+              78.183879,
+              21.203931
+            ],
+            [
+              78.184643,
+              21.204989
+            ],
+            [
+              78.185404,
+              21.205605
+            ],
+            [
+              78.185161,
+              21.206398
+            ],
+            [
+              78.184937,
+              21.206427
+            ],
+            [
+              78.184609,
+              21.205934
+            ],
+            [
+              78.182847,
+              21.206199
+            ],
+            [
+              78.182759,
+              21.205577
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Imalipura",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ashti W",
+        "parent_municipality_local": "Ashti W",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0281,
+        "perimeter_km": 0.7017,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900311",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Ashti W",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.182508,
+              21.202445
+            ],
+            [
+              78.182522,
+              21.201648
+            ],
+            [
+              78.182737,
+              21.201123
+            ],
+            [
+              78.182812,
+              21.201252
+            ],
+            [
+              78.183137,
+              21.2014
+            ],
+            [
+              78.18354,
+              21.201461
+            ],
+            [
+              78.183876,
+              21.201565
+            ],
+            [
+              78.183918,
+              21.202094
+            ],
+            [
+              78.18415,
+              21.202646
+            ],
+            [
+              78.18431,
+              21.202873
+            ],
+            [
+              78.184023,
+              21.202939
+            ],
+            [
+              78.18373,
+              21.20295
+            ],
+            [
+              78.183513,
+              21.203087
+            ],
+            [
+              78.18324,
+              21.203148
+            ],
+            [
+              78.182846,
+              21.203306
+            ],
+            [
+              78.182508,
+              21.202445
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Jumeratpura",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ashti W",
+        "parent_municipality_local": "Ashti W",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0263,
+        "perimeter_km": 0.7043,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900311",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Ashti W",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.182811,
+              21.200122
+            ],
+            [
+              78.182693,
+              21.199844
+            ],
+            [
+              78.182684,
+              21.199462
+            ],
+            [
+              78.182804,
+              21.199238
+            ],
+            [
+              78.182998,
+              21.199129
+            ],
+            [
+              78.183537,
+              21.199155
+            ],
+            [
+              78.183597,
+              21.199586
+            ],
+            [
+              78.183723,
+              21.200033
+            ],
+            [
+              78.183821,
+              21.200515
+            ],
+            [
+              78.18386,
+              21.201509
+            ],
+            [
+              78.183531,
+              21.201405
+            ],
+            [
+              78.183172,
+              21.201359
+            ],
+            [
+              78.182881,
+              21.201206
+            ],
+            [
+              78.182447,
+              21.200374
+            ],
+            [
+              78.182811,
+              21.200122
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Vittal Mandir",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ashti W",
+        "parent_municipality_local": "Ashti W",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0367,
+        "perimeter_km": 0.8692,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900311",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Ashti W",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.183844,
+              21.20028
+            ],
+            [
+              78.183624,
+              21.199592
+            ],
+            [
+              78.184179,
+              21.199471
+            ],
+            [
+              78.185219,
+              21.199624
+            ],
+            [
+              78.185835,
+              21.199538
+            ],
+            [
+              78.18628,
+              21.199392
+            ],
+            [
+              78.186321,
+              21.199933
+            ],
+            [
+              78.186419,
+              21.200117
+            ],
+            [
+              78.186498,
+              21.200525
+            ],
+            [
+              78.186105,
+              21.20061
+            ],
+            [
+              78.185989,
+              21.200655
+            ],
+            [
+              78.185937,
+              21.200733
+            ],
+            [
+              78.185443,
+              21.20081
+            ],
+            [
+              78.185376,
+              21.20066
+            ],
+            [
+              78.184907,
+              21.200672
+            ],
+            [
+              78.184894,
+              21.200867
+            ],
+            [
+              78.18446,
+              21.200904
+            ],
+            [
+              78.184372,
+              21.20085
+            ],
+            [
+              78.183892,
+              21.200887
+            ],
+            [
+              78.183844,
+              21.20028
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Killa",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ashti W",
+        "parent_municipality_local": "Ashti W",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0397,
+        "perimeter_km": 0.8085,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900311",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Ashti W",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.185001,
+              21.199244
+            ],
+            [
+              78.185093,
+              21.198864
+            ],
+            [
+              78.185031,
+              21.19848
+            ],
+            [
+              78.184956,
+              21.197164
+            ],
+            [
+              78.185814,
+              21.197317
+            ],
+            [
+              78.186358,
+              21.197625
+            ],
+            [
+              78.186479,
+              21.197782
+            ],
+            [
+              78.186641,
+              21.198105
+            ],
+            [
+              78.186983,
+              21.198629
+            ],
+            [
+              78.186933,
+              21.198782
+            ],
+            [
+              78.186928,
+              21.198983
+            ],
+            [
+              78.186729,
+              21.199029
+            ],
+            [
+              78.186282,
+              21.199312
+            ],
+            [
+              78.185979,
+              21.199404
+            ],
+            [
+              78.185821,
+              21.199491
+            ],
+            [
+              78.185285,
+              21.199551
+            ],
+            [
+              78.184971,
+              21.199538
+            ],
+            [
+              78.185001,
+              21.199244
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Baripura",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ashti W",
+        "parent_municipality_local": "Ashti W",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0368,
+        "perimeter_km": 0.7864,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900311",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Ashti W",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.188077,
+              21.200105
+            ],
+            [
+              78.187416,
+              21.199968
+            ],
+            [
+              78.187297,
+              21.19987
+            ],
+            [
+              78.187119,
+              21.199772
+            ],
+            [
+              78.186984,
+              21.199004
+            ],
+            [
+              78.186988,
+              21.198733
+            ],
+            [
+              78.187063,
+              21.19864
+            ],
+            [
+              78.187679,
+              21.198398
+            ],
+            [
+              78.188032,
+              21.198167
+            ],
+            [
+              78.188811,
+              21.197779
+            ],
+            [
+              78.188805,
+              21.200193
+            ],
+            [
+              78.188077,
+              21.200105
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Gurudev Colony",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ashti W",
+        "parent_municipality_local": "Ashti W",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.094,
+        "perimeter_km": 1.4176,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900311",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Ashti W",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.184956,
+              21.196368
+            ],
+            [
+              78.184747,
+              21.195705
+            ],
+            [
+              78.183875,
+              21.195133
+            ],
+            [
+              78.18728,
+              21.195351
+            ],
+            [
+              78.187924,
+              21.196441
+            ],
+            [
+              78.188767,
+              21.19738
+            ],
+            [
+              78.188799,
+              21.197665
+            ],
+            [
+              78.187889,
+              21.198149
+            ],
+            [
+              78.187588,
+              21.19838
+            ],
+            [
+              78.187068,
+              21.198551
+            ],
+            [
+              78.186739,
+              21.198083
+            ],
+            [
+              78.186639,
+              21.197963
+            ],
+            [
+              78.18656,
+              21.197748
+            ],
+            [
+              78.186511,
+              21.19766
+            ],
+            [
+              78.186352,
+              21.197509
+            ],
+            [
+              78.185795,
+              21.197223
+            ],
+            [
+              78.185028,
+              21.197075
+            ],
+            [
+              78.184956,
+              21.196368
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Mangalwarpura",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ashti W",
+        "parent_municipality_local": "Ashti W",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0284,
+        "perimeter_km": 0.732,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900311",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Ashti W",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.183578,
+              21.199071
+            ],
+            [
+              78.183571,
+              21.19849
+            ],
+            [
+              78.183943,
+              21.1982
+            ],
+            [
+              78.183988,
+              21.198092
+            ],
+            [
+              78.183974,
+              21.197525
+            ],
+            [
+              78.184869,
+              21.197206
+            ],
+            [
+              78.184903,
+              21.197281
+            ],
+            [
+              78.184919,
+              21.197993
+            ],
+            [
+              78.185022,
+              21.198885
+            ],
+            [
+              78.184941,
+              21.199207
+            ],
+            [
+              78.184914,
+              21.199505
+            ],
+            [
+              78.184587,
+              21.19944
+            ],
+            [
+              78.184218,
+              21.199387
+            ],
+            [
+              78.183624,
+              21.19951
+            ],
+            [
+              78.183578,
+              21.199071
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Bhojanepura",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ashti W",
+        "parent_municipality_local": "Ashti W",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0364,
+        "perimeter_km": 1.0639,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900311",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Ashti W",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.181856,
+              21.198991
+            ],
+            [
+              78.182226,
+              21.198956
+            ],
+            [
+              78.182239,
+              21.198644
+            ],
+            [
+              78.182538,
+              21.19852
+            ],
+            [
+              78.182892,
+              21.198277
+            ],
+            [
+              78.18291,
+              21.198002
+            ],
+            [
+              78.182606,
+              21.197836
+            ],
+            [
+              78.182594,
+              21.197354
+            ],
+            [
+              78.182667,
+              21.197262
+            ],
+            [
+              78.183268,
+              21.197263
+            ],
+            [
+              78.183327,
+              21.197405
+            ],
+            [
+              78.18389,
+              21.19742
+            ],
+            [
+              78.183933,
+              21.198092
+            ],
+            [
+              78.183875,
+              21.198197
+            ],
+            [
+              78.183568,
+              21.198373
+            ],
+            [
+              78.183509,
+              21.198472
+            ],
+            [
+              78.183481,
+              21.199104
+            ],
+            [
+              78.182989,
+              21.199087
+            ],
+            [
+              78.182768,
+              21.199223
+            ],
+            [
+              78.182643,
+              21.199454
+            ],
+            [
+              78.182642,
+              21.199837
+            ],
+            [
+              78.182743,
+              21.20009
+            ],
+            [
+              78.182381,
+              21.200312
+            ],
+            [
+              78.181417,
+              21.19957
+            ],
+            [
+              78.181856,
+              21.198991
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Bauddhapura",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ashti W",
+        "parent_municipality_local": "Ashti W",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0385,
+        "perimeter_km": 0.7547,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900311",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Ashti W",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.183313,
+              21.197216
+            ],
+            [
+              78.183148,
+              21.19721
+            ],
+            [
+              78.182953,
+              21.196442
+            ],
+            [
+              78.183189,
+              21.195309
+            ],
+            [
+              78.183534,
+              21.195117
+            ],
+            [
+              78.183789,
+              21.195214
+            ],
+            [
+              78.184602,
+              21.195737
+            ],
+            [
+              78.184844,
+              21.196296
+            ],
+            [
+              78.184912,
+              21.196693
+            ],
+            [
+              78.184943,
+              21.197075
+            ],
+            [
+              78.183931,
+              21.197441
+            ],
+            [
+              78.183926,
+              21.197378
+            ],
+            [
+              78.183348,
+              21.197359
+            ],
+            [
+              78.183313,
+              21.197216
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "Ganeshpur",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ashti W",
+        "parent_municipality_local": "Ashti W",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.5099,
+        "perimeter_km": 6.0137,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900311",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Ashti W",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.187,
+              21.194095
+            ],
+            [
+              78.185821,
+              21.195181
+            ],
+            [
+              78.183641,
+              21.194993
+            ],
+            [
+              78.182686,
+              21.1943
+            ],
+            [
+              78.182455,
+              21.193402
+            ],
+            [
+              78.181544,
+              21.193549
+            ],
+            [
+              78.181306,
+              21.192597
+            ],
+            [
+              78.180695,
+              21.192613
+            ],
+            [
+              78.181165,
+              21.187106
+            ],
+            [
+              78.181703,
+              21.186794
+            ],
+            [
+              78.184789,
+              21.185751
+            ],
+            [
+              78.188355,
+              21.185466
+            ],
+            [
+              78.194103,
+              21.180944
+            ],
+            [
+              78.19997,
+              21.180861
+            ],
+            [
+              78.200944,
+              21.182607
+            ],
+            [
+              78.200303,
+              21.183234
+            ],
+            [
+              78.199632,
+              21.18354
+            ],
+            [
+              78.198937,
+              21.184918
+            ],
+            [
+              78.19616,
+              21.186899
+            ],
+            [
+              78.194351,
+              21.1875
+            ],
+            [
+              78.192253,
+              21.190322
+            ],
+            [
+              78.189252,
+              21.191356
+            ],
+            [
+              78.186276,
+              21.192881
+            ],
+            [
+              78.187,
+              21.194095
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

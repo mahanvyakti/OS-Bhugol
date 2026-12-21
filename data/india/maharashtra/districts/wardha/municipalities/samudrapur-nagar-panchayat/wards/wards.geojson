@@ -1,0 +1,2421 @@
+{
+  "type": "FeatureCollection",
+  "name": "Samudrapur Nagar Panchayat Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Ward 1",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Samudrapur Nagar Panchayat",
+        "parent_municipality_local": "Samudrapur Nagar Panchayat",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0327,
+        "perimeter_km": 0.821,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900309",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Samudrapur Nagar Panchayat",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.963902,
+              20.642681
+            ],
+            [
+              78.963624,
+              20.64252
+            ],
+            [
+              78.963412,
+              20.642383
+            ],
+            [
+              78.963333,
+              20.642274
+            ],
+            [
+              78.963223,
+              20.641976
+            ],
+            [
+              78.963153,
+              20.64178
+            ],
+            [
+              78.963088,
+              20.641643
+            ],
+            [
+              78.963243,
+              20.64144
+            ],
+            [
+              78.963359,
+              20.641279
+            ],
+            [
+              78.963551,
+              20.641223
+            ],
+            [
+              78.963789,
+              20.641044
+            ],
+            [
+              78.963967,
+              20.640893
+            ],
+            [
+              78.964075,
+              20.640785
+            ],
+            [
+              78.964395,
+              20.640646
+            ],
+            [
+              78.964616,
+              20.64057
+            ],
+            [
+              78.964803,
+              20.640549
+            ],
+            [
+              78.965196,
+              20.64039
+            ],
+            [
+              78.965498,
+              20.640246
+            ],
+            [
+              78.965515,
+              20.640662
+            ],
+            [
+              78.965381,
+              20.640948
+            ],
+            [
+              78.965387,
+              20.64122
+            ],
+            [
+              78.965083,
+              20.641423
+            ],
+            [
+              78.964825,
+              20.641633
+            ],
+            [
+              78.964497,
+              20.641772
+            ],
+            [
+              78.964291,
+              20.64187
+            ],
+            [
+              78.964281,
+              20.642074
+            ],
+            [
+              78.964298,
+              20.642363
+            ],
+            [
+              78.964263,
+              20.64254
+            ],
+            [
+              78.9642,
+              20.642651
+            ],
+            [
+              78.963908,
+              20.642671
+            ],
+            [
+              78.963902,
+              20.642681
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Ward 2",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Samudrapur Nagar Panchayat",
+        "parent_municipality_local": "Samudrapur Nagar Panchayat",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2036,
+        "perimeter_km": 2.5007,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900309",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Samudrapur Nagar Panchayat",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.965445,
+              20.641266
+            ],
+            [
+              78.965438,
+              20.641146
+            ],
+            [
+              78.965429,
+              20.640985
+            ],
+            [
+              78.965446,
+              20.640913
+            ],
+            [
+              78.965483,
+              20.64082
+            ],
+            [
+              78.96556,
+              20.640648
+            ],
+            [
+              78.965562,
+              20.640398
+            ],
+            [
+              78.965547,
+              20.640275
+            ],
+            [
+              78.96553,
+              20.640157
+            ],
+            [
+              78.965609,
+              20.640103
+            ],
+            [
+              78.965845,
+              20.640039
+            ],
+            [
+              78.966039,
+              20.63992
+            ],
+            [
+              78.966252,
+              20.6398
+            ],
+            [
+              78.967009,
+              20.639428
+            ],
+            [
+              78.967837,
+              20.639003
+            ],
+            [
+              78.968488,
+              20.638504
+            ],
+            [
+              78.969028,
+              20.638056
+            ],
+            [
+              78.969476,
+              20.637668
+            ],
+            [
+              78.969744,
+              20.637447
+            ],
+            [
+              78.970835,
+              20.636674
+            ],
+            [
+              78.971132,
+              20.636451
+            ],
+            [
+              78.971866,
+              20.636099
+            ],
+            [
+              78.972732,
+              20.635708
+            ],
+            [
+              78.972881,
+              20.635671
+            ],
+            [
+              78.972549,
+              20.635957
+            ],
+            [
+              78.972266,
+              20.636176
+            ],
+            [
+              78.971658,
+              20.636919
+            ],
+            [
+              78.971408,
+              20.637333
+            ],
+            [
+              78.970799,
+              20.637677
+            ],
+            [
+              78.970278,
+              20.638294
+            ],
+            [
+              78.970162,
+              20.638847
+            ],
+            [
+              78.97007,
+              20.639236
+            ],
+            [
+              78.969633,
+              20.640024
+            ],
+            [
+              78.969638,
+              20.640821
+            ],
+            [
+              78.969603,
+              20.641406
+            ],
+            [
+              78.969572,
+              20.642322
+            ],
+            [
+              78.969234,
+              20.642746
+            ],
+            [
+              78.968438,
+              20.643151
+            ],
+            [
+              78.967266,
+              20.643201
+            ],
+            [
+              78.967024,
+              20.642833
+            ],
+            [
+              78.966792,
+              20.642532
+            ],
+            [
+              78.966586,
+              20.642272
+            ],
+            [
+              78.966446,
+              20.642023
+            ],
+            [
+              78.966279,
+              20.64175
+            ],
+            [
+              78.966162,
+              20.641541
+            ],
+            [
+              78.966116,
+              20.641458
+            ],
+            [
+              78.966047,
+              20.64134
+            ],
+            [
+              78.965995,
+              20.641201
+            ],
+            [
+              78.965765,
+              20.6412
+            ],
+            [
+              78.965509,
+              20.641229
+            ],
+            [
+              78.965445,
+              20.641266
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Ward 3",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Samudrapur Nagar Panchayat",
+        "parent_municipality_local": "Samudrapur Nagar Panchayat",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1002,
+        "perimeter_km": 1.6808,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900309",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Samudrapur Nagar Panchayat",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.97228,
+              20.635889
+            ],
+            [
+              78.971097,
+              20.636403
+            ],
+            [
+              78.970399,
+              20.636898
+            ],
+            [
+              78.969612,
+              20.637439
+            ],
+            [
+              78.968993,
+              20.638018
+            ],
+            [
+              78.968462,
+              20.638479
+            ],
+            [
+              78.968341,
+              20.63819
+            ],
+            [
+              78.9684,
+              20.63768
+            ],
+            [
+              78.968531,
+              20.637121
+            ],
+            [
+              78.96871,
+              20.636525
+            ],
+            [
+              78.969005,
+              20.635686
+            ],
+            [
+              78.969258,
+              20.634869
+            ],
+            [
+              78.969588,
+              20.634099
+            ],
+            [
+              78.969892,
+              20.633395
+            ],
+            [
+              78.970085,
+              20.633133
+            ],
+            [
+              78.970256,
+              20.632868
+            ],
+            [
+              78.970327,
+              20.632757
+            ],
+            [
+              78.970396,
+              20.632775
+            ],
+            [
+              78.970339,
+              20.632945
+            ],
+            [
+              78.970299,
+              20.633216
+            ],
+            [
+              78.970318,
+              20.63357
+            ],
+            [
+              78.970361,
+              20.633904
+            ],
+            [
+              78.970574,
+              20.634236
+            ],
+            [
+              78.970953,
+              20.634534
+            ],
+            [
+              78.97147,
+              20.634953
+            ],
+            [
+              78.971989,
+              20.635388
+            ],
+            [
+              78.972155,
+              20.635475
+            ],
+            [
+              78.972538,
+              20.63555
+            ],
+            [
+              78.97274,
+              20.63566
+            ],
+            [
+              78.97228,
+              20.635889
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Ward 4",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Samudrapur Nagar Panchayat",
+        "parent_municipality_local": "Samudrapur Nagar Panchayat",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0439,
+        "perimeter_km": 1.6531,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900309",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Samudrapur Nagar Panchayat",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.967548,
+              20.638974
+            ],
+            [
+              78.96752,
+              20.638711
+            ],
+            [
+              78.967534,
+              20.638359
+            ],
+            [
+              78.967666,
+              20.637448
+            ],
+            [
+              78.967778,
+              20.636619
+            ],
+            [
+              78.967785,
+              20.636024
+            ],
+            [
+              78.96814,
+              20.636075
+            ],
+            [
+              78.968559,
+              20.635165
+            ],
+            [
+              78.968811,
+              20.63458
+            ],
+            [
+              78.969249,
+              20.633644
+            ],
+            [
+              78.968909,
+              20.632741
+            ],
+            [
+              78.969434,
+              20.632782
+            ],
+            [
+              78.97009,
+              20.632781
+            ],
+            [
+              78.970047,
+              20.633014
+            ],
+            [
+              78.969793,
+              20.633308
+            ],
+            [
+              78.969103,
+              20.635053
+            ],
+            [
+              78.968535,
+              20.636517
+            ],
+            [
+              78.968341,
+              20.63736
+            ],
+            [
+              78.968209,
+              20.637933
+            ],
+            [
+              78.968304,
+              20.638488
+            ],
+            [
+              78.967548,
+              20.638974
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Ward 5",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Samudrapur Nagar Panchayat",
+        "parent_municipality_local": "Samudrapur Nagar Panchayat",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0872,
+        "perimeter_km": 1.671,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900309",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Samudrapur Nagar Panchayat",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.96678,
+              20.638929
+            ],
+            [
+              78.966673,
+              20.638257
+            ],
+            [
+              78.966773,
+              20.637562
+            ],
+            [
+              78.966797,
+              20.63713
+            ],
+            [
+              78.966778,
+              20.63636
+            ],
+            [
+              78.966851,
+              20.635992
+            ],
+            [
+              78.966931,
+              20.635804
+            ],
+            [
+              78.96709,
+              20.635254
+            ],
+            [
+              78.966973,
+              20.634444
+            ],
+            [
+              78.966828,
+              20.633639
+            ],
+            [
+              78.966882,
+              20.632894
+            ],
+            [
+              78.967386,
+              20.632852
+            ],
+            [
+              78.967855,
+              20.632817
+            ],
+            [
+              78.968602,
+              20.632836
+            ],
+            [
+              78.968865,
+              20.633157
+            ],
+            [
+              78.969078,
+              20.633498
+            ],
+            [
+              78.968989,
+              20.633735
+            ],
+            [
+              78.968836,
+              20.634138
+            ],
+            [
+              78.968238,
+              20.635489
+            ],
+            [
+              78.968087,
+              20.635953
+            ],
+            [
+              78.967659,
+              20.63593
+            ],
+            [
+              78.967622,
+              20.636121
+            ],
+            [
+              78.967624,
+              20.63669
+            ],
+            [
+              78.967599,
+              20.637196
+            ],
+            [
+              78.967493,
+              20.637936
+            ],
+            [
+              78.967395,
+              20.638858
+            ],
+            [
+              78.96678,
+              20.638929
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Ward 6",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Samudrapur Nagar Panchayat",
+        "parent_municipality_local": "Samudrapur Nagar Panchayat",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0682,
+        "perimeter_km": 1.384,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900309",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Samudrapur Nagar Panchayat",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.967472,
+              20.639093
+            ],
+            [
+              78.96735,
+              20.639123
+            ],
+            [
+              78.966951,
+              20.63933
+            ],
+            [
+              78.966507,
+              20.639542
+            ],
+            [
+              78.966394,
+              20.639402
+            ],
+            [
+              78.966182,
+              20.639002
+            ],
+            [
+              78.965941,
+              20.638496
+            ],
+            [
+              78.965428,
+              20.63785
+            ],
+            [
+              78.965211,
+              20.637373
+            ],
+            [
+              78.965183,
+              20.63689
+            ],
+            [
+              78.965065,
+              20.635749
+            ],
+            [
+              78.965412,
+              20.635064
+            ],
+            [
+              78.965683,
+              20.634545
+            ],
+            [
+              78.966166,
+              20.634701
+            ],
+            [
+              78.966806,
+              20.635003
+            ],
+            [
+              78.966736,
+              20.635579
+            ],
+            [
+              78.966693,
+              20.636071
+            ],
+            [
+              78.966611,
+              20.636355
+            ],
+            [
+              78.966606,
+              20.636733
+            ],
+            [
+              78.96666,
+              20.637017
+            ],
+            [
+              78.96668,
+              20.637278
+            ],
+            [
+              78.966707,
+              20.637499
+            ],
+            [
+              78.966634,
+              20.637873
+            ],
+            [
+              78.966638,
+              20.638064
+            ],
+            [
+              78.966604,
+              20.63826
+            ],
+            [
+              78.966631,
+              20.638489
+            ],
+            [
+              78.96669,
+              20.638705
+            ],
+            [
+              78.966692,
+              20.6388
+            ],
+            [
+              78.966719,
+              20.638973
+            ],
+            [
+              78.967128,
+              20.638935
+            ],
+            [
+              78.967452,
+              20.638936
+            ],
+            [
+              78.967472,
+              20.639093
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Ward 7",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Samudrapur Nagar Panchayat",
+        "parent_municipality_local": "Samudrapur Nagar Panchayat",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0833,
+        "perimeter_km": 1.3756,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900309",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Samudrapur Nagar Panchayat",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.96637,
+              20.639562
+            ],
+            [
+              78.965956,
+              20.639776
+            ],
+            [
+              78.965575,
+              20.639912
+            ],
+            [
+              78.965398,
+              20.639913
+            ],
+            [
+              78.965094,
+              20.639556
+            ],
+            [
+              78.96463,
+              20.639365
+            ],
+            [
+              78.964251,
+              20.639086
+            ],
+            [
+              78.963763,
+              20.638774
+            ],
+            [
+              78.963136,
+              20.638224
+            ],
+            [
+              78.962839,
+              20.638034
+            ],
+            [
+              78.962597,
+              20.637905
+            ],
+            [
+              78.962488,
+              20.637764
+            ],
+            [
+              78.962797,
+              20.637542
+            ],
+            [
+              78.963249,
+              20.637432
+            ],
+            [
+              78.963505,
+              20.637289
+            ],
+            [
+              78.963675,
+              20.636946
+            ],
+            [
+              78.963779,
+              20.636676
+            ],
+            [
+              78.963879,
+              20.636205
+            ],
+            [
+              78.963861,
+              20.635805
+            ],
+            [
+              78.963998,
+              20.635605
+            ],
+            [
+              78.964373,
+              20.635597
+            ],
+            [
+              78.96483,
+              20.635691
+            ],
+            [
+              78.964942,
+              20.635834
+            ],
+            [
+              78.964982,
+              20.63636
+            ],
+            [
+              78.965008,
+              20.637008
+            ],
+            [
+              78.965134,
+              20.637566
+            ],
+            [
+              78.96569,
+              20.638369
+            ],
+            [
+              78.965915,
+              20.638645
+            ],
+            [
+              78.96637,
+              20.639562
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Ward 8",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Samudrapur Nagar Panchayat",
+        "parent_municipality_local": "Samudrapur Nagar Panchayat",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.016,
+        "perimeter_km": 0.5119,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900309",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Samudrapur Nagar Panchayat",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.965418,
+              20.640054
+            ],
+            [
+              78.965375,
+              20.640196
+            ],
+            [
+              78.965188,
+              20.64031
+            ],
+            [
+              78.964944,
+              20.640422
+            ],
+            [
+              78.964547,
+              20.640498
+            ],
+            [
+              78.964197,
+              20.640622
+            ],
+            [
+              78.963955,
+              20.640753
+            ],
+            [
+              78.963841,
+              20.640729
+            ],
+            [
+              78.963653,
+              20.640473
+            ],
+            [
+              78.963595,
+              20.640261
+            ],
+            [
+              78.963669,
+              20.640113
+            ],
+            [
+              78.963674,
+              20.639949
+            ],
+            [
+              78.963657,
+              20.639709
+            ],
+            [
+              78.963841,
+              20.639666
+            ],
+            [
+              78.964169,
+              20.639655
+            ],
+            [
+              78.964371,
+              20.639612
+            ],
+            [
+              78.964635,
+              20.639601
+            ],
+            [
+              78.96476,
+              20.639622
+            ],
+            [
+              78.964995,
+              20.639794
+            ],
+            [
+              78.965414,
+              20.640054
+            ],
+            [
+              78.965418,
+              20.640054
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Ward 9",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Samudrapur Nagar Panchayat",
+        "parent_municipality_local": "Samudrapur Nagar Panchayat",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0069,
+        "perimeter_km": 0.4435,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900309",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Samudrapur Nagar Panchayat",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.963279,
+              20.641204
+            ],
+            [
+              78.963342,
+              20.640777
+            ],
+            [
+              78.963157,
+              20.640478
+            ],
+            [
+              78.963169,
+              20.640213
+            ],
+            [
+              78.962885,
+              20.639871
+            ],
+            [
+              78.963251,
+              20.63974
+            ],
+            [
+              78.963559,
+              20.639685
+            ],
+            [
+              78.963614,
+              20.639888
+            ],
+            [
+              78.963584,
+              20.640068
+            ],
+            [
+              78.963497,
+              20.640239
+            ],
+            [
+              78.963543,
+              20.640441
+            ],
+            [
+              78.963809,
+              20.640793
+            ],
+            [
+              78.963279,
+              20.641204
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Ward 10",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Samudrapur Nagar Panchayat",
+        "parent_municipality_local": "Samudrapur Nagar Panchayat",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0119,
+        "perimeter_km": 0.5303,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900309",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Samudrapur Nagar Panchayat",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.963129,
+              20.641443
+            ],
+            [
+              78.962935,
+              20.641646
+            ],
+            [
+              78.962776,
+              20.641647
+            ],
+            [
+              78.962777,
+              20.641464
+            ],
+            [
+              78.962845,
+              20.641149
+            ],
+            [
+              78.962467,
+              20.640594
+            ],
+            [
+              78.961992,
+              20.640007
+            ],
+            [
+              78.962158,
+              20.639908
+            ],
+            [
+              78.962628,
+              20.639859
+            ],
+            [
+              78.962822,
+              20.63992
+            ],
+            [
+              78.96306,
+              20.640251
+            ],
+            [
+              78.963057,
+              20.640452
+            ],
+            [
+              78.963209,
+              20.640711
+            ],
+            [
+              78.963239,
+              20.640948
+            ],
+            [
+              78.963205,
+              20.641231
+            ],
+            [
+              78.963129,
+              20.641443
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Ward 11",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Samudrapur Nagar Panchayat",
+        "parent_municipality_local": "Samudrapur Nagar Panchayat",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0565,
+        "perimeter_km": 1.1023,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900309",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Samudrapur Nagar Panchayat",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.962713,
+              20.641409
+            ],
+            [
+              78.962664,
+              20.641662
+            ],
+            [
+              78.962468,
+              20.64158
+            ],
+            [
+              78.962137,
+              20.641303
+            ],
+            [
+              78.961727,
+              20.641182
+            ],
+            [
+              78.961263,
+              20.641216
+            ],
+            [
+              78.960824,
+              20.641319
+            ],
+            [
+              78.96015,
+              20.641372
+            ],
+            [
+              78.959879,
+              20.641407
+            ],
+            [
+              78.959556,
+              20.641499
+            ],
+            [
+              78.959212,
+              20.641389
+            ],
+            [
+              78.959014,
+              20.641241
+            ],
+            [
+              78.959037,
+              20.640814
+            ],
+            [
+              78.959164,
+              20.640363
+            ],
+            [
+              78.959387,
+              20.639967
+            ],
+            [
+              78.960041,
+              20.640093
+            ],
+            [
+              78.960584,
+              20.639913
+            ],
+            [
+              78.960863,
+              20.63983
+            ],
+            [
+              78.961043,
+              20.639638
+            ],
+            [
+              78.961204,
+              20.639473
+            ],
+            [
+              78.96137,
+              20.63937
+            ],
+            [
+              78.961664,
+              20.63939
+            ],
+            [
+              78.961744,
+              20.639599
+            ],
+            [
+              78.961846,
+              20.639825
+            ],
+            [
+              78.961973,
+              20.640106
+            ],
+            [
+              78.962322,
+              20.640556
+            ],
+            [
+              78.962564,
+              20.640951
+            ],
+            [
+              78.962721,
+              20.641177
+            ],
+            [
+              78.962713,
+              20.641409
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Ward 12",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Samudrapur Nagar Panchayat",
+        "parent_municipality_local": "Samudrapur Nagar Panchayat",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.033,
+        "perimeter_km": 0.8341,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900309",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Samudrapur Nagar Panchayat",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.961803,
+              20.639471
+            ],
+            [
+              78.961643,
+              20.639277
+            ],
+            [
+              78.961334,
+              20.639279
+            ],
+            [
+              78.961401,
+              20.639166
+            ],
+            [
+              78.961518,
+              20.63894
+            ],
+            [
+              78.961884,
+              20.638472
+            ],
+            [
+              78.962125,
+              20.638006
+            ],
+            [
+              78.962236,
+              20.638067
+            ],
+            [
+              78.962693,
+              20.638179
+            ],
+            [
+              78.96308,
+              20.638581
+            ],
+            [
+              78.963599,
+              20.638942
+            ],
+            [
+              78.964222,
+              20.639351
+            ],
+            [
+              78.964424,
+              20.639454
+            ],
+            [
+              78.964254,
+              20.639501
+            ],
+            [
+              78.964053,
+              20.639523
+            ],
+            [
+              78.963763,
+              20.639545
+            ],
+            [
+              78.96343,
+              20.639636
+            ],
+            [
+              78.963101,
+              20.639692
+            ],
+            [
+              78.962864,
+              20.639787
+            ],
+            [
+              78.96259,
+              20.63975
+            ],
+            [
+              78.962435,
+              20.639738
+            ],
+            [
+              78.962189,
+              20.639799
+            ],
+            [
+              78.961985,
+              20.639921
+            ],
+            [
+              78.961803,
+              20.639471
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Ward 13",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Samudrapur Nagar Panchayat",
+        "parent_municipality_local": "Samudrapur Nagar Panchayat",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2702,
+        "perimeter_km": 2.3979,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900309",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Samudrapur Nagar Panchayat",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.95807,
+              20.634791
+            ],
+            [
+              78.958066,
+              20.634537
+            ],
+            [
+              78.958362,
+              20.634284
+            ],
+            [
+              78.959558,
+              20.633717
+            ],
+            [
+              78.960471,
+              20.633212
+            ],
+            [
+              78.962975,
+              20.632938
+            ],
+            [
+              78.964311,
+              20.632852
+            ],
+            [
+              78.966125,
+              20.633008
+            ],
+            [
+              78.966608,
+              20.633054
+            ],
+            [
+              78.966659,
+              20.633911
+            ],
+            [
+              78.966766,
+              20.634408
+            ],
+            [
+              78.966759,
+              20.634665
+            ],
+            [
+              78.965979,
+              20.634452
+            ],
+            [
+              78.965593,
+              20.634263
+            ],
+            [
+              78.965468,
+              20.634512
+            ],
+            [
+              78.965217,
+              20.634811
+            ],
+            [
+              78.96495,
+              20.635439
+            ],
+            [
+              78.964703,
+              20.635368
+            ],
+            [
+              78.964372,
+              20.635322
+            ],
+            [
+              78.963987,
+              20.635464
+            ],
+            [
+              78.963735,
+              20.635655
+            ],
+            [
+              78.963734,
+              20.636021
+            ],
+            [
+              78.963487,
+              20.636824
+            ],
+            [
+              78.963029,
+              20.637258
+            ],
+            [
+              78.962642,
+              20.637309
+            ],
+            [
+              78.962217,
+              20.63768
+            ],
+            [
+              78.95807,
+              20.634791
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Ward 14",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Samudrapur Nagar Panchayat",
+        "parent_municipality_local": "Samudrapur Nagar Panchayat",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1702,
+        "perimeter_km": 1.9281,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900309",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Samudrapur Nagar Panchayat",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.961538,
+              20.638711
+            ],
+            [
+              78.961045,
+              20.639377
+            ],
+            [
+              78.960646,
+              20.639636
+            ],
+            [
+              78.960191,
+              20.639899
+            ],
+            [
+              78.959801,
+              20.639896
+            ],
+            [
+              78.959488,
+              20.639844
+            ],
+            [
+              78.9598,
+              20.639372
+            ],
+            [
+              78.958969,
+              20.639134
+            ],
+            [
+              78.958695,
+              20.63926
+            ],
+            [
+              78.957834,
+              20.639383
+            ],
+            [
+              78.956732,
+              20.639331
+            ],
+            [
+              78.955806,
+              20.639235
+            ],
+            [
+              78.955198,
+              20.639074
+            ],
+            [
+              78.954849,
+              20.63895
+            ],
+            [
+              78.954793,
+              20.638446
+            ],
+            [
+              78.954724,
+              20.637846
+            ],
+            [
+              78.955096,
+              20.637794
+            ],
+            [
+              78.955713,
+              20.6376
+            ],
+            [
+              78.956618,
+              20.637494
+            ],
+            [
+              78.957231,
+              20.637383
+            ],
+            [
+              78.957827,
+              20.637206
+            ],
+            [
+              78.959139,
+              20.636818
+            ],
+            [
+              78.960068,
+              20.636465
+            ],
+            [
+              78.960332,
+              20.636682
+            ],
+            [
+              78.961199,
+              20.637318
+            ],
+            [
+              78.962032,
+              20.637863
+            ],
+            [
+              78.961538,
+              20.638711
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Ward 15",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Samudrapur Nagar Panchayat",
+        "parent_municipality_local": "Samudrapur Nagar Panchayat",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1672,
+        "perimeter_km": 1.9663,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900309",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Samudrapur Nagar Panchayat",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.954681,
+              20.637629
+            ],
+            [
+              78.954581,
+              20.636811
+            ],
+            [
+              78.954487,
+              20.63619
+            ],
+            [
+              78.954567,
+              20.63549
+            ],
+            [
+              78.954478,
+              20.634879
+            ],
+            [
+              78.954141,
+              20.634308
+            ],
+            [
+              78.953923,
+              20.633592
+            ],
+            [
+              78.953684,
+              20.632638
+            ],
+            [
+              78.953569,
+              20.632239
+            ],
+            [
+              78.955069,
+              20.633039
+            ],
+            [
+              78.958606,
+              20.635545
+            ],
+            [
+              78.959816,
+              20.636375
+            ],
+            [
+              78.957493,
+              20.637009
+            ],
+            [
+              78.956602,
+              20.637216
+            ],
+            [
+              78.955494,
+              20.637393
+            ],
+            [
+              78.954681,
+              20.637629
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Ward 16",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Samudrapur Nagar Panchayat",
+        "parent_municipality_local": "Samudrapur Nagar Panchayat",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1238,
+        "perimeter_km": 3.5627,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900309",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Samudrapur Nagar Panchayat",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.946794,
+              20.626776
+            ],
+            [
+              78.946924,
+              20.626375
+            ],
+            [
+              78.94697,
+              20.625898
+            ],
+            [
+              78.947309,
+              20.625834
+            ],
+            [
+              78.947463,
+              20.626055
+            ],
+            [
+              78.947538,
+              20.626587
+            ],
+            [
+              78.94748,
+              20.627115
+            ],
+            [
+              78.947622,
+              20.627279
+            ],
+            [
+              78.94784,
+              20.627247
+            ],
+            [
+              78.948209,
+              20.627118
+            ],
+            [
+              78.948453,
+              20.626854
+            ],
+            [
+              78.948756,
+              20.62702
+            ],
+            [
+              78.948865,
+              20.627201
+            ],
+            [
+              78.948904,
+              20.627492
+            ],
+            [
+              78.948838,
+              20.627973
+            ],
+            [
+              78.948965,
+              20.628441
+            ],
+            [
+              78.949335,
+              20.628689
+            ],
+            [
+              78.949886,
+              20.629018
+            ],
+            [
+              78.950658,
+              20.629313
+            ],
+            [
+              78.951064,
+              20.629592
+            ],
+            [
+              78.951664,
+              20.629896
+            ],
+            [
+              78.95237,
+              20.630203
+            ],
+            [
+              78.952905,
+              20.63062
+            ],
+            [
+              78.953566,
+              20.631108
+            ],
+            [
+              78.954919,
+              20.631759
+            ],
+            [
+              78.956127,
+              20.632248
+            ],
+            [
+              78.957814,
+              20.632812
+            ],
+            [
+              78.959266,
+              20.633039
+            ],
+            [
+              78.959885,
+              20.633061
+            ],
+            [
+              78.957534,
+              20.634299
+            ],
+            [
+              78.955418,
+              20.632805
+            ],
+            [
+              78.954225,
+              20.632214
+            ],
+            [
+              78.952871,
+              20.631504
+            ],
+            [
+              78.952205,
+              20.630837
+            ],
+            [
+              78.951493,
+              20.630479
+            ],
+            [
+              78.950574,
+              20.629859
+            ],
+            [
+              78.949925,
+              20.629415
+            ],
+            [
+              78.949667,
+              20.629098
+            ],
+            [
+              78.949249,
+              20.628883
+            ],
+            [
+              78.948364,
+              20.628288
+            ],
+            [
+              78.947789,
+              20.62779
+            ],
+            [
+              78.947035,
+              20.627113
+            ],
+            [
+              78.946794,
+              20.626776
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "Ward 17",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Samudrapur Nagar Panchayat",
+        "parent_municipality_local": "Samudrapur Nagar Panchayat",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0497,
+        "perimeter_km": 0.9639,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900309",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Samudrapur Nagar Panchayat",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.946706,
+              20.627004
+            ],
+            [
+              78.947421,
+              20.627641
+            ],
+            [
+              78.948409,
+              20.628621
+            ],
+            [
+              78.948196,
+              20.62879
+            ],
+            [
+              78.947883,
+              20.629162
+            ],
+            [
+              78.947516,
+              20.629317
+            ],
+            [
+              78.947094,
+              20.629436
+            ],
+            [
+              78.946801,
+              20.629312
+            ],
+            [
+              78.946528,
+              20.628777
+            ],
+            [
+              78.946319,
+              20.628484
+            ],
+            [
+              78.946266,
+              20.628161
+            ],
+            [
+              78.945776,
+              20.628142
+            ],
+            [
+              78.945608,
+              20.627804
+            ],
+            [
+              78.945463,
+              20.627599
+            ],
+            [
+              78.945361,
+              20.627166
+            ],
+            [
+              78.945453,
+              20.627023
+            ],
+            [
+              78.945833,
+              20.626476
+            ],
+            [
+              78.946706,
+              20.627004
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

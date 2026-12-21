@@ -1,0 +1,51 @@
+{
+  "name": "Municipal Corporation of Delhi",
+  "name_local": "Municipal Corporation of Delhi",
+  "type": "municipal_corporation",
+  "parent": {
+    "district": "New Delhi",
+    "state": "Delhi",
+    "country": "India"
+  },
+  "location": {
+    "lat": 28.64339,
+    "lng": 77.11548
+  },
+  "units": {
+    "wards": 253
+  },
+  "sources": [
+    {
+      "title": "Esri India Living Atlas — Delhi_Ward_Boundary_2022",
+      "type": "official_gis_archive",
+      "url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+      "accessed": "2026-12-22",
+      "department": "Municipal Corporation of Delhi / Esri India Living Atlas"
+    }
+  ],
+  "data_files": {
+    "wards": {
+      "geojson": "wards/wards.geojson",
+      "kml": "wards/wards.kml",
+      "topojson": "wards/wards.topojson"
+    }
+  },
+  "contributors": [
+    "@mahanvyakti",
+    "BhugolForge"
+  ],
+  "created": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "quality_metrics": {
+    "wards": {
+      "ward_count": 253,
+      "area_sq_km": 1484.7729,
+      "overlap_ratio_pct": 0.0013,
+      "invalid_geometries": 0,
+      "ward_system": "electoral",
+      "data_year": 2022
+    }
+  },
+  "notes": "Official geographic ward & municipal boundary data for Municipal Corporation of Delhi, topology-validated for OS-Bhugol.",
+  "known_issues": []
+}

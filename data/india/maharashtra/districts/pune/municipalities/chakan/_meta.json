@@ -1,0 +1,50 @@
+{
+  "name": "Chakan",
+  "name_local": "Chakan",
+  "type": "municipal_council",
+  "parent": {
+    "district": "Pune",
+    "state": "Maharashtra",
+    "country": "India"
+  },
+  "location": {
+    "lat": 18.76527,
+    "lng": 73.87239
+  },
+  "units": {
+    "wards": 23
+  },
+  "sources": [
+    {
+      "title": "Swachh Bharat Mission (Urban) Official ULB Wards GIS",
+      "type": "official_gis_archive",
+      "url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+      "accessed": "2026-12-22",
+      "department": "Ministry of Housing and Urban Affairs (MoHUA), Govt. of India"
+    }
+  ],
+  "data_files": {
+    "wards": {
+      "geojson": "wards/wards.geojson"
+    }
+  },
+  "contributors": [
+    "@mahanvyakti",
+    "BhugolForge"
+  ],
+  "created": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "ulb_code": "900371",
+  "quality_metrics": {
+    "wards": {
+      "ward_count": 23,
+      "area_sq_km": 17.431,
+      "overlap_ratio_pct": 0.0169,
+      "invalid_geometries": 0,
+      "ward_system": "electoral",
+      "data_year": 2022
+    }
+  },
+  "notes": "Official geographic ward & municipal boundary data for Chakan, topology-validated for OS-Bhugol.",
+  "known_issues": []
+}

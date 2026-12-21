@@ -1,0 +1,3110 @@
+{
+  "type": "FeatureCollection",
+  "name": "Mcdaryapur Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Ward 1",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mcdaryapur",
+        "parent_municipality_local": "Mcdaryapur",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1764,
+        "perimeter_km": 1.8041,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802691",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Mcdaryapur",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.31692,
+              20.926517
+            ],
+            [
+              77.317283,
+              20.926396
+            ],
+            [
+              77.317848,
+              20.926246
+            ],
+            [
+              77.318489,
+              20.926176
+            ],
+            [
+              77.31942,
+              20.92609
+            ],
+            [
+              77.319273,
+              20.925036
+            ],
+            [
+              77.320099,
+              20.924828
+            ],
+            [
+              77.320296,
+              20.925671
+            ],
+            [
+              77.320707,
+              20.925647
+            ],
+            [
+              77.320976,
+              20.926095
+            ],
+            [
+              77.321127,
+              20.926184
+            ],
+            [
+              77.321135,
+              20.926911
+            ],
+            [
+              77.321144,
+              20.927688
+            ],
+            [
+              77.32126,
+              20.9285
+            ],
+            [
+              77.320344,
+              20.930362
+            ],
+            [
+              77.319789,
+              20.930101
+            ],
+            [
+              77.319397,
+              20.929917
+            ],
+            [
+              77.318484,
+              20.929585
+            ],
+            [
+              77.317795,
+              20.92931
+            ],
+            [
+              77.317534,
+              20.92908
+            ],
+            [
+              77.317329,
+              20.92886
+            ],
+            [
+              77.317275,
+              20.928656
+            ],
+            [
+              77.317363,
+              20.928228
+            ],
+            [
+              77.317095,
+              20.927988
+            ],
+            [
+              77.317025,
+              20.927771
+            ],
+            [
+              77.316993,
+              20.927512
+            ],
+            [
+              77.31692,
+              20.926517
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Ward 2",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mcdaryapur",
+        "parent_municipality_local": "Mcdaryapur",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3643,
+        "perimeter_km": 3.0867,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802691",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Mcdaryapur",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.321332,
+              20.928529
+            ],
+            [
+              77.321189,
+              20.927655
+            ],
+            [
+              77.321173,
+              20.926124
+            ],
+            [
+              77.321017,
+              20.92606
+            ],
+            [
+              77.320771,
+              20.925622
+            ],
+            [
+              77.323016,
+              20.924896
+            ],
+            [
+              77.323536,
+              20.9267
+            ],
+            [
+              77.324534,
+              20.927236
+            ],
+            [
+              77.325301,
+              20.927665
+            ],
+            [
+              77.326397,
+              20.928041
+            ],
+            [
+              77.327366,
+              20.928712
+            ],
+            [
+              77.328087,
+              20.929102
+            ],
+            [
+              77.3295,
+              20.929723
+            ],
+            [
+              77.330198,
+              20.929524
+            ],
+            [
+              77.330335,
+              20.929792
+            ],
+            [
+              77.32976,
+              20.930019
+            ],
+            [
+              77.329492,
+              20.930079
+            ],
+            [
+              77.329069,
+              20.930652
+            ],
+            [
+              77.328954,
+              20.930826
+            ],
+            [
+              77.328761,
+              20.930965
+            ],
+            [
+              77.328335,
+              20.930905
+            ],
+            [
+              77.327849,
+              20.930559
+            ],
+            [
+              77.327005,
+              20.931641
+            ],
+            [
+              77.326731,
+              20.931512
+            ],
+            [
+              77.325747,
+              20.93085
+            ],
+            [
+              77.325102,
+              20.930667
+            ],
+            [
+              77.324277,
+              20.931263
+            ],
+            [
+              77.323444,
+              20.931458
+            ],
+            [
+              77.322709,
+              20.931494
+            ],
+            [
+              77.32197,
+              20.931217
+            ],
+            [
+              77.320398,
+              20.93041
+            ],
+            [
+              77.321332,
+              20.928529
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Ward 3",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mcdaryapur",
+        "parent_municipality_local": "Mcdaryapur",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0926,
+        "perimeter_km": 1.6172,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802691",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Mcdaryapur",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.327085,
+              20.931683
+            ],
+            [
+              77.327878,
+              20.930632
+            ],
+            [
+              77.328324,
+              20.930969
+            ],
+            [
+              77.328777,
+              20.931029
+            ],
+            [
+              77.328983,
+              20.930906
+            ],
+            [
+              77.32905,
+              20.930773
+            ],
+            [
+              77.329523,
+              20.930126
+            ],
+            [
+              77.329775,
+              20.930068
+            ],
+            [
+              77.330406,
+              20.929802
+            ],
+            [
+              77.330428,
+              20.92979
+            ],
+            [
+              77.331088,
+              20.929462
+            ],
+            [
+              77.331295,
+              20.929644
+            ],
+            [
+              77.331571,
+              20.929543
+            ],
+            [
+              77.331716,
+              20.929898
+            ],
+            [
+              77.332136,
+              20.929541
+            ],
+            [
+              77.332391,
+              20.929428
+            ],
+            [
+              77.332515,
+              20.929772
+            ],
+            [
+              77.33277,
+              20.93012
+            ],
+            [
+              77.332887,
+              20.930313
+            ],
+            [
+              77.332491,
+              20.930637
+            ],
+            [
+              77.332373,
+              20.930704
+            ],
+            [
+              77.332282,
+              20.930833
+            ],
+            [
+              77.33225,
+              20.931221
+            ],
+            [
+              77.331989,
+              20.931801
+            ],
+            [
+              77.331761,
+              20.932255
+            ],
+            [
+              77.331379,
+              20.932102
+            ],
+            [
+              77.330696,
+              20.931816
+            ],
+            [
+              77.329364,
+              20.93152
+            ],
+            [
+              77.328785,
+              20.931668
+            ],
+            [
+              77.328071,
+              20.931727
+            ],
+            [
+              77.327085,
+              20.931683
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Ward 4",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mcdaryapur",
+        "parent_municipality_local": "Mcdaryapur",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0537,
+        "perimeter_km": 1.4391,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802691",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Mcdaryapur",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.32937,
+              20.929038
+            ],
+            [
+              77.329431,
+              20.928651
+            ],
+            [
+              77.329544,
+              20.928388
+            ],
+            [
+              77.330002,
+              20.927883
+            ],
+            [
+              77.330158,
+              20.928049
+            ],
+            [
+              77.330504,
+              20.927994
+            ],
+            [
+              77.330531,
+              20.928186
+            ],
+            [
+              77.33068,
+              20.928491
+            ],
+            [
+              77.33085,
+              20.928651
+            ],
+            [
+              77.331299,
+              20.928466
+            ],
+            [
+              77.331538,
+              20.928991
+            ],
+            [
+              77.333025,
+              20.928596
+            ],
+            [
+              77.333132,
+              20.928887
+            ],
+            [
+              77.333116,
+              20.929199
+            ],
+            [
+              77.333281,
+              20.929804
+            ],
+            [
+              77.333325,
+              20.930142
+            ],
+            [
+              77.332887,
+              20.930294
+            ],
+            [
+              77.332513,
+              20.929775
+            ],
+            [
+              77.332397,
+              20.929418
+            ],
+            [
+              77.332149,
+              20.929547
+            ],
+            [
+              77.331717,
+              20.929892
+            ],
+            [
+              77.331587,
+              20.929546
+            ],
+            [
+              77.331291,
+              20.929637
+            ],
+            [
+              77.331096,
+              20.929468
+            ],
+            [
+              77.330392,
+              20.929815
+            ],
+            [
+              77.33021,
+              20.929485
+            ],
+            [
+              77.329488,
+              20.929688
+            ],
+            [
+              77.328825,
+              20.92939
+            ],
+            [
+              77.32937,
+              20.929038
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Ward 5",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mcdaryapur",
+        "parent_municipality_local": "Mcdaryapur",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1028,
+        "perimeter_km": 1.4082,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802691",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Mcdaryapur",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.335954,
+              20.931387
+            ],
+            [
+              77.335717,
+              20.931696
+            ],
+            [
+              77.335055,
+              20.932301
+            ],
+            [
+              77.334242,
+              20.93288
+            ],
+            [
+              77.334154,
+              20.93296
+            ],
+            [
+              77.333697,
+              20.9333
+            ],
+            [
+              77.333119,
+              20.933041
+            ],
+            [
+              77.332611,
+              20.932833
+            ],
+            [
+              77.33184,
+              20.932363
+            ],
+            [
+              77.33231,
+              20.931219
+            ],
+            [
+              77.332353,
+              20.930856
+            ],
+            [
+              77.332427,
+              20.930729
+            ],
+            [
+              77.332543,
+              20.930641
+            ],
+            [
+              77.332712,
+              20.930493
+            ],
+            [
+              77.332903,
+              20.930338
+            ],
+            [
+              77.333325,
+              20.930193
+            ],
+            [
+              77.33344,
+              20.930317
+            ],
+            [
+              77.333915,
+              20.930246
+            ],
+            [
+              77.333857,
+              20.929965
+            ],
+            [
+              77.334361,
+              20.930022
+            ],
+            [
+              77.334415,
+              20.930035
+            ],
+            [
+              77.334415,
+              20.930104
+            ],
+            [
+              77.334462,
+              20.930107
+            ],
+            [
+              77.334495,
+              20.930407
+            ],
+            [
+              77.334586,
+              20.930558
+            ],
+            [
+              77.334878,
+              20.930588
+            ],
+            [
+              77.335155,
+              20.930483
+            ],
+            [
+              77.336465,
+              20.930208
+            ],
+            [
+              77.335954,
+              20.931387
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Ward 6",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mcdaryapur",
+        "parent_municipality_local": "Mcdaryapur",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0801,
+        "perimeter_km": 1.3712,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802691",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Mcdaryapur",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.336483,
+              20.929833
+            ],
+            [
+              77.336458,
+              20.930113
+            ],
+            [
+              77.335128,
+              20.930446
+            ],
+            [
+              77.33485,
+              20.930556
+            ],
+            [
+              77.334604,
+              20.930508
+            ],
+            [
+              77.334521,
+              20.930374
+            ],
+            [
+              77.33449,
+              20.930087
+            ],
+            [
+              77.334444,
+              20.930075
+            ],
+            [
+              77.334431,
+              20.929988
+            ],
+            [
+              77.334519,
+              20.929409
+            ],
+            [
+              77.334236,
+              20.929445
+            ],
+            [
+              77.3341,
+              20.929114
+            ],
+            [
+              77.33391,
+              20.928847
+            ],
+            [
+              77.333874,
+              20.928439
+            ],
+            [
+              77.333793,
+              20.92829
+            ],
+            [
+              77.333577,
+              20.928347
+            ],
+            [
+              77.333501,
+              20.928046
+            ],
+            [
+              77.333575,
+              20.927975
+            ],
+            [
+              77.333507,
+              20.927769
+            ],
+            [
+              77.333378,
+              20.927752
+            ],
+            [
+              77.33331,
+              20.927547
+            ],
+            [
+              77.333686,
+              20.927519
+            ],
+            [
+              77.334138,
+              20.927575
+            ],
+            [
+              77.334401,
+              20.927665
+            ],
+            [
+              77.334637,
+              20.927866
+            ],
+            [
+              77.334822,
+              20.92776
+            ],
+            [
+              77.336049,
+              20.926604
+            ],
+            [
+              77.336483,
+              20.929833
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Ward 7",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mcdaryapur",
+        "parent_municipality_local": "Mcdaryapur",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1681,
+        "perimeter_km": 2.3604,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802691",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Mcdaryapur",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.333507,
+              20.92291
+            ],
+            [
+              77.334122,
+              20.923053
+            ],
+            [
+              77.335522,
+              20.923305
+            ],
+            [
+              77.336036,
+              20.926432
+            ],
+            [
+              77.336017,
+              20.92661
+            ],
+            [
+              77.33596,
+              20.926661
+            ],
+            [
+              77.335479,
+              20.927116
+            ],
+            [
+              77.334829,
+              20.92775
+            ],
+            [
+              77.334647,
+              20.927862
+            ],
+            [
+              77.334394,
+              20.927652
+            ],
+            [
+              77.334132,
+              20.927561
+            ],
+            [
+              77.333984,
+              20.927544
+            ],
+            [
+              77.333694,
+              20.927516
+            ],
+            [
+              77.333296,
+              20.927547
+            ],
+            [
+              77.333384,
+              20.927746
+            ],
+            [
+              77.333507,
+              20.927757
+            ],
+            [
+              77.333566,
+              20.927983
+            ],
+            [
+              77.333497,
+              20.928035
+            ],
+            [
+              77.333575,
+              20.928351
+            ],
+            [
+              77.33379,
+              20.928282
+            ],
+            [
+              77.333866,
+              20.92845
+            ],
+            [
+              77.333919,
+              20.928841
+            ],
+            [
+              77.334095,
+              20.929116
+            ],
+            [
+              77.33424,
+              20.92945
+            ],
+            [
+              77.334333,
+              20.929417
+            ],
+            [
+              77.334526,
+              20.92938
+            ],
+            [
+              77.334431,
+              20.92999
+            ],
+            [
+              77.334298,
+              20.929981
+            ],
+            [
+              77.334076,
+              20.92996
+            ],
+            [
+              77.33382,
+              20.929937
+            ],
+            [
+              77.333897,
+              20.930219
+            ],
+            [
+              77.33366,
+              20.930256
+            ],
+            [
+              77.333437,
+              20.930281
+            ],
+            [
+              77.333334,
+              20.930139
+            ],
+            [
+              77.333288,
+              20.92982
+            ],
+            [
+              77.333222,
+              20.929602
+            ],
+            [
+              77.333112,
+              20.929203
+            ],
+            [
+              77.333131,
+              20.9289
+            ],
+            [
+              77.333015,
+              20.928585
+            ],
+            [
+              77.332961,
+              20.928405
+            ],
+            [
+              77.332823,
+              20.928402
+            ],
+            [
+              77.332494,
+              20.928131
+            ],
+            [
+              77.332424,
+              20.927933
+            ],
+            [
+              77.332401,
+              20.92761
+            ],
+            [
+              77.332907,
+              20.927558
+            ],
+            [
+              77.332756,
+              20.926538
+            ],
+            [
+              77.333507,
+              20.92291
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Ward 8",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mcdaryapur",
+        "parent_municipality_local": "Mcdaryapur",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1522,
+        "perimeter_km": 2.1351,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802691",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Mcdaryapur",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.332982,
+              20.928583
+            ],
+            [
+              77.331518,
+              20.92898
+            ],
+            [
+              77.331295,
+              20.928471
+            ],
+            [
+              77.330833,
+              20.928642
+            ],
+            [
+              77.330683,
+              20.928484
+            ],
+            [
+              77.330529,
+              20.928182
+            ],
+            [
+              77.33051,
+              20.927981
+            ],
+            [
+              77.331042,
+              20.9279
+            ],
+            [
+              77.331138,
+              20.927419
+            ],
+            [
+              77.331329,
+              20.926663
+            ],
+            [
+              77.331211,
+              20.925959
+            ],
+            [
+              77.331144,
+              20.925708
+            ],
+            [
+              77.330038,
+              20.922238
+            ],
+            [
+              77.333445,
+              20.922881
+            ],
+            [
+              77.332764,
+              20.926534
+            ],
+            [
+              77.332917,
+              20.927535
+            ],
+            [
+              77.332434,
+              20.927636
+            ],
+            [
+              77.332408,
+              20.927931
+            ],
+            [
+              77.33248,
+              20.928156
+            ],
+            [
+              77.332834,
+              20.928417
+            ],
+            [
+              77.332969,
+              20.928394
+            ],
+            [
+              77.332982,
+              20.928583
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Ward 9",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mcdaryapur",
+        "parent_municipality_local": "Mcdaryapur",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0892,
+        "perimeter_km": 1.34,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802691",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Mcdaryapur",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.328427,
+              20.925813
+            ],
+            [
+              77.329533,
+              20.925723
+            ],
+            [
+              77.330898,
+              20.925714
+            ],
+            [
+              77.331087,
+              20.925714
+            ],
+            [
+              77.331189,
+              20.925958
+            ],
+            [
+              77.331331,
+              20.92667
+            ],
+            [
+              77.331159,
+              20.927416
+            ],
+            [
+              77.33105,
+              20.927874
+            ],
+            [
+              77.330503,
+              20.928012
+            ],
+            [
+              77.330158,
+              20.928044
+            ],
+            [
+              77.330008,
+              20.927831
+            ],
+            [
+              77.329547,
+              20.928359
+            ],
+            [
+              77.329412,
+              20.928659
+            ],
+            [
+              77.329338,
+              20.929058
+            ],
+            [
+              77.328812,
+              20.929398
+            ],
+            [
+              77.328117,
+              20.929081
+            ],
+            [
+              77.328207,
+              20.928558
+            ],
+            [
+              77.328159,
+              20.9278
+            ],
+            [
+              77.328478,
+              20.927518
+            ],
+            [
+              77.328694,
+              20.927092
+            ],
+            [
+              77.328557,
+              20.926441
+            ],
+            [
+              77.328422,
+              20.926347
+            ],
+            [
+              77.328427,
+              20.925813
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Ward 10",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mcdaryapur",
+        "parent_municipality_local": "Mcdaryapur",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2021,
+        "perimeter_km": 2.0405,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802691",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Mcdaryapur",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.323363,
+              20.924203
+            ],
+            [
+              77.323962,
+              20.924361
+            ],
+            [
+              77.32447,
+              20.924311
+            ],
+            [
+              77.32557,
+              20.924194
+            ],
+            [
+              77.32684,
+              20.924088
+            ],
+            [
+              77.326758,
+              20.925021
+            ],
+            [
+              77.32731,
+              20.924828
+            ],
+            [
+              77.327984,
+              20.924603
+            ],
+            [
+              77.328416,
+              20.925812
+            ],
+            [
+              77.328455,
+              20.926382
+            ],
+            [
+              77.328534,
+              20.926414
+            ],
+            [
+              77.328637,
+              20.927096
+            ],
+            [
+              77.328456,
+              20.927461
+            ],
+            [
+              77.32819,
+              20.927796
+            ],
+            [
+              77.32817,
+              20.928511
+            ],
+            [
+              77.32806,
+              20.92907
+            ],
+            [
+              77.327361,
+              20.928674
+            ],
+            [
+              77.326397,
+              20.927992
+            ],
+            [
+              77.325363,
+              20.92766
+            ],
+            [
+              77.324455,
+              20.927143
+            ],
+            [
+              77.323554,
+              20.926655
+            ],
+            [
+              77.323034,
+              20.924839
+            ],
+            [
+              77.322758,
+              20.924015
+            ],
+            [
+              77.323363,
+              20.924203
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Ward 11",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mcdaryapur",
+        "parent_municipality_local": "Mcdaryapur",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0765,
+        "perimeter_km": 1.2616,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802691",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Mcdaryapur",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.318796,
+              20.922842
+            ],
+            [
+              77.319825,
+              20.923115
+            ],
+            [
+              77.321251,
+              20.923579
+            ],
+            [
+              77.322778,
+              20.924048
+            ],
+            [
+              77.32296,
+              20.924569
+            ],
+            [
+              77.323029,
+              20.924854
+            ],
+            [
+              77.320757,
+              20.925582
+            ],
+            [
+              77.320327,
+              20.92562
+            ],
+            [
+              77.320127,
+              20.92477
+            ],
+            [
+              77.319199,
+              20.924999
+            ],
+            [
+              77.318796,
+              20.922842
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Ward 12",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mcdaryapur",
+        "parent_municipality_local": "Mcdaryapur",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0815,
+        "perimeter_km": 1.3341,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802691",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Mcdaryapur",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.318021,
+              20.922558
+            ],
+            [
+              77.318789,
+              20.922785
+            ],
+            [
+              77.318966,
+              20.923661
+            ],
+            [
+              77.319187,
+              20.924818
+            ],
+            [
+              77.319239,
+              20.924991
+            ],
+            [
+              77.319266,
+              20.925272
+            ],
+            [
+              77.319299,
+              20.925507
+            ],
+            [
+              77.319322,
+              20.925674
+            ],
+            [
+              77.319347,
+              20.925865
+            ],
+            [
+              77.319374,
+              20.926046
+            ],
+            [
+              77.319276,
+              20.926053
+            ],
+            [
+              77.319201,
+              20.926058
+            ],
+            [
+              77.319047,
+              20.926069
+            ],
+            [
+              77.318869,
+              20.926083
+            ],
+            [
+              77.318624,
+              20.926104
+            ],
+            [
+              77.318535,
+              20.926111
+            ],
+            [
+              77.31833,
+              20.926133
+            ],
+            [
+              77.318112,
+              20.926162
+            ],
+            [
+              77.317837,
+              20.926186
+            ],
+            [
+              77.317561,
+              20.926137
+            ],
+            [
+              77.317417,
+              20.926106
+            ],
+            [
+              77.316759,
+              20.925984
+            ],
+            [
+              77.316347,
+              20.925775
+            ],
+            [
+              77.316408,
+              20.925674
+            ],
+            [
+              77.316568,
+              20.925706
+            ],
+            [
+              77.316733,
+              20.925607
+            ],
+            [
+              77.316652,
+              20.925257
+            ],
+            [
+              77.316537,
+              20.925246
+            ],
+            [
+              77.316512,
+              20.924927
+            ],
+            [
+              77.316711,
+              20.924927
+            ],
+            [
+              77.316957,
+              20.924869
+            ],
+            [
+              77.317283,
+              20.924847
+            ],
+            [
+              77.317192,
+              20.924723
+            ],
+            [
+              77.317128,
+              20.924463
+            ],
+            [
+              77.317183,
+              20.924444
+            ],
+            [
+              77.317226,
+              20.924124
+            ],
+            [
+              77.317195,
+              20.924036
+            ],
+            [
+              77.316919,
+              20.924051
+            ],
+            [
+              77.317852,
+              20.922509
+            ],
+            [
+              77.318021,
+              20.922558
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Ward 13",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mcdaryapur",
+        "parent_municipality_local": "Mcdaryapur",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1361,
+        "perimeter_km": 1.8202,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802691",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Mcdaryapur",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.315419,
+              20.929061
+            ],
+            [
+              77.31605,
+              20.929913
+            ],
+            [
+              77.316173,
+              20.930234
+            ],
+            [
+              77.316062,
+              20.930594
+            ],
+            [
+              77.315814,
+              20.930961
+            ],
+            [
+              77.315729,
+              20.931298
+            ],
+            [
+              77.315564,
+              20.93128
+            ],
+            [
+              77.314659,
+              20.93112
+            ],
+            [
+              77.314515,
+              20.93128
+            ],
+            [
+              77.313648,
+              20.931424
+            ],
+            [
+              77.312657,
+              20.931551
+            ],
+            [
+              77.312429,
+              20.931032
+            ],
+            [
+              77.31057,
+              20.931192
+            ],
+            [
+              77.310433,
+              20.930926
+            ],
+            [
+              77.309749,
+              20.930927
+            ],
+            [
+              77.309819,
+              20.930201
+            ],
+            [
+              77.310408,
+              20.929913
+            ],
+            [
+              77.310766,
+              20.929564
+            ],
+            [
+              77.311086,
+              20.929259
+            ],
+            [
+              77.31129,
+              20.929071
+            ],
+            [
+              77.31112,
+              20.929514
+            ],
+            [
+              77.312327,
+              20.929351
+            ],
+            [
+              77.312328,
+              20.92913
+            ],
+            [
+              77.313231,
+              20.92902
+            ],
+            [
+              77.313264,
+              20.928876
+            ],
+            [
+              77.313402,
+              20.928802
+            ],
+            [
+              77.313508,
+              20.928759
+            ],
+            [
+              77.313666,
+              20.928832
+            ],
+            [
+              77.313677,
+              20.928965
+            ],
+            [
+              77.313785,
+              20.928972
+            ],
+            [
+              77.313967,
+              20.929158
+            ],
+            [
+              77.31503,
+              20.929053
+            ],
+            [
+              77.315419,
+              20.929061
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Ward 14",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mcdaryapur",
+        "parent_municipality_local": "Mcdaryapur",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1128,
+        "perimeter_km": 1.8396,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802691",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Mcdaryapur",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.31491,
+              20.926128
+            ],
+            [
+              77.316833,
+              20.926448
+            ],
+            [
+              77.316973,
+              20.927847
+            ],
+            [
+              77.316348,
+              20.928105
+            ],
+            [
+              77.31561,
+              20.928182
+            ],
+            [
+              77.315399,
+              20.928554
+            ],
+            [
+              77.315465,
+              20.928981
+            ],
+            [
+              77.313961,
+              20.92914
+            ],
+            [
+              77.313807,
+              20.92896
+            ],
+            [
+              77.313687,
+              20.928953
+            ],
+            [
+              77.313657,
+              20.928844
+            ],
+            [
+              77.313512,
+              20.928759
+            ],
+            [
+              77.313264,
+              20.928878
+            ],
+            [
+              77.313231,
+              20.929026
+            ],
+            [
+              77.312323,
+              20.92914
+            ],
+            [
+              77.31231,
+              20.929382
+            ],
+            [
+              77.311113,
+              20.92951
+            ],
+            [
+              77.311162,
+              20.929184
+            ],
+            [
+              77.311291,
+              20.929078
+            ],
+            [
+              77.310976,
+              20.928704
+            ],
+            [
+              77.310979,
+              20.928542
+            ],
+            [
+              77.311153,
+              20.928501
+            ],
+            [
+              77.311157,
+              20.928555
+            ],
+            [
+              77.311338,
+              20.928464
+            ],
+            [
+              77.311393,
+              20.928505
+            ],
+            [
+              77.311787,
+              20.928419
+            ],
+            [
+              77.312098,
+              20.928375
+            ],
+            [
+              77.31222,
+              20.928279
+            ],
+            [
+              77.312457,
+              20.928271
+            ],
+            [
+              77.312592,
+              20.928062
+            ],
+            [
+              77.312556,
+              20.927731
+            ],
+            [
+              77.312619,
+              20.927456
+            ],
+            [
+              77.312616,
+              20.927345
+            ],
+            [
+              77.313359,
+              20.927402
+            ],
+            [
+              77.314114,
+              20.927177
+            ],
+            [
+              77.314588,
+              20.926966
+            ],
+            [
+              77.314862,
+              20.926649
+            ],
+            [
+              77.31491,
+              20.926128
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Ward 15",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mcdaryapur",
+        "parent_municipality_local": "Mcdaryapur",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3289,
+        "perimeter_km": 2.995,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802691",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Mcdaryapur",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.308901,
+              20.925791
+            ],
+            [
+              77.309627,
+              20.925631
+            ],
+            [
+              77.310844,
+              20.925353
+            ],
+            [
+              77.311934,
+              20.925104
+            ],
+            [
+              77.312247,
+              20.925181
+            ],
+            [
+              77.312453,
+              20.926878
+            ],
+            [
+              77.311931,
+              20.926822
+            ],
+            [
+              77.311899,
+              20.927068
+            ],
+            [
+              77.311709,
+              20.927095
+            ],
+            [
+              77.311678,
+              20.927026
+            ],
+            [
+              77.311542,
+              20.927037
+            ],
+            [
+              77.311494,
+              20.9268
+            ],
+            [
+              77.311558,
+              20.926634
+            ],
+            [
+              77.311207,
+              20.926538
+            ],
+            [
+              77.311131,
+              20.927343
+            ],
+            [
+              77.311597,
+              20.927365
+            ],
+            [
+              77.3116,
+              20.927579
+            ],
+            [
+              77.311751,
+              20.928212
+            ],
+            [
+              77.311785,
+              20.928433
+            ],
+            [
+              77.311369,
+              20.928502
+            ],
+            [
+              77.311351,
+              20.928471
+            ],
+            [
+              77.311157,
+              20.928533
+            ],
+            [
+              77.311153,
+              20.928502
+            ],
+            [
+              77.310978,
+              20.928532
+            ],
+            [
+              77.31097,
+              20.928702
+            ],
+            [
+              77.311281,
+              20.929085
+            ],
+            [
+              77.310413,
+              20.929908
+            ],
+            [
+              77.309668,
+              20.929935
+            ],
+            [
+              77.308659,
+              20.930522
+            ],
+            [
+              77.307406,
+              20.931123
+            ],
+            [
+              77.30648,
+              20.931261
+            ],
+            [
+              77.306227,
+              20.931289
+            ],
+            [
+              77.306044,
+              20.931206
+            ],
+            [
+              77.305993,
+              20.93104
+            ],
+            [
+              77.305828,
+              20.930415
+            ],
+            [
+              77.304502,
+              20.92949
+            ],
+            [
+              77.304337,
+              20.928418
+            ],
+            [
+              77.304348,
+              20.927604
+            ],
+            [
+              77.305908,
+              20.927316
+            ],
+            [
+              77.307384,
+              20.927481
+            ],
+            [
+              77.307905,
+              20.927575
+            ],
+            [
+              77.307907,
+              20.926491
+            ],
+            [
+              77.307911,
+              20.925948
+            ],
+            [
+              77.307903,
+              20.925722
+            ],
+            [
+              77.307913,
+              20.925421
+            ],
+            [
+              77.308901,
+              20.925791
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Ward 16",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mcdaryapur",
+        "parent_municipality_local": "Mcdaryapur",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0715,
+        "perimeter_km": 1.4972,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802691",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Mcdaryapur",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.313676,
+              20.925226
+            ],
+            [
+              77.314432,
+              20.925699
+            ],
+            [
+              77.314965,
+              20.925679
+            ],
+            [
+              77.314906,
+              20.926135
+            ],
+            [
+              77.314871,
+              20.926645
+            ],
+            [
+              77.314579,
+              20.926989
+            ],
+            [
+              77.314098,
+              20.927179
+            ],
+            [
+              77.313372,
+              20.927399
+            ],
+            [
+              77.31262,
+              20.927363
+            ],
+            [
+              77.312643,
+              20.927459
+            ],
+            [
+              77.312555,
+              20.927738
+            ],
+            [
+              77.312588,
+              20.92805
+            ],
+            [
+              77.312456,
+              20.928256
+            ],
+            [
+              77.312223,
+              20.928272
+            ],
+            [
+              77.312103,
+              20.928373
+            ],
+            [
+              77.311787,
+              20.928416
+            ],
+            [
+              77.311593,
+              20.927566
+            ],
+            [
+              77.311588,
+              20.927367
+            ],
+            [
+              77.311137,
+              20.927349
+            ],
+            [
+              77.311204,
+              20.926549
+            ],
+            [
+              77.31155,
+              20.926633
+            ],
+            [
+              77.311502,
+              20.926804
+            ],
+            [
+              77.311542,
+              20.927031
+            ],
+            [
+              77.311674,
+              20.927023
+            ],
+            [
+              77.311712,
+              20.927096
+            ],
+            [
+              77.311901,
+              20.927071
+            ],
+            [
+              77.311935,
+              20.926828
+            ],
+            [
+              77.312471,
+              20.926884
+            ],
+            [
+              77.312265,
+              20.92517
+            ],
+            [
+              77.313676,
+              20.925226
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "Ward 17",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mcdaryapur",
+        "parent_municipality_local": "Mcdaryapur",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.9376,
+        "perimeter_km": 6.5367,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802691",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Mcdaryapur",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.310235,
+              20.915844
+            ],
+            [
+              77.311181,
+              20.915123
+            ],
+            [
+              77.311808,
+              20.915636
+            ],
+            [
+              77.312863,
+              20.916223
+            ],
+            [
+              77.314011,
+              20.917432
+            ],
+            [
+              77.314889,
+              20.918504
+            ],
+            [
+              77.315995,
+              20.91975
+            ],
+            [
+              77.321296,
+              20.919434
+            ],
+            [
+              77.321562,
+              20.921094
+            ],
+            [
+              77.321738,
+              20.921818
+            ],
+            [
+              77.321904,
+              20.922165
+            ],
+            [
+              77.322749,
+              20.924006
+            ],
+            [
+              77.316242,
+              20.922008
+            ],
+            [
+              77.315806,
+              20.921992
+            ],
+            [
+              77.315416,
+              20.922066
+            ],
+            [
+              77.313465,
+              20.922861
+            ],
+            [
+              77.310825,
+              20.923637
+            ],
+            [
+              77.310545,
+              20.923931
+            ],
+            [
+              77.310432,
+              20.924283
+            ],
+            [
+              77.310763,
+              20.925379
+            ],
+            [
+              77.308967,
+              20.925693
+            ],
+            [
+              77.307926,
+              20.925377
+            ],
+            [
+              77.307696,
+              20.923818
+            ],
+            [
+              77.307899,
+              20.922942
+            ],
+            [
+              77.308706,
+              20.9215
+            ],
+            [
+              77.309448,
+              20.921058
+            ],
+            [
+              77.309575,
+              20.920099
+            ],
+            [
+              77.310104,
+              20.918654
+            ],
+            [
+              77.31008,
+              20.917823
+            ],
+            [
+              77.309573,
+              20.916966
+            ],
+            [
+              77.308306,
+              20.916284
+            ],
+            [
+              77.306954,
+              20.916165
+            ],
+            [
+              77.306204,
+              20.915972
+            ],
+            [
+              77.305493,
+              20.915721
+            ],
+            [
+              77.304537,
+              20.914101
+            ],
+            [
+              77.303323,
+              20.913688
+            ],
+            [
+              77.306789,
+              20.91272
+            ],
+            [
+              77.307629,
+              20.912206
+            ],
+            [
+              77.310235,
+              20.915844
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 18,
+        "ward_name_en": "Ward 18",
+        "ward_name_mr": "प्रभाग १८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mcdaryapur",
+        "parent_municipality_local": "Mcdaryapur",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2202,
+        "perimeter_km": 2.5079,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802691",
+        "sbm_ward_code": "18",
+        "name": "Ward18",
+        "parent_municipality_mr": "Mcdaryapur",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.317869,
+              20.922495
+            ],
+            [
+              77.317782,
+              20.922621
+            ],
+            [
+              77.31737,
+              20.923301
+            ],
+            [
+              77.316917,
+              20.924048
+            ],
+            [
+              77.317191,
+              20.924037
+            ],
+            [
+              77.317233,
+              20.924127
+            ],
+            [
+              77.31718,
+              20.924444
+            ],
+            [
+              77.317126,
+              20.924465
+            ],
+            [
+              77.317197,
+              20.924733
+            ],
+            [
+              77.317277,
+              20.924841
+            ],
+            [
+              77.316944,
+              20.924867
+            ],
+            [
+              77.31671,
+              20.924929
+            ],
+            [
+              77.316515,
+              20.924932
+            ],
+            [
+              77.316533,
+              20.925244
+            ],
+            [
+              77.316652,
+              20.925258
+            ],
+            [
+              77.316728,
+              20.925607
+            ],
+            [
+              77.316575,
+              20.925708
+            ],
+            [
+              77.316407,
+              20.925676
+            ],
+            [
+              77.316363,
+              20.925778
+            ],
+            [
+              77.316755,
+              20.925982
+            ],
+            [
+              77.317855,
+              20.926199
+            ],
+            [
+              77.316853,
+              20.926468
+            ],
+            [
+              77.314926,
+              20.926112
+            ],
+            [
+              77.314971,
+              20.925658
+            ],
+            [
+              77.314414,
+              20.925691
+            ],
+            [
+              77.313676,
+              20.925218
+            ],
+            [
+              77.311911,
+              20.925127
+            ],
+            [
+              77.310774,
+              20.925374
+            ],
+            [
+              77.310438,
+              20.924297
+            ],
+            [
+              77.310487,
+              20.924119
+            ],
+            [
+              77.310564,
+              20.923906
+            ],
+            [
+              77.310827,
+              20.923619
+            ],
+            [
+              77.313467,
+              20.922872
+            ],
+            [
+              77.315104,
+              20.92221
+            ],
+            [
+              77.315415,
+              20.922079
+            ],
+            [
+              77.315797,
+              20.92198
+            ],
+            [
+              77.316243,
+              20.922013
+            ],
+            [
+              77.317782,
+              20.922479
+            ],
+            [
+              77.317869,
+              20.922495
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 19,
+        "ward_name_en": "Ward 19",
+        "ward_name_mr": "प्रभाग १९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mcdaryapur",
+        "parent_municipality_local": "Mcdaryapur",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3108,
+        "perimeter_km": 2.5679,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802691",
+        "sbm_ward_code": "19",
+        "name": "Ward19",
+        "parent_municipality_mr": "Mcdaryapur",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.326554,
+              20.91897
+            ],
+            [
+              77.328709,
+              20.918668
+            ],
+            [
+              77.329359,
+              20.92021
+            ],
+            [
+              77.329947,
+              20.922148
+            ],
+            [
+              77.330488,
+              20.923913
+            ],
+            [
+              77.330965,
+              20.925566
+            ],
+            [
+              77.329637,
+              20.925577
+            ],
+            [
+              77.328472,
+              20.925685
+            ],
+            [
+              77.328007,
+              20.924447
+            ],
+            [
+              77.326852,
+              20.924884
+            ],
+            [
+              77.326911,
+              20.924002
+            ],
+            [
+              77.325025,
+              20.924091
+            ],
+            [
+              77.325702,
+              20.920663
+            ],
+            [
+              77.325346,
+              20.920721
+            ],
+            [
+              77.325513,
+              20.919727
+            ],
+            [
+              77.325521,
+              20.919104
+            ],
+            [
+              77.326554,
+              20.91897
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 20,
+        "ward_name_en": "Ward 20",
+        "ward_name_mr": "प्रभाग २०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mcdaryapur",
+        "parent_municipality_local": "Mcdaryapur",
+        "district": "Amravati",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1949,
+        "perimeter_km": 1.804,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802691",
+        "sbm_ward_code": "20",
+        "name": "Ward20",
+        "parent_municipality_mr": "Mcdaryapur",
+        "district_mr": "अमरावती",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.323606,
+              20.919287
+            ],
+            [
+              77.324108,
+              20.919219
+            ],
+            [
+              77.32487,
+              20.91915
+            ],
+            [
+              77.325417,
+              20.919104
+            ],
+            [
+              77.325457,
+              20.919739
+            ],
+            [
+              77.325275,
+              20.920785
+            ],
+            [
+              77.325578,
+              20.920803
+            ],
+            [
+              77.324916,
+              20.924246
+            ],
+            [
+              77.324078,
+              20.924354
+            ],
+            [
+              77.323965,
+              20.924365
+            ],
+            [
+              77.322748,
+              20.924022
+            ],
+            [
+              77.321752,
+              20.92186
+            ],
+            [
+              77.321542,
+              20.921037
+            ],
+            [
+              77.321291,
+              20.91943
+            ],
+            [
+              77.322853,
+              20.919357
+            ],
+            [
+              77.323606,
+              20.919287
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

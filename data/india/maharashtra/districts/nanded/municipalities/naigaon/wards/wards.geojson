@@ -1,0 +1,2237 @@
+{
+  "type": "FeatureCollection",
+  "name": "Naigaon Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Ward 1",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Naigaon",
+        "parent_municipality_local": "Naigaon",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0596,
+        "perimeter_km": 1.1216,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900273",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Naigaon",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.531043,
+              18.851796
+            ],
+            [
+              77.531279,
+              18.852009
+            ],
+            [
+              77.531475,
+              18.852145
+            ],
+            [
+              77.531817,
+              18.852254
+            ],
+            [
+              77.532074,
+              18.852544
+            ],
+            [
+              77.532136,
+              18.852931
+            ],
+            [
+              77.531585,
+              18.853443
+            ],
+            [
+              77.530652,
+              18.854603
+            ],
+            [
+              77.530563,
+              18.855142
+            ],
+            [
+              77.530323,
+              18.855507
+            ],
+            [
+              77.529813,
+              18.855556
+            ],
+            [
+              77.529557,
+              18.855532
+            ],
+            [
+              77.529237,
+              18.855393
+            ],
+            [
+              77.529236,
+              18.854909
+            ],
+            [
+              77.529543,
+              18.854078
+            ],
+            [
+              77.52959,
+              18.853508
+            ],
+            [
+              77.529928,
+              18.853461
+            ],
+            [
+              77.530171,
+              18.853185
+            ],
+            [
+              77.531043,
+              18.851796
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Ward 2",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Naigaon",
+        "parent_municipality_local": "Naigaon",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0894,
+        "perimeter_km": 1.3648,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900273",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Naigaon",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.532966,
+              18.851963
+            ],
+            [
+              77.533302,
+              18.851744
+            ],
+            [
+              77.533863,
+              18.851198
+            ],
+            [
+              77.534197,
+              18.850532
+            ],
+            [
+              77.534752,
+              18.849841
+            ],
+            [
+              77.534768,
+              18.849423
+            ],
+            [
+              77.535332,
+              18.849573
+            ],
+            [
+              77.535818,
+              18.849833
+            ],
+            [
+              77.536213,
+              18.850172
+            ],
+            [
+              77.536324,
+              18.850421
+            ],
+            [
+              77.536336,
+              18.851082
+            ],
+            [
+              77.536151,
+              18.851538
+            ],
+            [
+              77.536072,
+              18.852177
+            ],
+            [
+              77.53591,
+              18.85259
+            ],
+            [
+              77.535295,
+              18.852457
+            ],
+            [
+              77.534942,
+              18.852303
+            ],
+            [
+              77.534619,
+              18.852691
+            ],
+            [
+              77.534325,
+              18.852715
+            ],
+            [
+              77.533602,
+              18.852778
+            ],
+            [
+              77.532806,
+              18.85294
+            ],
+            [
+              77.532381,
+              18.85294
+            ],
+            [
+              77.532216,
+              18.852503
+            ],
+            [
+              77.532208,
+              18.852349
+            ],
+            [
+              77.532966,
+              18.851963
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Ward 3",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Naigaon",
+        "parent_municipality_local": "Naigaon",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1358,
+        "perimeter_km": 1.7695,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900273",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Naigaon",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.541596,
+              18.853669
+            ],
+            [
+              77.54082,
+              18.853672
+            ],
+            [
+              77.540205,
+              18.853813
+            ],
+            [
+              77.539931,
+              18.85337
+            ],
+            [
+              77.539508,
+              18.853147
+            ],
+            [
+              77.538694,
+              18.853145
+            ],
+            [
+              77.538367,
+              18.853482
+            ],
+            [
+              77.53756,
+              18.853856
+            ],
+            [
+              77.537126,
+              18.854404
+            ],
+            [
+              77.53599,
+              18.854098
+            ],
+            [
+              77.535882,
+              18.853422
+            ],
+            [
+              77.535932,
+              18.852801
+            ],
+            [
+              77.536232,
+              18.852176
+            ],
+            [
+              77.536327,
+              18.851551
+            ],
+            [
+              77.53639,
+              18.851071
+            ],
+            [
+              77.536508,
+              18.850508
+            ],
+            [
+              77.536595,
+              18.850403
+            ],
+            [
+              77.53965,
+              18.851779
+            ],
+            [
+              77.540669,
+              18.852502
+            ],
+            [
+              77.541343,
+              18.852987
+            ],
+            [
+              77.541596,
+              18.853669
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Ward 4",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Naigaon",
+        "parent_municipality_local": "Naigaon",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0598,
+        "perimeter_km": 1.4181,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900273",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Naigaon",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.539768,
+              18.851667
+            ],
+            [
+              77.539984,
+              18.85101
+            ],
+            [
+              77.540084,
+              18.8505
+            ],
+            [
+              77.540116,
+              18.850584
+            ],
+            [
+              77.540313,
+              18.850777
+            ],
+            [
+              77.540671,
+              18.851254
+            ],
+            [
+              77.540689,
+              18.851361
+            ],
+            [
+              77.540711,
+              18.851382
+            ],
+            [
+              77.541022,
+              18.851529
+            ],
+            [
+              77.541384,
+              18.851739
+            ],
+            [
+              77.543036,
+              18.85255
+            ],
+            [
+              77.544313,
+              18.852807
+            ],
+            [
+              77.544892,
+              18.853009
+            ],
+            [
+              77.544358,
+              18.853728
+            ],
+            [
+              77.544315,
+              18.854056
+            ],
+            [
+              77.543758,
+              18.853842
+            ],
+            [
+              77.542768,
+              18.853504
+            ],
+            [
+              77.541825,
+              18.853055
+            ],
+            [
+              77.539768,
+              18.851667
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Ward 5",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Naigaon",
+        "parent_municipality_local": "Naigaon",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1144,
+        "perimeter_km": 2.1926,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900273",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Naigaon",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.532517,
+              18.847861
+            ],
+            [
+              77.532535,
+              18.84678
+            ],
+            [
+              77.532757,
+              18.845928
+            ],
+            [
+              77.533219,
+              18.846186
+            ],
+            [
+              77.533865,
+              18.846441
+            ],
+            [
+              77.534579,
+              18.84829
+            ],
+            [
+              77.535372,
+              18.848583
+            ],
+            [
+              77.536832,
+              18.84939
+            ],
+            [
+              77.537803,
+              18.849656
+            ],
+            [
+              77.53848,
+              18.849413
+            ],
+            [
+              77.539077,
+              18.849925
+            ],
+            [
+              77.539927,
+              18.850541
+            ],
+            [
+              77.539648,
+              18.850985
+            ],
+            [
+              77.53952,
+              18.851626
+            ],
+            [
+              77.536849,
+              18.850369
+            ],
+            [
+              77.53564,
+              18.849592
+            ],
+            [
+              77.534097,
+              18.848944
+            ],
+            [
+              77.532517,
+              18.847861
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Ward 6",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Naigaon",
+        "parent_municipality_local": "Naigaon",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0892,
+        "perimeter_km": 1.2246,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900273",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Naigaon",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.532415,
+              18.848112
+            ],
+            [
+              77.532703,
+              18.848277
+            ],
+            [
+              77.533108,
+              18.848536
+            ],
+            [
+              77.533672,
+              18.848852
+            ],
+            [
+              77.534057,
+              18.849195
+            ],
+            [
+              77.534626,
+              18.84935
+            ],
+            [
+              77.534589,
+              18.849851
+            ],
+            [
+              77.534029,
+              18.850501
+            ],
+            [
+              77.533621,
+              18.851357
+            ],
+            [
+              77.533161,
+              18.851697
+            ],
+            [
+              77.532516,
+              18.852117
+            ],
+            [
+              77.532018,
+              18.852186
+            ],
+            [
+              77.531716,
+              18.851971
+            ],
+            [
+              77.531321,
+              18.851602
+            ],
+            [
+              77.532415,
+              18.848112
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Ward 7",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Naigaon",
+        "parent_municipality_local": "Naigaon",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0374,
+        "perimeter_km": 0.9081,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900273",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Naigaon",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.529034,
+              18.853137
+            ],
+            [
+              77.529101,
+              18.852483
+            ],
+            [
+              77.529216,
+              18.851707
+            ],
+            [
+              77.529241,
+              18.851377
+            ],
+            [
+              77.529453,
+              18.851212
+            ],
+            [
+              77.529595,
+              18.851129
+            ],
+            [
+              77.529898,
+              18.851092
+            ],
+            [
+              77.530106,
+              18.851095
+            ],
+            [
+              77.53072,
+              18.85094
+            ],
+            [
+              77.53125,
+              18.850647
+            ],
+            [
+              77.530866,
+              18.851606
+            ],
+            [
+              77.530385,
+              18.85272
+            ],
+            [
+              77.530079,
+              18.853244
+            ],
+            [
+              77.529549,
+              18.853416
+            ],
+            [
+              77.529472,
+              18.852919
+            ],
+            [
+              77.529034,
+              18.853137
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Ward 8",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Naigaon",
+        "parent_municipality_local": "Naigaon",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0492,
+        "perimeter_km": 1.0639,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900273",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Naigaon",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.529011,
+              18.850074
+            ],
+            [
+              77.529526,
+              18.8499
+            ],
+            [
+              77.52966,
+              18.850133
+            ],
+            [
+              77.529709,
+              18.850455
+            ],
+            [
+              77.529848,
+              18.850974
+            ],
+            [
+              77.529377,
+              18.851201
+            ],
+            [
+              77.529156,
+              18.851258
+            ],
+            [
+              77.529099,
+              18.851672
+            ],
+            [
+              77.529068,
+              18.85214
+            ],
+            [
+              77.528809,
+              18.852879
+            ],
+            [
+              77.528635,
+              18.85324
+            ],
+            [
+              77.528393,
+              18.85336
+            ],
+            [
+              77.527843,
+              18.853254
+            ],
+            [
+              77.527661,
+              18.852924
+            ],
+            [
+              77.52768,
+              18.852346
+            ],
+            [
+              77.528008,
+              18.851932
+            ],
+            [
+              77.528152,
+              18.851619
+            ],
+            [
+              77.528076,
+              18.851137
+            ],
+            [
+              77.528157,
+              18.850618
+            ],
+            [
+              77.528095,
+              18.850278
+            ],
+            [
+              77.528051,
+              18.849979
+            ],
+            [
+              77.529011,
+              18.850074
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Ward 9",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Naigaon",
+        "parent_municipality_local": "Naigaon",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0598,
+        "perimeter_km": 0.9712,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900273",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Naigaon",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.527001,
+              18.847906
+            ],
+            [
+              77.52735,
+              18.847806
+            ],
+            [
+              77.527956,
+              18.847652
+            ],
+            [
+              77.528185,
+              18.847649
+            ],
+            [
+              77.528478,
+              18.847634
+            ],
+            [
+              77.528532,
+              18.847634
+            ],
+            [
+              77.528579,
+              18.847623
+            ],
+            [
+              77.528642,
+              18.847622
+            ],
+            [
+              77.528734,
+              18.847601
+            ],
+            [
+              77.529083,
+              18.847506
+            ],
+            [
+              77.529335,
+              18.847507
+            ],
+            [
+              77.52924,
+              18.847729
+            ],
+            [
+              77.529294,
+              18.84819
+            ],
+            [
+              77.529421,
+              18.848574
+            ],
+            [
+              77.529503,
+              18.849281
+            ],
+            [
+              77.529551,
+              18.849701
+            ],
+            [
+              77.528977,
+              18.849941
+            ],
+            [
+              77.528466,
+              18.849947
+            ],
+            [
+              77.528205,
+              18.849949
+            ],
+            [
+              77.52793,
+              18.849654
+            ],
+            [
+              77.527619,
+              18.849507
+            ],
+            [
+              77.527255,
+              18.849483
+            ],
+            [
+              77.527083,
+              18.849116
+            ],
+            [
+              77.526758,
+              18.848463
+            ],
+            [
+              77.526678,
+              18.848106
+            ],
+            [
+              77.527001,
+              18.847906
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Ward 10",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Naigaon",
+        "parent_municipality_local": "Naigaon",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0155,
+        "perimeter_km": 0.4935,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900273",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Naigaon",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.529809,
+              18.84998
+            ],
+            [
+              77.529877,
+              18.849889
+            ],
+            [
+              77.530033,
+              18.849857
+            ],
+            [
+              77.530628,
+              18.849851
+            ],
+            [
+              77.531258,
+              18.850068
+            ],
+            [
+              77.531459,
+              18.850117
+            ],
+            [
+              77.53133,
+              18.850387
+            ],
+            [
+              77.531198,
+              18.850499
+            ],
+            [
+              77.530873,
+              18.850751
+            ],
+            [
+              77.530114,
+              18.851048
+            ],
+            [
+              77.529919,
+              18.850837
+            ],
+            [
+              77.529832,
+              18.850236
+            ],
+            [
+              77.529837,
+              18.850081
+            ],
+            [
+              77.529809,
+              18.84998
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Ward 11",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Naigaon",
+        "parent_municipality_local": "Naigaon",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0618,
+        "perimeter_km": 0.9923,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900273",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Naigaon",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.532237,
+              18.84805
+            ],
+            [
+              77.532201,
+              18.848299
+            ],
+            [
+              77.532143,
+              18.848484
+            ],
+            [
+              77.532042,
+              18.848722
+            ],
+            [
+              77.531833,
+              18.849232
+            ],
+            [
+              77.531653,
+              18.849575
+            ],
+            [
+              77.531636,
+              18.849992
+            ],
+            [
+              77.531536,
+              18.849934
+            ],
+            [
+              77.53119,
+              18.849899
+            ],
+            [
+              77.530882,
+              18.8498
+            ],
+            [
+              77.530724,
+              18.849757
+            ],
+            [
+              77.530466,
+              18.849743
+            ],
+            [
+              77.530044,
+              18.849727
+            ],
+            [
+              77.529941,
+              18.849716
+            ],
+            [
+              77.529787,
+              18.849746
+            ],
+            [
+              77.529765,
+              18.849525
+            ],
+            [
+              77.529663,
+              18.849419
+            ],
+            [
+              77.529663,
+              18.849218
+            ],
+            [
+              77.529643,
+              18.848922
+            ],
+            [
+              77.529574,
+              18.848744
+            ],
+            [
+              77.529546,
+              18.848515
+            ],
+            [
+              77.52952,
+              18.848156
+            ],
+            [
+              77.52939,
+              18.848057
+            ],
+            [
+              77.529338,
+              18.847826
+            ],
+            [
+              77.529524,
+              18.847603
+            ],
+            [
+              77.529742,
+              18.847584
+            ],
+            [
+              77.530103,
+              18.847532
+            ],
+            [
+              77.53033,
+              18.847355
+            ],
+            [
+              77.530795,
+              18.84748
+            ],
+            [
+              77.531108,
+              18.847544
+            ],
+            [
+              77.532237,
+              18.84805
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Ward 12",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Naigaon",
+        "parent_municipality_local": "Naigaon",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0486,
+        "perimeter_km": 1.0498,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900273",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Naigaon",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.53058,
+              18.845565
+            ],
+            [
+              77.530357,
+              18.845115
+            ],
+            [
+              77.530739,
+              18.845127
+            ],
+            [
+              77.531026,
+              18.845282
+            ],
+            [
+              77.531407,
+              18.845384
+            ],
+            [
+              77.531919,
+              18.84547
+            ],
+            [
+              77.532183,
+              18.845236
+            ],
+            [
+              77.532653,
+              18.84475
+            ],
+            [
+              77.532639,
+              18.845844
+            ],
+            [
+              77.532511,
+              18.846211
+            ],
+            [
+              77.532329,
+              18.847358
+            ],
+            [
+              77.532327,
+              18.847917
+            ],
+            [
+              77.531964,
+              18.847759
+            ],
+            [
+              77.531407,
+              18.847558
+            ],
+            [
+              77.530942,
+              18.847313
+            ],
+            [
+              77.53058,
+              18.845565
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Ward 13",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Naigaon",
+        "parent_municipality_local": "Naigaon",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0911,
+        "perimeter_km": 1.2958,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900273",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Naigaon",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.527558,
+              18.846409
+            ],
+            [
+              77.527592,
+              18.846173
+            ],
+            [
+              77.5275,
+              18.845997
+            ],
+            [
+              77.527462,
+              18.845771
+            ],
+            [
+              77.527424,
+              18.845559
+            ],
+            [
+              77.52763,
+              18.845506
+            ],
+            [
+              77.528229,
+              18.845329
+            ],
+            [
+              77.528807,
+              18.84524
+            ],
+            [
+              77.529452,
+              18.845085
+            ],
+            [
+              77.529941,
+              18.844897
+            ],
+            [
+              77.530149,
+              18.845091
+            ],
+            [
+              77.530502,
+              18.845525
+            ],
+            [
+              77.530546,
+              18.84575
+            ],
+            [
+              77.530552,
+              18.846065
+            ],
+            [
+              77.530588,
+              18.846462
+            ],
+            [
+              77.530783,
+              18.846801
+            ],
+            [
+              77.530737,
+              18.847269
+            ],
+            [
+              77.530371,
+              18.847279
+            ],
+            [
+              77.530013,
+              18.8473
+            ],
+            [
+              77.529498,
+              18.84732
+            ],
+            [
+              77.528911,
+              18.84746
+            ],
+            [
+              77.528476,
+              18.847562
+            ],
+            [
+              77.528438,
+              18.847562
+            ],
+            [
+              77.528382,
+              18.847563
+            ],
+            [
+              77.52826,
+              18.847565
+            ],
+            [
+              77.52822,
+              18.847588
+            ],
+            [
+              77.528144,
+              18.8476
+            ],
+            [
+              77.528069,
+              18.847601
+            ],
+            [
+              77.528003,
+              18.847602
+            ],
+            [
+              77.527513,
+              18.847684
+            ],
+            [
+              77.526871,
+              18.8478
+            ],
+            [
+              77.526642,
+              18.847584
+            ],
+            [
+              77.526619,
+              18.847204
+            ],
+            [
+              77.526793,
+              18.846752
+            ],
+            [
+              77.527558,
+              18.846409
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Ward 14",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Naigaon",
+        "parent_municipality_local": "Naigaon",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0838,
+        "perimeter_km": 1.6461,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900273",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Naigaon",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.525613,
+              18.844357
+            ],
+            [
+              77.525714,
+              18.844332
+            ],
+            [
+              77.525772,
+              18.844357
+            ],
+            [
+              77.525832,
+              18.844356
+            ],
+            [
+              77.525983,
+              18.844351
+            ],
+            [
+              77.526112,
+              18.844314
+            ],
+            [
+              77.52626,
+              18.844296
+            ],
+            [
+              77.526406,
+              18.844254
+            ],
+            [
+              77.526555,
+              18.844231
+            ],
+            [
+              77.526654,
+              18.84422
+            ],
+            [
+              77.526745,
+              18.844178
+            ],
+            [
+              77.526812,
+              18.844179
+            ],
+            [
+              77.526848,
+              18.844287
+            ],
+            [
+              77.526866,
+              18.844422
+            ],
+            [
+              77.526869,
+              18.844552
+            ],
+            [
+              77.526922,
+              18.844762
+            ],
+            [
+              77.526933,
+              18.844883
+            ],
+            [
+              77.526968,
+              18.845017
+            ],
+            [
+              77.527054,
+              18.84514
+            ],
+            [
+              77.52703,
+              18.845241
+            ],
+            [
+              77.52706,
+              18.845329
+            ],
+            [
+              77.52717,
+              18.845492
+            ],
+            [
+              77.52727,
+              18.845637
+            ],
+            [
+              77.527435,
+              18.845926
+            ],
+            [
+              77.527511,
+              18.846158
+            ],
+            [
+              77.527489,
+              18.846393
+            ],
+            [
+              77.527147,
+              18.846477
+            ],
+            [
+              77.526625,
+              18.84653
+            ],
+            [
+              77.526266,
+              18.846685
+            ],
+            [
+              77.525877,
+              18.846804
+            ],
+            [
+              77.525155,
+              18.846951
+            ],
+            [
+              77.524687,
+              18.847249
+            ],
+            [
+              77.524514,
+              18.847594
+            ],
+            [
+              77.524167,
+              18.848067
+            ],
+            [
+              77.523965,
+              18.848206
+            ],
+            [
+              77.523782,
+              18.848337
+            ],
+            [
+              77.523509,
+              18.848364
+            ],
+            [
+              77.523143,
+              18.848263
+            ],
+            [
+              77.522946,
+              18.848175
+            ],
+            [
+              77.5228,
+              18.848018
+            ],
+            [
+              77.522614,
+              18.8478
+            ],
+            [
+              77.522447,
+              18.847482
+            ],
+            [
+              77.522332,
+              18.847279
+            ],
+            [
+              77.522317,
+              18.847177
+            ],
+            [
+              77.522553,
+              18.847064
+            ],
+            [
+              77.522792,
+              18.846943
+            ],
+            [
+              77.522953,
+              18.846833
+            ],
+            [
+              77.523059,
+              18.846818
+            ],
+            [
+              77.523216,
+              18.84676
+            ],
+            [
+              77.523608,
+              18.846739
+            ],
+            [
+              77.523981,
+              18.84675
+            ],
+            [
+              77.524272,
+              18.846714
+            ],
+            [
+              77.524486,
+              18.846676
+            ],
+            [
+              77.524852,
+              18.846566
+            ],
+            [
+              77.525005,
+              18.84645
+            ],
+            [
+              77.525221,
+              18.846388
+            ],
+            [
+              77.525271,
+              18.846301
+            ],
+            [
+              77.525379,
+              18.846152
+            ],
+            [
+              77.525508,
+              18.845957
+            ],
+            [
+              77.525613,
+              18.844357
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Ward 15",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Naigaon",
+        "parent_municipality_local": "Naigaon",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0442,
+        "perimeter_km": 0.8939,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900273",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Naigaon",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.527814,
+              18.843449
+            ],
+            [
+              77.527823,
+              18.843472
+            ],
+            [
+              77.529485,
+              18.844545
+            ],
+            [
+              77.529776,
+              18.844758
+            ],
+            [
+              77.529764,
+              18.844838
+            ],
+            [
+              77.529629,
+              18.844939
+            ],
+            [
+              77.529426,
+              18.845021
+            ],
+            [
+              77.529163,
+              18.845136
+            ],
+            [
+              77.52887,
+              18.845169
+            ],
+            [
+              77.527866,
+              18.845318
+            ],
+            [
+              77.527559,
+              18.845411
+            ],
+            [
+              77.527341,
+              18.84542
+            ],
+            [
+              77.527143,
+              18.845217
+            ],
+            [
+              77.526977,
+              18.844887
+            ],
+            [
+              77.526928,
+              18.844586
+            ],
+            [
+              77.5269,
+              18.844302
+            ],
+            [
+              77.526808,
+              18.844076
+            ],
+            [
+              77.526853,
+              18.843978
+            ],
+            [
+              77.52688,
+              18.843866
+            ],
+            [
+              77.5269,
+              18.843787
+            ],
+            [
+              77.526932,
+              18.843633
+            ],
+            [
+              77.526927,
+              18.843513
+            ],
+            [
+              77.526862,
+              18.843442
+            ],
+            [
+              77.526791,
+              18.843365
+            ],
+            [
+              77.526767,
+              18.843329
+            ],
+            [
+              77.527814,
+              18.843449
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Chavan Galli",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Naigaon",
+        "parent_municipality_local": "Naigaon",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0133,
+        "perimeter_km": 0.4491,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900273",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Naigaon",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.525641,
+              18.844318
+            ],
+            [
+              77.525616,
+              18.844151
+            ],
+            [
+              77.525609,
+              18.844045
+            ],
+            [
+              77.52562,
+              18.843947
+            ],
+            [
+              77.525635,
+              18.843817
+            ],
+            [
+              77.525669,
+              18.843618
+            ],
+            [
+              77.525665,
+              18.843533
+            ],
+            [
+              77.525698,
+              18.84329
+            ],
+            [
+              77.525712,
+              18.843151
+            ],
+            [
+              77.525825,
+              18.843202
+            ],
+            [
+              77.525969,
+              18.843199
+            ],
+            [
+              77.526185,
+              18.843275
+            ],
+            [
+              77.526307,
+              18.843271
+            ],
+            [
+              77.526387,
+              18.843292
+            ],
+            [
+              77.526528,
+              18.843321
+            ],
+            [
+              77.526726,
+              18.843379
+            ],
+            [
+              77.52686,
+              18.843509
+            ],
+            [
+              77.526814,
+              18.843926
+            ],
+            [
+              77.526662,
+              18.844088
+            ],
+            [
+              77.526601,
+              18.844207
+            ],
+            [
+              77.525931,
+              18.844327
+            ],
+            [
+              77.525641,
+              18.844318
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "Ward 17",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Naigaon",
+        "parent_municipality_local": "Naigaon",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1057,
+        "perimeter_km": 1.6354,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900273",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Naigaon",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.532802,
+              18.845157
+            ],
+            [
+              77.532739,
+              18.844606
+            ],
+            [
+              77.532966,
+              18.844097
+            ],
+            [
+              77.533152,
+              18.843645
+            ],
+            [
+              77.532875,
+              18.84359
+            ],
+            [
+              77.532561,
+              18.843239
+            ],
+            [
+              77.530713,
+              18.842184
+            ],
+            [
+              77.530697,
+              18.841928
+            ],
+            [
+              77.530697,
+              18.84118
+            ],
+            [
+              77.530732,
+              18.840617
+            ],
+            [
+              77.530832,
+              18.840276
+            ],
+            [
+              77.531025,
+              18.839988
+            ],
+            [
+              77.531565,
+              18.839892
+            ],
+            [
+              77.531813,
+              18.839942
+            ],
+            [
+              77.532168,
+              18.840109
+            ],
+            [
+              77.532521,
+              18.840437
+            ],
+            [
+              77.532833,
+              18.840681
+            ],
+            [
+              77.533265,
+              18.84074
+            ],
+            [
+              77.533768,
+              18.841061
+            ],
+            [
+              77.5343,
+              18.841526
+            ],
+            [
+              77.534581,
+              18.841972
+            ],
+            [
+              77.534633,
+              18.842274
+            ],
+            [
+              77.534114,
+              18.842644
+            ],
+            [
+              77.533434,
+              18.842925
+            ],
+            [
+              77.532802,
+              18.845157
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

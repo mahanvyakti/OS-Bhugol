@@ -8,14 +8,67 @@
     "country": "India"
   },
   "units": {
-    "wards": 20
+    "wards": 20,
+    "sbm_mohua": 20,
+    "living_atlas_historical": 31
   },
   "sources": [
     {
       "title": "MC Nanded Waghala Wards",
       "url": "https://www.google.com/maps/d/viewer?mid=1_8SZuP7IvR3SbZuBo75ICCO2JWaXeb8",
       "accessed": "2026-01-20"
+    },
+    {
+      "title": "Swachh Bharat Mission (Urban) Official ULB Wards GIS",
+      "type": "official_gis_archive",
+      "url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+      "accessed": "2026-12-22",
+      "department": "Ministry of Housing and Urban Affairs (MoHUA), Govt. of India"
+    },
+    {
+      "title": "Esri India Living Atlas — Nanded Waghala Ward Boundary",
+      "type": "official_gis_archive",
+      "url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+      "accessed": "2026-12-22",
+      "department": "Esri India Living Atlas / Municipal Corporation"
     }
   ],
-  "last_updated": "2026-01-20"
+  "last_updated": "2026-12-22",
+  "ulb_code": "802737",
+  "data_files": {
+    "sbm_mohua": {
+      "geojson": "history/sbm_mohua/wards.geojson",
+      "kml": "history/sbm_mohua/wards.kml",
+      "topojson": "history/sbm_mohua/wards.topojson"
+    },
+    "living_atlas_historical": {
+      "geojson": "history/living_atlas_historical/wards.geojson",
+      "kml": "history/living_atlas_historical/wards.kml",
+      "topojson": "history/living_atlas_historical/wards.topojson"
+    }
+  },
+  "quality_metrics": {
+    "sbm_mohua": {
+      "ward_count": 20,
+      "area_sq_km": 61.147,
+      "overlap_ratio_pct": 0.003,
+      "invalid_geometries": 0,
+      "ward_system": "electoral",
+      "data_year": 2022
+    },
+    "living_atlas_historical": {
+      "ward_count": 31,
+      "area_sq_km": 63.6839,
+      "overlap_ratio_pct": 0.0,
+      "invalid_geometries": 0,
+      "ward_system": "electoral",
+      "data_year": 2017
+    }
+  },
+  "notes": "Official geographic ward & municipal boundary data for Nanded Waghala City Municipal Corporation, topology-validated for OS-Bhugol.",
+  "known_issues": [],
+  "contributors": [
+    "@mahanvyakti",
+    "BhugolForge"
+  ]
 }

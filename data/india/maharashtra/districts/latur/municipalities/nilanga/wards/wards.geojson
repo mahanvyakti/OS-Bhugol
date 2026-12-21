@@ -1,0 +1,1034 @@
+{
+  "type": "FeatureCollection",
+  "name": "Nilanga Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Ward 1",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Nilanga",
+        "parent_municipality_local": "Nilanga",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.7023,
+        "perimeter_km": 4.9764,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802843",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Nilanga",
+        "district_mr": "लातूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.731992,
+              18.134758
+            ],
+            [
+              76.750509,
+              18.129312
+            ],
+            [
+              76.751521,
+              18.133951
+            ],
+            [
+              76.750005,
+              18.134277
+            ],
+            [
+              76.748832,
+              18.134493
+            ],
+            [
+              76.747905,
+              18.134391
+            ],
+            [
+              76.746632,
+              18.134492
+            ],
+            [
+              76.745422,
+              18.134722
+            ],
+            [
+              76.74452,
+              18.134281
+            ],
+            [
+              76.742823,
+              18.134344
+            ],
+            [
+              76.741955,
+              18.134917
+            ],
+            [
+              76.735664,
+              18.13569
+            ],
+            [
+              76.734765,
+              18.136026
+            ],
+            [
+              76.73474,
+              18.136764
+            ],
+            [
+              76.732692,
+              18.137127
+            ],
+            [
+              76.731992,
+              18.134758
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Ward 2",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Nilanga",
+        "parent_municipality_local": "Nilanga",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.7336,
+        "perimeter_km": 9.0424,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802843",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Nilanga",
+        "district_mr": "लातूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.751779,
+              18.133944
+            ],
+            [
+              76.751203,
+              18.130905
+            ],
+            [
+              76.750939,
+              18.129849
+            ],
+            [
+              76.750922,
+              18.129455
+            ],
+            [
+              76.754061,
+              18.128531
+            ],
+            [
+              76.75492,
+              18.128269
+            ],
+            [
+              76.755691,
+              18.128159
+            ],
+            [
+              76.757236,
+              18.127939
+            ],
+            [
+              76.757818,
+              18.127537
+            ],
+            [
+              76.757078,
+              18.125816
+            ],
+            [
+              76.756085,
+              18.122894
+            ],
+            [
+              76.75838,
+              18.122033
+            ],
+            [
+              76.760578,
+              18.126691
+            ],
+            [
+              76.777573,
+              18.121577
+            ],
+            [
+              76.781323,
+              18.129194
+            ],
+            [
+              76.781342,
+              18.130001
+            ],
+            [
+              76.775405,
+              18.130523
+            ],
+            [
+              76.774735,
+              18.129443
+            ],
+            [
+              76.772936,
+              18.128986
+            ],
+            [
+              76.771897,
+              18.127577
+            ],
+            [
+              76.770557,
+              18.127378
+            ],
+            [
+              76.767353,
+              18.127767
+            ],
+            [
+              76.761349,
+              18.129888
+            ],
+            [
+              76.760846,
+              18.12981
+            ],
+            [
+              76.760031,
+              18.129711
+            ],
+            [
+              76.76,
+              18.130379
+            ],
+            [
+              76.751779,
+              18.133944
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Ward 3",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Nilanga",
+        "parent_municipality_local": "Nilanga",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.6306,
+        "perimeter_km": 8.2272,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802843",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Nilanga",
+        "district_mr": "लातूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.754315,
+              18.119759
+            ],
+            [
+              76.754713,
+              18.119596
+            ],
+            [
+              76.75572,
+              18.11927
+            ],
+            [
+              76.777106,
+              18.11869
+            ],
+            [
+              76.777657,
+              18.121252
+            ],
+            [
+              76.760741,
+              18.126321
+            ],
+            [
+              76.758832,
+              18.121939
+            ],
+            [
+              76.758107,
+              18.121914
+            ],
+            [
+              76.756286,
+              18.122403
+            ],
+            [
+              76.755872,
+              18.122803
+            ],
+            [
+              76.755651,
+              18.12285
+            ],
+            [
+              76.757174,
+              18.127544
+            ],
+            [
+              76.749945,
+              18.128715
+            ],
+            [
+              76.750156,
+              18.124556
+            ],
+            [
+              76.750842,
+              18.124549
+            ],
+            [
+              76.751679,
+              18.121927
+            ],
+            [
+              76.754446,
+              18.122138
+            ],
+            [
+              76.754787,
+              18.122096
+            ],
+            [
+              76.754315,
+              18.119759
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Ward 4",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Nilanga",
+        "parent_municipality_local": "Nilanga",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.1285,
+        "perimeter_km": 5.6047,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802843",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Nilanga",
+        "district_mr": "लातूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.732073,
+              18.134376
+            ],
+            [
+              76.731836,
+              18.126146
+            ],
+            [
+              76.747263,
+              18.126442
+            ],
+            [
+              76.74718,
+              18.128128
+            ],
+            [
+              76.748083,
+              18.128039
+            ],
+            [
+              76.748305,
+              18.125456
+            ],
+            [
+              76.749606,
+              18.125365
+            ],
+            [
+              76.749443,
+              18.129234
+            ],
+            [
+              76.732073,
+              18.134376
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Ward 5",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Nilanga",
+        "parent_municipality_local": "Nilanga",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.1475,
+        "perimeter_km": 5.2437,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802843",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Nilanga",
+        "district_mr": "लातूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.749634,
+              18.12517
+            ],
+            [
+              76.748098,
+              18.125307
+            ],
+            [
+              76.747928,
+              18.127821
+            ],
+            [
+              76.74746,
+              18.127793
+            ],
+            [
+              76.74743,
+              18.126031
+            ],
+            [
+              76.731974,
+              18.125875
+            ],
+            [
+              76.733701,
+              18.119363
+            ],
+            [
+              76.749854,
+              18.121037
+            ],
+            [
+              76.749634,
+              18.12517
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Ward 6",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Nilanga",
+        "parent_municipality_local": "Nilanga",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1949,
+        "perimeter_km": 2.3235,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802843",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Nilanga",
+        "district_mr": "लातूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.750589,
+              18.117642
+            ],
+            [
+              76.752803,
+              18.118173
+            ],
+            [
+              76.752635,
+              18.117691
+            ],
+            [
+              76.753397,
+              18.117782
+            ],
+            [
+              76.754488,
+              18.121968
+            ],
+            [
+              76.751465,
+              18.12162
+            ],
+            [
+              76.750696,
+              18.124353
+            ],
+            [
+              76.749903,
+              18.124364
+            ],
+            [
+              76.750589,
+              18.117642
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Ward 7",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Nilanga",
+        "parent_municipality_local": "Nilanga",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.4789,
+        "perimeter_km": 6.5867,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802843",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Nilanga",
+        "district_mr": "लातूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.756527,
+              18.118594
+            ],
+            [
+              76.756712,
+              18.116042
+            ],
+            [
+              76.754006,
+              18.115067
+            ],
+            [
+              76.758731,
+              18.113545
+            ],
+            [
+              76.758648,
+              18.115137
+            ],
+            [
+              76.762099,
+              18.114506
+            ],
+            [
+              76.762245,
+              18.113708
+            ],
+            [
+              76.763956,
+              18.113264
+            ],
+            [
+              76.764245,
+              18.1124
+            ],
+            [
+              76.775388,
+              18.11039
+            ],
+            [
+              76.776936,
+              18.118331
+            ],
+            [
+              76.755249,
+              18.119223
+            ],
+            [
+              76.756527,
+              18.118594
+            ]
+          ],
+          [
+            [
+              76.756712,
+              18.116042
+            ],
+            [
+              76.756661,
+              18.117182
+            ],
+            [
+              76.756689,
+              18.117437
+            ],
+            [
+              76.756812,
+              18.116079
+            ],
+            [
+              76.756712,
+              18.116042
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Ward 8",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Nilanga",
+        "parent_municipality_local": "Nilanga",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1731,
+        "perimeter_km": 2.3051,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802843",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Nilanga",
+        "district_mr": "लातूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.750799,
+              18.117453
+            ],
+            [
+              76.750853,
+              18.116571
+            ],
+            [
+              76.750846,
+              18.115428
+            ],
+            [
+              76.751308,
+              18.115543
+            ],
+            [
+              76.751846,
+              18.115624
+            ],
+            [
+              76.752749,
+              18.115878
+            ],
+            [
+              76.753382,
+              18.116026
+            ],
+            [
+              76.75357,
+              18.115704
+            ],
+            [
+              76.752484,
+              18.115397
+            ],
+            [
+              76.752556,
+              18.114884
+            ],
+            [
+              76.753502,
+              18.115028
+            ],
+            [
+              76.753783,
+              18.115344
+            ],
+            [
+              76.756601,
+              18.116206
+            ],
+            [
+              76.756248,
+              18.118613
+            ],
+            [
+              76.755413,
+              18.118507
+            ],
+            [
+              76.755299,
+              18.119006
+            ],
+            [
+              76.754794,
+              18.119133
+            ],
+            [
+              76.754527,
+              18.11943
+            ],
+            [
+              76.754139,
+              18.119636
+            ],
+            [
+              76.753754,
+              18.118148
+            ],
+            [
+              76.753651,
+              18.1178
+            ],
+            [
+              76.752798,
+              18.117362
+            ],
+            [
+              76.752462,
+              18.117558
+            ],
+            [
+              76.752408,
+              18.117871
+            ],
+            [
+              76.750799,
+              18.117453
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Ward 9",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Nilanga",
+        "parent_municipality_local": "Nilanga",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.2077,
+        "perimeter_km": 5.1478,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802843",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Nilanga",
+        "district_mr": "लातूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.736865,
+              18.108653
+            ],
+            [
+              76.742962,
+              18.112009
+            ],
+            [
+              76.742537,
+              18.113752
+            ],
+            [
+              76.745332,
+              18.115315
+            ],
+            [
+              76.749274,
+              18.116644
+            ],
+            [
+              76.750009,
+              18.117019
+            ],
+            [
+              76.750538,
+              18.11703
+            ],
+            [
+              76.749772,
+              18.120252
+            ],
+            [
+              76.733397,
+              18.118674
+            ],
+            [
+              76.736865,
+              18.108653
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Ward 10",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Nilanga",
+        "parent_municipality_local": "Nilanga",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 4.2936,
+        "perimeter_km": 11.9423,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802843",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Nilanga",
+        "district_mr": "लातूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.737767,
+              18.106311
+            ],
+            [
+              76.758658,
+              18.105033
+            ],
+            [
+              76.762961,
+              18.104117
+            ],
+            [
+              76.766376,
+              18.096094
+            ],
+            [
+              76.770982,
+              18.090153
+            ],
+            [
+              76.775059,
+              18.110074
+            ],
+            [
+              76.763886,
+              18.111907
+            ],
+            [
+              76.763716,
+              18.112445
+            ],
+            [
+              76.763154,
+              18.112589
+            ],
+            [
+              76.762152,
+              18.113239
+            ],
+            [
+              76.761636,
+              18.11398
+            ],
+            [
+              76.758938,
+              18.114453
+            ],
+            [
+              76.759331,
+              18.11317
+            ],
+            [
+              76.758714,
+              18.113194
+            ],
+            [
+              76.753777,
+              18.114451
+            ],
+            [
+              76.752781,
+              18.114585
+            ],
+            [
+              76.751871,
+              18.11516
+            ],
+            [
+              76.751882,
+              18.115102
+            ],
+            [
+              76.751679,
+              18.114954
+            ],
+            [
+              76.751084,
+              18.114749
+            ],
+            [
+              76.750531,
+              18.11551
+            ],
+            [
+              76.75031,
+              18.116637
+            ],
+            [
+              76.743121,
+              18.113577
+            ],
+            [
+              76.743823,
+              18.112254
+            ],
+            [
+              76.743193,
+              18.111157
+            ],
+            [
+              76.736979,
+              18.108094
+            ],
+            [
+              76.737767,
+              18.106311
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
