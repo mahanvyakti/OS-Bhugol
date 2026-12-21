@@ -1,0 +1,4213 @@
+{
+  "type": "FeatureCollection",
+  "name": "Beed Municipal Council Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "WARD NO 01",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Beed Municipal Council",
+        "parent_municipality_local": "Beed Municipal Council",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.325,
+        "perimeter_km": 6.0277,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802835",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Beed Municipal Council",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.755921,
+              19.006768
+            ],
+            [
+              75.750251,
+              19.006989
+            ],
+            [
+              75.750036,
+              19.006464
+            ],
+            [
+              75.745389,
+              19.00639
+            ],
+            [
+              75.745269,
+              19.005034
+            ],
+            [
+              75.741454,
+              19.006491
+            ],
+            [
+              75.740477,
+              19.006292
+            ],
+            [
+              75.738828,
+              19.006397
+            ],
+            [
+              75.736114,
+              19.003502
+            ],
+            [
+              75.736915,
+              19.002948
+            ],
+            [
+              75.74175,
+              18.999643
+            ],
+            [
+              75.742989,
+              19.002502
+            ],
+            [
+              75.748104,
+              18.997574
+            ],
+            [
+              75.74851,
+              18.999621
+            ],
+            [
+              75.75026,
+              18.999377
+            ],
+            [
+              75.750278,
+              18.999524
+            ],
+            [
+              75.75111,
+              18.999409
+            ],
+            [
+              75.752515,
+              18.99951
+            ],
+            [
+              75.754945,
+              18.99942
+            ],
+            [
+              75.755921,
+              19.006768
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "WARD NO 02",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Beed Municipal Council",
+        "parent_municipality_local": "Beed Municipal Council",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.088,
+        "perimeter_km": 5.3438,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802835",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Beed Municipal Council",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.755972,
+              19.006746
+            ],
+            [
+              75.755109,
+              18.999368
+            ],
+            [
+              75.757698,
+              18.999192
+            ],
+            [
+              75.757705,
+              18.995757
+            ],
+            [
+              75.757799,
+              18.994765
+            ],
+            [
+              75.758603,
+              18.994765
+            ],
+            [
+              75.758603,
+              18.994878
+            ],
+            [
+              75.759103,
+              18.994836
+            ],
+            [
+              75.759118,
+              18.994586
+            ],
+            [
+              75.759342,
+              18.994526
+            ],
+            [
+              75.75954,
+              18.994502
+            ],
+            [
+              75.75987,
+              18.994499
+            ],
+            [
+              75.7602,
+              18.994503
+            ],
+            [
+              75.760444,
+              18.99448
+            ],
+            [
+              75.760586,
+              18.994493
+            ],
+            [
+              75.760697,
+              18.993289
+            ],
+            [
+              75.763759,
+              18.993262
+            ],
+            [
+              75.763632,
+              18.994338
+            ],
+            [
+              75.763464,
+              18.994986
+            ],
+            [
+              75.762897,
+              18.996463
+            ],
+            [
+              75.761622,
+              18.998443
+            ],
+            [
+              75.761094,
+              18.999582
+            ],
+            [
+              75.760923,
+              19.000291
+            ],
+            [
+              75.760906,
+              19.000866
+            ],
+            [
+              75.761086,
+              19.001317
+            ],
+            [
+              75.76135,
+              19.001801
+            ],
+            [
+              75.762184,
+              19.002092
+            ],
+            [
+              75.763426,
+              19.002226
+            ],
+            [
+              75.764339,
+              19.003018
+            ],
+            [
+              75.764752,
+              19.003923
+            ],
+            [
+              75.765161,
+              19.004936
+            ],
+            [
+              75.765093,
+              19.005506
+            ],
+            [
+              75.765293,
+              19.006938
+            ],
+            [
+              75.765342,
+              19.007463
+            ],
+            [
+              75.76536,
+              19.007894
+            ],
+            [
+              75.760341,
+              19.007791
+            ],
+            [
+              75.756042,
+              19.007171
+            ],
+            [
+              75.755972,
+              19.006746
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "WARD NO 03",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Beed Municipal Council",
+        "parent_municipality_local": "Beed Municipal Council",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 2.0536,
+        "perimeter_km": 6.9024,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802835",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Beed Municipal Council",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.76339,
+              18.99544
+            ],
+            [
+              75.764849,
+              18.995805
+            ],
+            [
+              75.76674,
+              18.995869
+            ],
+            [
+              75.767737,
+              18.995375
+            ],
+            [
+              75.768277,
+              18.994879
+            ],
+            [
+              75.768612,
+              18.994593
+            ],
+            [
+              75.769685,
+              18.994685
+            ],
+            [
+              75.770834,
+              18.995763
+            ],
+            [
+              75.771903,
+              18.996901
+            ],
+            [
+              75.773977,
+              18.999314
+            ],
+            [
+              75.775148,
+              19.00089
+            ],
+            [
+              75.77561,
+              19.001414
+            ],
+            [
+              75.77752,
+              19.00129
+            ],
+            [
+              75.778123,
+              19.000959
+            ],
+            [
+              75.781767,
+              19.000179
+            ],
+            [
+              75.781406,
+              19.00704
+            ],
+            [
+              75.777878,
+              19.005928
+            ],
+            [
+              75.778482,
+              19.009213
+            ],
+            [
+              75.775525,
+              19.008074
+            ],
+            [
+              75.772678,
+              19.007782
+            ],
+            [
+              75.772412,
+              19.008024
+            ],
+            [
+              75.765491,
+              19.007879
+            ],
+            [
+              75.765279,
+              19.005008
+            ],
+            [
+              75.764466,
+              19.002992
+            ],
+            [
+              75.763518,
+              19.002165
+            ],
+            [
+              75.761768,
+              19.001418
+            ],
+            [
+              75.761287,
+              19.000722
+            ],
+            [
+              75.761584,
+              18.999143
+            ],
+            [
+              75.762149,
+              18.998209
+            ],
+            [
+              75.762502,
+              18.997579
+            ],
+            [
+              75.762791,
+              18.997134
+            ],
+            [
+              75.76339,
+              18.99544
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "WARD NO 04",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Beed Municipal Council",
+        "parent_municipality_local": "Beed Municipal Council",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.3658,
+        "perimeter_km": 5.7555,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802835",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Beed Municipal Council",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.768539,
+              18.994512
+            ],
+            [
+              75.768414,
+              18.992074
+            ],
+            [
+              75.772053,
+              18.992175
+            ],
+            [
+              75.77399,
+              18.992059
+            ],
+            [
+              75.775549,
+              18.991549
+            ],
+            [
+              75.777112,
+              18.991038
+            ],
+            [
+              75.777143,
+              18.993915
+            ],
+            [
+              75.779395,
+              18.993859
+            ],
+            [
+              75.779427,
+              18.992593
+            ],
+            [
+              75.77943,
+              18.992368
+            ],
+            [
+              75.780857,
+              18.992423
+            ],
+            [
+              75.780971,
+              18.990744
+            ],
+            [
+              75.786222,
+              18.991362
+            ],
+            [
+              75.785804,
+              18.993591
+            ],
+            [
+              75.784528,
+              18.998607
+            ],
+            [
+              75.783673,
+              18.999645
+            ],
+            [
+              75.781631,
+              18.999907
+            ],
+            [
+              75.777838,
+              19.000853
+            ],
+            [
+              75.777201,
+              19.001203
+            ],
+            [
+              75.776473,
+              19.001322
+            ],
+            [
+              75.77594,
+              19.001294
+            ],
+            [
+              75.77558,
+              19.001264
+            ],
+            [
+              75.77504,
+              19.000497
+            ],
+            [
+              75.774554,
+              18.999817
+            ],
+            [
+              75.773751,
+              18.998809
+            ],
+            [
+              75.772881,
+              18.997763
+            ],
+            [
+              75.772058,
+              18.996883
+            ],
+            [
+              75.771336,
+              18.996127
+            ],
+            [
+              75.770491,
+              18.995276
+            ],
+            [
+              75.769714,
+              18.994604
+            ],
+            [
+              75.768539,
+              18.994512
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "WARD NO 05",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Beed Municipal Council",
+        "parent_municipality_local": "Beed Municipal Council",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2549,
+        "perimeter_km": 2.2788,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802835",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Beed Municipal Council",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.763581,
+              18.994753
+            ],
+            [
+              75.763718,
+              18.994186
+            ],
+            [
+              75.763855,
+              18.993277
+            ],
+            [
+              75.763958,
+              18.991721
+            ],
+            [
+              75.764236,
+              18.990931
+            ],
+            [
+              75.764586,
+              18.990314
+            ],
+            [
+              75.766167,
+              18.990784
+            ],
+            [
+              75.766179,
+              18.990784
+            ],
+            [
+              75.766205,
+              18.990801
+            ],
+            [
+              75.766715,
+              18.990918
+            ],
+            [
+              75.76712,
+              18.990988
+            ],
+            [
+              75.767293,
+              18.991426
+            ],
+            [
+              75.767399,
+              18.991462
+            ],
+            [
+              75.767593,
+              18.99151
+            ],
+            [
+              75.76782,
+              18.991497
+            ],
+            [
+              75.767963,
+              18.991541
+            ],
+            [
+              75.768133,
+              18.991579
+            ],
+            [
+              75.768372,
+              18.991606
+            ],
+            [
+              75.768571,
+              18.991395
+            ],
+            [
+              75.768501,
+              18.991115
+            ],
+            [
+              75.768391,
+              18.990803
+            ],
+            [
+              75.768677,
+              18.990829
+            ],
+            [
+              75.768916,
+              18.991173
+            ],
+            [
+              75.769374,
+              18.99204
+            ],
+            [
+              75.768373,
+              18.992009
+            ],
+            [
+              75.768337,
+              18.992096
+            ],
+            [
+              75.768397,
+              18.993473
+            ],
+            [
+              75.768489,
+              18.99457
+            ],
+            [
+              75.767905,
+              18.995132
+            ],
+            [
+              75.767683,
+              18.995346
+            ],
+            [
+              75.767355,
+              18.995476
+            ],
+            [
+              75.766671,
+              18.995778
+            ],
+            [
+              75.765053,
+              18.995749
+            ],
+            [
+              75.763407,
+              18.995298
+            ],
+            [
+              75.763581,
+              18.994753
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "WARD NO 06",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Beed Municipal Council",
+        "parent_municipality_local": "Beed Municipal Council",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1358,
+        "perimeter_km": 1.888,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802835",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Beed Municipal Council",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.762135,
+              18.987512
+            ],
+            [
+              75.762275,
+              18.987376
+            ],
+            [
+              75.762629,
+              18.987426
+            ],
+            [
+              75.763019,
+              18.987449
+            ],
+            [
+              75.763291,
+              18.987502
+            ],
+            [
+              75.763247,
+              18.987723
+            ],
+            [
+              75.763881,
+              18.987785
+            ],
+            [
+              75.764256,
+              18.987872
+            ],
+            [
+              75.764674,
+              18.988139
+            ],
+            [
+              75.764901,
+              18.988346
+            ],
+            [
+              75.765302,
+              18.988703
+            ],
+            [
+              75.765197,
+              18.989346
+            ],
+            [
+              75.764894,
+              18.989611
+            ],
+            [
+              75.764483,
+              18.99039
+            ],
+            [
+              75.76427,
+              18.990693
+            ],
+            [
+              75.764003,
+              18.991308
+            ],
+            [
+              75.763887,
+              18.991694
+            ],
+            [
+              75.763757,
+              18.993173
+            ],
+            [
+              75.762147,
+              18.993171
+            ],
+            [
+              75.762118,
+              18.991698
+            ],
+            [
+              75.762378,
+              18.990544
+            ],
+            [
+              75.76267,
+              18.990513
+            ],
+            [
+              75.76248,
+              18.990262
+            ],
+            [
+              75.762409,
+              18.989749
+            ],
+            [
+              75.762739,
+              18.989672
+            ],
+            [
+              75.762818,
+              18.989485
+            ],
+            [
+              75.762779,
+              18.989294
+            ],
+            [
+              75.762786,
+              18.988645
+            ],
+            [
+              75.762655,
+              18.98862
+            ],
+            [
+              75.762263,
+              18.988678
+            ],
+            [
+              75.762238,
+              18.988439
+            ],
+            [
+              75.762101,
+              18.988316
+            ],
+            [
+              75.761874,
+              18.988203
+            ],
+            [
+              75.762135,
+              18.987512
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "WARD NO 07",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Beed Municipal Council",
+        "parent_municipality_local": "Beed Municipal Council",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.158,
+        "perimeter_km": 1.905,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802835",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Beed Municipal Council",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.759982,
+              18.989114
+            ],
+            [
+              75.760914,
+              18.988987
+            ],
+            [
+              75.762728,
+              18.988709
+            ],
+            [
+              75.762747,
+              18.989482
+            ],
+            [
+              75.762676,
+              18.989618
+            ],
+            [
+              75.762359,
+              18.989717
+            ],
+            [
+              75.762438,
+              18.99026
+            ],
+            [
+              75.762565,
+              18.990472
+            ],
+            [
+              75.762345,
+              18.99051
+            ],
+            [
+              75.762331,
+              18.990562
+            ],
+            [
+              75.762056,
+              18.99171
+            ],
+            [
+              75.762069,
+              18.993225
+            ],
+            [
+              75.760773,
+              18.99324
+            ],
+            [
+              75.760748,
+              18.992888
+            ],
+            [
+              75.760327,
+              18.992844
+            ],
+            [
+              75.760115,
+              18.992797
+            ],
+            [
+              75.759622,
+              18.992422
+            ],
+            [
+              75.758587,
+              18.992436
+            ],
+            [
+              75.758649,
+              18.991598
+            ],
+            [
+              75.759279,
+              18.991636
+            ],
+            [
+              75.75927,
+              18.990851
+            ],
+            [
+              75.758944,
+              18.990812
+            ],
+            [
+              75.758926,
+              18.990886
+            ],
+            [
+              75.758644,
+              18.990851
+            ],
+            [
+              75.758604,
+              18.990187
+            ],
+            [
+              75.758738,
+              18.989898
+            ],
+            [
+              75.758721,
+              18.989173
+            ],
+            [
+              75.759982,
+              18.989114
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "WARD NO 08",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Beed Municipal Council",
+        "parent_municipality_local": "Beed Municipal Council",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.4893,
+        "perimeter_km": 3.6338,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802835",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Beed Municipal Council",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.754991,
+              18.999267
+            ],
+            [
+              75.754264,
+              18.994147
+            ],
+            [
+              75.753787,
+              18.991536
+            ],
+            [
+              75.753343,
+              18.990244
+            ],
+            [
+              75.753472,
+              18.989998
+            ],
+            [
+              75.755751,
+              18.989581
+            ],
+            [
+              75.75658,
+              18.989491
+            ],
+            [
+              75.758677,
+              18.989161
+            ],
+            [
+              75.758673,
+              18.989929
+            ],
+            [
+              75.758546,
+              18.990205
+            ],
+            [
+              75.758585,
+              18.990604
+            ],
+            [
+              75.7586,
+              18.990652
+            ],
+            [
+              75.758604,
+              18.990887
+            ],
+            [
+              75.758946,
+              18.990908
+            ],
+            [
+              75.758958,
+              18.990838
+            ],
+            [
+              75.759245,
+              18.990872
+            ],
+            [
+              75.759232,
+              18.9916
+            ],
+            [
+              75.758622,
+              18.99155
+            ],
+            [
+              75.758523,
+              18.99248
+            ],
+            [
+              75.759618,
+              18.992473
+            ],
+            [
+              75.760093,
+              18.992827
+            ],
+            [
+              75.760316,
+              18.99289
+            ],
+            [
+              75.760701,
+              18.992927
+            ],
+            [
+              75.760721,
+              18.993188
+            ],
+            [
+              75.760639,
+              18.993275
+            ],
+            [
+              75.760526,
+              18.99443
+            ],
+            [
+              75.759684,
+              18.994447
+            ],
+            [
+              75.759457,
+              18.994446
+            ],
+            [
+              75.75915,
+              18.994498
+            ],
+            [
+              75.759066,
+              18.994537
+            ],
+            [
+              75.759048,
+              18.994788
+            ],
+            [
+              75.758634,
+              18.994848
+            ],
+            [
+              75.758635,
+              18.994715
+            ],
+            [
+              75.757682,
+              18.994734
+            ],
+            [
+              75.757593,
+              18.999101
+            ],
+            [
+              75.754991,
+              18.999267
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "WARD NO 09",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Beed Municipal Council",
+        "parent_municipality_local": "Beed Municipal Council",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2936,
+        "perimeter_km": 2.2581,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802835",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Beed Municipal Council",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.748193,
+              18.997539
+            ],
+            [
+              75.749414,
+              18.996686
+            ],
+            [
+              75.751514,
+              18.995076
+            ],
+            [
+              75.753158,
+              18.994097
+            ],
+            [
+              75.754147,
+              18.994043
+            ],
+            [
+              75.754894,
+              18.999361
+            ],
+            [
+              75.752498,
+              18.999446
+            ],
+            [
+              75.751118,
+              18.999358
+            ],
+            [
+              75.750337,
+              18.999478
+            ],
+            [
+              75.750286,
+              18.999324
+            ],
+            [
+              75.748553,
+              18.999574
+            ],
+            [
+              75.748193,
+              18.997539
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "WARD NO 10",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Beed Municipal Council",
+        "parent_municipality_local": "Beed Municipal Council",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.5312,
+        "perimeter_km": 3.2469,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802835",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Beed Municipal Council",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.744848,
+              18.990811
+            ],
+            [
+              75.746168,
+              18.990735
+            ],
+            [
+              75.748104,
+              18.990633
+            ],
+            [
+              75.750672,
+              18.990498
+            ],
+            [
+              75.752903,
+              18.990192
+            ],
+            [
+              75.753246,
+              18.990384
+            ],
+            [
+              75.753687,
+              18.991571
+            ],
+            [
+              75.754139,
+              18.993886
+            ],
+            [
+              75.75314,
+              18.993989
+            ],
+            [
+              75.751646,
+              18.994854
+            ],
+            [
+              75.750844,
+              18.995455
+            ],
+            [
+              75.749967,
+              18.996185
+            ],
+            [
+              75.749223,
+              18.996702
+            ],
+            [
+              75.74856,
+              18.99713
+            ],
+            [
+              75.748111,
+              18.997486
+            ],
+            [
+              75.74778,
+              18.996076
+            ],
+            [
+              75.746558,
+              18.994311
+            ],
+            [
+              75.74488,
+              18.994485
+            ],
+            [
+              75.744221,
+              18.994744
+            ],
+            [
+              75.74371,
+              18.990956
+            ],
+            [
+              75.744848,
+              18.990811
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "WARD NO 11",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Beed Municipal Council",
+        "parent_municipality_local": "Beed Municipal Council",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.0532,
+        "perimeter_km": 4.8243,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802835",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Beed Municipal Council",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.743036,
+              19.002314
+            ],
+            [
+              75.741795,
+              18.999498
+            ],
+            [
+              75.741642,
+              18.999562
+            ],
+            [
+              75.736885,
+              19.002808
+            ],
+            [
+              75.7362,
+              18.999054
+            ],
+            [
+              75.735773,
+              18.998765
+            ],
+            [
+              75.735498,
+              18.997934
+            ],
+            [
+              75.736003,
+              18.996872
+            ],
+            [
+              75.736377,
+              18.996049
+            ],
+            [
+              75.736719,
+              18.995378
+            ],
+            [
+              75.737378,
+              18.995223
+            ],
+            [
+              75.737406,
+              18.995053
+            ],
+            [
+              75.737323,
+              18.994454
+            ],
+            [
+              75.737145,
+              18.993663
+            ],
+            [
+              75.737087,
+              18.992875
+            ],
+            [
+              75.737047,
+              18.992404
+            ],
+            [
+              75.736983,
+              18.991956
+            ],
+            [
+              75.73867,
+              18.991818
+            ],
+            [
+              75.740437,
+              18.991494
+            ],
+            [
+              75.743647,
+              18.990935
+            ],
+            [
+              75.743934,
+              18.993229
+            ],
+            [
+              75.744158,
+              18.994824
+            ],
+            [
+              75.744264,
+              18.994809
+            ],
+            [
+              75.74489,
+              18.994579
+            ],
+            [
+              75.746504,
+              18.994399
+            ],
+            [
+              75.746894,
+              18.99498
+            ],
+            [
+              75.74743,
+              18.995735
+            ],
+            [
+              75.747747,
+              18.99637
+            ],
+            [
+              75.748029,
+              18.997534
+            ],
+            [
+              75.743036,
+              19.002314
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "WARD NO 12",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Beed Municipal Council",
+        "parent_municipality_local": "Beed Municipal Council",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.3874,
+        "perimeter_km": 5.783,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802835",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Beed Municipal Council",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.736156,
+              18.995114
+            ],
+            [
+              75.733533,
+              18.995024
+            ],
+            [
+              75.733411,
+              18.99507
+            ],
+            [
+              75.732452,
+              18.995264
+            ],
+            [
+              75.732443,
+              18.994911
+            ],
+            [
+              75.732308,
+              18.993766
+            ],
+            [
+              75.728675,
+              18.994197
+            ],
+            [
+              75.728184,
+              18.993767
+            ],
+            [
+              75.727534,
+              18.993629
+            ],
+            [
+              75.727474,
+              18.993487
+            ],
+            [
+              75.727545,
+              18.993081
+            ],
+            [
+              75.727381,
+              18.992737
+            ],
+            [
+              75.726435,
+              18.992401
+            ],
+            [
+              75.726289,
+              18.992031
+            ],
+            [
+              75.727038,
+              18.991909
+            ],
+            [
+              75.727089,
+              18.991747
+            ],
+            [
+              75.726096,
+              18.986102
+            ],
+            [
+              75.727236,
+              18.982726
+            ],
+            [
+              75.72941,
+              18.983689
+            ],
+            [
+              75.729976,
+              18.98377
+            ],
+            [
+              75.730322,
+              18.981364
+            ],
+            [
+              75.730579,
+              18.981181
+            ],
+            [
+              75.73146,
+              18.980709
+            ],
+            [
+              75.732427,
+              18.980175
+            ],
+            [
+              75.733517,
+              18.979726
+            ],
+            [
+              75.734745,
+              18.979812
+            ],
+            [
+              75.734345,
+              18.985439
+            ],
+            [
+              75.735834,
+              18.985855
+            ],
+            [
+              75.735836,
+              18.987193
+            ],
+            [
+              75.737151,
+              18.987391
+            ],
+            [
+              75.737096,
+              18.987673
+            ],
+            [
+              75.737097,
+              18.987694
+            ],
+            [
+              75.736909,
+              18.98864
+            ],
+            [
+              75.736761,
+              18.989005
+            ],
+            [
+              75.736917,
+              18.989314
+            ],
+            [
+              75.736917,
+              18.989331
+            ],
+            [
+              75.736936,
+              18.989353
+            ],
+            [
+              75.736936,
+              18.98937
+            ],
+            [
+              75.736937,
+              18.989398
+            ],
+            [
+              75.737001,
+              18.989632
+            ],
+            [
+              75.737001,
+              18.989637
+            ],
+            [
+              75.736996,
+              18.989661
+            ],
+            [
+              75.736876,
+              18.990062
+            ],
+            [
+              75.736876,
+              18.990075
+            ],
+            [
+              75.736777,
+              18.990305
+            ],
+            [
+              75.736634,
+              18.990484
+            ],
+            [
+              75.736313,
+              18.990572
+            ],
+            [
+              75.736152,
+              18.99085
+            ],
+            [
+              75.735973,
+              18.992103
+            ],
+            [
+              75.736846,
+              18.992023
+            ],
+            [
+              75.737288,
+              18.994669
+            ],
+            [
+              75.737314,
+              18.995155
+            ],
+            [
+              75.73659,
+              18.995355
+            ],
+            [
+              75.736156,
+              18.995114
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "WARD NO 13",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Beed Municipal Council",
+        "parent_municipality_local": "Beed Municipal Council",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.8971,
+        "perimeter_km": 5.0318,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802835",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Beed Municipal Council",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.736185,
+              18.992037
+            ],
+            [
+              75.736223,
+              18.991193
+            ],
+            [
+              75.73642,
+              18.9909
+            ],
+            [
+              75.736727,
+              18.990577
+            ],
+            [
+              75.737123,
+              18.990161
+            ],
+            [
+              75.736961,
+              18.990043
+            ],
+            [
+              75.73707,
+              18.989652
+            ],
+            [
+              75.736989,
+              18.989345
+            ],
+            [
+              75.736872,
+              18.989015
+            ],
+            [
+              75.736941,
+              18.988678
+            ],
+            [
+              75.737016,
+              18.9883
+            ],
+            [
+              75.737081,
+              18.987992
+            ],
+            [
+              75.737088,
+              18.987974
+            ],
+            [
+              75.73715,
+              18.987827
+            ],
+            [
+              75.737183,
+              18.987566
+            ],
+            [
+              75.737188,
+              18.987526
+            ],
+            [
+              75.737188,
+              18.987522
+            ],
+            [
+              75.737194,
+              18.987475
+            ],
+            [
+              75.73729,
+              18.987195
+            ],
+            [
+              75.737629,
+              18.987207
+            ],
+            [
+              75.737748,
+              18.987266
+            ],
+            [
+              75.737745,
+              18.987241
+            ],
+            [
+              75.737967,
+              18.986594
+            ],
+            [
+              75.73884,
+              18.987403
+            ],
+            [
+              75.739916,
+              18.988097
+            ],
+            [
+              75.740601,
+              18.988481
+            ],
+            [
+              75.74097,
+              18.988643
+            ],
+            [
+              75.740995,
+              18.988518
+            ],
+            [
+              75.740966,
+              18.988177
+            ],
+            [
+              75.742222,
+              18.988125
+            ],
+            [
+              75.741987,
+              18.984921
+            ],
+            [
+              75.744582,
+              18.985081
+            ],
+            [
+              75.74588,
+              18.9851
+            ],
+            [
+              75.749797,
+              18.985566
+            ],
+            [
+              75.751464,
+              18.985652
+            ],
+            [
+              75.752453,
+              18.985606
+            ],
+            [
+              75.752723,
+              18.987797
+            ],
+            [
+              75.753002,
+              18.989786
+            ],
+            [
+              75.752992,
+              18.989921
+            ],
+            [
+              75.752909,
+              18.990055
+            ],
+            [
+              75.752796,
+              18.990122
+            ],
+            [
+              75.752569,
+              18.990174
+            ],
+            [
+              75.751308,
+              18.990382
+            ],
+            [
+              75.749032,
+              18.990503
+            ],
+            [
+              75.746325,
+              18.990662
+            ],
+            [
+              75.744841,
+              18.990743
+            ],
+            [
+              75.743616,
+              18.990914
+            ],
+            [
+              75.740716,
+              18.991387
+            ],
+            [
+              75.738635,
+              18.991742
+            ],
+            [
+              75.73697,
+              18.991903
+            ],
+            [
+              75.736185,
+              18.992037
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "WARD NO 14",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Beed Municipal Council",
+        "parent_municipality_local": "Beed Municipal Council",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3465,
+        "perimeter_km": 2.4323,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802835",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Beed Municipal Council",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.753297,
+              18.98992
+            ],
+            [
+              75.752995,
+              18.989437
+            ],
+            [
+              75.752912,
+              18.988487
+            ],
+            [
+              75.752757,
+              18.987362
+            ],
+            [
+              75.752656,
+              18.986599
+            ],
+            [
+              75.752551,
+              18.985661
+            ],
+            [
+              75.752462,
+              18.984294
+            ],
+            [
+              75.752566,
+              18.983632
+            ],
+            [
+              75.753222,
+              18.982766
+            ],
+            [
+              75.754065,
+              18.982884
+            ],
+            [
+              75.754552,
+              18.982931
+            ],
+            [
+              75.755149,
+              18.98287
+            ],
+            [
+              75.755466,
+              18.982848
+            ],
+            [
+              75.756079,
+              18.982826
+            ],
+            [
+              75.756798,
+              18.98279
+            ],
+            [
+              75.756879,
+              18.983155
+            ],
+            [
+              75.756912,
+              18.983512
+            ],
+            [
+              75.757056,
+              18.984017
+            ],
+            [
+              75.757153,
+              18.984542
+            ],
+            [
+              75.757366,
+              18.984981
+            ],
+            [
+              75.757517,
+              18.985326
+            ],
+            [
+              75.757879,
+              18.985702
+            ],
+            [
+              75.757777,
+              18.986142
+            ],
+            [
+              75.757397,
+              18.986149
+            ],
+            [
+              75.7573,
+              18.987026
+            ],
+            [
+              75.757257,
+              18.987177
+            ],
+            [
+              75.757206,
+              18.987325
+            ],
+            [
+              75.757164,
+              18.987517
+            ],
+            [
+              75.75711,
+              18.987741
+            ],
+            [
+              75.75709,
+              18.988077
+            ],
+            [
+              75.756359,
+              18.98809
+            ],
+            [
+              75.756522,
+              18.989446
+            ],
+            [
+              75.753297,
+              18.98992
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "WARD NO 15",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Beed Municipal Council",
+        "parent_municipality_local": "Beed Municipal Council",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1636,
+        "perimeter_km": 1.8347,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802835",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Beed Municipal Council",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.756569,
+              18.989453
+            ],
+            [
+              75.756402,
+              18.988119
+            ],
+            [
+              75.757124,
+              18.988098
+            ],
+            [
+              75.757145,
+              18.987689
+            ],
+            [
+              75.757244,
+              18.987285
+            ],
+            [
+              75.75734,
+              18.987038
+            ],
+            [
+              75.757353,
+              18.986859
+            ],
+            [
+              75.757419,
+              18.986517
+            ],
+            [
+              75.757486,
+              18.986196
+            ],
+            [
+              75.757884,
+              18.986163
+            ],
+            [
+              75.757961,
+              18.985689
+            ],
+            [
+              75.758637,
+              18.985965
+            ],
+            [
+              75.759019,
+              18.985966
+            ],
+            [
+              75.75951,
+              18.986034
+            ],
+            [
+              75.760113,
+              18.986084
+            ],
+            [
+              75.760246,
+              18.986099
+            ],
+            [
+              75.760436,
+              18.986113
+            ],
+            [
+              75.760863,
+              18.986173
+            ],
+            [
+              75.761224,
+              18.986188
+            ],
+            [
+              75.761355,
+              18.986217
+            ],
+            [
+              75.761314,
+              18.986455
+            ],
+            [
+              75.761272,
+              18.986623
+            ],
+            [
+              75.761264,
+              18.986784
+            ],
+            [
+              75.761192,
+              18.987056
+            ],
+            [
+              75.761458,
+              18.987226
+            ],
+            [
+              75.761623,
+              18.98725
+            ],
+            [
+              75.761658,
+              18.987491
+            ],
+            [
+              75.761671,
+              18.987671
+            ],
+            [
+              75.76173,
+              18.988029
+            ],
+            [
+              75.761762,
+              18.988249
+            ],
+            [
+              75.761861,
+              18.98828
+            ],
+            [
+              75.76211,
+              18.988373
+            ],
+            [
+              75.762204,
+              18.988603
+            ],
+            [
+              75.7622,
+              18.988694
+            ],
+            [
+              75.761615,
+              18.988791
+            ],
+            [
+              75.76144,
+              18.988797
+            ],
+            [
+              75.761347,
+              18.988823
+            ],
+            [
+              75.761182,
+              18.98884
+            ],
+            [
+              75.761021,
+              18.98888
+            ],
+            [
+              75.76082,
+              18.988914
+            ],
+            [
+              75.76064,
+              18.988956
+            ],
+            [
+              75.760239,
+              18.989009
+            ],
+            [
+              75.759905,
+              18.989062
+            ],
+            [
+              75.758475,
+              18.989126
+            ],
+            [
+              75.756569,
+              18.989453
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "WARD NO 16",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Beed Municipal Council",
+        "parent_municipality_local": "Beed Municipal Council",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.4103,
+        "perimeter_km": 2.9278,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802835",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Beed Municipal Council",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.754565,
+              18.980931
+            ],
+            [
+              75.756167,
+              18.979652
+            ],
+            [
+              75.760931,
+              18.978669
+            ],
+            [
+              75.761051,
+              18.979385
+            ],
+            [
+              75.760783,
+              18.980913
+            ],
+            [
+              75.76055,
+              18.981793
+            ],
+            [
+              75.760607,
+              18.98236
+            ],
+            [
+              75.76088,
+              18.982607
+            ],
+            [
+              75.761081,
+              18.982952
+            ],
+            [
+              75.761297,
+              18.983477
+            ],
+            [
+              75.761411,
+              18.983804
+            ],
+            [
+              75.761484,
+              18.984331
+            ],
+            [
+              75.761514,
+              18.985007
+            ],
+            [
+              75.761498,
+              18.985357
+            ],
+            [
+              75.761399,
+              18.985963
+            ],
+            [
+              75.761331,
+              18.986166
+            ],
+            [
+              75.760862,
+              18.986135
+            ],
+            [
+              75.760204,
+              18.986044
+            ],
+            [
+              75.759648,
+              18.985997
+            ],
+            [
+              75.759231,
+              18.985951
+            ],
+            [
+              75.758642,
+              18.985892
+            ],
+            [
+              75.758334,
+              18.985806
+            ],
+            [
+              75.758175,
+              18.985734
+            ],
+            [
+              75.757864,
+              18.985624
+            ],
+            [
+              75.75759,
+              18.98535
+            ],
+            [
+              75.757477,
+              18.985124
+            ],
+            [
+              75.757382,
+              18.984916
+            ],
+            [
+              75.757189,
+              18.984499
+            ],
+            [
+              75.757033,
+              18.983546
+            ],
+            [
+              75.756869,
+              18.982724
+            ],
+            [
+              75.754554,
+              18.982891
+            ],
+            [
+              75.753298,
+              18.982686
+            ],
+            [
+              75.754565,
+              18.980931
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "WARD NO 17",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Beed Municipal Council",
+        "parent_municipality_local": "Beed Municipal Council",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.198,
+        "perimeter_km": 2.3105,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802835",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Beed Municipal Council",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.765315,
+              18.988886
+            ],
+            [
+              75.766523,
+              18.988926
+            ],
+            [
+              75.767759,
+              18.98886
+            ],
+            [
+              75.768616,
+              18.988849
+            ],
+            [
+              75.770097,
+              18.988554
+            ],
+            [
+              75.771237,
+              18.988294
+            ],
+            [
+              75.771505,
+              18.988692
+            ],
+            [
+              75.771613,
+              18.989203
+            ],
+            [
+              75.771681,
+              18.989832
+            ],
+            [
+              75.77128,
+              18.990431
+            ],
+            [
+              75.771051,
+              18.991067
+            ],
+            [
+              75.771857,
+              18.991066
+            ],
+            [
+              75.771801,
+              18.992105
+            ],
+            [
+              75.769432,
+              18.992046
+            ],
+            [
+              75.769061,
+              18.991321
+            ],
+            [
+              75.768951,
+              18.991163
+            ],
+            [
+              75.768862,
+              18.990981
+            ],
+            [
+              75.76874,
+              18.990805
+            ],
+            [
+              75.768366,
+              18.990755
+            ],
+            [
+              75.768375,
+              18.990987
+            ],
+            [
+              75.768502,
+              18.991376
+            ],
+            [
+              75.768349,
+              18.991538
+            ],
+            [
+              75.767886,
+              18.991473
+            ],
+            [
+              75.76761,
+              18.991449
+            ],
+            [
+              75.767345,
+              18.991374
+            ],
+            [
+              75.767171,
+              18.99095
+            ],
+            [
+              75.764636,
+              18.990242
+            ],
+            [
+              75.765255,
+              18.989379
+            ],
+            [
+              75.765315,
+              18.988886
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 18,
+        "ward_name_en": "WARD NO 18",
+        "ward_name_mr": "प्रभाग १८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Beed Municipal Council",
+        "parent_municipality_local": "Beed Municipal Council",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3081,
+        "perimeter_km": 2.5206,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802835",
+        "sbm_ward_code": "18",
+        "name": "Ward18",
+        "parent_municipality_mr": "Beed Municipal Council",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.771319,
+              18.988263
+            ],
+            [
+              75.772757,
+              18.987941
+            ],
+            [
+              75.773599,
+              18.987519
+            ],
+            [
+              75.773766,
+              18.986974
+            ],
+            [
+              75.774642,
+              18.986896
+            ],
+            [
+              75.774792,
+              18.986108
+            ],
+            [
+              75.77469,
+              18.985724
+            ],
+            [
+              75.774887,
+              18.98566
+            ],
+            [
+              75.775285,
+              18.985487
+            ],
+            [
+              75.775661,
+              18.985349
+            ],
+            [
+              75.775966,
+              18.985173
+            ],
+            [
+              75.77625,
+              18.984994
+            ],
+            [
+              75.776422,
+              18.984904
+            ],
+            [
+              75.776467,
+              18.985253
+            ],
+            [
+              75.776681,
+              18.986796
+            ],
+            [
+              75.776881,
+              18.988633
+            ],
+            [
+              75.776994,
+              18.989713
+            ],
+            [
+              75.777077,
+              18.990916
+            ],
+            [
+              75.77705,
+              18.991011
+            ],
+            [
+              75.776402,
+              18.99122
+            ],
+            [
+              75.775421,
+              18.991556
+            ],
+            [
+              75.77398,
+              18.99199
+            ],
+            [
+              75.771897,
+              18.992086
+            ],
+            [
+              75.771927,
+              18.991078
+            ],
+            [
+              75.771935,
+              18.991009
+            ],
+            [
+              75.771143,
+              18.991008
+            ],
+            [
+              75.771366,
+              18.990465
+            ],
+            [
+              75.771756,
+              18.989848
+            ],
+            [
+              75.771584,
+              18.988673
+            ],
+            [
+              75.771319,
+              18.988263
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 19,
+        "ward_name_en": "WARD NO 19",
+        "ward_name_mr": "प्रभाग १९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Beed Municipal Council",
+        "parent_municipality_local": "Beed Municipal Council",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.8802,
+        "perimeter_km": 5.9873,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802835",
+        "sbm_ward_code": "19",
+        "name": "Ward19",
+        "parent_municipality_mr": "Beed Municipal Council",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.77725,
+              18.993839
+            ],
+            [
+              75.777188,
+              18.990997
+            ],
+            [
+              75.776773,
+              18.986674
+            ],
+            [
+              75.776465,
+              18.984809
+            ],
+            [
+              75.776003,
+              18.985055
+            ],
+            [
+              75.775693,
+              18.985271
+            ],
+            [
+              75.775246,
+              18.985456
+            ],
+            [
+              75.774796,
+              18.985607
+            ],
+            [
+              75.774745,
+              18.98541
+            ],
+            [
+              75.774355,
+              18.985367
+            ],
+            [
+              75.77425,
+              18.98489
+            ],
+            [
+              75.774183,
+              18.984475
+            ],
+            [
+              75.77397,
+              18.984442
+            ],
+            [
+              75.773768,
+              18.984067
+            ],
+            [
+              75.773003,
+              18.984322
+            ],
+            [
+              75.772948,
+              18.983273
+            ],
+            [
+              75.772211,
+              18.983127
+            ],
+            [
+              75.772085,
+              18.981566
+            ],
+            [
+              75.77151,
+              18.981424
+            ],
+            [
+              75.770621,
+              18.981225
+            ],
+            [
+              75.76996,
+              18.981016
+            ],
+            [
+              75.770192,
+              18.980132
+            ],
+            [
+              75.770345,
+              18.979499
+            ],
+            [
+              75.770379,
+              18.979179
+            ],
+            [
+              75.770419,
+              18.97904
+            ],
+            [
+              75.770527,
+              18.979092
+            ],
+            [
+              75.771042,
+              18.979345
+            ],
+            [
+              75.772724,
+              18.980159
+            ],
+            [
+              75.773364,
+              18.980436
+            ],
+            [
+              75.77489,
+              18.981024
+            ],
+            [
+              75.775899,
+              18.981171
+            ],
+            [
+              75.777309,
+              18.980987
+            ],
+            [
+              75.778228,
+              18.980855
+            ],
+            [
+              75.779019,
+              18.980701
+            ],
+            [
+              75.779449,
+              18.980594
+            ],
+            [
+              75.779731,
+              18.98206
+            ],
+            [
+              75.779643,
+              18.982927
+            ],
+            [
+              75.780176,
+              18.98692
+            ],
+            [
+              75.782871,
+              18.98626
+            ],
+            [
+              75.783055,
+              18.988029
+            ],
+            [
+              75.783096,
+              18.988148
+            ],
+            [
+              75.783924,
+              18.988235
+            ],
+            [
+              75.783923,
+              18.990936
+            ],
+            [
+              75.780906,
+              18.990603
+            ],
+            [
+              75.780767,
+              18.99233
+            ],
+            [
+              75.779317,
+              18.9923
+            ],
+            [
+              75.779274,
+              18.993737
+            ],
+            [
+              75.77725,
+              18.993839
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 20,
+        "ward_name_en": "WARD NO 20",
+        "ward_name_mr": "प्रभाग २०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Beed Municipal Council",
+        "parent_municipality_local": "Beed Municipal Council",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.7639,
+        "perimeter_km": 4.0866,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802835",
+        "sbm_ward_code": "20",
+        "name": "Ward20",
+        "parent_municipality_mr": "Beed Municipal Council",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.770345,
+              18.97901
+            ],
+            [
+              75.769875,
+              18.98108
+            ],
+            [
+              75.772018,
+              18.981615
+            ],
+            [
+              75.77216,
+              18.983159
+            ],
+            [
+              75.772896,
+              18.98332
+            ],
+            [
+              75.772977,
+              18.984379
+            ],
+            [
+              75.773754,
+              18.984137
+            ],
+            [
+              75.773916,
+              18.984498
+            ],
+            [
+              75.774128,
+              18.984521
+            ],
+            [
+              75.774318,
+              18.985404
+            ],
+            [
+              75.774704,
+              18.985436
+            ],
+            [
+              75.774755,
+              18.985585
+            ],
+            [
+              75.774633,
+              18.985727
+            ],
+            [
+              75.774727,
+              18.986087
+            ],
+            [
+              75.774568,
+              18.98682
+            ],
+            [
+              75.773652,
+              18.9869
+            ],
+            [
+              75.77356,
+              18.987426
+            ],
+            [
+              75.772713,
+              18.98788
+            ],
+            [
+              75.770533,
+              18.988375
+            ],
+            [
+              75.768564,
+              18.988744
+            ],
+            [
+              75.767197,
+              18.988843
+            ],
+            [
+              75.765445,
+              18.988822
+            ],
+            [
+              75.765363,
+              18.988629
+            ],
+            [
+              75.764178,
+              18.987734
+            ],
+            [
+              75.763351,
+              18.987645
+            ],
+            [
+              75.763407,
+              18.987146
+            ],
+            [
+              75.765592,
+              18.984278
+            ],
+            [
+              75.765794,
+              18.983817
+            ],
+            [
+              75.765816,
+              18.983183
+            ],
+            [
+              75.766349,
+              18.980831
+            ],
+            [
+              75.766741,
+              18.980739
+            ],
+            [
+              75.766688,
+              18.980469
+            ],
+            [
+              75.767854,
+              18.980429
+            ],
+            [
+              75.768228,
+              18.979827
+            ],
+            [
+              75.768763,
+              18.979903
+            ],
+            [
+              75.76898,
+              18.978429
+            ],
+            [
+              75.770345,
+              18.97901
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 21,
+        "ward_name_en": "WARD NO 21",
+        "ward_name_mr": "प्रभाग २१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Beed Municipal Council",
+        "parent_municipality_local": "Beed Municipal Council",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.4624,
+        "perimeter_km": 3.3243,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802835",
+        "sbm_ward_code": "21",
+        "name": "Ward21",
+        "parent_municipality_mr": "Beed Municipal Council",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.76449,
+              18.978973
+            ],
+            [
+              75.764559,
+              18.978465
+            ],
+            [
+              75.76488,
+              18.978409
+            ],
+            [
+              75.764987,
+              18.97823
+            ],
+            [
+              75.765632,
+              18.978141
+            ],
+            [
+              75.765501,
+              18.978457
+            ],
+            [
+              75.766567,
+              18.978571
+            ],
+            [
+              75.76748,
+              18.978483
+            ],
+            [
+              75.767968,
+              18.978202
+            ],
+            [
+              75.768121,
+              18.978031
+            ],
+            [
+              75.768874,
+              18.978389
+            ],
+            [
+              75.76871,
+              18.979863
+            ],
+            [
+              75.768207,
+              18.979755
+            ],
+            [
+              75.767792,
+              18.980368
+            ],
+            [
+              75.766774,
+              18.980388
+            ],
+            [
+              75.766621,
+              18.980415
+            ],
+            [
+              75.766672,
+              18.980696
+            ],
+            [
+              75.766313,
+              18.980756
+            ],
+            [
+              75.766042,
+              18.982034
+            ],
+            [
+              75.765884,
+              18.982703
+            ],
+            [
+              75.765715,
+              18.983188
+            ],
+            [
+              75.765678,
+              18.983714
+            ],
+            [
+              75.765502,
+              18.984198
+            ],
+            [
+              75.765148,
+              18.984588
+            ],
+            [
+              75.764827,
+              18.984871
+            ],
+            [
+              75.764532,
+              18.985435
+            ],
+            [
+              75.764156,
+              18.985827
+            ],
+            [
+              75.763824,
+              18.986288
+            ],
+            [
+              75.763417,
+              18.986951
+            ],
+            [
+              75.763048,
+              18.987134
+            ],
+            [
+              75.762432,
+              18.98722
+            ],
+            [
+              75.761996,
+              18.987169
+            ],
+            [
+              75.761563,
+              18.987127
+            ],
+            [
+              75.761364,
+              18.986936
+            ],
+            [
+              75.761455,
+              18.986351
+            ],
+            [
+              75.761464,
+              18.986004
+            ],
+            [
+              75.761571,
+              18.985013
+            ],
+            [
+              75.761551,
+              18.984455
+            ],
+            [
+              75.761475,
+              18.983768
+            ],
+            [
+              75.761113,
+              18.982948
+            ],
+            [
+              75.760935,
+              18.98257
+            ],
+            [
+              75.760628,
+              18.982286
+            ],
+            [
+              75.760613,
+              18.981729
+            ],
+            [
+              75.761016,
+              18.980198
+            ],
+            [
+              75.761114,
+              18.979388
+            ],
+            [
+              75.762389,
+              18.97927
+            ],
+            [
+              75.76449,
+              18.978973
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 22,
+        "ward_name_en": "WARD NO 22",
+        "ward_name_mr": "प्रभाग २२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Beed Municipal Council",
+        "parent_municipality_local": "Beed Municipal Council",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.5928,
+        "perimeter_km": 6.4896,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802835",
+        "sbm_ward_code": "22",
+        "name": "Ward22",
+        "parent_municipality_mr": "Beed Municipal Council",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.756,
+              18.979583
+            ],
+            [
+              75.755311,
+              18.980178
+            ],
+            [
+              75.754395,
+              18.980968
+            ],
+            [
+              75.753538,
+              18.98219
+            ],
+            [
+              75.753308,
+              18.982124
+            ],
+            [
+              75.753214,
+              18.981902
+            ],
+            [
+              75.74876,
+              18.982075
+            ],
+            [
+              75.747802,
+              18.9814
+            ],
+            [
+              75.747306,
+              18.980832
+            ],
+            [
+              75.74681,
+              18.980454
+            ],
+            [
+              75.745114,
+              18.979304
+            ],
+            [
+              75.745028,
+              18.980388
+            ],
+            [
+              75.741764,
+              18.980221
+            ],
+            [
+              75.741078,
+              18.970897
+            ],
+            [
+              75.741929,
+              18.970824
+            ],
+            [
+              75.742587,
+              18.974363
+            ],
+            [
+              75.749133,
+              18.973845
+            ],
+            [
+              75.749144,
+              18.974254
+            ],
+            [
+              75.759437,
+              18.972672
+            ],
+            [
+              75.759905,
+              18.973144
+            ],
+            [
+              75.760717,
+              18.974474
+            ],
+            [
+              75.761363,
+              18.975675
+            ],
+            [
+              75.761512,
+              18.977122
+            ],
+            [
+              75.761535,
+              18.977608
+            ],
+            [
+              75.760929,
+              18.978581
+            ],
+            [
+              75.756,
+              18.979583
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 23,
+        "ward_name_en": "WARD NO 23",
+        "ward_name_mr": "प्रभाग २३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Beed Municipal Council",
+        "parent_municipality_local": "Beed Municipal Council",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.5224,
+        "perimeter_km": 3.4836,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802835",
+        "sbm_ward_code": "23",
+        "name": "Ward23",
+        "parent_municipality_mr": "Beed Municipal Council",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.741752,
+              18.980285
+            ],
+            [
+              75.745098,
+              18.980455
+            ],
+            [
+              75.745155,
+              18.979397
+            ],
+            [
+              75.74565,
+              18.979696
+            ],
+            [
+              75.746143,
+              18.980059
+            ],
+            [
+              75.746804,
+              18.980496
+            ],
+            [
+              75.747272,
+              18.980905
+            ],
+            [
+              75.747764,
+              18.981477
+            ],
+            [
+              75.748481,
+              18.981977
+            ],
+            [
+              75.748754,
+              18.98216
+            ],
+            [
+              75.750717,
+              18.982043
+            ],
+            [
+              75.753191,
+              18.981921
+            ],
+            [
+              75.753278,
+              18.982139
+            ],
+            [
+              75.753469,
+              18.982208
+            ],
+            [
+              75.753233,
+              18.982627
+            ],
+            [
+              75.752947,
+              18.982922
+            ],
+            [
+              75.752617,
+              18.983338
+            ],
+            [
+              75.752496,
+              18.983663
+            ],
+            [
+              75.752456,
+              18.985524
+            ],
+            [
+              75.7513,
+              18.985594
+            ],
+            [
+              75.750884,
+              18.985564
+            ],
+            [
+              75.748848,
+              18.985384
+            ],
+            [
+              75.747006,
+              18.985185
+            ],
+            [
+              75.745764,
+              18.985058
+            ],
+            [
+              75.744798,
+              18.985035
+            ],
+            [
+              75.742033,
+              18.984868
+            ],
+            [
+              75.741752,
+              18.980285
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 24,
+        "ward_name_en": "WARD NO 24",
+        "ward_name_mr": "प्रभाग २४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Beed Municipal Council",
+        "parent_municipality_local": "Beed Municipal Council",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.0737,
+        "perimeter_km": 5.2501,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802835",
+        "sbm_ward_code": "24",
+        "name": "Ward24",
+        "parent_municipality_mr": "Beed Municipal Council",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.735927,
+              18.987154
+            ],
+            [
+              75.73593,
+              18.985758
+            ],
+            [
+              75.734508,
+              18.985364
+            ],
+            [
+              75.734904,
+              18.979851
+            ],
+            [
+              75.736723,
+              18.979893
+            ],
+            [
+              75.736746,
+              18.975018
+            ],
+            [
+              75.736976,
+              18.971559
+            ],
+            [
+              75.737345,
+              18.971436
+            ],
+            [
+              75.740988,
+              18.970885
+            ],
+            [
+              75.742182,
+              18.988111
+            ],
+            [
+              75.740907,
+              18.988118
+            ],
+            [
+              75.740932,
+              18.988575
+            ],
+            [
+              75.74077,
+              18.98849
+            ],
+            [
+              75.740311,
+              18.988223
+            ],
+            [
+              75.739417,
+              18.987707
+            ],
+            [
+              75.738927,
+              18.987409
+            ],
+            [
+              75.737926,
+              18.986473
+            ],
+            [
+              75.73771,
+              18.987186
+            ],
+            [
+              75.737237,
+              18.987115
+            ],
+            [
+              75.737176,
+              18.987346
+            ],
+            [
+              75.735927,
+              18.987154
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 25,
+        "ward_name_en": "WARD NO 25",
+        "ward_name_mr": "प्रभाग २५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Beed Municipal Council",
+        "parent_municipality_local": "Beed Municipal Council",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.7122,
+        "perimeter_km": 7.4132,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802835",
+        "sbm_ward_code": "25",
+        "name": "Ward25",
+        "parent_municipality_mr": "Beed Municipal Council",
+        "district_mr": "बीड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.762169,
+              18.973151
+            ],
+            [
+              75.76262,
+              18.972964
+            ],
+            [
+              75.762691,
+              18.972884
+            ],
+            [
+              75.762791,
+              18.972661
+            ],
+            [
+              75.762857,
+              18.972426
+            ],
+            [
+              75.762234,
+              18.969566
+            ],
+            [
+              75.763122,
+              18.968116
+            ],
+            [
+              75.763691,
+              18.967831
+            ],
+            [
+              75.763954,
+              18.967056
+            ],
+            [
+              75.764672,
+              18.966787
+            ],
+            [
+              75.765127,
+              18.968414
+            ],
+            [
+              75.774408,
+              18.96842
+            ],
+            [
+              75.773894,
+              18.971458
+            ],
+            [
+              75.772498,
+              18.974848
+            ],
+            [
+              75.772276,
+              18.976982
+            ],
+            [
+              75.779528,
+              18.976716
+            ],
+            [
+              75.779736,
+              18.980376
+            ],
+            [
+              75.775868,
+              18.980946
+            ],
+            [
+              75.774954,
+              18.980852
+            ],
+            [
+              75.76808,
+              18.977925
+            ],
+            [
+              75.767916,
+              18.978162
+            ],
+            [
+              75.767437,
+              18.97841
+            ],
+            [
+              75.766807,
+              18.978483
+            ],
+            [
+              75.765606,
+              18.978408
+            ],
+            [
+              75.765739,
+              18.978086
+            ],
+            [
+              75.76497,
+              18.978201
+            ],
+            [
+              75.764839,
+              18.978382
+            ],
+            [
+              75.764534,
+              18.978411
+            ],
+            [
+              75.764441,
+              18.978953
+            ],
+            [
+              75.761163,
+              18.979263
+            ],
+            [
+              75.761124,
+              18.978543
+            ],
+            [
+              75.761695,
+              18.977548
+            ],
+            [
+              75.761495,
+              18.975566
+            ],
+            [
+              75.75973,
+              18.972624
+            ],
+            [
+              75.762169,
+              18.973151
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

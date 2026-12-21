@@ -1,0 +1,740 @@
+{
+  "type": "FeatureCollection",
+  "name": "Ghugus Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Amrai Ward",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ghugus",
+        "parent_municipality_local": "Ghugus",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 3.3881,
+        "perimeter_km": 8.3835,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900751",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Ghugus",
+        "district_mr": "चंद्रपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.115079,
+              19.935015
+            ],
+            [
+              79.109207,
+              19.935159
+            ],
+            [
+              79.108529,
+              19.936617
+            ],
+            [
+              79.107191,
+              19.935832
+            ],
+            [
+              79.099264,
+              19.937035
+            ],
+            [
+              79.090799,
+              19.937092
+            ],
+            [
+              79.089918,
+              19.932126
+            ],
+            [
+              79.090208,
+              19.929733
+            ],
+            [
+              79.090534,
+              19.925331
+            ],
+            [
+              79.090799,
+              19.92401
+            ],
+            [
+              79.091284,
+              19.922133
+            ],
+            [
+              79.091687,
+              19.920122
+            ],
+            [
+              79.092251,
+              19.918889
+            ],
+            [
+              79.09311,
+              19.917546
+            ],
+            [
+              79.094824,
+              19.917135
+            ],
+            [
+              79.096262,
+              19.91799
+            ],
+            [
+              79.097161,
+              19.92097
+            ],
+            [
+              79.098616,
+              19.921948
+            ],
+            [
+              79.10145,
+              19.923903
+            ],
+            [
+              79.104453,
+              19.925786
+            ],
+            [
+              79.105326,
+              19.926781
+            ],
+            [
+              79.106624,
+              19.9273
+            ],
+            [
+              79.109969,
+              19.929689
+            ],
+            [
+              79.115367,
+              19.930127
+            ],
+            [
+              79.115079,
+              19.935015
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Shriram Ward",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ghugus",
+        "parent_municipality_local": "Ghugus",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 2.9189,
+        "perimeter_km": 7.3462,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900751",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Ghugus",
+        "district_mr": "चंद्रपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.092669,
+              19.950947
+            ],
+            [
+              79.090722,
+              19.948223
+            ],
+            [
+              79.090862,
+              19.945617
+            ],
+            [
+              79.091148,
+              19.943033
+            ],
+            [
+              79.09117,
+              19.940696
+            ],
+            [
+              79.090751,
+              19.937358
+            ],
+            [
+              79.09927,
+              19.937279
+            ],
+            [
+              79.106957,
+              19.936139
+            ],
+            [
+              79.108607,
+              19.937041
+            ],
+            [
+              79.110077,
+              19.936953
+            ],
+            [
+              79.110374,
+              19.937717
+            ],
+            [
+              79.110561,
+              19.940132
+            ],
+            [
+              79.110856,
+              19.9423
+            ],
+            [
+              79.110654,
+              19.942993
+            ],
+            [
+              79.107892,
+              19.943261
+            ],
+            [
+              79.105611,
+              19.944162
+            ],
+            [
+              79.104378,
+              19.945419
+            ],
+            [
+              79.104086,
+              19.95403
+            ],
+            [
+              79.103028,
+              19.953871
+            ],
+            [
+              79.100542,
+              19.9535
+            ],
+            [
+              79.099174,
+              19.954493
+            ],
+            [
+              79.092669,
+              19.950947
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Athavadi Bajar Ward",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ghugus",
+        "parent_municipality_local": "Ghugus",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.8908,
+        "perimeter_km": 6.3555,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900751",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Ghugus",
+        "district_mr": "चंद्रपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.117924,
+              19.926939
+            ],
+            [
+              79.121716,
+              19.927493
+            ],
+            [
+              79.122462,
+              19.928723
+            ],
+            [
+              79.123016,
+              19.930681
+            ],
+            [
+              79.122503,
+              19.932006
+            ],
+            [
+              79.125361,
+              19.932858
+            ],
+            [
+              79.127967,
+              19.934224
+            ],
+            [
+              79.129614,
+              19.935746
+            ],
+            [
+              79.131489,
+              19.938448
+            ],
+            [
+              79.131671,
+              19.940394
+            ],
+            [
+              79.129931,
+              19.94076
+            ],
+            [
+              79.116751,
+              19.941807
+            ],
+            [
+              79.116167,
+              19.937456
+            ],
+            [
+              79.11533,
+              19.937494
+            ],
+            [
+              79.115066,
+              19.937447
+            ],
+            [
+              79.114178,
+              19.93721
+            ],
+            [
+              79.114056,
+              19.937211
+            ],
+            [
+              79.113119,
+              19.937165
+            ],
+            [
+              79.112512,
+              19.936317
+            ],
+            [
+              79.115379,
+              19.935191
+            ],
+            [
+              79.115554,
+              19.927719
+            ],
+            [
+              79.115513,
+              19.927172
+            ],
+            [
+              79.115695,
+              19.926904
+            ],
+            [
+              79.117924,
+              19.926939
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Indira Nagar Ward",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ghugus",
+        "parent_municipality_local": "Ghugus",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.0565,
+        "perimeter_km": 6.7523,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900751",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Ghugus",
+        "district_mr": "चंद्रपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.104416,
+              19.953773
+            ],
+            [
+              79.104501,
+              19.948118
+            ],
+            [
+              79.104711,
+              19.945339
+            ],
+            [
+              79.106518,
+              19.94417
+            ],
+            [
+              79.107862,
+              19.94346
+            ],
+            [
+              79.109841,
+              19.943362
+            ],
+            [
+              79.110964,
+              19.94329
+            ],
+            [
+              79.111262,
+              19.942231
+            ],
+            [
+              79.110885,
+              19.940432
+            ],
+            [
+              79.110619,
+              19.937549
+            ],
+            [
+              79.110309,
+              19.936642
+            ],
+            [
+              79.108798,
+              19.936785
+            ],
+            [
+              79.109345,
+              19.935571
+            ],
+            [
+              79.114517,
+              19.935275
+            ],
+            [
+              79.112269,
+              19.93623
+            ],
+            [
+              79.112953,
+              19.937484
+            ],
+            [
+              79.114854,
+              19.93776
+            ],
+            [
+              79.11595,
+              19.93783
+            ],
+            [
+              79.116495,
+              19.941959
+            ],
+            [
+              79.117408,
+              19.942355
+            ],
+            [
+              79.118142,
+              19.945292
+            ],
+            [
+              79.114435,
+              19.945656
+            ],
+            [
+              79.111265,
+              19.946136
+            ],
+            [
+              79.109603,
+              19.946955
+            ],
+            [
+              79.10785,
+              19.948547
+            ],
+            [
+              79.105664,
+              19.952933
+            ],
+            [
+              79.104416,
+              19.953773
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Ram Nagar Ward",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ghugus",
+        "parent_municipality_local": "Ghugus",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.3581,
+        "perimeter_km": 5.5438,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900751",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Ghugus",
+        "district_mr": "चंद्रपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.099573,
+              19.954894
+            ],
+            [
+              79.100708,
+              19.954045
+            ],
+            [
+              79.102196,
+              19.954399
+            ],
+            [
+              79.102865,
+              19.954669
+            ],
+            [
+              79.104308,
+              19.954382
+            ],
+            [
+              79.105833,
+              19.953318
+            ],
+            [
+              79.107006,
+              19.95095
+            ],
+            [
+              79.107992,
+              19.94899
+            ],
+            [
+              79.109585,
+              19.947445
+            ],
+            [
+              79.110854,
+              19.946793
+            ],
+            [
+              79.11358,
+              19.946205
+            ],
+            [
+              79.118436,
+              19.945564
+            ],
+            [
+              79.120713,
+              19.951393
+            ],
+            [
+              79.117998,
+              19.954015
+            ],
+            [
+              79.11432,
+              19.954976
+            ],
+            [
+              79.110522,
+              19.955323
+            ],
+            [
+              79.107227,
+              19.956096
+            ],
+            [
+              79.1045,
+              19.956047
+            ],
+            [
+              79.102782,
+              19.956136
+            ],
+            [
+              79.099573,
+              19.954894
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Chemical Ward",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ghugus",
+        "parent_municipality_local": "Ghugus",
+        "district": "Chandrapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.0886,
+        "perimeter_km": 4.2923,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900751",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Ghugus",
+        "district_mr": "चंद्रपूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.121166,
+              19.951021
+            ],
+            [
+              79.117715,
+              19.942056
+            ],
+            [
+              79.124917,
+              19.941738
+            ],
+            [
+              79.130724,
+              19.941047
+            ],
+            [
+              79.131681,
+              19.940861
+            ],
+            [
+              79.131674,
+              19.942302
+            ],
+            [
+              79.131349,
+              19.943783
+            ],
+            [
+              79.130771,
+              19.945486
+            ],
+            [
+              79.12986,
+              19.946993
+            ],
+            [
+              79.127921,
+              19.948721
+            ],
+            [
+              79.125753,
+              19.949937
+            ],
+            [
+              79.123773,
+              19.950902
+            ],
+            [
+              79.121166,
+              19.951021
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

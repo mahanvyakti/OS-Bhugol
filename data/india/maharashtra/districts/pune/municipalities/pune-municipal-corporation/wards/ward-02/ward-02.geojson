@@ -22,7 +22,8 @@
         "added_by": "mahanvyakti",
         "source_url": "https://data.opencity.in/dataset/pune-wards-info/resource/2badcc86-489c-4b7e-b7dd-a273ef01b798",
         "created_date": "2025-11-02",
-        "data_year": 2025
+        "data_year": 2025,
+        "name": "Ward02"
       },
       "geometry": {
         "type": "Polygon",

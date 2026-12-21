@@ -1,0 +1,50 @@
+{
+  "name": "South Dum Dum Municipality",
+  "name_local": "South Dum Dum",
+  "type": "municipal_council",
+  "parent": {
+    "district": "South Dum Dum",
+    "state": "West Bengal",
+    "country": "India"
+  },
+  "location": {
+    "lat": 22.62288,
+    "lng": 88.40549
+  },
+  "units": {
+    "wards": 35
+  },
+  "sources": [
+    {
+      "title": "West Bengal AMRUT GIS Official Municipal Wards",
+      "type": "official_gis_archive",
+      "url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+      "accessed": "2026-12-22",
+      "department": "Urban Development & Municipal Affairs Dept., Govt. of West Bengal"
+    }
+  ],
+  "data_files": {
+    "wards": {
+      "geojson": "wards/wards.geojson"
+    }
+  },
+  "contributors": [
+    "@mahanvyakti",
+    "BhugolForge"
+  ],
+  "created": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "ulb_code": "250144",
+  "quality_metrics": {
+    "wards": {
+      "ward_count": 35,
+      "area_sq_km": 14.6447,
+      "overlap_ratio_pct": 0.0048,
+      "invalid_geometries": 0,
+      "ward_system": "electoral",
+      "data_year": 2021
+    }
+  },
+  "notes": "Official geographic ward & municipal boundary data for South Dum Dum Municipality, topology-validated for OS-Bhugol.",
+  "known_issues": []
+}

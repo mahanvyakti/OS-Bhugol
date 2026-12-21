@@ -1,0 +1,1150 @@
+{
+  "type": "FeatureCollection",
+  "name": "Municipal Council Loha Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Prabhag No. 01 Sayal Road Area",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Loha",
+        "parent_municipality_local": "Municipal Council Loha",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.5884,
+        "perimeter_km": 4.8133,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802744",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Municipal Council Loha",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.115774,
+              18.961717
+            ],
+            [
+              77.124025,
+              18.955014
+            ],
+            [
+              77.1218,
+              18.952497
+            ],
+            [
+              77.124152,
+              18.952437
+            ],
+            [
+              77.124596,
+              18.95121
+            ],
+            [
+              77.125842,
+              18.95132
+            ],
+            [
+              77.126372,
+              18.951842
+            ],
+            [
+              77.126559,
+              18.95296
+            ],
+            [
+              77.126619,
+              18.953986
+            ],
+            [
+              77.126921,
+              18.955
+            ],
+            [
+              77.127138,
+              18.956111
+            ],
+            [
+              77.127314,
+              18.957196
+            ],
+            [
+              77.127584,
+              18.958032
+            ],
+            [
+              77.128132,
+              18.95857
+            ],
+            [
+              77.128771,
+              18.959229
+            ],
+            [
+              77.129283,
+              18.959827
+            ],
+            [
+              77.129765,
+              18.960273
+            ],
+            [
+              77.130045,
+              18.96066
+            ],
+            [
+              77.129786,
+              18.960973
+            ],
+            [
+              77.129141,
+              18.960652
+            ],
+            [
+              77.128657,
+              18.960358
+            ],
+            [
+              77.127413,
+              18.960124
+            ],
+            [
+              77.125964,
+              18.959903
+            ],
+            [
+              77.124706,
+              18.959672
+            ],
+            [
+              77.124123,
+              18.959619
+            ],
+            [
+              77.123602,
+              18.960377
+            ],
+            [
+              77.12238,
+              18.960343
+            ],
+            [
+              77.121365,
+              18.960265
+            ],
+            [
+              77.120279,
+              18.960433
+            ],
+            [
+              77.115774,
+              18.961717
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Kalapeth Shivkalyan Nagar Area",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Loha",
+        "parent_municipality_local": "Municipal Council Loha",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3983,
+        "perimeter_km": 4.0558,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802744",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Municipal Council Loha",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.119387,
+              18.949929
+            ],
+            [
+              77.117541,
+              18.947895
+            ],
+            [
+              77.115473,
+              18.945685
+            ],
+            [
+              77.114811,
+              18.944944
+            ],
+            [
+              77.11574,
+              18.944819
+            ],
+            [
+              77.11636,
+              18.944642
+            ],
+            [
+              77.117747,
+              18.944254
+            ],
+            [
+              77.119234,
+              18.943704
+            ],
+            [
+              77.119545,
+              18.943588
+            ],
+            [
+              77.120298,
+              18.943282
+            ],
+            [
+              77.121025,
+              18.943023
+            ],
+            [
+              77.121803,
+              18.942883
+            ],
+            [
+              77.122276,
+              18.942705
+            ],
+            [
+              77.122697,
+              18.942446
+            ],
+            [
+              77.122986,
+              18.942696
+            ],
+            [
+              77.123141,
+              18.943044
+            ],
+            [
+              77.120013,
+              18.944462
+            ],
+            [
+              77.120724,
+              18.946204
+            ],
+            [
+              77.119861,
+              18.948127
+            ],
+            [
+              77.120208,
+              18.949197
+            ],
+            [
+              77.124769,
+              18.949217
+            ],
+            [
+              77.124437,
+              18.951119
+            ],
+            [
+              77.123995,
+              18.952285
+            ],
+            [
+              77.121832,
+              18.952374
+            ],
+            [
+              77.119387,
+              18.949929
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Ward 3 Abmedkar Nagar Bus Stand Area",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Loha",
+        "parent_municipality_local": "Municipal Council Loha",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.4788,
+        "perimeter_km": 5.2699,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802744",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Municipal Council Loha",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.119783,
+              18.953239
+            ],
+            [
+              77.119909,
+              18.952852
+            ],
+            [
+              77.119648,
+              18.952032
+            ],
+            [
+              77.116114,
+              18.949063
+            ],
+            [
+              77.115652,
+              18.949699
+            ],
+            [
+              77.114727,
+              18.949322
+            ],
+            [
+              77.114442,
+              18.948063
+            ],
+            [
+              77.112477,
+              18.947812
+            ],
+            [
+              77.11269,
+              18.94762
+            ],
+            [
+              77.113001,
+              18.947256
+            ],
+            [
+              77.112787,
+              18.946032
+            ],
+            [
+              77.112858,
+              18.945709
+            ],
+            [
+              77.11295,
+              18.945513
+            ],
+            [
+              77.1132,
+              18.945377
+            ],
+            [
+              77.113499,
+              18.945243
+            ],
+            [
+              77.113858,
+              18.94509
+            ],
+            [
+              77.114292,
+              18.944911
+            ],
+            [
+              77.119282,
+              18.950219
+            ],
+            [
+              77.12365,
+              18.954785
+            ],
+            [
+              77.115522,
+              18.961673
+            ],
+            [
+              77.119783,
+              18.953239
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Indira Nagar Area",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Loha",
+        "parent_municipality_local": "Municipal Council Loha",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.317,
+        "perimeter_km": 2.5337,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802744",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Municipal Council Loha",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.114186,
+              18.944827
+            ],
+            [
+              77.11345,
+              18.945076
+            ],
+            [
+              77.112807,
+              18.945457
+            ],
+            [
+              77.112351,
+              18.946501
+            ],
+            [
+              77.112357,
+              18.947852
+            ],
+            [
+              77.112026,
+              18.949019
+            ],
+            [
+              77.109962,
+              18.94913
+            ],
+            [
+              77.109415,
+              18.949786
+            ],
+            [
+              77.106397,
+              18.949312
+            ],
+            [
+              77.105756,
+              18.947433
+            ],
+            [
+              77.106448,
+              18.946506
+            ],
+            [
+              77.107494,
+              18.945932
+            ],
+            [
+              77.107828,
+              18.945727
+            ],
+            [
+              77.108787,
+              18.945505
+            ],
+            [
+              77.109656,
+              18.94532
+            ],
+            [
+              77.110756,
+              18.94504
+            ],
+            [
+              77.111187,
+              18.94476
+            ],
+            [
+              77.111792,
+              18.944213
+            ],
+            [
+              77.112445,
+              18.943653
+            ],
+            [
+              77.11278,
+              18.943386
+            ],
+            [
+              77.114186,
+              18.944827
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Talathi Cly Shishak Cly",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Loha",
+        "parent_municipality_local": "Municipal Council Loha",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3112,
+        "perimeter_km": 2.3958,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802744",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Municipal Council Loha",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.112601,
+              18.943345
+            ],
+            [
+              77.110963,
+              18.944717
+            ],
+            [
+              77.108045,
+              18.945608
+            ],
+            [
+              77.106675,
+              18.946388
+            ],
+            [
+              77.10594,
+              18.944909
+            ],
+            [
+              77.10703,
+              18.942643
+            ],
+            [
+              77.10695,
+              18.941683
+            ],
+            [
+              77.107152,
+              18.941057
+            ],
+            [
+              77.106743,
+              18.939659
+            ],
+            [
+              77.106966,
+              18.939149
+            ],
+            [
+              77.107024,
+              18.938856
+            ],
+            [
+              77.108277,
+              18.939533
+            ],
+            [
+              77.110126,
+              18.940551
+            ],
+            [
+              77.111216,
+              18.941547
+            ],
+            [
+              77.11218,
+              18.942607
+            ],
+            [
+              77.112601,
+              18.943345
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Deual Galli Shriram Nagar Area",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Loha",
+        "parent_municipality_local": "Municipal Council Loha",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2647,
+        "perimeter_km": 4.0933,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802744",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Municipal Council Loha",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.114629,
+              18.944834
+            ],
+            [
+              77.112891,
+              18.943037
+            ],
+            [
+              77.112123,
+              18.94221
+            ],
+            [
+              77.111254,
+              18.941373
+            ],
+            [
+              77.110522,
+              18.940456
+            ],
+            [
+              77.108815,
+              18.939583
+            ],
+            [
+              77.107784,
+              18.938822
+            ],
+            [
+              77.105328,
+              18.937657
+            ],
+            [
+              77.104399,
+              18.93694
+            ],
+            [
+              77.106384,
+              18.935809
+            ],
+            [
+              77.107449,
+              18.936604
+            ],
+            [
+              77.107769,
+              18.937747
+            ],
+            [
+              77.112469,
+              18.941487
+            ],
+            [
+              77.113588,
+              18.94161
+            ],
+            [
+              77.114335,
+              18.942232
+            ],
+            [
+              77.115039,
+              18.942079
+            ],
+            [
+              77.115516,
+              18.942849
+            ],
+            [
+              77.11572,
+              18.942896
+            ],
+            [
+              77.115923,
+              18.942811
+            ],
+            [
+              77.116189,
+              18.942624
+            ],
+            [
+              77.116308,
+              18.942253
+            ],
+            [
+              77.116751,
+              18.942191
+            ],
+            [
+              77.117238,
+              18.94203
+            ],
+            [
+              77.117976,
+              18.941833
+            ],
+            [
+              77.118554,
+              18.94162
+            ],
+            [
+              77.118722,
+              18.941902
+            ],
+            [
+              77.118803,
+              18.942126
+            ],
+            [
+              77.11849,
+              18.942534
+            ],
+            [
+              77.11857,
+              18.942805
+            ],
+            [
+              77.118814,
+              18.943147
+            ],
+            [
+              77.118974,
+              18.943437
+            ],
+            [
+              77.11909,
+              18.943623
+            ],
+            [
+              77.119107,
+              18.943731
+            ],
+            [
+              77.118161,
+              18.944011
+            ],
+            [
+              77.117291,
+              18.944261
+            ],
+            [
+              77.11652,
+              18.94449
+            ],
+            [
+              77.114629,
+              18.944834
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Old Loha Area",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Loha",
+        "parent_municipality_local": "Municipal Council Loha",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1158,
+        "perimeter_km": 1.878,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802744",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Municipal Council Loha",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.119165,
+              18.943626
+            ],
+            [
+              77.118581,
+              18.942556
+            ],
+            [
+              77.118862,
+              18.942102
+            ],
+            [
+              77.118614,
+              18.941604
+            ],
+            [
+              77.118649,
+              18.941547
+            ],
+            [
+              77.119158,
+              18.942298
+            ],
+            [
+              77.119258,
+              18.942332
+            ],
+            [
+              77.120577,
+              18.94192
+            ],
+            [
+              77.120574,
+              18.941773
+            ],
+            [
+              77.120159,
+              18.939855
+            ],
+            [
+              77.120915,
+              18.938589
+            ],
+            [
+              77.12116,
+              18.938585
+            ],
+            [
+              77.121275,
+              18.939139
+            ],
+            [
+              77.122408,
+              18.939051
+            ],
+            [
+              77.122378,
+              18.93973
+            ],
+            [
+              77.122316,
+              18.94032
+            ],
+            [
+              77.122283,
+              18.940993
+            ],
+            [
+              77.122384,
+              18.941676
+            ],
+            [
+              77.122479,
+              18.942372
+            ],
+            [
+              77.122472,
+              18.942578
+            ],
+            [
+              77.119165,
+              18.943626
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Old Loha Benal Tanda Atra",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Loha",
+        "parent_municipality_local": "Municipal Council Loha",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0896,
+        "perimeter_km": 1.5759,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802744",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Municipal Council Loha",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.12242,
+              18.94142
+            ],
+            [
+              77.122398,
+              18.940637
+            ],
+            [
+              77.122436,
+              18.940071
+            ],
+            [
+              77.122481,
+              18.93969
+            ],
+            [
+              77.122512,
+              18.939249
+            ],
+            [
+              77.122468,
+              18.938997
+            ],
+            [
+              77.122069,
+              18.939011
+            ],
+            [
+              77.121708,
+              18.939056
+            ],
+            [
+              77.121437,
+              18.939091
+            ],
+            [
+              77.121356,
+              18.939083
+            ],
+            [
+              77.121295,
+              18.938842
+            ],
+            [
+              77.121279,
+              18.93869
+            ],
+            [
+              77.121263,
+              18.938599
+            ],
+            [
+              77.121405,
+              18.938571
+            ],
+            [
+              77.121603,
+              18.938562
+            ],
+            [
+              77.121777,
+              18.938574
+            ],
+            [
+              77.121988,
+              18.938541
+            ],
+            [
+              77.12222,
+              18.938496
+            ],
+            [
+              77.122455,
+              18.938471
+            ],
+            [
+              77.122664,
+              18.938499
+            ],
+            [
+              77.122847,
+              18.938558
+            ],
+            [
+              77.123013,
+              18.938627
+            ],
+            [
+              77.123246,
+              18.938762
+            ],
+            [
+              77.123584,
+              18.938904
+            ],
+            [
+              77.123875,
+              18.939028
+            ],
+            [
+              77.124115,
+              18.939178
+            ],
+            [
+              77.124384,
+              18.939291
+            ],
+            [
+              77.124575,
+              18.939438
+            ],
+            [
+              77.124609,
+              18.939642
+            ],
+            [
+              77.124525,
+              18.939974
+            ],
+            [
+              77.124436,
+              18.940356
+            ],
+            [
+              77.124315,
+              18.940727
+            ],
+            [
+              77.124362,
+              18.940963
+            ],
+            [
+              77.12432,
+              18.94128
+            ],
+            [
+              77.124371,
+              18.941494
+            ],
+            [
+              77.1243,
+              18.941805
+            ],
+            [
+              77.124256,
+              18.942136
+            ],
+            [
+              77.124246,
+              18.942371
+            ],
+            [
+              77.12419,
+              18.942585
+            ],
+            [
+              77.124092,
+              18.942689
+            ],
+            [
+              77.123785,
+              18.943009
+            ],
+            [
+              77.123721,
+              18.942599
+            ],
+            [
+              77.123528,
+              18.942207
+            ],
+            [
+              77.1226,
+              18.942635
+            ],
+            [
+              77.12242,
+              18.94142
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

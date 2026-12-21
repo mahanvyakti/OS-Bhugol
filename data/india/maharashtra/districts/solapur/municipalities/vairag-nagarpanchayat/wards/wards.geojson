@@ -1,0 +1,1095 @@
+{
+  "type": "FeatureCollection",
+  "name": "Vairag Nagarpanchayat Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "WARD NO 1",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Vairag Nagarpanchayat",
+        "parent_municipality_local": "Vairag Nagarpanchayat",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 6.8967,
+        "perimeter_km": 10.9754,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900860",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Vairag Nagarpanchayat",
+        "district_mr": "सोलापूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.779216,
+              18.044452
+            ],
+            [
+              75.78475,
+              18.04189
+            ],
+            [
+              75.787405,
+              18.040954
+            ],
+            [
+              75.792053,
+              18.039484
+            ],
+            [
+              75.793709,
+              18.038569
+            ],
+            [
+              75.796772,
+              18.036607
+            ],
+            [
+              75.799507,
+              18.035971
+            ],
+            [
+              75.800446,
+              18.036841
+            ],
+            [
+              75.803156,
+              18.037989
+            ],
+            [
+              75.806119,
+              18.038096
+            ],
+            [
+              75.808704,
+              18.037291
+            ],
+            [
+              75.809876,
+              18.037409
+            ],
+            [
+              75.808094,
+              18.044117
+            ],
+            [
+              75.807267,
+              18.046561
+            ],
+            [
+              75.807159,
+              18.049498
+            ],
+            [
+              75.806309,
+              18.050454
+            ],
+            [
+              75.805307,
+              18.051488
+            ],
+            [
+              75.802233,
+              18.054364
+            ],
+            [
+              75.800757,
+              18.056802
+            ],
+            [
+              75.800957,
+              18.057409
+            ],
+            [
+              75.801698,
+              18.056851
+            ],
+            [
+              75.801833,
+              18.057149
+            ],
+            [
+              75.801085,
+              18.058703
+            ],
+            [
+              75.800318,
+              18.058908
+            ],
+            [
+              75.794506,
+              18.066828
+            ],
+            [
+              75.790332,
+              18.064467
+            ],
+            [
+              75.786496,
+              18.061103
+            ],
+            [
+              75.780132,
+              18.059726
+            ],
+            [
+              75.779937,
+              18.056143
+            ],
+            [
+              75.779216,
+              18.044452
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "WARD NO 2",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Vairag Nagarpanchayat",
+        "parent_municipality_local": "Vairag Nagarpanchayat",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.6026,
+        "perimeter_km": 3.6198,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900860",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Vairag Nagarpanchayat",
+        "district_mr": "सोलापूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.802058,
+              18.06242
+            ],
+            [
+              75.802896,
+              18.062511
+            ],
+            [
+              75.804174,
+              18.064326
+            ],
+            [
+              75.804687,
+              18.065234
+            ],
+            [
+              75.800937,
+              18.066044
+            ],
+            [
+              75.799747,
+              18.071475
+            ],
+            [
+              75.797732,
+              18.069742
+            ],
+            [
+              75.794571,
+              18.067132
+            ],
+            [
+              75.799973,
+              18.059643
+            ],
+            [
+              75.80089,
+              18.059761
+            ],
+            [
+              75.802058,
+              18.06242
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "WARD NO 3",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Vairag Nagarpanchayat",
+        "parent_municipality_local": "Vairag Nagarpanchayat",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 5.1528,
+        "perimeter_km": 10.3155,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900860",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Vairag Nagarpanchayat",
+        "district_mr": "सोलापूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.80061,
+              18.06846
+            ],
+            [
+              75.801105,
+              18.066111
+            ],
+            [
+              75.804864,
+              18.065292
+            ],
+            [
+              75.803026,
+              18.062456
+            ],
+            [
+              75.802128,
+              18.06235
+            ],
+            [
+              75.800986,
+              18.059678
+            ],
+            [
+              75.80285,
+              18.05899
+            ],
+            [
+              75.804036,
+              18.058895
+            ],
+            [
+              75.804466,
+              18.061967
+            ],
+            [
+              75.807041,
+              18.062499
+            ],
+            [
+              75.807748,
+              18.06207
+            ],
+            [
+              75.808345,
+              18.061814
+            ],
+            [
+              75.808696,
+              18.061639
+            ],
+            [
+              75.809288,
+              18.061344
+            ],
+            [
+              75.81039,
+              18.061003
+            ],
+            [
+              75.811581,
+              18.062425
+            ],
+            [
+              75.812548,
+              18.062482
+            ],
+            [
+              75.813715,
+              18.063041
+            ],
+            [
+              75.814091,
+              18.063209
+            ],
+            [
+              75.814485,
+              18.063323
+            ],
+            [
+              75.816932,
+              18.063192
+            ],
+            [
+              75.817486,
+              18.064515
+            ],
+            [
+              75.820093,
+              18.067187
+            ],
+            [
+              75.823504,
+              18.068487
+            ],
+            [
+              75.820459,
+              18.086261
+            ],
+            [
+              75.814905,
+              18.086293
+            ],
+            [
+              75.805135,
+              18.086128
+            ],
+            [
+              75.804477,
+              18.076424
+            ],
+            [
+              75.801435,
+              18.073107
+            ],
+            [
+              75.799951,
+              18.071621
+            ],
+            [
+              75.80061,
+              18.06846
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "WARD No. 02",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Vairag Nagarpanchayat",
+        "parent_municipality_local": "Vairag Nagarpanchayat",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0721,
+        "perimeter_km": 1.3107,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900860",
+        "sbm_ward_code": "2",
+        "name": "Ward04",
+        "parent_municipality_mr": "Vairag Nagarpanchayat",
+        "district_mr": "सोलापूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.803305,
+              18.062945
+            ],
+            [
+              75.803402,
+              18.063099
+            ],
+            [
+              75.803639,
+              18.063514
+            ],
+            [
+              75.804262,
+              18.064454
+            ],
+            [
+              75.804503,
+              18.064773
+            ],
+            [
+              75.804767,
+              18.065154
+            ],
+            [
+              75.804481,
+              18.065234
+            ],
+            [
+              75.804287,
+              18.065253
+            ],
+            [
+              75.804104,
+              18.065122
+            ],
+            [
+              75.803982,
+              18.065105
+            ],
+            [
+              75.803313,
+              18.065188
+            ],
+            [
+              75.80312,
+              18.065358
+            ],
+            [
+              75.80298,
+              18.065649
+            ],
+            [
+              75.802831,
+              18.065676
+            ],
+            [
+              75.801812,
+              18.065852
+            ],
+            [
+              75.801194,
+              18.066068
+            ],
+            [
+              75.80085,
+              18.066206
+            ],
+            [
+              75.800929,
+              18.065819
+            ],
+            [
+              75.80113,
+              18.065321
+            ],
+            [
+              75.801144,
+              18.065126
+            ],
+            [
+              75.801212,
+              18.064929
+            ],
+            [
+              75.801375,
+              18.06466
+            ],
+            [
+              75.801463,
+              18.064487
+            ],
+            [
+              75.801613,
+              18.064334
+            ],
+            [
+              75.801949,
+              18.064132
+            ],
+            [
+              75.802068,
+              18.064118
+            ],
+            [
+              75.802116,
+              18.064185
+            ],
+            [
+              75.8022,
+              18.064128
+            ],
+            [
+              75.802446,
+              18.063667
+            ],
+            [
+              75.802516,
+              18.063511
+            ],
+            [
+              75.802537,
+              18.063378
+            ],
+            [
+              75.802576,
+              18.063188
+            ],
+            [
+              75.802481,
+              18.063121
+            ],
+            [
+              75.802474,
+              18.062897
+            ],
+            [
+              75.802677,
+              18.06267
+            ],
+            [
+              75.802853,
+              18.06266
+            ],
+            [
+              75.802985,
+              18.062662
+            ],
+            [
+              75.803122,
+              18.062768
+            ],
+            [
+              75.803305,
+              18.062945
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "WARD NO 4",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Vairag Nagarpanchayat",
+        "parent_municipality_local": "Vairag Nagarpanchayat",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 2.231,
+        "perimeter_km": 6.851,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900860",
+        "sbm_ward_code": "4",
+        "name": "Ward05",
+        "parent_municipality_mr": "Vairag Nagarpanchayat",
+        "district_mr": "सोलापूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.806991,
+              18.062366
+            ],
+            [
+              75.804619,
+              18.061882
+            ],
+            [
+              75.804078,
+              18.05851
+            ],
+            [
+              75.803932,
+              18.057826
+            ],
+            [
+              75.804929,
+              18.057818
+            ],
+            [
+              75.80645,
+              18.057245
+            ],
+            [
+              75.8071,
+              18.056196
+            ],
+            [
+              75.809111,
+              18.055879
+            ],
+            [
+              75.815252,
+              18.053943
+            ],
+            [
+              75.817517,
+              18.053514
+            ],
+            [
+              75.819247,
+              18.053551
+            ],
+            [
+              75.822278,
+              18.053728
+            ],
+            [
+              75.824,
+              18.05414
+            ],
+            [
+              75.825285,
+              18.054617
+            ],
+            [
+              75.826156,
+              18.060596
+            ],
+            [
+              75.82476,
+              18.062541
+            ],
+            [
+              75.82406,
+              18.064193
+            ],
+            [
+              75.823763,
+              18.066937
+            ],
+            [
+              75.823523,
+              18.068381
+            ],
+            [
+              75.820146,
+              18.067076
+            ],
+            [
+              75.817615,
+              18.064547
+            ],
+            [
+              75.817,
+              18.063033
+            ],
+            [
+              75.814467,
+              18.063241
+            ],
+            [
+              75.812663,
+              18.062425
+            ],
+            [
+              75.8117,
+              18.062318
+            ],
+            [
+              75.810405,
+              18.060847
+            ],
+            [
+              75.809308,
+              18.061198
+            ],
+            [
+              75.806991,
+              18.062366
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "WARD NO 6",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Vairag Nagarpanchayat",
+        "parent_municipality_local": "Vairag Nagarpanchayat",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0754,
+        "perimeter_km": 2.146,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900860",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Vairag Nagarpanchayat",
+        "district_mr": "सोलापूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.799944,
+              18.059585
+            ],
+            [
+              75.800423,
+              18.058937
+            ],
+            [
+              75.801183,
+              18.058741
+            ],
+            [
+              75.801399,
+              18.058208
+            ],
+            [
+              75.801931,
+              18.057149
+            ],
+            [
+              75.801708,
+              18.056764
+            ],
+            [
+              75.801029,
+              18.057266
+            ],
+            [
+              75.800828,
+              18.056839
+            ],
+            [
+              75.800926,
+              18.056753
+            ],
+            [
+              75.801142,
+              18.056874
+            ],
+            [
+              75.801968,
+              18.056481
+            ],
+            [
+              75.802184,
+              18.056877
+            ],
+            [
+              75.801774,
+              18.057802
+            ],
+            [
+              75.802115,
+              18.057842
+            ],
+            [
+              75.802113,
+              18.058066
+            ],
+            [
+              75.802778,
+              18.057863
+            ],
+            [
+              75.803057,
+              18.057558
+            ],
+            [
+              75.803358,
+              18.057362
+            ],
+            [
+              75.803421,
+              18.056592
+            ],
+            [
+              75.803817,
+              18.05662
+            ],
+            [
+              75.804603,
+              18.056333
+            ],
+            [
+              75.804687,
+              18.056843
+            ],
+            [
+              75.805013,
+              18.057581
+            ],
+            [
+              75.804979,
+              18.05776
+            ],
+            [
+              75.803824,
+              18.057749
+            ],
+            [
+              75.804031,
+              18.058802
+            ],
+            [
+              75.802854,
+              18.058908
+            ],
+            [
+              75.800844,
+              18.059666
+            ],
+            [
+              75.800482,
+              18.059627
+            ],
+            [
+              75.799944,
+              18.059585
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "WARD NO 5",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Vairag Nagarpanchayat",
+        "parent_municipality_local": "Vairag Nagarpanchayat",
+        "district": "Solapur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 2.138,
+        "perimeter_km": 8.1409,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900860",
+        "sbm_ward_code": "5",
+        "name": "Ward07",
+        "parent_municipality_mr": "Vairag Nagarpanchayat",
+        "district_mr": "सोलापूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.807285,
+              18.049589
+            ],
+            [
+              75.807423,
+              18.0465
+            ],
+            [
+              75.808215,
+              18.044116
+            ],
+            [
+              75.810009,
+              18.037369
+            ],
+            [
+              75.810661,
+              18.037432
+            ],
+            [
+              75.811516,
+              18.038737
+            ],
+            [
+              75.813094,
+              18.040535
+            ],
+            [
+              75.814922,
+              18.042639
+            ],
+            [
+              75.818596,
+              18.046782
+            ],
+            [
+              75.819555,
+              18.0483
+            ],
+            [
+              75.82275,
+              18.053457
+            ],
+            [
+              75.825213,
+              18.054257
+            ],
+            [
+              75.825233,
+              18.054508
+            ],
+            [
+              75.822371,
+              18.053643
+            ],
+            [
+              75.819834,
+              18.053521
+            ],
+            [
+              75.817773,
+              18.053487
+            ],
+            [
+              75.815954,
+              18.053729
+            ],
+            [
+              75.814834,
+              18.053914
+            ],
+            [
+              75.812472,
+              18.054601
+            ],
+            [
+              75.809349,
+              18.055571
+            ],
+            [
+              75.807161,
+              18.055997
+            ],
+            [
+              75.806808,
+              18.05629
+            ],
+            [
+              75.806394,
+              18.057068
+            ],
+            [
+              75.805116,
+              18.057635
+            ],
+            [
+              75.80473,
+              18.056769
+            ],
+            [
+              75.804686,
+              18.056252
+            ],
+            [
+              75.804216,
+              18.056363
+            ],
+            [
+              75.803704,
+              18.056555
+            ],
+            [
+              75.803337,
+              18.056489
+            ],
+            [
+              75.803253,
+              18.05735
+            ],
+            [
+              75.802988,
+              18.057464
+            ],
+            [
+              75.802769,
+              18.057776
+            ],
+            [
+              75.8022,
+              18.057969
+            ],
+            [
+              75.802188,
+              18.057782
+            ],
+            [
+              75.801883,
+              18.057738
+            ],
+            [
+              75.802288,
+              18.056918
+            ],
+            [
+              75.802004,
+              18.056393
+            ],
+            [
+              75.801155,
+              18.056807
+            ],
+            [
+              75.800972,
+              18.056718
+            ],
+            [
+              75.802424,
+              18.054401
+            ],
+            [
+              75.804425,
+              18.052542
+            ],
+            [
+              75.807285,
+              18.049589
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

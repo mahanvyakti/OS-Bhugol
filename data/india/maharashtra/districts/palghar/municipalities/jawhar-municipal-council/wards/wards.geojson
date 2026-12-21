@@ -1,0 +1,942 @@
+{
+  "type": "FeatureCollection",
+  "name": "Jawhar Municipal Council Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Ward 1",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Jawhar Municipal Council",
+        "parent_municipality_local": "Jawhar Municipal Council",
+        "district": "Palghar",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3675,
+        "perimeter_km": 2.9948,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802783",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Jawhar Municipal Council",
+        "district_mr": "पालघर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.232965,
+              19.924525
+            ],
+            [
+              73.231771,
+              19.923344
+            ],
+            [
+              73.23055,
+              19.922829
+            ],
+            [
+              73.228232,
+              19.920529
+            ],
+            [
+              73.227415,
+              19.920168
+            ],
+            [
+              73.227666,
+              19.919699
+            ],
+            [
+              73.228013,
+              19.919279
+            ],
+            [
+              73.227918,
+              19.918861
+            ],
+            [
+              73.227533,
+              19.918259
+            ],
+            [
+              73.227124,
+              19.917798
+            ],
+            [
+              73.226718,
+              19.917225
+            ],
+            [
+              73.226505,
+              19.916815
+            ],
+            [
+              73.226197,
+              19.916383
+            ],
+            [
+              73.225892,
+              19.915862
+            ],
+            [
+              73.225682,
+              19.915479
+            ],
+            [
+              73.226337,
+              19.915187
+            ],
+            [
+              73.227061,
+              19.915007
+            ],
+            [
+              73.228214,
+              19.915097
+            ],
+            [
+              73.2285,
+              19.915569
+            ],
+            [
+              73.229294,
+              19.916088
+            ],
+            [
+              73.229777,
+              19.916837
+            ],
+            [
+              73.23002,
+              19.916951
+            ],
+            [
+              73.230456,
+              19.916678
+            ],
+            [
+              73.23099,
+              19.916883
+            ],
+            [
+              73.231554,
+              19.917661
+            ],
+            [
+              73.231703,
+              19.918028
+            ],
+            [
+              73.231781,
+              19.918583
+            ],
+            [
+              73.231936,
+              19.919372
+            ],
+            [
+              73.232136,
+              19.919746
+            ],
+            [
+              73.232437,
+              19.920309
+            ],
+            [
+              73.232419,
+              19.920851
+            ],
+            [
+              73.232549,
+              19.921325
+            ],
+            [
+              73.232751,
+              19.921681
+            ],
+            [
+              73.233052,
+              19.921919
+            ],
+            [
+              73.23333,
+              19.922254
+            ],
+            [
+              73.233533,
+              19.922469
+            ],
+            [
+              73.233686,
+              19.922685
+            ],
+            [
+              73.23357,
+              19.923215
+            ],
+            [
+              73.233334,
+              19.924014
+            ],
+            [
+              73.232965,
+              19.924525
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Gorwadi02",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Jawhar Municipal Council",
+        "parent_municipality_local": "Jawhar Municipal Council",
+        "district": "Palghar",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2069,
+        "perimeter_km": 1.8713,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802783",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Jawhar Municipal Council",
+        "district_mr": "पालघर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.233098,
+              19.92169
+            ],
+            [
+              73.232662,
+              19.921032
+            ],
+            [
+              73.232136,
+              19.919022
+            ],
+            [
+              73.231599,
+              19.917517
+            ],
+            [
+              73.233262,
+              19.916062
+            ],
+            [
+              73.23491,
+              19.915788
+            ],
+            [
+              73.234992,
+              19.916633
+            ],
+            [
+              73.235076,
+              19.917073
+            ],
+            [
+              73.235327,
+              19.91795
+            ],
+            [
+              73.235581,
+              19.918767
+            ],
+            [
+              73.235873,
+              19.919942
+            ],
+            [
+              73.234701,
+              19.921656
+            ],
+            [
+              73.23437,
+              19.921963
+            ],
+            [
+              73.234087,
+              19.922203
+            ],
+            [
+              73.233858,
+              19.922618
+            ],
+            [
+              73.233098,
+              19.92169
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Yashawant Nagar 03",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Jawhar Municipal Council",
+        "parent_municipality_local": "Jawhar Municipal Council",
+        "district": "Palghar",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2407,
+        "perimeter_km": 2.3253,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802783",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Jawhar Municipal Council",
+        "district_mr": "पालघर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.230851,
+              19.916664
+            ],
+            [
+              73.229863,
+              19.916591
+            ],
+            [
+              73.227977,
+              19.914829
+            ],
+            [
+              73.226046,
+              19.915148
+            ],
+            [
+              73.226148,
+              19.914252
+            ],
+            [
+              73.227952,
+              19.91375
+            ],
+            [
+              73.228594,
+              19.913237
+            ],
+            [
+              73.22914,
+              19.912743
+            ],
+            [
+              73.230363,
+              19.912339
+            ],
+            [
+              73.231152,
+              19.913083
+            ],
+            [
+              73.232074,
+              19.913592
+            ],
+            [
+              73.232909,
+              19.913762
+            ],
+            [
+              73.233627,
+              19.914169
+            ],
+            [
+              73.234237,
+              19.91479
+            ],
+            [
+              73.234826,
+              19.915728
+            ],
+            [
+              73.233195,
+              19.915948
+            ],
+            [
+              73.232418,
+              19.916673
+            ],
+            [
+              73.231553,
+              19.91741
+            ],
+            [
+              73.230851,
+              19.916664
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Ram Mandir Area 04",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Jawhar Municipal Council",
+        "parent_municipality_local": "Jawhar Municipal Council",
+        "district": "Palghar",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1802,
+        "perimeter_km": 1.624,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802783",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Jawhar Municipal Council",
+        "district_mr": "पालघर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.225137,
+              19.910999
+            ],
+            [
+              73.225523,
+              19.909537
+            ],
+            [
+              73.226076,
+              19.909387
+            ],
+            [
+              73.227236,
+              19.909036
+            ],
+            [
+              73.228944,
+              19.908455
+            ],
+            [
+              73.230084,
+              19.909303
+            ],
+            [
+              73.229269,
+              19.911147
+            ],
+            [
+              73.228931,
+              19.912296
+            ],
+            [
+              73.227695,
+              19.913291
+            ],
+            [
+              73.225851,
+              19.912667
+            ],
+            [
+              73.225137,
+              19.910999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Nava Pada Area 05",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Jawhar Municipal Council",
+        "parent_municipality_local": "Jawhar Municipal Council",
+        "district": "Palghar",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.175,
+        "perimeter_km": 1.9236,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802783",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Jawhar Municipal Council",
+        "district_mr": "पालघर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.225645,
+              19.914339
+            ],
+            [
+              73.225275,
+              19.915517
+            ],
+            [
+              73.223228,
+              19.91469
+            ],
+            [
+              73.223085,
+              19.914444
+            ],
+            [
+              73.223089,
+              19.914152
+            ],
+            [
+              73.222937,
+              19.91382
+            ],
+            [
+              73.222791,
+              19.913277
+            ],
+            [
+              73.222872,
+              19.912894
+            ],
+            [
+              73.221348,
+              19.912245
+            ],
+            [
+              73.221302,
+              19.91177
+            ],
+            [
+              73.221975,
+              19.911311
+            ],
+            [
+              73.222861,
+              19.910902
+            ],
+            [
+              73.22349,
+              19.910591
+            ],
+            [
+              73.224266,
+              19.91034
+            ],
+            [
+              73.224612,
+              19.910598
+            ],
+            [
+              73.224837,
+              19.911058
+            ],
+            [
+              73.225113,
+              19.911125
+            ],
+            [
+              73.225688,
+              19.912631
+            ],
+            [
+              73.226096,
+              19.91306
+            ],
+            [
+              73.227241,
+              19.913195
+            ],
+            [
+              73.227498,
+              19.913781
+            ],
+            [
+              73.225645,
+              19.914339
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "New Police Line Area 06",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Jawhar Municipal Council",
+        "parent_municipality_local": "Jawhar Municipal Council",
+        "district": "Palghar",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0517,
+        "perimeter_km": 1.0289,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802783",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Jawhar Municipal Council",
+        "district_mr": "पालघर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.224253,
+              19.908025
+            ],
+            [
+              73.224872,
+              19.90843
+            ],
+            [
+              73.225209,
+              19.908027
+            ],
+            [
+              73.225722,
+              19.907968
+            ],
+            [
+              73.226017,
+              19.907984
+            ],
+            [
+              73.226396,
+              19.908037
+            ],
+            [
+              73.226342,
+              19.908555
+            ],
+            [
+              73.226112,
+              19.909271
+            ],
+            [
+              73.225498,
+              19.909463
+            ],
+            [
+              73.225096,
+              19.910799
+            ],
+            [
+              73.22398,
+              19.910076
+            ],
+            [
+              73.223739,
+              19.90987
+            ],
+            [
+              73.224096,
+              19.909101
+            ],
+            [
+              73.223858,
+              19.908543
+            ],
+            [
+              73.224253,
+              19.908025
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Dam Aali Area 07",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Jawhar Municipal Council",
+        "parent_municipality_local": "Jawhar Municipal Council",
+        "district": "Palghar",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.214,
+        "perimeter_km": 2.3405,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802783",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Jawhar Municipal Council",
+        "district_mr": "पालघर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.226465,
+              19.908164
+            ],
+            [
+              73.227053,
+              19.908142
+            ],
+            [
+              73.226037,
+              19.906797
+            ],
+            [
+              73.226019,
+              19.905569
+            ],
+            [
+              73.225365,
+              19.904482
+            ],
+            [
+              73.224367,
+              19.902973
+            ],
+            [
+              73.225112,
+              19.902637
+            ],
+            [
+              73.227619,
+              19.904414
+            ],
+            [
+              73.228009,
+              19.904716
+            ],
+            [
+              73.228656,
+              19.905184
+            ],
+            [
+              73.22921,
+              19.905445
+            ],
+            [
+              73.229684,
+              19.905847
+            ],
+            [
+              73.230469,
+              19.906302
+            ],
+            [
+              73.230685,
+              19.906728
+            ],
+            [
+              73.230443,
+              19.90718
+            ],
+            [
+              73.230331,
+              19.908202
+            ],
+            [
+              73.229825,
+              19.908968
+            ],
+            [
+              73.228984,
+              19.908333
+            ],
+            [
+              73.226332,
+              19.9092
+            ],
+            [
+              73.226465,
+              19.908164
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Mukane Collany To Vaje Aali 08",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Jawhar Municipal Council",
+        "parent_municipality_local": "Jawhar Municipal Council",
+        "district": "Palghar",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2206,
+        "perimeter_km": 3.1478,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802783",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Jawhar Municipal Council",
+        "district_mr": "पालघर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.23039,
+              19.908175
+            ],
+            [
+              73.230803,
+              19.906446
+            ],
+            [
+              73.229219,
+              19.905265
+            ],
+            [
+              73.228168,
+              19.904667
+            ],
+            [
+              73.227634,
+              19.904245
+            ],
+            [
+              73.225017,
+              19.90245
+            ],
+            [
+              73.226218,
+              19.899796
+            ],
+            [
+              73.227532,
+              19.899987
+            ],
+            [
+              73.22756,
+              19.900894
+            ],
+            [
+              73.227663,
+              19.90349
+            ],
+            [
+              73.22918,
+              19.903326
+            ],
+            [
+              73.230343,
+              19.903934
+            ],
+            [
+              73.23121,
+              19.90331
+            ],
+            [
+              73.232299,
+              19.903664
+            ],
+            [
+              73.231849,
+              19.90657
+            ],
+            [
+              73.231055,
+              19.908087
+            ],
+            [
+              73.230782,
+              19.908714
+            ],
+            [
+              73.230403,
+              19.909076
+            ],
+            [
+              73.230151,
+              19.909259
+            ],
+            [
+              73.229903,
+              19.908955
+            ],
+            [
+              73.23039,
+              19.908175
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

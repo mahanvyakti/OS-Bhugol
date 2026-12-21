@@ -1,0 +1,1711 @@
+{
+  "type": "FeatureCollection",
+  "name": "Vadgaonmaval Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Ward 1",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Vadgaonmaval",
+        "parent_municipality_local": "Vadgaonmaval",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.58,
+        "perimeter_km": 6.6508,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900594",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Vadgaonmaval",
+        "district_mr": "पुणे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.651349,
+              18.745115
+            ],
+            [
+              73.651327,
+              18.749872
+            ],
+            [
+              73.645717,
+              18.748912
+            ],
+            [
+              73.640558,
+              18.750631
+            ],
+            [
+              73.635888,
+              18.752215
+            ],
+            [
+              73.634394,
+              18.750526
+            ],
+            [
+              73.628066,
+              18.7525
+            ],
+            [
+              73.626783,
+              18.750165
+            ],
+            [
+              73.630688,
+              18.748041
+            ],
+            [
+              73.633531,
+              18.745722
+            ],
+            [
+              73.636727,
+              18.74288
+            ],
+            [
+              73.63931,
+              18.741655
+            ],
+            [
+              73.640149,
+              18.743598
+            ],
+            [
+              73.642197,
+              18.743006
+            ],
+            [
+              73.64432,
+              18.743143
+            ],
+            [
+              73.646367,
+              18.745535
+            ],
+            [
+              73.651349,
+              18.745115
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Ward 2",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Vadgaonmaval",
+        "parent_municipality_local": "Vadgaonmaval",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 2.1065,
+        "perimeter_km": 7.299,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900594",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Vadgaonmaval",
+        "district_mr": "पुणे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.658079,
+              18.748769
+            ],
+            [
+              73.653568,
+              18.749185
+            ],
+            [
+              73.652854,
+              18.744205
+            ],
+            [
+              73.646857,
+              18.744551
+            ],
+            [
+              73.645374,
+              18.742254
+            ],
+            [
+              73.64212,
+              18.742407
+            ],
+            [
+              73.641918,
+              18.740819
+            ],
+            [
+              73.653352,
+              18.740123
+            ],
+            [
+              73.661217,
+              18.737156
+            ],
+            [
+              73.664395,
+              18.740126
+            ],
+            [
+              73.666223,
+              18.740095
+            ],
+            [
+              73.667019,
+              18.741753
+            ],
+            [
+              73.668549,
+              18.743179
+            ],
+            [
+              73.668919,
+              18.745061
+            ],
+            [
+              73.662543,
+              18.750495
+            ],
+            [
+              73.658079,
+              18.748769
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Ward 3",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Vadgaonmaval",
+        "parent_municipality_local": "Vadgaonmaval",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0398,
+        "perimeter_km": 1.0574,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900594",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Vadgaonmaval",
+        "district_mr": "पुणे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.639738,
+              18.741267
+            ],
+            [
+              73.640847,
+              18.740901
+            ],
+            [
+              73.640787,
+              18.74078
+            ],
+            [
+              73.64065,
+              18.740177
+            ],
+            [
+              73.640362,
+              18.740069
+            ],
+            [
+              73.640867,
+              18.739717
+            ],
+            [
+              73.64117,
+              18.740378
+            ],
+            [
+              73.64147,
+              18.7405
+            ],
+            [
+              73.641515,
+              18.740773
+            ],
+            [
+              73.641156,
+              18.740962
+            ],
+            [
+              73.641667,
+              18.742729
+            ],
+            [
+              73.640277,
+              18.743085
+            ],
+            [
+              73.639738,
+              18.741267
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Ward 4",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Vadgaonmaval",
+        "parent_municipality_local": "Vadgaonmaval",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0219,
+        "perimeter_km": 0.8767,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900594",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Vadgaonmaval",
+        "district_mr": "पुणे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.63779,
+              18.740755
+            ],
+            [
+              73.638892,
+              18.740576
+            ],
+            [
+              73.638599,
+              18.740123
+            ],
+            [
+              73.639335,
+              18.739558
+            ],
+            [
+              73.639915,
+              18.739292
+            ],
+            [
+              73.639903,
+              18.739545
+            ],
+            [
+              73.639685,
+              18.739574
+            ],
+            [
+              73.639588,
+              18.739812
+            ],
+            [
+              73.639651,
+              18.74033
+            ],
+            [
+              73.63911,
+              18.740474
+            ],
+            [
+              73.639471,
+              18.741146
+            ],
+            [
+              73.638264,
+              18.741666
+            ],
+            [
+              73.63779,
+              18.740755
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Ward 5",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Vadgaonmaval",
+        "parent_municipality_local": "Vadgaonmaval",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0177,
+        "perimeter_km": 0.6904,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900594",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Vadgaonmaval",
+        "district_mr": "पुणे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.639215,
+              18.740526
+            ],
+            [
+              73.639718,
+              18.740362
+            ],
+            [
+              73.639681,
+              18.739737
+            ],
+            [
+              73.639966,
+              18.739623
+            ],
+            [
+              73.639997,
+              18.739304
+            ],
+            [
+              73.640514,
+              18.739198
+            ],
+            [
+              73.640593,
+              18.739496
+            ],
+            [
+              73.640794,
+              18.739509
+            ],
+            [
+              73.640206,
+              18.740106
+            ],
+            [
+              73.640486,
+              18.740263
+            ],
+            [
+              73.640674,
+              18.740794
+            ],
+            [
+              73.639554,
+              18.741126
+            ],
+            [
+              73.639215,
+              18.740526
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Ward 6",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Vadgaonmaval",
+        "parent_municipality_local": "Vadgaonmaval",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0626,
+        "perimeter_km": 1.0689,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900594",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Vadgaonmaval",
+        "district_mr": "पुणे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.641239,
+              18.74024
+            ],
+            [
+              73.640956,
+              18.739402
+            ],
+            [
+              73.640692,
+              18.739377
+            ],
+            [
+              73.640621,
+              18.739162
+            ],
+            [
+              73.640923,
+              18.73917
+            ],
+            [
+              73.641165,
+              18.738982
+            ],
+            [
+              73.642764,
+              18.73752
+            ],
+            [
+              73.643929,
+              18.740204
+            ],
+            [
+              73.641677,
+              18.740556
+            ],
+            [
+              73.641239,
+              18.74024
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Ward 7",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Vadgaonmaval",
+        "parent_municipality_local": "Vadgaonmaval",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0803,
+        "perimeter_km": 1.4946,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900594",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Vadgaonmaval",
+        "district_mr": "पुणे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.639704,
+              18.738144
+            ],
+            [
+              73.639286,
+              18.737903
+            ],
+            [
+              73.639432,
+              18.737776
+            ],
+            [
+              73.639261,
+              18.737485
+            ],
+            [
+              73.639,
+              18.737544
+            ],
+            [
+              73.639011,
+              18.737212
+            ],
+            [
+              73.644559,
+              18.735794
+            ],
+            [
+              73.641429,
+              18.738489
+            ],
+            [
+              73.640854,
+              18.738988
+            ],
+            [
+              73.640243,
+              18.739115
+            ],
+            [
+              73.639704,
+              18.738144
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Ward 8",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Vadgaonmaval",
+        "parent_municipality_local": "Vadgaonmaval",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.016,
+        "perimeter_km": 0.6281,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900594",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Vadgaonmaval",
+        "district_mr": "पुणे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.638877,
+              18.739429
+            ],
+            [
+              73.638896,
+              18.739053
+            ],
+            [
+              73.638769,
+              18.738718
+            ],
+            [
+              73.638841,
+              18.738518
+            ],
+            [
+              73.638898,
+              18.738133
+            ],
+            [
+              73.639067,
+              18.737961
+            ],
+            [
+              73.639079,
+              18.737822
+            ],
+            [
+              73.639019,
+              18.73767
+            ],
+            [
+              73.63922,
+              18.737591
+            ],
+            [
+              73.639292,
+              18.737764
+            ],
+            [
+              73.639126,
+              18.737815
+            ],
+            [
+              73.639156,
+              18.737943
+            ],
+            [
+              73.639544,
+              18.738201
+            ],
+            [
+              73.640149,
+              18.739139
+            ],
+            [
+              73.639466,
+              18.739331
+            ],
+            [
+              73.638944,
+              18.73969
+            ],
+            [
+              73.638877,
+              18.739429
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Ward 9",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Vadgaonmaval",
+        "parent_municipality_local": "Vadgaonmaval",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0732,
+        "perimeter_km": 1.2443,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900594",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Vadgaonmaval",
+        "district_mr": "पुणे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.638925,
+              18.737644
+            ],
+            [
+              73.638923,
+              18.73786
+            ],
+            [
+              73.638689,
+              18.73895
+            ],
+            [
+              73.638833,
+              18.739745
+            ],
+            [
+              73.638456,
+              18.740047
+            ],
+            [
+              73.638529,
+              18.74032
+            ],
+            [
+              73.638715,
+              18.740475
+            ],
+            [
+              73.637748,
+              18.740606
+            ],
+            [
+              73.637626,
+              18.740518
+            ],
+            [
+              73.637422,
+              18.740639
+            ],
+            [
+              73.637305,
+              18.740427
+            ],
+            [
+              73.637527,
+              18.740141
+            ],
+            [
+              73.63747,
+              18.73978
+            ],
+            [
+              73.636935,
+              18.739644
+            ],
+            [
+              73.636647,
+              18.739217
+            ],
+            [
+              73.635762,
+              18.738228
+            ],
+            [
+              73.636824,
+              18.737745
+            ],
+            [
+              73.638825,
+              18.737231
+            ],
+            [
+              73.638925,
+              18.737644
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Ward 10",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Vadgaonmaval",
+        "parent_municipality_local": "Vadgaonmaval",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1131,
+        "perimeter_km": 2.1688,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900594",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Vadgaonmaval",
+        "district_mr": "पुणे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.632345,
+              18.741144
+            ],
+            [
+              73.632741,
+              18.741533
+            ],
+            [
+              73.63322,
+              18.741075
+            ],
+            [
+              73.633403,
+              18.741135
+            ],
+            [
+              73.633679,
+              18.740808
+            ],
+            [
+              73.634631,
+              18.740749
+            ],
+            [
+              73.635862,
+              18.740013
+            ],
+            [
+              73.634629,
+              18.738991
+            ],
+            [
+              73.635689,
+              18.738338
+            ],
+            [
+              73.636799,
+              18.739804
+            ],
+            [
+              73.637326,
+              18.739934
+            ],
+            [
+              73.637375,
+              18.740133
+            ],
+            [
+              73.637208,
+              18.740198
+            ],
+            [
+              73.637253,
+              18.740677
+            ],
+            [
+              73.635118,
+              18.741703
+            ],
+            [
+              73.633552,
+              18.742399
+            ],
+            [
+              73.631204,
+              18.743712
+            ],
+            [
+              73.630937,
+              18.743509
+            ],
+            [
+              73.632345,
+              18.741144
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Ward 11",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Vadgaonmaval",
+        "parent_municipality_local": "Vadgaonmaval",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.4323,
+        "perimeter_km": 4.5546,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900594",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Vadgaonmaval",
+        "district_mr": "पुणे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.626537,
+              18.749641
+            ],
+            [
+              73.626177,
+              18.747348
+            ],
+            [
+              73.628126,
+              18.74614
+            ],
+            [
+              73.627455,
+              18.743549
+            ],
+            [
+              73.627214,
+              18.743401
+            ],
+            [
+              73.626945,
+              18.743093
+            ],
+            [
+              73.628707,
+              18.743055
+            ],
+            [
+              73.628978,
+              18.743608
+            ],
+            [
+              73.62943,
+              18.743563
+            ],
+            [
+              73.629524,
+              18.743139
+            ],
+            [
+              73.629162,
+              18.742182
+            ],
+            [
+              73.628813,
+              18.741623
+            ],
+            [
+              73.630019,
+              18.741228
+            ],
+            [
+              73.631406,
+              18.740845
+            ],
+            [
+              73.632148,
+              18.741025
+            ],
+            [
+              73.630664,
+              18.743549
+            ],
+            [
+              73.631068,
+              18.744014
+            ],
+            [
+              73.6321,
+              18.743545
+            ],
+            [
+              73.637503,
+              18.740814
+            ],
+            [
+              73.638064,
+              18.741683
+            ],
+            [
+              73.63458,
+              18.743751
+            ],
+            [
+              73.631219,
+              18.747163
+            ],
+            [
+              73.626537,
+              18.749641
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Ward 12",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Vadgaonmaval",
+        "parent_municipality_local": "Vadgaonmaval",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.5507,
+        "perimeter_km": 5.2973,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900594",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Vadgaonmaval",
+        "district_mr": "पुणे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.626179,
+              18.746611
+            ],
+            [
+              73.625989,
+              18.741491
+            ],
+            [
+              73.623558,
+              18.735999
+            ],
+            [
+              73.619534,
+              18.729458
+            ],
+            [
+              73.622426,
+              18.728069
+            ],
+            [
+              73.626109,
+              18.735824
+            ],
+            [
+              73.627974,
+              18.739271
+            ],
+            [
+              73.629939,
+              18.740138
+            ],
+            [
+              73.630049,
+              18.740844
+            ],
+            [
+              73.628697,
+              18.741125
+            ],
+            [
+              73.628092,
+              18.741775
+            ],
+            [
+              73.62915,
+              18.742898
+            ],
+            [
+              73.628265,
+              18.742724
+            ],
+            [
+              73.626592,
+              18.742694
+            ],
+            [
+              73.62712,
+              18.743868
+            ],
+            [
+              73.627591,
+              18.745701
+            ],
+            [
+              73.626179,
+              18.746611
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Ward 13",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Vadgaonmaval",
+        "parent_municipality_local": "Vadgaonmaval",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.1583,
+        "perimeter_km": 8.1862,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900594",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Vadgaonmaval",
+        "district_mr": "पुणे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                73.623776,
+                18.727963
+              ],
+              [
+                73.623787,
+                18.72798
+              ],
+              [
+                73.623782,
+                18.72798
+              ],
+              [
+                73.623776,
+                18.727963
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                73.623782,
+                18.72798
+              ],
+              [
+                73.623792,
+                18.728005
+              ],
+              [
+                73.623774,
+                18.72798
+              ],
+              [
+                73.623782,
+                18.72798
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                73.623792,
+                18.728005
+              ],
+              [
+                73.632229,
+                18.740335
+              ],
+              [
+                73.632343,
+                18.740617
+              ],
+              [
+                73.63225,
+                18.740814
+              ],
+              [
+                73.631726,
+                18.740621
+              ],
+              [
+                73.63134,
+                18.740454
+              ],
+              [
+                73.630431,
+                18.740442
+              ],
+              [
+                73.630572,
+                18.740061
+              ],
+              [
+                73.629305,
+                18.739287
+              ],
+              [
+                73.628332,
+                18.738709
+              ],
+              [
+                73.626839,
+                18.736346
+              ],
+              [
+                73.623792,
+                18.728005
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                73.632229,
+                18.740335
+              ],
+              [
+                73.623787,
+                18.72798
+              ],
+              [
+                73.635352,
+                18.72766
+              ],
+              [
+                73.634624,
+                18.734428
+              ],
+              [
+                73.634122,
+                18.734772
+              ],
+              [
+                73.634921,
+                18.736629
+              ],
+              [
+                73.633854,
+                18.736648
+              ],
+              [
+                73.633652,
+                18.737887
+              ],
+              [
+                73.631934,
+                18.737602
+              ],
+              [
+                73.632292,
+                18.738888
+              ],
+              [
+                73.631807,
+                18.739293
+              ],
+              [
+                73.632229,
+                18.740335
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Ward 14",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Vadgaonmaval",
+        "parent_municipality_local": "Vadgaonmaval",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.104,
+        "perimeter_km": 1.702,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900594",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Vadgaonmaval",
+        "district_mr": "पुणे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.631933,
+              18.739311
+            ],
+            [
+              73.632463,
+              18.739143
+            ],
+            [
+              73.632439,
+              18.737801
+            ],
+            [
+              73.63381,
+              18.738207
+            ],
+            [
+              73.633889,
+              18.736899
+            ],
+            [
+              73.634466,
+              18.736944
+            ],
+            [
+              73.635006,
+              18.736814
+            ],
+            [
+              73.635227,
+              18.737302
+            ],
+            [
+              73.635553,
+              18.738175
+            ],
+            [
+              73.63432,
+              18.738893
+            ],
+            [
+              73.635511,
+              18.739964
+            ],
+            [
+              73.63457,
+              18.740553
+            ],
+            [
+              73.633567,
+              18.74063
+            ],
+            [
+              73.633329,
+              18.740884
+            ],
+            [
+              73.633167,
+              18.740787
+            ],
+            [
+              73.632755,
+              18.741305
+            ],
+            [
+              73.632556,
+              18.740937
+            ],
+            [
+              73.631933,
+              18.739311
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Ward 15",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Vadgaonmaval",
+        "parent_municipality_local": "Vadgaonmaval",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.6648,
+        "perimeter_km": 3.3346,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900594",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Vadgaonmaval",
+        "district_mr": "पुणे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.634574,
+              18.734701
+            ],
+            [
+              73.635015,
+              18.734426
+            ],
+            [
+              73.635197,
+              18.730846
+            ],
+            [
+              73.636471,
+              18.727319
+            ],
+            [
+              73.638967,
+              18.727649
+            ],
+            [
+              73.641392,
+              18.731149
+            ],
+            [
+              73.641533,
+              18.733363
+            ],
+            [
+              73.642976,
+              18.735975
+            ],
+            [
+              73.635771,
+              18.737917
+            ],
+            [
+              73.634574,
+              18.734701
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Ward 16",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Vadgaonmaval",
+        "parent_municipality_local": "Vadgaonmaval",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.2523,
+        "perimeter_km": 5.5238,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900594",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Vadgaonmaval",
+        "district_mr": "पुणे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.643215,
+              18.737726
+            ],
+            [
+              73.644202,
+              18.736587
+            ],
+            [
+              73.645,
+              18.735476
+            ],
+            [
+              73.643206,
+              18.735763
+            ],
+            [
+              73.641828,
+              18.731105
+            ],
+            [
+              73.639635,
+              18.727289
+            ],
+            [
+              73.640808,
+              18.725557
+            ],
+            [
+              73.647174,
+              18.728678
+            ],
+            [
+              73.646748,
+              18.729219
+            ],
+            [
+              73.647159,
+              18.729563
+            ],
+            [
+              73.64907,
+              18.731668
+            ],
+            [
+              73.649871,
+              18.731306
+            ],
+            [
+              73.655427,
+              18.739034
+            ],
+            [
+              73.644194,
+              18.739879
+            ],
+            [
+              73.643215,
+              18.737726
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "Ward 17",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Vadgaonmaval",
+        "parent_municipality_local": "Vadgaonmaval",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.3107,
+        "perimeter_km": 5.5996,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900594",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Vadgaonmaval",
+        "district_mr": "पुणे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.650086,
+              18.730795
+            ],
+            [
+              73.649193,
+              18.731033
+            ],
+            [
+              73.647345,
+              18.729108
+            ],
+            [
+              73.647955,
+              18.728656
+            ],
+            [
+              73.643026,
+              18.725205
+            ],
+            [
+              73.649481,
+              18.721412
+            ],
+            [
+              73.650638,
+              18.723361
+            ],
+            [
+              73.652809,
+              18.723505
+            ],
+            [
+              73.660218,
+              18.736668
+            ],
+            [
+              73.655818,
+              18.738532
+            ],
+            [
+              73.650086,
+              18.730795
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Naihati Municipality",
+  "name_local": "Naihati",
+  "type": "municipal_council",
+  "parent": {
+    "district": "Naihati",
+    "state": "West Bengal",
+    "country": "India"
+  },
+  "location": {
+    "lat": 22.89506,
+    "lng": 88.41996
+  },
+  "units": {
+    "wards": 31
+  },
+  "sources": [
+    {
+      "title": "West Bengal AMRUT GIS Official Municipal Wards",
+      "type": "official_gis_archive",
+      "url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+      "accessed": "2026-12-22",
+      "department": "Urban Development & Municipal Affairs Dept., Govt. of West Bengal"
+    }
+  ],
+  "data_files": {
+    "wards": {
+      "geojson": "wards/wards.geojson"
+    }
+  },
+  "contributors": [
+    "@mahanvyakti",
+    "BhugolForge"
+  ],
+  "created": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "ulb_code": "250124",
+  "quality_metrics": {
+    "wards": {
+      "ward_count": 31,
+      "area_sq_km": 7.5372,
+      "overlap_ratio_pct": 0.0001,
+      "invalid_geometries": 0,
+      "ward_system": "electoral",
+      "data_year": 2021
+    }
+  },
+  "notes": "Official geographic ward & municipal boundary data for Naihati Municipality, topology-validated for OS-Bhugol.",
+  "known_issues": []
+}

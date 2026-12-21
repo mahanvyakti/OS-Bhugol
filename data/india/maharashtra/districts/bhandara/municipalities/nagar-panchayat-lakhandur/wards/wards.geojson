@@ -1,0 +1,2577 @@
+{
+  "type": "FeatureCollection",
+  "name": "Nagar Panchayat Lakhandur Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Ward 1",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Nagar Panchayat Lakhandur",
+        "parent_municipality_local": "Nagar Panchayat Lakhandur",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.169,
+        "perimeter_km": 4.6307,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900291",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Nagar Panchayat Lakhandur",
+        "district_mr": "भंडारा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.879469,
+              20.750992
+            ],
+            [
+              79.881525,
+              20.749936
+            ],
+            [
+              79.881762,
+              20.750755
+            ],
+            [
+              79.883102,
+              20.750403
+            ],
+            [
+              79.883894,
+              20.751576
+            ],
+            [
+              79.883264,
+              20.754224
+            ],
+            [
+              79.88115,
+              20.763407
+            ],
+            [
+              79.880253,
+              20.763281
+            ],
+            [
+              79.879688,
+              20.762937
+            ],
+            [
+              79.879284,
+              20.762726
+            ],
+            [
+              79.878934,
+              20.762971
+            ],
+            [
+              79.878561,
+              20.762642
+            ],
+            [
+              79.878362,
+              20.761979
+            ],
+            [
+              79.877698,
+              20.76178
+            ],
+            [
+              79.87708,
+              20.76141
+            ],
+            [
+              79.875952,
+              20.760177
+            ],
+            [
+              79.874695,
+              20.759228
+            ],
+            [
+              79.873332,
+              20.758109
+            ],
+            [
+              79.872003,
+              20.757462
+            ],
+            [
+              79.871717,
+              20.756242
+            ],
+            [
+              79.871884,
+              20.75553
+            ],
+            [
+              79.87218,
+              20.75446
+            ],
+            [
+              79.871668,
+              20.754166
+            ],
+            [
+              79.871039,
+              20.753943
+            ],
+            [
+              79.872836,
+              20.752675
+            ],
+            [
+              79.874118,
+              20.752497
+            ],
+            [
+              79.879469,
+              20.750992
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Ward 2",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Nagar Panchayat Lakhandur",
+        "parent_municipality_local": "Nagar Panchayat Lakhandur",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0887,
+        "perimeter_km": 1.2066,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900291",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Nagar Panchayat Lakhandur",
+        "district_mr": "भंडारा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.881766,
+              20.760836
+            ],
+            [
+              79.883125,
+              20.761125
+            ],
+            [
+              79.883566,
+              20.761231
+            ],
+            [
+              79.883604,
+              20.761128
+            ],
+            [
+              79.883933,
+              20.761171
+            ],
+            [
+              79.884302,
+              20.761248
+            ],
+            [
+              79.884496,
+              20.761318
+            ],
+            [
+              79.884445,
+              20.761674
+            ],
+            [
+              79.884383,
+              20.761805
+            ],
+            [
+              79.884242,
+              20.762185
+            ],
+            [
+              79.88417,
+              20.762574
+            ],
+            [
+              79.884105,
+              20.763094
+            ],
+            [
+              79.884127,
+              20.763471
+            ],
+            [
+              79.884217,
+              20.763652
+            ],
+            [
+              79.884074,
+              20.763897
+            ],
+            [
+              79.883733,
+              20.764089
+            ],
+            [
+              79.881173,
+              20.763404
+            ],
+            [
+              79.881766,
+              20.760836
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Ward 3",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Nagar Panchayat Lakhandur",
+        "parent_municipality_local": "Nagar Panchayat Lakhandur",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0673,
+        "perimeter_km": 1.1183,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900291",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Nagar Panchayat Lakhandur",
+        "district_mr": "भंडारा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.884235,
+              20.763624
+            ],
+            [
+              79.884143,
+              20.763449
+            ],
+            [
+              79.884119,
+              20.763032
+            ],
+            [
+              79.884253,
+              20.762154
+            ],
+            [
+              79.884454,
+              20.761677
+            ],
+            [
+              79.884499,
+              20.761304
+            ],
+            [
+              79.884299,
+              20.761241
+            ],
+            [
+              79.884356,
+              20.760412
+            ],
+            [
+              79.884823,
+              20.760673
+            ],
+            [
+              79.88511,
+              20.760436
+            ],
+            [
+              79.885756,
+              20.760406
+            ],
+            [
+              79.886363,
+              20.761463
+            ],
+            [
+              79.886796,
+              20.762147
+            ],
+            [
+              79.886562,
+              20.762664
+            ],
+            [
+              79.886302,
+              20.762902
+            ],
+            [
+              79.885976,
+              20.762919
+            ],
+            [
+              79.885686,
+              20.763159
+            ],
+            [
+              79.884735,
+              20.763431
+            ],
+            [
+              79.884289,
+              20.763773
+            ],
+            [
+              79.884235,
+              20.763624
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Ward 4",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Nagar Panchayat Lakhandur",
+        "parent_municipality_local": "Nagar Panchayat Lakhandur",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.7214,
+        "perimeter_km": 5.5225,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900291",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Nagar Panchayat Lakhandur",
+        "district_mr": "भंडारा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.886016,
+              20.764349
+            ],
+            [
+              79.886803,
+              20.762157
+            ],
+            [
+              79.886393,
+              20.761481
+            ],
+            [
+              79.885764,
+              20.760406
+            ],
+            [
+              79.885741,
+              20.760281
+            ],
+            [
+              79.885729,
+              20.760122
+            ],
+            [
+              79.886196,
+              20.76003
+            ],
+            [
+              79.886752,
+              20.760014
+            ],
+            [
+              79.887311,
+              20.760156
+            ],
+            [
+              79.888939,
+              20.760003
+            ],
+            [
+              79.889395,
+              20.759634
+            ],
+            [
+              79.889822,
+              20.758806
+            ],
+            [
+              79.890369,
+              20.757263
+            ],
+            [
+              79.892529,
+              20.759017
+            ],
+            [
+              79.893319,
+              20.758917
+            ],
+            [
+              79.893887,
+              20.759012
+            ],
+            [
+              79.894237,
+              20.759133
+            ],
+            [
+              79.894588,
+              20.759254
+            ],
+            [
+              79.895216,
+              20.759535
+            ],
+            [
+              79.895802,
+              20.759667
+            ],
+            [
+              79.896354,
+              20.759881
+            ],
+            [
+              79.896997,
+              20.760075
+            ],
+            [
+              79.897774,
+              20.760295
+            ],
+            [
+              79.897726,
+              20.762389
+            ],
+            [
+              79.897993,
+              20.763245
+            ],
+            [
+              79.898059,
+              20.76412
+            ],
+            [
+              79.898189,
+              20.764733
+            ],
+            [
+              79.8982,
+              20.765499
+            ],
+            [
+              79.898265,
+              20.766594
+            ],
+            [
+              79.896605,
+              20.773828
+            ],
+            [
+              79.891125,
+              20.771703
+            ],
+            [
+              79.888183,
+              20.7703
+            ],
+            [
+              79.884888,
+              20.769949
+            ],
+            [
+              79.886016,
+              20.764349
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Ward 5",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Nagar Panchayat Lakhandur",
+        "parent_municipality_local": "Nagar Panchayat Lakhandur",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2373,
+        "perimeter_km": 2.5652,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900291",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Nagar Panchayat Lakhandur",
+        "district_mr": "भंडारा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.886654,
+              20.76
+            ],
+            [
+              79.886609,
+              20.759782
+            ],
+            [
+              79.886433,
+              20.759564
+            ],
+            [
+              79.886707,
+              20.759088
+            ],
+            [
+              79.886756,
+              20.758898
+            ],
+            [
+              79.886675,
+              20.758616
+            ],
+            [
+              79.886461,
+              20.758301
+            ],
+            [
+              79.885835,
+              20.757274
+            ],
+            [
+              79.88546,
+              20.756936
+            ],
+            [
+              79.885144,
+              20.756612
+            ],
+            [
+              79.884848,
+              20.756311
+            ],
+            [
+              79.884542,
+              20.755852
+            ],
+            [
+              79.884374,
+              20.755688
+            ],
+            [
+              79.884154,
+              20.755451
+            ],
+            [
+              79.883949,
+              20.755207
+            ],
+            [
+              79.883859,
+              20.755056
+            ],
+            [
+              79.88374,
+              20.754936
+            ],
+            [
+              79.883584,
+              20.754953
+            ],
+            [
+              79.88351,
+              20.75494
+            ],
+            [
+              79.883478,
+              20.754899
+            ],
+            [
+              79.883374,
+              20.754813
+            ],
+            [
+              79.88316,
+              20.754772
+            ],
+            [
+              79.883318,
+              20.754122
+            ],
+            [
+              79.884131,
+              20.755065
+            ],
+            [
+              79.885201,
+              20.754795
+            ],
+            [
+              79.88503,
+              20.754151
+            ],
+            [
+              79.886178,
+              20.754078
+            ],
+            [
+              79.886793,
+              20.754749
+            ],
+            [
+              79.887162,
+              20.755143
+            ],
+            [
+              79.887454,
+              20.755466
+            ],
+            [
+              79.887631,
+              20.75566
+            ],
+            [
+              79.887786,
+              20.755825
+            ],
+            [
+              79.887921,
+              20.755949
+            ],
+            [
+              79.88816,
+              20.756125
+            ],
+            [
+              79.888319,
+              20.75623
+            ],
+            [
+              79.888763,
+              20.756289
+            ],
+            [
+              79.889151,
+              20.756349
+            ],
+            [
+              79.889563,
+              20.756283
+            ],
+            [
+              79.890795,
+              20.756194
+            ],
+            [
+              79.890373,
+              20.757212
+            ],
+            [
+              79.89034,
+              20.757387
+            ],
+            [
+              79.890201,
+              20.757674
+            ],
+            [
+              79.890122,
+              20.757908
+            ],
+            [
+              79.889879,
+              20.758688
+            ],
+            [
+              79.889515,
+              20.759408
+            ],
+            [
+              79.889419,
+              20.759655
+            ],
+            [
+              79.889124,
+              20.75991
+            ],
+            [
+              79.888898,
+              20.760004
+            ],
+            [
+              79.888315,
+              20.760043
+            ],
+            [
+              79.888138,
+              20.760081
+            ],
+            [
+              79.887841,
+              20.760117
+            ],
+            [
+              79.887368,
+              20.760085
+            ],
+            [
+              79.886753,
+              20.76001
+            ],
+            [
+              79.886654,
+              20.76
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Ward 6",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Nagar Panchayat Lakhandur",
+        "parent_municipality_local": "Nagar Panchayat Lakhandur",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0435,
+        "perimeter_km": 1.0128,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900291",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Nagar Panchayat Lakhandur",
+        "district_mr": "भंडारा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.884463,
+              20.759491
+            ],
+            [
+              79.88447,
+              20.759002
+            ],
+            [
+              79.884417,
+              20.758697
+            ],
+            [
+              79.884392,
+              20.758503
+            ],
+            [
+              79.884826,
+              20.758535
+            ],
+            [
+              79.884818,
+              20.758813
+            ],
+            [
+              79.885453,
+              20.758817
+            ],
+            [
+              79.885383,
+              20.758685
+            ],
+            [
+              79.885322,
+              20.758534
+            ],
+            [
+              79.88519,
+              20.758407
+            ],
+            [
+              79.885175,
+              20.758165
+            ],
+            [
+              79.885496,
+              20.758225
+            ],
+            [
+              79.885635,
+              20.758187
+            ],
+            [
+              79.886051,
+              20.758104
+            ],
+            [
+              79.886286,
+              20.758068
+            ],
+            [
+              79.886336,
+              20.758148
+            ],
+            [
+              79.886461,
+              20.758319
+            ],
+            [
+              79.886678,
+              20.758617
+            ],
+            [
+              79.88674,
+              20.758908
+            ],
+            [
+              79.886692,
+              20.759069
+            ],
+            [
+              79.88641,
+              20.759555
+            ],
+            [
+              79.886608,
+              20.759804
+            ],
+            [
+              79.886629,
+              20.760005
+            ],
+            [
+              79.886209,
+              20.760016
+            ],
+            [
+              79.885718,
+              20.760112
+            ],
+            [
+              79.885736,
+              20.760272
+            ],
+            [
+              79.884416,
+              20.760086
+            ],
+            [
+              79.884463,
+              20.759491
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Ward 7",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Nagar Panchayat Lakhandur",
+        "parent_municipality_local": "Nagar Panchayat Lakhandur",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0551,
+        "perimeter_km": 1.3577,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900291",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Nagar Panchayat Lakhandur",
+        "district_mr": "भंडारा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.883402,
+              20.759267
+            ],
+            [
+              79.883495,
+              20.758806
+            ],
+            [
+              79.883549,
+              20.758524
+            ],
+            [
+              79.883885,
+              20.758585
+            ],
+            [
+              79.883886,
+              20.758575
+            ],
+            [
+              79.884417,
+              20.758716
+            ],
+            [
+              79.884467,
+              20.759013
+            ],
+            [
+              79.884444,
+              20.759556
+            ],
+            [
+              79.884429,
+              20.759826
+            ],
+            [
+              79.884403,
+              20.760089
+            ],
+            [
+              79.885733,
+              20.760285
+            ],
+            [
+              79.885758,
+              20.76041
+            ],
+            [
+              79.885099,
+              20.760435
+            ],
+            [
+              79.884821,
+              20.760676
+            ],
+            [
+              79.884351,
+              20.760414
+            ],
+            [
+              79.884281,
+              20.761219
+            ],
+            [
+              79.883597,
+              20.761098
+            ],
+            [
+              79.883553,
+              20.761211
+            ],
+            [
+              79.881782,
+              20.760806
+            ],
+            [
+              79.882038,
+              20.759669
+            ],
+            [
+              79.883058,
+              20.759837
+            ],
+            [
+              79.883398,
+              20.759896
+            ],
+            [
+              79.883339,
+              20.759615
+            ],
+            [
+              79.883402,
+              20.759267
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Ward 8",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Nagar Panchayat Lakhandur",
+        "parent_municipality_local": "Nagar Panchayat Lakhandur",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0571,
+        "perimeter_km": 1.1489,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900291",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Nagar Panchayat Lakhandur",
+        "district_mr": "भंडारा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.882384,
+              20.758108
+            ],
+            [
+              79.88288,
+              20.755911
+            ],
+            [
+              79.883631,
+              20.756141
+            ],
+            [
+              79.884007,
+              20.75615
+            ],
+            [
+              79.883955,
+              20.756982
+            ],
+            [
+              79.883855,
+              20.757886
+            ],
+            [
+              79.88392,
+              20.757945
+            ],
+            [
+              79.883877,
+              20.758578
+            ],
+            [
+              79.883544,
+              20.758525
+            ],
+            [
+              79.883325,
+              20.759595
+            ],
+            [
+              79.883389,
+              20.759867
+            ],
+            [
+              79.88291,
+              20.759803
+            ],
+            [
+              79.882026,
+              20.759662
+            ],
+            [
+              79.882332,
+              20.75835
+            ],
+            [
+              79.882384,
+              20.758108
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Ward 9",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Nagar Panchayat Lakhandur",
+        "parent_municipality_local": "Nagar Panchayat Lakhandur",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0618,
+        "perimeter_km": 1.4897,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900291",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Nagar Panchayat Lakhandur",
+        "district_mr": "भंडारा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.886447,
+              20.758306
+            ],
+            [
+              79.886287,
+              20.758064
+            ],
+            [
+              79.885893,
+              20.758122
+            ],
+            [
+              79.885499,
+              20.758222
+            ],
+            [
+              79.885175,
+              20.758163
+            ],
+            [
+              79.885184,
+              20.758416
+            ],
+            [
+              79.885312,
+              20.758524
+            ],
+            [
+              79.88536,
+              20.758625
+            ],
+            [
+              79.885413,
+              20.758779
+            ],
+            [
+              79.884849,
+              20.758785
+            ],
+            [
+              79.884853,
+              20.758518
+            ],
+            [
+              79.884377,
+              20.758485
+            ],
+            [
+              79.884382,
+              20.758664
+            ],
+            [
+              79.883922,
+              20.758548
+            ],
+            [
+              79.883953,
+              20.757945
+            ],
+            [
+              79.883891,
+              20.757868
+            ],
+            [
+              79.883942,
+              20.757397
+            ],
+            [
+              79.883985,
+              20.75699
+            ],
+            [
+              79.884035,
+              20.756138
+            ],
+            [
+              79.883619,
+              20.756127
+            ],
+            [
+              79.882892,
+              20.7559
+            ],
+            [
+              79.883153,
+              20.754785
+            ],
+            [
+              79.883385,
+              20.754828
+            ],
+            [
+              79.883448,
+              20.754889
+            ],
+            [
+              79.883499,
+              20.754945
+            ],
+            [
+              79.883567,
+              20.754965
+            ],
+            [
+              79.883734,
+              20.754948
+            ],
+            [
+              79.88385,
+              20.755063
+            ],
+            [
+              79.883935,
+              20.755212
+            ],
+            [
+              79.884143,
+              20.755454
+            ],
+            [
+              79.884345,
+              20.755668
+            ],
+            [
+              79.88453,
+              20.755859
+            ],
+            [
+              79.884736,
+              20.756155
+            ],
+            [
+              79.884924,
+              20.756403
+            ],
+            [
+              79.885217,
+              20.756694
+            ],
+            [
+              79.885475,
+              20.756955
+            ],
+            [
+              79.885811,
+              20.757271
+            ],
+            [
+              79.886289,
+              20.758059
+            ],
+            [
+              79.886447,
+              20.758306
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Ward 10",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Nagar Panchayat Lakhandur",
+        "parent_municipality_local": "Nagar Panchayat Lakhandur",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 3.5816,
+        "perimeter_km": 7.5931,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900291",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Nagar Panchayat Lakhandur",
+        "district_mr": "भंडारा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.884442,
+              20.749278
+            ],
+            [
+              79.884986,
+              20.746647
+            ],
+            [
+              79.885392,
+              20.74473
+            ],
+            [
+              79.885638,
+              20.743453
+            ],
+            [
+              79.88583,
+              20.742284
+            ],
+            [
+              79.885945,
+              20.741514
+            ],
+            [
+              79.886129,
+              20.740238
+            ],
+            [
+              79.886234,
+              20.739592
+            ],
+            [
+              79.886336,
+              20.738958
+            ],
+            [
+              79.886455,
+              20.738298
+            ],
+            [
+              79.886523,
+              20.737865
+            ],
+            [
+              79.886622,
+              20.737307
+            ],
+            [
+              79.886694,
+              20.736975
+            ],
+            [
+              79.886946,
+              20.73581
+            ],
+            [
+              79.887725,
+              20.735876
+            ],
+            [
+              79.888544,
+              20.735837
+            ],
+            [
+              79.891038,
+              20.735616
+            ],
+            [
+              79.893035,
+              20.735304
+            ],
+            [
+              79.894339,
+              20.735028
+            ],
+            [
+              79.895027,
+              20.735131
+            ],
+            [
+              79.896409,
+              20.735876
+            ],
+            [
+              79.898538,
+              20.736746
+            ],
+            [
+              79.899324,
+              20.738168
+            ],
+            [
+              79.899108,
+              20.738811
+            ],
+            [
+              79.899761,
+              20.739621
+            ],
+            [
+              79.89977,
+              20.740587
+            ],
+            [
+              79.901083,
+              20.742443
+            ],
+            [
+              79.902825,
+              20.744198
+            ],
+            [
+              79.905191,
+              20.746636
+            ],
+            [
+              79.901945,
+              20.750942
+            ],
+            [
+              79.896093,
+              20.754364
+            ],
+            [
+              79.893639,
+              20.755618
+            ],
+            [
+              79.890829,
+              20.756168
+            ],
+            [
+              79.889267,
+              20.756335
+            ],
+            [
+              79.888396,
+              20.756252
+            ],
+            [
+              79.888038,
+              20.756047
+            ],
+            [
+              79.887153,
+              20.755115
+            ],
+            [
+              79.886488,
+              20.754402
+            ],
+            [
+              79.886181,
+              20.754068
+            ],
+            [
+              79.885989,
+              20.754075
+            ],
+            [
+              79.885293,
+              20.754128
+            ],
+            [
+              79.885018,
+              20.754145
+            ],
+            [
+              79.885185,
+              20.754782
+            ],
+            [
+              79.884133,
+              20.755042
+            ],
+            [
+              79.883318,
+              20.754114
+            ],
+            [
+              79.884442,
+              20.749278
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Ward 11",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Nagar Panchayat Lakhandur",
+        "parent_municipality_local": "Nagar Panchayat Lakhandur",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1257,
+        "perimeter_km": 1.6395,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900291",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Nagar Panchayat Lakhandur",
+        "district_mr": "भंडारा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.883889,
+              20.751533
+            ],
+            [
+              79.883122,
+              20.750396
+            ],
+            [
+              79.881771,
+              20.750711
+            ],
+            [
+              79.881494,
+              20.749594
+            ],
+            [
+              79.881222,
+              20.748175
+            ],
+            [
+              79.881108,
+              20.747812
+            ],
+            [
+              79.881173,
+              20.74752
+            ],
+            [
+              79.881687,
+              20.747585
+            ],
+            [
+              79.882087,
+              20.747458
+            ],
+            [
+              79.882793,
+              20.747337
+            ],
+            [
+              79.882797,
+              20.747112
+            ],
+            [
+              79.883559,
+              20.747179
+            ],
+            [
+              79.883653,
+              20.74672
+            ],
+            [
+              79.884903,
+              20.746906
+            ],
+            [
+              79.883889,
+              20.751533
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Ward 12",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Nagar Panchayat Lakhandur",
+        "parent_municipality_local": "Nagar Panchayat Lakhandur",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.4816,
+        "perimeter_km": 3.8384,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900291",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Nagar Panchayat Lakhandur",
+        "district_mr": "भंडारा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.881507,
+              20.749896
+            ],
+            [
+              79.87943,
+              20.75095
+            ],
+            [
+              79.872922,
+              20.752526
+            ],
+            [
+              79.873598,
+              20.751143
+            ],
+            [
+              79.87345,
+              20.74837
+            ],
+            [
+              79.87323,
+              20.746809
+            ],
+            [
+              79.874164,
+              20.746872
+            ],
+            [
+              79.880874,
+              20.746473
+            ],
+            [
+              79.881641,
+              20.746529
+            ],
+            [
+              79.88184,
+              20.746323
+            ],
+            [
+              79.882886,
+              20.746272
+            ],
+            [
+              79.882641,
+              20.745534
+            ],
+            [
+              79.883064,
+              20.745294
+            ],
+            [
+              79.88306,
+              20.745467
+            ],
+            [
+              79.885112,
+              20.745756
+            ],
+            [
+              79.8849,
+              20.746885
+            ],
+            [
+              79.883617,
+              20.746726
+            ],
+            [
+              79.883531,
+              20.74713
+            ],
+            [
+              79.882783,
+              20.747086
+            ],
+            [
+              79.882776,
+              20.747314
+            ],
+            [
+              79.882061,
+              20.747439
+            ],
+            [
+              79.881694,
+              20.747569
+            ],
+            [
+              79.881181,
+              20.747506
+            ],
+            [
+              79.881067,
+              20.747788
+            ],
+            [
+              79.881187,
+              20.748143
+            ],
+            [
+              79.881507,
+              20.749896
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Ward 13",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Nagar Panchayat Lakhandur",
+        "parent_municipality_local": "Nagar Panchayat Lakhandur",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.344,
+        "perimeter_km": 2.7667,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900291",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Nagar Panchayat Lakhandur",
+        "district_mr": "भंडारा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.881836,
+              20.746294
+            ],
+            [
+              79.881635,
+              20.746528
+            ],
+            [
+              79.880605,
+              20.746467
+            ],
+            [
+              79.873186,
+              20.746716
+            ],
+            [
+              79.873878,
+              20.744992
+            ],
+            [
+              79.875393,
+              20.743592
+            ],
+            [
+              79.876615,
+              20.741942
+            ],
+            [
+              79.879371,
+              20.742424
+            ],
+            [
+              79.879792,
+              20.742473
+            ],
+            [
+              79.880269,
+              20.742557
+            ],
+            [
+              79.880318,
+              20.743025
+            ],
+            [
+              79.880488,
+              20.743268
+            ],
+            [
+              79.881445,
+              20.743937
+            ],
+            [
+              79.882092,
+              20.744127
+            ],
+            [
+              79.881926,
+              20.744501
+            ],
+            [
+              79.881909,
+              20.744875
+            ],
+            [
+              79.881993,
+              20.745663
+            ],
+            [
+              79.882577,
+              20.745531
+            ],
+            [
+              79.883063,
+              20.745282
+            ],
+            [
+              79.88262,
+              20.74553
+            ],
+            [
+              79.882869,
+              20.746248
+            ],
+            [
+              79.881836,
+              20.746294
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Ward 14",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Nagar Panchayat Lakhandur",
+        "parent_municipality_local": "Nagar Panchayat Lakhandur",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0343,
+        "perimeter_km": 0.7519,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900291",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Nagar Panchayat Lakhandur",
+        "district_mr": "भंडारा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.881932,
+              20.744517
+            ],
+            [
+              79.882111,
+              20.744123
+            ],
+            [
+              79.882733,
+              20.743228
+            ],
+            [
+              79.882792,
+              20.743291
+            ],
+            [
+              79.883006,
+              20.743258
+            ],
+            [
+              79.883588,
+              20.743376
+            ],
+            [
+              79.883812,
+              20.74405
+            ],
+            [
+              79.883662,
+              20.744431
+            ],
+            [
+              79.883107,
+              20.744913
+            ],
+            [
+              79.88307,
+              20.745306
+            ],
+            [
+              79.882683,
+              20.745502
+            ],
+            [
+              79.88199,
+              20.745659
+            ],
+            [
+              79.881916,
+              20.744874
+            ],
+            [
+              79.881932,
+              20.744517
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Ward 15",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Nagar Panchayat Lakhandur",
+        "parent_municipality_local": "Nagar Panchayat Lakhandur",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1107,
+        "perimeter_km": 1.7251,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900291",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Nagar Panchayat Lakhandur",
+        "district_mr": "भंडारा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.885112,
+              20.74575
+            ],
+            [
+              79.884208,
+              20.745627
+            ],
+            [
+              79.883206,
+              20.745465
+            ],
+            [
+              79.883077,
+              20.745467
+            ],
+            [
+              79.883067,
+              20.74537
+            ],
+            [
+              79.883113,
+              20.744919
+            ],
+            [
+              79.883672,
+              20.744438
+            ],
+            [
+              79.883818,
+              20.744049
+            ],
+            [
+              79.883604,
+              20.743366
+            ],
+            [
+              79.882994,
+              20.743245
+            ],
+            [
+              79.882986,
+              20.743016
+            ],
+            [
+              79.88319,
+              20.742992
+            ],
+            [
+              79.883623,
+              20.742779
+            ],
+            [
+              79.883818,
+              20.742822
+            ],
+            [
+              79.884047,
+              20.742779
+            ],
+            [
+              79.884093,
+              20.742502
+            ],
+            [
+              79.884167,
+              20.742485
+            ],
+            [
+              79.884038,
+              20.741151
+            ],
+            [
+              79.884068,
+              20.740872
+            ],
+            [
+              79.884131,
+              20.740507
+            ],
+            [
+              79.886078,
+              20.740627
+            ],
+            [
+              79.885112,
+              20.74575
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Ward 16",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Nagar Panchayat Lakhandur",
+        "parent_municipality_local": "Nagar Panchayat Lakhandur",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.161,
+        "perimeter_km": 2.0926,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900291",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Nagar Panchayat Lakhandur",
+        "district_mr": "भंडारा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.880421,
+              20.74321
+            ],
+            [
+              79.880257,
+              20.742589
+            ],
+            [
+              79.876624,
+              20.741905
+            ],
+            [
+              79.877771,
+              20.740406
+            ],
+            [
+              79.880409,
+              20.74076
+            ],
+            [
+              79.882,
+              20.741228
+            ],
+            [
+              79.883135,
+              20.741761
+            ],
+            [
+              79.883344,
+              20.740986
+            ],
+            [
+              79.884022,
+              20.741151
+            ],
+            [
+              79.884153,
+              20.742476
+            ],
+            [
+              79.884072,
+              20.742488
+            ],
+            [
+              79.884053,
+              20.742779
+            ],
+            [
+              79.883828,
+              20.742806
+            ],
+            [
+              79.883622,
+              20.742771
+            ],
+            [
+              79.883189,
+              20.742976
+            ],
+            [
+              79.88297,
+              20.742995
+            ],
+            [
+              79.88298,
+              20.743247
+            ],
+            [
+              79.882795,
+              20.743276
+            ],
+            [
+              79.882724,
+              20.743209
+            ],
+            [
+              79.882385,
+              20.743721
+            ],
+            [
+              79.882105,
+              20.744103
+            ],
+            [
+              79.881771,
+              20.744003
+            ],
+            [
+              79.88145,
+              20.743913
+            ],
+            [
+              79.881259,
+              20.743778
+            ],
+            [
+              79.880421,
+              20.74321
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "Ward 17",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Nagar Panchayat Lakhandur",
+        "parent_municipality_local": "Nagar Panchayat Lakhandur",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 2.1205,
+        "perimeter_km": 7.5465,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900291",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Nagar Panchayat Lakhandur",
+        "district_mr": "भंडारा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.891904,
+              20.720836
+            ],
+            [
+              79.893761,
+              20.722592
+            ],
+            [
+              79.894065,
+              20.722569
+            ],
+            [
+              79.894236,
+              20.724275
+            ],
+            [
+              79.895171,
+              20.725279
+            ],
+            [
+              79.894688,
+              20.725765
+            ],
+            [
+              79.894886,
+              20.726304
+            ],
+            [
+              79.894448,
+              20.726449
+            ],
+            [
+              79.894515,
+              20.726943
+            ],
+            [
+              79.893851,
+              20.727008
+            ],
+            [
+              79.893452,
+              20.727251
+            ],
+            [
+              79.892771,
+              20.727312
+            ],
+            [
+              79.892394,
+              20.727832
+            ],
+            [
+              79.892649,
+              20.728119
+            ],
+            [
+              79.892156,
+              20.728428
+            ],
+            [
+              79.891854,
+              20.728408
+            ],
+            [
+              79.891661,
+              20.728895
+            ],
+            [
+              79.891282,
+              20.729022
+            ],
+            [
+              79.891153,
+              20.729365
+            ],
+            [
+              79.891599,
+              20.72975
+            ],
+            [
+              79.891936,
+              20.73001
+            ],
+            [
+              79.891392,
+              20.730237
+            ],
+            [
+              79.89209,
+              20.730928
+            ],
+            [
+              79.892329,
+              20.731176
+            ],
+            [
+              79.892159,
+              20.731693
+            ],
+            [
+              79.892922,
+              20.732068
+            ],
+            [
+              79.89389,
+              20.732505
+            ],
+            [
+              79.894704,
+              20.732744
+            ],
+            [
+              79.89441,
+              20.733323
+            ],
+            [
+              79.894313,
+              20.733483
+            ],
+            [
+              79.894661,
+              20.733675
+            ],
+            [
+              79.8953,
+              20.734313
+            ],
+            [
+              79.895108,
+              20.735029
+            ],
+            [
+              79.89428,
+              20.734967
+            ],
+            [
+              79.893406,
+              20.735132
+            ],
+            [
+              79.892779,
+              20.735313
+            ],
+            [
+              79.892124,
+              20.735376
+            ],
+            [
+              79.89161,
+              20.735426
+            ],
+            [
+              79.890966,
+              20.735544
+            ],
+            [
+              79.890254,
+              20.735621
+            ],
+            [
+              79.889102,
+              20.735835
+            ],
+            [
+              79.887815,
+              20.735868
+            ],
+            [
+              79.886936,
+              20.735798
+            ],
+            [
+              79.886609,
+              20.737283
+            ],
+            [
+              79.886036,
+              20.740593
+            ],
+            [
+              79.884132,
+              20.740491
+            ],
+            [
+              79.884004,
+              20.741107
+            ],
+            [
+              79.883331,
+              20.740951
+            ],
+            [
+              79.883109,
+              20.741746
+            ],
+            [
+              79.881994,
+              20.741209
+            ],
+            [
+              79.880836,
+              20.740867
+            ],
+            [
+              79.880318,
+              20.740749
+            ],
+            [
+              79.878887,
+              20.740573
+            ],
+            [
+              79.877794,
+              20.740376
+            ],
+            [
+              79.879068,
+              20.738057
+            ],
+            [
+              79.880408,
+              20.733486
+            ],
+            [
+              79.8812,
+              20.732004
+            ],
+            [
+              79.881891,
+              20.729538
+            ],
+            [
+              79.882494,
+              20.727994
+            ],
+            [
+              79.883224,
+              20.726623
+            ],
+            [
+              79.884177,
+              20.725856
+            ],
+            [
+              79.887205,
+              20.72374
+            ],
+            [
+              79.888904,
+              20.722481
+            ],
+            [
+              79.889556,
+              20.722089
+            ],
+            [
+              79.891904,
+              20.720836
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,2681 @@
+{
+  "type": "FeatureCollection",
+  "name": "Muktainagar Nagarpanchayat Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Nageshwar Mandir Parisar, June Gaon",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Muktainagar Nagarpanchayat",
+        "parent_municipality_local": "Muktainagar Nagarpanchayat",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1514,
+        "perimeter_km": 2.2483,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900587",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Muktainagar Nagarpanchayat",
+        "district_mr": "जळगाव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.057584,
+              21.050182
+            ],
+            [
+              76.056856,
+              21.051381
+            ],
+            [
+              76.056579,
+              21.051929
+            ],
+            [
+              76.056505,
+              21.05235
+            ],
+            [
+              76.05657,
+              21.052973
+            ],
+            [
+              76.056657,
+              21.053945
+            ],
+            [
+              76.055502,
+              21.05414
+            ],
+            [
+              76.055114,
+              21.054122
+            ],
+            [
+              76.054876,
+              21.053885
+            ],
+            [
+              76.054458,
+              21.053949
+            ],
+            [
+              76.054104,
+              21.054074
+            ],
+            [
+              76.053439,
+              21.054218
+            ],
+            [
+              76.053197,
+              21.054379
+            ],
+            [
+              76.053093,
+              21.055202
+            ],
+            [
+              76.052713,
+              21.055671
+            ],
+            [
+              76.052374,
+              21.055759
+            ],
+            [
+              76.052015,
+              21.055545
+            ],
+            [
+              76.051966,
+              21.055157
+            ],
+            [
+              76.051978,
+              21.05479
+            ],
+            [
+              76.05271,
+              21.053577
+            ],
+            [
+              76.053399,
+              21.052419
+            ],
+            [
+              76.054101,
+              21.051513
+            ],
+            [
+              76.055379,
+              21.051257
+            ],
+            [
+              76.055752,
+              21.051269
+            ],
+            [
+              76.056053,
+              21.051218
+            ],
+            [
+              76.056156,
+              21.051014
+            ],
+            [
+              76.055851,
+              21.050108
+            ],
+            [
+              76.055597,
+              21.049719
+            ],
+            [
+              76.055713,
+              21.049357
+            ],
+            [
+              76.055893,
+              21.04926
+            ],
+            [
+              76.056091,
+              21.049426
+            ],
+            [
+              76.056504,
+              21.049329
+            ],
+            [
+              76.056843,
+              21.049807
+            ],
+            [
+              76.057584,
+              21.050182
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Kazipura",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Muktainagar Nagarpanchayat",
+        "parent_municipality_local": "Muktainagar Nagarpanchayat",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1632,
+        "perimeter_km": 2.3404,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900587",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Muktainagar Nagarpanchayat",
+        "district_mr": "जळगाव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.06135,
+              21.056319
+            ],
+            [
+              76.061042,
+              21.056807
+            ],
+            [
+              76.060928,
+              21.05704
+            ],
+            [
+              76.060908,
+              21.057244
+            ],
+            [
+              76.060526,
+              21.057709
+            ],
+            [
+              76.060447,
+              21.057912
+            ],
+            [
+              76.059775,
+              21.058058
+            ],
+            [
+              76.059235,
+              21.058004
+            ],
+            [
+              76.058889,
+              21.057865
+            ],
+            [
+              76.058623,
+              21.057685
+            ],
+            [
+              76.058425,
+              21.057423
+            ],
+            [
+              76.058228,
+              21.057099
+            ],
+            [
+              76.058181,
+              21.056837
+            ],
+            [
+              76.058296,
+              21.056452
+            ],
+            [
+              76.05828,
+              21.05617
+            ],
+            [
+              76.058223,
+              21.055987
+            ],
+            [
+              76.057489,
+              21.05601
+            ],
+            [
+              76.057172,
+              21.05583
+            ],
+            [
+              76.056601,
+              21.055749
+            ],
+            [
+              76.056242,
+              21.055798
+            ],
+            [
+              76.056058,
+              21.055997
+            ],
+            [
+              76.055838,
+              21.056268
+            ],
+            [
+              76.055598,
+              21.056303
+            ],
+            [
+              76.055157,
+              21.056042
+            ],
+            [
+              76.054828,
+              21.05592
+            ],
+            [
+              76.054491,
+              21.055667
+            ],
+            [
+              76.054199,
+              21.055359
+            ],
+            [
+              76.053943,
+              21.055211
+            ],
+            [
+              76.053516,
+              21.055219
+            ],
+            [
+              76.053319,
+              21.055249
+            ],
+            [
+              76.053407,
+              21.054624
+            ],
+            [
+              76.053536,
+              21.054391
+            ],
+            [
+              76.054776,
+              21.053992
+            ],
+            [
+              76.055099,
+              21.054199
+            ],
+            [
+              76.056697,
+              21.05408
+            ],
+            [
+              76.0568,
+              21.053957
+            ],
+            [
+              76.056732,
+              21.053615
+            ],
+            [
+              76.057194,
+              21.053627
+            ],
+            [
+              76.057398,
+              21.054269
+            ],
+            [
+              76.057543,
+              21.054354
+            ],
+            [
+              76.057727,
+              21.054367
+            ],
+            [
+              76.057865,
+              21.054635
+            ],
+            [
+              76.058524,
+              21.054671
+            ],
+            [
+              76.058718,
+              21.055453
+            ],
+            [
+              76.05938,
+              21.055448
+            ],
+            [
+              76.059594,
+              21.055725
+            ],
+            [
+              76.06,
+              21.055746
+            ],
+            [
+              76.06135,
+              21.056319
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Chalis Moholla, Vanjar Wadi",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Muktainagar Nagarpanchayat",
+        "parent_municipality_local": "Muktainagar Nagarpanchayat",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0459,
+        "perimeter_km": 1.1663,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900587",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Muktainagar Nagarpanchayat",
+        "district_mr": "जळगाव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.058536,
+              21.054554
+            ],
+            [
+              76.057916,
+              21.054571
+            ],
+            [
+              76.057789,
+              21.054354
+            ],
+            [
+              76.057672,
+              21.054292
+            ],
+            [
+              76.057574,
+              21.054245
+            ],
+            [
+              76.057459,
+              21.05418
+            ],
+            [
+              76.057236,
+              21.053585
+            ],
+            [
+              76.056728,
+              21.053558
+            ],
+            [
+              76.056695,
+              21.053484
+            ],
+            [
+              76.056668,
+              21.053286
+            ],
+            [
+              76.056644,
+              21.052996
+            ],
+            [
+              76.056584,
+              21.052468
+            ],
+            [
+              76.056585,
+              21.0522
+            ],
+            [
+              76.056715,
+              21.051935
+            ],
+            [
+              76.056968,
+              21.052152
+            ],
+            [
+              76.057325,
+              21.052512
+            ],
+            [
+              76.057509,
+              21.052906
+            ],
+            [
+              76.057534,
+              21.053084
+            ],
+            [
+              76.058356,
+              21.052681
+            ],
+            [
+              76.058739,
+              21.052318
+            ],
+            [
+              76.058963,
+              21.052337
+            ],
+            [
+              76.059192,
+              21.053001
+            ],
+            [
+              76.059574,
+              21.0529
+            ],
+            [
+              76.059581,
+              21.053252
+            ],
+            [
+              76.059404,
+              21.053663
+            ],
+            [
+              76.059227,
+              21.053785
+            ],
+            [
+              76.058991,
+              21.053855
+            ],
+            [
+              76.058843,
+              21.05376
+            ],
+            [
+              76.058582,
+              21.053785
+            ],
+            [
+              76.058515,
+              21.054058
+            ],
+            [
+              76.058382,
+              21.054254
+            ],
+            [
+              76.058536,
+              21.054554
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Lilabai Cha Wada, Idga Parisar",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Muktainagar Nagarpanchayat",
+        "parent_municipality_local": "Muktainagar Nagarpanchayat",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.281,
+        "perimeter_km": 2.4963,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900587",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Muktainagar Nagarpanchayat",
+        "district_mr": "जळगाव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.064593,
+              21.055946
+            ],
+            [
+              76.064205,
+              21.055795
+            ],
+            [
+              76.064009,
+              21.05589
+            ],
+            [
+              76.063798,
+              21.056058
+            ],
+            [
+              76.063537,
+              21.05611
+            ],
+            [
+              76.0633,
+              21.056003
+            ],
+            [
+              76.063115,
+              21.055948
+            ],
+            [
+              76.0629,
+              21.056095
+            ],
+            [
+              76.062839,
+              21.056294
+            ],
+            [
+              76.062233,
+              21.056382
+            ],
+            [
+              76.061946,
+              21.056366
+            ],
+            [
+              76.061715,
+              21.056195
+            ],
+            [
+              76.061335,
+              21.056148
+            ],
+            [
+              76.060332,
+              21.056187
+            ],
+            [
+              76.060123,
+              21.055617
+            ],
+            [
+              76.060019,
+              21.055544
+            ],
+            [
+              76.059623,
+              21.055637
+            ],
+            [
+              76.059473,
+              21.055243
+            ],
+            [
+              76.058811,
+              21.055255
+            ],
+            [
+              76.058639,
+              21.054564
+            ],
+            [
+              76.058452,
+              21.054274
+            ],
+            [
+              76.05854,
+              21.054172
+            ],
+            [
+              76.058624,
+              21.054022
+            ],
+            [
+              76.058671,
+              21.053939
+            ],
+            [
+              76.058857,
+              21.053886
+            ],
+            [
+              76.059,
+              21.054001
+            ],
+            [
+              76.059121,
+              21.053958
+            ],
+            [
+              76.059234,
+              21.053923
+            ],
+            [
+              76.059344,
+              21.053885
+            ],
+            [
+              76.059423,
+              21.053845
+            ],
+            [
+              76.059501,
+              21.053691
+            ],
+            [
+              76.059643,
+              21.053313
+            ],
+            [
+              76.059622,
+              21.05282
+            ],
+            [
+              76.0592,
+              21.052939
+            ],
+            [
+              76.058997,
+              21.05229
+            ],
+            [
+              76.058789,
+              21.052243
+            ],
+            [
+              76.0588,
+              21.051293
+            ],
+            [
+              76.059876,
+              21.051451
+            ],
+            [
+              76.059918,
+              21.051285
+            ],
+            [
+              76.060134,
+              21.051269
+            ],
+            [
+              76.060137,
+              21.051141
+            ],
+            [
+              76.060049,
+              21.05028
+            ],
+            [
+              76.060598,
+              21.050295
+            ],
+            [
+              76.061095,
+              21.050468
+            ],
+            [
+              76.062745,
+              21.050767
+            ],
+            [
+              76.064593,
+              21.055946
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Alflah Highschool Road",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Muktainagar Nagarpanchayat",
+        "parent_municipality_local": "Muktainagar Nagarpanchayat",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0695,
+        "perimeter_km": 1.1748,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900587",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Muktainagar Nagarpanchayat",
+        "district_mr": "जळगाव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.058671,
+              21.049419
+            ],
+            [
+              76.059962,
+              21.050227
+            ],
+            [
+              76.06006,
+              21.051178
+            ],
+            [
+              76.059816,
+              21.051198
+            ],
+            [
+              76.059825,
+              21.051368
+            ],
+            [
+              76.058723,
+              21.051234
+            ],
+            [
+              76.058685,
+              21.052228
+            ],
+            [
+              76.058306,
+              21.052574
+            ],
+            [
+              76.057582,
+              21.052973
+            ],
+            [
+              76.057486,
+              21.052652
+            ],
+            [
+              76.057354,
+              21.052434
+            ],
+            [
+              76.056753,
+              21.051815
+            ],
+            [
+              76.057044,
+              21.051126
+            ],
+            [
+              76.057353,
+              21.050588
+            ],
+            [
+              76.058671,
+              21.049419
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Sura Barrad &Amp; Mutton Market Area",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Muktainagar Nagarpanchayat",
+        "parent_municipality_local": "Muktainagar Nagarpanchayat",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3121,
+        "perimeter_km": 3.3502,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900587",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Muktainagar Nagarpanchayat",
+        "district_mr": "जळगाव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.053757,
+              21.047168
+            ],
+            [
+              76.053354,
+              21.04706
+            ],
+            [
+              76.05257,
+              21.047192
+            ],
+            [
+              76.051835,
+              21.04738
+            ],
+            [
+              76.051315,
+              21.04764
+            ],
+            [
+              76.050912,
+              21.047807
+            ],
+            [
+              76.050284,
+              21.047958
+            ],
+            [
+              76.050073,
+              21.047773
+            ],
+            [
+              76.050067,
+              21.047255
+            ],
+            [
+              76.050313,
+              21.046958
+            ],
+            [
+              76.050526,
+              21.046769
+            ],
+            [
+              76.050884,
+              21.046691
+            ],
+            [
+              76.051142,
+              21.046601
+            ],
+            [
+              76.051629,
+              21.046309
+            ],
+            [
+              76.051981,
+              21.046126
+            ],
+            [
+              76.052173,
+              21.045912
+            ],
+            [
+              76.052172,
+              21.045923
+            ],
+            [
+              76.052539,
+              21.045195
+            ],
+            [
+              76.052979,
+              21.045341
+            ],
+            [
+              76.053069,
+              21.045274
+            ],
+            [
+              76.053287,
+              21.045015
+            ],
+            [
+              76.053193,
+              21.044305
+            ],
+            [
+              76.053047,
+              21.044271
+            ],
+            [
+              76.052285,
+              21.044272
+            ],
+            [
+              76.051693,
+              21.044389
+            ],
+            [
+              76.051111,
+              21.044282
+            ],
+            [
+              76.050851,
+              21.043986
+            ],
+            [
+              76.05047,
+              21.043525
+            ],
+            [
+              76.052024,
+              21.043464
+            ],
+            [
+              76.053307,
+              21.043402
+            ],
+            [
+              76.054356,
+              21.043318
+            ],
+            [
+              76.055276,
+              21.043231
+            ],
+            [
+              76.056601,
+              21.04314
+            ],
+            [
+              76.056658,
+              21.043268
+            ],
+            [
+              76.056768,
+              21.043813
+            ],
+            [
+              76.056806,
+              21.044359
+            ],
+            [
+              76.056896,
+              21.044473
+            ],
+            [
+              76.057092,
+              21.044554
+            ],
+            [
+              76.057709,
+              21.04466
+            ],
+            [
+              76.057691,
+              21.044756
+            ],
+            [
+              76.057763,
+              21.044849
+            ],
+            [
+              76.057735,
+              21.04539
+            ],
+            [
+              76.057315,
+              21.046262
+            ],
+            [
+              76.057393,
+              21.046626
+            ],
+            [
+              76.05737,
+              21.047229
+            ],
+            [
+              76.056807,
+              21.04835
+            ],
+            [
+              76.056842,
+              21.048695
+            ],
+            [
+              76.057157,
+              21.049779
+            ],
+            [
+              76.056539,
+              21.049228
+            ],
+            [
+              76.056143,
+              21.049224
+            ],
+            [
+              76.055913,
+              21.049115
+            ],
+            [
+              76.055624,
+              21.049289
+            ],
+            [
+              76.055522,
+              21.049527
+            ],
+            [
+              76.05487,
+              21.0484
+            ],
+            [
+              76.053924,
+              21.047395
+            ],
+            [
+              76.053757,
+              21.047168
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Bhilwadi",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Muktainagar Nagarpanchayat",
+        "parent_municipality_local": "Muktainagar Nagarpanchayat",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0573,
+        "perimeter_km": 1.2515,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900587",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Muktainagar Nagarpanchayat",
+        "district_mr": "जळगाव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.061046,
+              21.045418
+            ],
+            [
+              76.060574,
+              21.045928
+            ],
+            [
+              76.060173,
+              21.045721
+            ],
+            [
+              76.059989,
+              21.045738
+            ],
+            [
+              76.059908,
+              21.045782
+            ],
+            [
+              76.059341,
+              21.045592
+            ],
+            [
+              76.059151,
+              21.045412
+            ],
+            [
+              76.058959,
+              21.0453
+            ],
+            [
+              76.058712,
+              21.045407
+            ],
+            [
+              76.05849,
+              21.045474
+            ],
+            [
+              76.057813,
+              21.045459
+            ],
+            [
+              76.057774,
+              21.045412
+            ],
+            [
+              76.057828,
+              21.044998
+            ],
+            [
+              76.057808,
+              21.044793
+            ],
+            [
+              76.057768,
+              21.044694
+            ],
+            [
+              76.057757,
+              21.044609
+            ],
+            [
+              76.057151,
+              21.044528
+            ],
+            [
+              76.057133,
+              21.044435
+            ],
+            [
+              76.057057,
+              21.044434
+            ],
+            [
+              76.056977,
+              21.04435
+            ],
+            [
+              76.056844,
+              21.044305
+            ],
+            [
+              76.056833,
+              21.044
+            ],
+            [
+              76.056845,
+              21.04372
+            ],
+            [
+              76.05668,
+              21.043129
+            ],
+            [
+              76.057283,
+              21.043408
+            ],
+            [
+              76.058112,
+              21.043792
+            ],
+            [
+              76.058987,
+              21.044142
+            ],
+            [
+              76.060066,
+              21.044584
+            ],
+            [
+              76.061046,
+              21.045418
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Dr Babasaheb Ambedkar Nagar.",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Muktainagar Nagarpanchayat",
+        "parent_municipality_local": "Muktainagar Nagarpanchayat",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1512,
+        "perimeter_km": 1.8041,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900587",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Muktainagar Nagarpanchayat",
+        "district_mr": "जळगाव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.057777,
+              21.045504
+            ],
+            [
+              76.058041,
+              21.045525
+            ],
+            [
+              76.05821,
+              21.04553
+            ],
+            [
+              76.058393,
+              21.045534
+            ],
+            [
+              76.058624,
+              21.045508
+            ],
+            [
+              76.058784,
+              21.045477
+            ],
+            [
+              76.058938,
+              21.045386
+            ],
+            [
+              76.058954,
+              21.045379
+            ],
+            [
+              76.059094,
+              21.045444
+            ],
+            [
+              76.059185,
+              21.045573
+            ],
+            [
+              76.05932,
+              21.045671
+            ],
+            [
+              76.059645,
+              21.045775
+            ],
+            [
+              76.059994,
+              21.045882
+            ],
+            [
+              76.060118,
+              21.045802
+            ],
+            [
+              76.060524,
+              21.046073
+            ],
+            [
+              76.059711,
+              21.047918
+            ],
+            [
+              76.05971,
+              21.048062
+            ],
+            [
+              76.059722,
+              21.048089
+            ],
+            [
+              76.061078,
+              21.048715
+            ],
+            [
+              76.06065,
+              21.050108
+            ],
+            [
+              76.060008,
+              21.050133
+            ],
+            [
+              76.059852,
+              21.050092
+            ],
+            [
+              76.058641,
+              21.049294
+            ],
+            [
+              76.057669,
+              21.050106
+            ],
+            [
+              76.057241,
+              21.049793
+            ],
+            [
+              76.056939,
+              21.048714
+            ],
+            [
+              76.056936,
+              21.048363
+            ],
+            [
+              76.057425,
+              21.047293
+            ],
+            [
+              76.057466,
+              21.046819
+            ],
+            [
+              76.057415,
+              21.046252
+            ],
+            [
+              76.057561,
+              21.045809
+            ],
+            [
+              76.057777,
+              21.045504
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Rohidas Nagar, Sambodhi Nagar",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Muktainagar Nagarpanchayat",
+        "parent_municipality_local": "Muktainagar Nagarpanchayat",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0549,
+        "perimeter_km": 1.0477,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900587",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Muktainagar Nagarpanchayat",
+        "district_mr": "जळगाव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.061266,
+              21.045458
+            ],
+            [
+              76.061953,
+              21.046901
+            ],
+            [
+              76.062996,
+              21.048008
+            ],
+            [
+              76.06278,
+              21.048206
+            ],
+            [
+              76.062406,
+              21.048012
+            ],
+            [
+              76.062019,
+              21.048214
+            ],
+            [
+              76.061334,
+              21.04829
+            ],
+            [
+              76.06115,
+              21.048588
+            ],
+            [
+              76.059789,
+              21.047963
+            ],
+            [
+              76.060315,
+              21.046762
+            ],
+            [
+              76.060748,
+              21.046002
+            ],
+            [
+              76.061266,
+              21.045458
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Mamyar Masjid Area",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Muktainagar Nagarpanchayat",
+        "parent_municipality_local": "Muktainagar Nagarpanchayat",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.036,
+        "perimeter_km": 1.3591,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900587",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Muktainagar Nagarpanchayat",
+        "district_mr": "जळगाव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.061072,
+              21.050394
+            ],
+            [
+              76.060738,
+              21.050142
+            ],
+            [
+              76.061216,
+              21.048778
+            ],
+            [
+              76.061364,
+              21.048418
+            ],
+            [
+              76.061982,
+              21.048475
+            ],
+            [
+              76.062142,
+              21.04845
+            ],
+            [
+              76.062441,
+              21.048211
+            ],
+            [
+              76.062689,
+              21.048462
+            ],
+            [
+              76.062775,
+              21.048487
+            ],
+            [
+              76.063039,
+              21.048285
+            ],
+            [
+              76.063165,
+              21.048217
+            ],
+            [
+              76.064661,
+              21.049942
+            ],
+            [
+              76.064092,
+              21.050337
+            ],
+            [
+              76.062513,
+              21.048619
+            ],
+            [
+              76.062266,
+              21.048831
+            ],
+            [
+              76.062499,
+              21.049194
+            ],
+            [
+              76.061377,
+              21.049326
+            ],
+            [
+              76.061072,
+              21.050394
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Kureshi Wada",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Muktainagar Nagarpanchayat",
+        "parent_municipality_local": "Muktainagar Nagarpanchayat",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1677,
+        "perimeter_km": 2.1643,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900587",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Muktainagar Nagarpanchayat",
+        "district_mr": "जळगाव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.066296,
+              21.052797
+            ],
+            [
+              76.066589,
+              21.053216
+            ],
+            [
+              76.066422,
+              21.054157
+            ],
+            [
+              76.066017,
+              21.055142
+            ],
+            [
+              76.065801,
+              21.055497
+            ],
+            [
+              76.065422,
+              21.0556
+            ],
+            [
+              76.064905,
+              21.055818
+            ],
+            [
+              76.064669,
+              21.055406
+            ],
+            [
+              76.064411,
+              21.054943
+            ],
+            [
+              76.064235,
+              21.054511
+            ],
+            [
+              76.064067,
+              21.05407
+            ],
+            [
+              76.063877,
+              21.053562
+            ],
+            [
+              76.063762,
+              21.05326
+            ],
+            [
+              76.063475,
+              21.052515
+            ],
+            [
+              76.063331,
+              21.052117
+            ],
+            [
+              76.063152,
+              21.051688
+            ],
+            [
+              76.063027,
+              21.051273
+            ],
+            [
+              76.0628,
+              21.050709
+            ],
+            [
+              76.061347,
+              21.050484
+            ],
+            [
+              76.061227,
+              21.050429
+            ],
+            [
+              76.061198,
+              21.050224
+            ],
+            [
+              76.061279,
+              21.049872
+            ],
+            [
+              76.061448,
+              21.049417
+            ],
+            [
+              76.062589,
+              21.049316
+            ],
+            [
+              76.062695,
+              21.049255
+            ],
+            [
+              76.062398,
+              21.048822
+            ],
+            [
+              76.06249,
+              21.048748
+            ],
+            [
+              76.064012,
+              21.050405
+            ],
+            [
+              76.064098,
+              21.050467
+            ],
+            [
+              76.064609,
+              21.050214
+            ],
+            [
+              76.066296,
+              21.052797
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Vaishnavi Nagar, Shivray Nagar",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Muktainagar Nagarpanchayat",
+        "parent_municipality_local": "Muktainagar Nagarpanchayat",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.5039,
+        "perimeter_km": 3.344,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900587",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Muktainagar Nagarpanchayat",
+        "district_mr": "जळगाव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.061671,
+              21.044317
+            ],
+            [
+              76.06207,
+              21.043885
+            ],
+            [
+              76.062781,
+              21.044045
+            ],
+            [
+              76.062794,
+              21.044045
+            ],
+            [
+              76.063589,
+              21.044118
+            ],
+            [
+              76.065496,
+              21.043688
+            ],
+            [
+              76.066691,
+              21.04328
+            ],
+            [
+              76.067704,
+              21.043069
+            ],
+            [
+              76.068367,
+              21.042528
+            ],
+            [
+              76.068744,
+              21.042105
+            ],
+            [
+              76.069572,
+              21.041803
+            ],
+            [
+              76.069929,
+              21.043396
+            ],
+            [
+              76.070409,
+              21.044322
+            ],
+            [
+              76.07028,
+              21.045326
+            ],
+            [
+              76.069433,
+              21.045653
+            ],
+            [
+              76.069187,
+              21.046577
+            ],
+            [
+              76.068454,
+              21.047335
+            ],
+            [
+              76.067809,
+              21.048236
+            ],
+            [
+              76.067536,
+              21.048526
+            ],
+            [
+              76.066572,
+              21.050434
+            ],
+            [
+              76.066358,
+              21.05263
+            ],
+            [
+              76.064785,
+              21.04987
+            ],
+            [
+              76.062537,
+              21.047229
+            ],
+            [
+              76.061789,
+              21.046109
+            ],
+            [
+              76.061538,
+              21.04537
+            ],
+            [
+              76.061671,
+              21.044317
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Bus Stand To Bsnl Tower",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Muktainagar Nagarpanchayat",
+        "parent_municipality_local": "Muktainagar Nagarpanchayat",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.2621,
+        "perimeter_km": 5.3793,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900587",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Muktainagar Nagarpanchayat",
+        "district_mr": "जळगाव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.060979,
+              21.026455
+            ],
+            [
+              76.063461,
+              21.026215
+            ],
+            [
+              76.06424,
+              21.026412
+            ],
+            [
+              76.064799,
+              21.026375
+            ],
+            [
+              76.065334,
+              21.026258
+            ],
+            [
+              76.065575,
+              21.025997
+            ],
+            [
+              76.065567,
+              21.025609
+            ],
+            [
+              76.06851,
+              21.026044
+            ],
+            [
+              76.06695,
+              21.029462
+            ],
+            [
+              76.066933,
+              21.030222
+            ],
+            [
+              76.067472,
+              21.031475
+            ],
+            [
+              76.067186,
+              21.033369
+            ],
+            [
+              76.067368,
+              21.03464
+            ],
+            [
+              76.068191,
+              21.036475
+            ],
+            [
+              76.068309,
+              21.036942
+            ],
+            [
+              76.068311,
+              21.036989
+            ],
+            [
+              76.068455,
+              21.037506
+            ],
+            [
+              76.068784,
+              21.038052
+            ],
+            [
+              76.068898,
+              21.039775
+            ],
+            [
+              76.069322,
+              21.041629
+            ],
+            [
+              76.068562,
+              21.041891
+            ],
+            [
+              76.068127,
+              21.042431
+            ],
+            [
+              76.067484,
+              21.042779
+            ],
+            [
+              76.066673,
+              21.043015
+            ],
+            [
+              76.064479,
+              21.043547
+            ],
+            [
+              76.063643,
+              21.043727
+            ],
+            [
+              76.062307,
+              21.043629
+            ],
+            [
+              76.062031,
+              21.043537
+            ],
+            [
+              76.062256,
+              21.042147
+            ],
+            [
+              76.061174,
+              21.029983
+            ],
+            [
+              76.060923,
+              21.029387
+            ],
+            [
+              76.060979,
+              21.026455
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Khadan Bardi, Santaji Nagar, Gajanan Maharaj Mandir Area",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Muktainagar Nagarpanchayat",
+        "parent_municipality_local": "Muktainagar Nagarpanchayat",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3945,
+        "perimeter_km": 3.8814,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900587",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Muktainagar Nagarpanchayat",
+        "district_mr": "जळगाव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.060114,
+              21.0443
+            ],
+            [
+              76.056832,
+              21.042856
+            ],
+            [
+              76.056153,
+              21.042861
+            ],
+            [
+              76.054833,
+              21.042937
+            ],
+            [
+              76.052956,
+              21.043146
+            ],
+            [
+              76.05081,
+              21.043222
+            ],
+            [
+              76.051788,
+              21.041714
+            ],
+            [
+              76.051457,
+              21.041034
+            ],
+            [
+              76.050684,
+              21.040067
+            ],
+            [
+              76.051164,
+              21.040082
+            ],
+            [
+              76.05184,
+              21.039677
+            ],
+            [
+              76.051977,
+              21.039052
+            ],
+            [
+              76.051952,
+              21.037658
+            ],
+            [
+              76.053224,
+              21.037225
+            ],
+            [
+              76.053756,
+              21.036923
+            ],
+            [
+              76.054877,
+              21.036363
+            ],
+            [
+              76.055185,
+              21.037161
+            ],
+            [
+              76.055625,
+              21.038137
+            ],
+            [
+              76.056036,
+              21.039082
+            ],
+            [
+              76.056115,
+              21.040611
+            ],
+            [
+              76.057108,
+              21.041143
+            ],
+            [
+              76.057577,
+              21.04168
+            ],
+            [
+              76.057639,
+              21.041708
+            ],
+            [
+              76.058014,
+              21.041501
+            ],
+            [
+              76.057806,
+              21.04108
+            ],
+            [
+              76.058035,
+              21.04085
+            ],
+            [
+              76.059223,
+              21.041345
+            ],
+            [
+              76.059033,
+              21.041955
+            ],
+            [
+              76.058578,
+              21.042682
+            ],
+            [
+              76.058684,
+              21.042782
+            ],
+            [
+              76.060767,
+              21.043611
+            ],
+            [
+              76.060687,
+              21.043868
+            ],
+            [
+              76.060797,
+              21.043993
+            ],
+            [
+              76.061433,
+              21.044262
+            ],
+            [
+              76.061198,
+              21.045278
+            ],
+            [
+              76.060114,
+              21.0443
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Deputy Civil Hospital Panchayat Samiti, Sinchan Area",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Muktainagar Nagarpanchayat",
+        "parent_municipality_local": "Muktainagar Nagarpanchayat",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2549,
+        "perimeter_km": 2.4595,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900587",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Muktainagar Nagarpanchayat",
+        "district_mr": "जळगाव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.057983,
+              21.040788
+            ],
+            [
+              76.057711,
+              21.04109
+            ],
+            [
+              76.057858,
+              21.041378
+            ],
+            [
+              76.057625,
+              21.041538
+            ],
+            [
+              76.057288,
+              21.041142
+            ],
+            [
+              76.056276,
+              21.040491
+            ],
+            [
+              76.056248,
+              21.039798
+            ],
+            [
+              76.056094,
+              21.038776
+            ],
+            [
+              76.055689,
+              21.03784
+            ],
+            [
+              76.055065,
+              21.036284
+            ],
+            [
+              76.055111,
+              21.035925
+            ],
+            [
+              76.05496,
+              21.035203
+            ],
+            [
+              76.055192,
+              21.034681
+            ],
+            [
+              76.056577,
+              21.034408
+            ],
+            [
+              76.058305,
+              21.034169
+            ],
+            [
+              76.058509,
+              21.033591
+            ],
+            [
+              76.058662,
+              21.033414
+            ],
+            [
+              76.05877,
+              21.033291
+            ],
+            [
+              76.058747,
+              21.034994
+            ],
+            [
+              76.058748,
+              21.036152
+            ],
+            [
+              76.058807,
+              21.037359
+            ],
+            [
+              76.058846,
+              21.038638
+            ],
+            [
+              76.058898,
+              21.038671
+            ],
+            [
+              76.059102,
+              21.038671
+            ],
+            [
+              76.059271,
+              21.040046
+            ],
+            [
+              76.059422,
+              21.040698
+            ],
+            [
+              76.059258,
+              21.041277
+            ],
+            [
+              76.057983,
+              21.040788
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Bodwad Road Right Side To Mahajan Petrol Pump",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Muktainagar Nagarpanchayat",
+        "parent_municipality_local": "Muktainagar Nagarpanchayat",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0998,
+        "perimeter_km": 1.4376,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900587",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Muktainagar Nagarpanchayat",
+        "district_mr": "जळगाव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.061693,
+              21.044165
+            ],
+            [
+              76.061525,
+              21.044141
+            ],
+            [
+              76.060853,
+              21.043854
+            ],
+            [
+              76.060891,
+              21.043578
+            ],
+            [
+              76.060515,
+              21.043403
+            ],
+            [
+              76.058716,
+              21.042663
+            ],
+            [
+              76.059328,
+              21.041527
+            ],
+            [
+              76.059358,
+              21.041301
+            ],
+            [
+              76.059609,
+              21.040834
+            ],
+            [
+              76.061123,
+              21.040723
+            ],
+            [
+              76.061138,
+              21.040577
+            ],
+            [
+              76.061168,
+              21.039748
+            ],
+            [
+              76.061865,
+              21.039704
+            ],
+            [
+              76.061959,
+              21.039913
+            ],
+            [
+              76.062153,
+              21.042134
+            ],
+            [
+              76.062072,
+              21.0426
+            ],
+            [
+              76.061891,
+              21.043214
+            ],
+            [
+              76.061707,
+              21.044013
+            ],
+            [
+              76.061693,
+              21.044165
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "Ahilyadevi Holkar Nagar, Narayan Nagar, Godawari Nagar",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Muktainagar Nagarpanchayat",
+        "parent_municipality_local": "Muktainagar Nagarpanchayat",
+        "district": "Jalgaon",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3137,
+        "perimeter_km": 3.5196,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900587",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Muktainagar Nagarpanchayat",
+        "district_mr": "जळगाव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.059618,
+              21.032108
+            ],
+            [
+              76.059702,
+              21.031127
+            ],
+            [
+              76.05967,
+              21.030561
+            ],
+            [
+              76.059753,
+              21.029081
+            ],
+            [
+              76.059777,
+              21.02804
+            ],
+            [
+              76.059845,
+              21.026948
+            ],
+            [
+              76.060105,
+              21.026615
+            ],
+            [
+              76.06056,
+              21.026414
+            ],
+            [
+              76.060823,
+              21.026471
+            ],
+            [
+              76.060751,
+              21.029273
+            ],
+            [
+              76.060941,
+              21.030013
+            ],
+            [
+              76.060997,
+              21.031211
+            ],
+            [
+              76.061639,
+              21.03672
+            ],
+            [
+              76.061917,
+              21.039609
+            ],
+            [
+              76.061072,
+              21.039675
+            ],
+            [
+              76.061061,
+              21.040647
+            ],
+            [
+              76.059526,
+              21.040751
+            ],
+            [
+              76.059322,
+              21.039937
+            ],
+            [
+              76.059144,
+              21.038607
+            ],
+            [
+              76.058959,
+              21.038613
+            ],
+            [
+              76.058951,
+              21.038473
+            ],
+            [
+              76.058903,
+              21.03741
+            ],
+            [
+              76.058856,
+              21.035996
+            ],
+            [
+              76.058876,
+              21.035491
+            ],
+            [
+              76.058881,
+              21.033163
+            ],
+            [
+              76.059618,
+              21.032108
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

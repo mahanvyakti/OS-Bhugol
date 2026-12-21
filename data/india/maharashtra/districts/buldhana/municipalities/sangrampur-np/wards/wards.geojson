@@ -1,0 +1,1869 @@
+{
+  "type": "FeatureCollection",
+  "name": "Sangrampur Np Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Ward 1",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sangrampur Np",
+        "parent_municipality_local": "Sangrampur Np",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.3967,
+        "perimeter_km": 5.8515,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900226",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Sangrampur Np",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.675278,
+              21.043479
+            ],
+            [
+              76.67556,
+              21.042229
+            ],
+            [
+              76.675652,
+              21.041354
+            ],
+            [
+              76.675674,
+              21.040033
+            ],
+            [
+              76.67564,
+              21.039369
+            ],
+            [
+              76.675427,
+              21.038018
+            ],
+            [
+              76.675176,
+              21.036453
+            ],
+            [
+              76.67467,
+              21.035409
+            ],
+            [
+              76.674463,
+              21.035158
+            ],
+            [
+              76.67421,
+              21.034706
+            ],
+            [
+              76.674514,
+              21.034596
+            ],
+            [
+              76.674496,
+              21.034488
+            ],
+            [
+              76.674688,
+              21.034473
+            ],
+            [
+              76.67486,
+              21.03449
+            ],
+            [
+              76.674931,
+              21.035013
+            ],
+            [
+              76.675093,
+              21.035729
+            ],
+            [
+              76.676011,
+              21.035594
+            ],
+            [
+              76.676202,
+              21.035445
+            ],
+            [
+              76.676624,
+              21.035298
+            ],
+            [
+              76.676766,
+              21.035315
+            ],
+            [
+              76.676992,
+              21.035421
+            ],
+            [
+              76.67737,
+              21.035511
+            ],
+            [
+              76.679067,
+              21.035605
+            ],
+            [
+              76.680911,
+              21.035687
+            ],
+            [
+              76.681596,
+              21.036224
+            ],
+            [
+              76.682481,
+              21.036746
+            ],
+            [
+              76.68359,
+              21.03699
+            ],
+            [
+              76.687276,
+              21.038541
+            ],
+            [
+              76.693358,
+              21.039852
+            ],
+            [
+              76.692438,
+              21.041583
+            ],
+            [
+              76.691712,
+              21.042723
+            ],
+            [
+              76.691597,
+              21.043424
+            ],
+            [
+              76.68521,
+              21.044129
+            ],
+            [
+              76.685312,
+              21.044748
+            ],
+            [
+              76.683383,
+              21.045065
+            ],
+            [
+              76.683299,
+              21.04493
+            ],
+            [
+              76.682328,
+              21.044972
+            ],
+            [
+              76.682233,
+              21.044994
+            ],
+            [
+              76.682166,
+              21.045001
+            ],
+            [
+              76.682074,
+              21.045003
+            ],
+            [
+              76.682093,
+              21.045614
+            ],
+            [
+              76.680361,
+              21.045812
+            ],
+            [
+              76.680265,
+              21.04424
+            ],
+            [
+              76.676251,
+              21.044577
+            ],
+            [
+              76.674871,
+              21.044314
+            ],
+            [
+              76.675278,
+              21.043479
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Jay Mata Di Nagar",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sangrampur Np",
+        "parent_municipality_local": "Sangrampur Np",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.323,
+        "perimeter_km": 5.3369,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900226",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Sangrampur Np",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.679075,
+              21.035354
+            ],
+            [
+              76.679199,
+              21.035349
+            ],
+            [
+              76.67918,
+              21.034801
+            ],
+            [
+              76.679692,
+              21.034743
+            ],
+            [
+              76.67959,
+              21.033534
+            ],
+            [
+              76.680828,
+              21.033333
+            ],
+            [
+              76.680718,
+              21.032524
+            ],
+            [
+              76.681915,
+              21.032225
+            ],
+            [
+              76.682454,
+              21.032244
+            ],
+            [
+              76.683132,
+              21.032128
+            ],
+            [
+              76.685085,
+              21.031739
+            ],
+            [
+              76.687889,
+              21.031114
+            ],
+            [
+              76.691653,
+              21.029089
+            ],
+            [
+              76.694807,
+              21.027097
+            ],
+            [
+              76.695362,
+              21.027775
+            ],
+            [
+              76.696304,
+              21.028022
+            ],
+            [
+              76.69628,
+              21.029325
+            ],
+            [
+              76.69656,
+              21.030268
+            ],
+            [
+              76.695445,
+              21.03164
+            ],
+            [
+              76.696024,
+              21.032736
+            ],
+            [
+              76.695167,
+              21.034187
+            ],
+            [
+              76.695023,
+              21.035086
+            ],
+            [
+              76.694288,
+              21.035875
+            ],
+            [
+              76.693717,
+              21.036513
+            ],
+            [
+              76.693942,
+              21.037843
+            ],
+            [
+              76.693989,
+              21.03828
+            ],
+            [
+              76.693373,
+              21.039771
+            ],
+            [
+              76.687303,
+              21.038431
+            ],
+            [
+              76.683618,
+              21.036907
+            ],
+            [
+              76.682507,
+              21.036669
+            ],
+            [
+              76.681656,
+              21.036189
+            ],
+            [
+              76.680961,
+              21.035625
+            ],
+            [
+              76.679081,
+              21.035556
+            ],
+            [
+              76.679075,
+              21.035354
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Eklara Road",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sangrampur Np",
+        "parent_municipality_local": "Sangrampur Np",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0082,
+        "perimeter_km": 0.4981,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900226",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Sangrampur Np",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.679023,
+              21.034039
+            ],
+            [
+              76.679123,
+              21.033938
+            ],
+            [
+              76.679083,
+              21.033627
+            ],
+            [
+              76.679567,
+              21.033541
+            ],
+            [
+              76.679668,
+              21.03472
+            ],
+            [
+              76.679162,
+              21.034787
+            ],
+            [
+              76.67917,
+              21.035326
+            ],
+            [
+              76.67908,
+              21.035335
+            ],
+            [
+              76.679023,
+              21.034039
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Dr. Babasaheb Ambedkar Chowk",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sangrampur Np",
+        "parent_municipality_local": "Sangrampur Np",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0138,
+        "perimeter_km": 0.5171,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900226",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Sangrampur Np",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.678948,
+              21.033002
+            ],
+            [
+              76.680668,
+              21.032546
+            ],
+            [
+              76.680784,
+              21.033311
+            ],
+            [
+              76.679085,
+              21.033588
+            ],
+            [
+              76.678948,
+              21.033002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Post Office Area",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sangrampur Np",
+        "parent_municipality_local": "Sangrampur Np",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0407,
+        "perimeter_km": 1.214,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900226",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Sangrampur Np",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.677415,
+              21.032188
+            ],
+            [
+              76.681639,
+              21.032195
+            ],
+            [
+              76.678901,
+              21.032953
+            ],
+            [
+              76.67768,
+              21.033258
+            ],
+            [
+              76.67729,
+              21.033302
+            ],
+            [
+              76.676997,
+              21.033281
+            ],
+            [
+              76.676545,
+              21.033209
+            ],
+            [
+              76.676412,
+              21.033113
+            ],
+            [
+              76.676373,
+              21.032193
+            ],
+            [
+              76.677415,
+              21.032188
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Aqsa Masjid Area",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sangrampur Np",
+        "parent_municipality_local": "Sangrampur Np",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0578,
+        "perimeter_km": 1.0193,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900226",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Sangrampur Np",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.676793,
+              21.035286
+            ],
+            [
+              76.676633,
+              21.035251
+            ],
+            [
+              76.676521,
+              21.035026
+            ],
+            [
+              76.676739,
+              21.034971
+            ],
+            [
+              76.676661,
+              21.034251
+            ],
+            [
+              76.676793,
+              21.034218
+            ],
+            [
+              76.676935,
+              21.034172
+            ],
+            [
+              76.676963,
+              21.034165
+            ],
+            [
+              76.67686,
+              21.033326
+            ],
+            [
+              76.677267,
+              21.033359
+            ],
+            [
+              76.677688,
+              21.033308
+            ],
+            [
+              76.678163,
+              21.033201
+            ],
+            [
+              76.678916,
+              21.033008
+            ],
+            [
+              76.679036,
+              21.033592
+            ],
+            [
+              76.679077,
+              21.033914
+            ],
+            [
+              76.678976,
+              21.03401
+            ],
+            [
+              76.679048,
+              21.035558
+            ],
+            [
+              76.677386,
+              21.03547
+            ],
+            [
+              76.676989,
+              21.035375
+            ],
+            [
+              76.676793,
+              21.035286
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Mahajan Hospital Area",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sangrampur Np",
+        "parent_municipality_local": "Sangrampur Np",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0082,
+        "perimeter_km": 0.5153,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900226",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Sangrampur Np",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.676498,
+              21.033271
+            ],
+            [
+              76.67681,
+              21.033323
+            ],
+            [
+              76.676911,
+              21.034127
+            ],
+            [
+              76.67663,
+              21.034223
+            ],
+            [
+              76.6767,
+              21.034938
+            ],
+            [
+              76.676513,
+              21.034993
+            ],
+            [
+              76.676286,
+              21.034662
+            ],
+            [
+              76.67619,
+              21.034177
+            ],
+            [
+              76.676077,
+              21.034016
+            ],
+            [
+              76.676271,
+              21.033992
+            ],
+            [
+              76.676502,
+              21.033904
+            ],
+            [
+              76.676501,
+              21.033795
+            ],
+            [
+              76.676394,
+              21.033179
+            ],
+            [
+              76.676498,
+              21.033271
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Ward 8",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sangrampur Np",
+        "parent_municipality_local": "Sangrampur Np",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0088,
+        "perimeter_km": 0.6018,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900226",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Sangrampur Np",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.675332,
+              21.035484
+            ],
+            [
+              76.675829,
+              21.035384
+            ],
+            [
+              76.675934,
+              21.035343
+            ],
+            [
+              76.675834,
+              21.035028
+            ],
+            [
+              76.675655,
+              21.034958
+            ],
+            [
+              76.675668,
+              21.034718
+            ],
+            [
+              76.675989,
+              21.034666
+            ],
+            [
+              76.675908,
+              21.034226
+            ],
+            [
+              76.675775,
+              21.034212
+            ],
+            [
+              76.675805,
+              21.033995
+            ],
+            [
+              76.676022,
+              21.034008
+            ],
+            [
+              76.676159,
+              21.034207
+            ],
+            [
+              76.676243,
+              21.034677
+            ],
+            [
+              76.676595,
+              21.035262
+            ],
+            [
+              76.676198,
+              21.035401
+            ],
+            [
+              76.675981,
+              21.035546
+            ],
+            [
+              76.675351,
+              21.035648
+            ],
+            [
+              76.675332,
+              21.035484
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Aathvadi Bajar Area",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sangrampur Np",
+        "parent_municipality_local": "Sangrampur Np",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.012,
+        "perimeter_km": 0.4664,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900226",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Sangrampur Np",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.67477,
+              21.033636
+            ],
+            [
+              76.674835,
+              21.033567
+            ],
+            [
+              76.675255,
+              21.03335
+            ],
+            [
+              76.675518,
+              21.033292
+            ],
+            [
+              76.67583,
+              21.033162
+            ],
+            [
+              76.676129,
+              21.03317
+            ],
+            [
+              76.676358,
+              21.033153
+            ],
+            [
+              76.676461,
+              21.033815
+            ],
+            [
+              76.676446,
+              21.033885
+            ],
+            [
+              76.676272,
+              21.03394
+            ],
+            [
+              76.676051,
+              21.033969
+            ],
+            [
+              76.675608,
+              21.033936
+            ],
+            [
+              76.675314,
+              21.033895
+            ],
+            [
+              76.675016,
+              21.033927
+            ],
+            [
+              76.674759,
+              21.03389
+            ],
+            [
+              76.67477,
+              21.033636
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Sub - Registrar Office Area",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sangrampur Np",
+        "parent_municipality_local": "Sangrampur Np",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0217,
+        "perimeter_km": 0.6995,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900226",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Sangrampur Np",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.674138,
+              21.032733
+            ],
+            [
+              76.674137,
+              21.032339
+            ],
+            [
+              76.674181,
+              21.032268
+            ],
+            [
+              76.675104,
+              21.032203
+            ],
+            [
+              76.676307,
+              21.03218
+            ],
+            [
+              76.676348,
+              21.0331
+            ],
+            [
+              76.676116,
+              21.033127
+            ],
+            [
+              76.675818,
+              21.033118
+            ],
+            [
+              76.675516,
+              21.033241
+            ],
+            [
+              76.675235,
+              21.033303
+            ],
+            [
+              76.674856,
+              21.033511
+            ],
+            [
+              76.674855,
+              21.032755
+            ],
+            [
+              76.674138,
+              21.032733
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Jagadamba Mata Temple Area",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sangrampur Np",
+        "parent_municipality_local": "Sangrampur Np",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0121,
+        "perimeter_km": 0.498,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900226",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Sangrampur Np",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.674089,
+              21.032373
+            ],
+            [
+              76.67409,
+              21.032781
+            ],
+            [
+              76.674816,
+              21.032804
+            ],
+            [
+              76.674804,
+              21.033541
+            ],
+            [
+              76.674733,
+              21.033598
+            ],
+            [
+              76.674712,
+              21.033876
+            ],
+            [
+              76.674594,
+              21.033892
+            ],
+            [
+              76.674339,
+              21.033865
+            ],
+            [
+              76.67399,
+              21.033887
+            ],
+            [
+              76.673762,
+              21.032871
+            ],
+            [
+              76.674089,
+              21.032373
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Konvada Hall Area",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sangrampur Np",
+        "parent_municipality_local": "Sangrampur Np",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0113,
+        "perimeter_km": 0.5744,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900226",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Sangrampur Np",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.674007,
+              21.033925
+            ],
+            [
+              76.674321,
+              21.033903
+            ],
+            [
+              76.674734,
+              21.033939
+            ],
+            [
+              76.675017,
+              21.033964
+            ],
+            [
+              76.675325,
+              21.033937
+            ],
+            [
+              76.675596,
+              21.033984
+            ],
+            [
+              76.675774,
+              21.03399
+            ],
+            [
+              76.675738,
+              21.034244
+            ],
+            [
+              76.675889,
+              21.034261
+            ],
+            [
+              76.675948,
+              21.034635
+            ],
+            [
+              76.675661,
+              21.03468
+            ],
+            [
+              76.675653,
+              21.034489
+            ],
+            [
+              76.675363,
+              21.034482
+            ],
+            [
+              76.675327,
+              21.034417
+            ],
+            [
+              76.675078,
+              21.034406
+            ],
+            [
+              76.674875,
+              21.034454
+            ],
+            [
+              76.674669,
+              21.034433
+            ],
+            [
+              76.674456,
+              21.034458
+            ],
+            [
+              76.674458,
+              21.034557
+            ],
+            [
+              76.674198,
+              21.034649
+            ],
+            [
+              76.674007,
+              21.033925
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Ghatepura",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sangrampur Np",
+        "parent_municipality_local": "Sangrampur Np",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0084,
+        "perimeter_km": 0.4141,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900226",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Sangrampur Np",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.675092,
+              21.034449
+            ],
+            [
+              76.675298,
+              21.034463
+            ],
+            [
+              76.675336,
+              21.034533
+            ],
+            [
+              76.675612,
+              21.034539
+            ],
+            [
+              76.675614,
+              21.034713
+            ],
+            [
+              76.675634,
+              21.034984
+            ],
+            [
+              76.675801,
+              21.035059
+            ],
+            [
+              76.675886,
+              21.03532
+            ],
+            [
+              76.675809,
+              21.035352
+            ],
+            [
+              76.675292,
+              21.035464
+            ],
+            [
+              76.675314,
+              21.035637
+            ],
+            [
+              76.675115,
+              21.035667
+            ],
+            [
+              76.674962,
+              21.034973
+            ],
+            [
+              76.6749,
+              21.034497
+            ],
+            [
+              76.675092,
+              21.034449
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Police Station Road",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sangrampur Np",
+        "parent_municipality_local": "Sangrampur Np",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 2.0011,
+        "perimeter_km": 5.649,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900226",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Sangrampur Np",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.673963,
+              21.030459
+            ],
+            [
+              76.674152,
+              21.031606
+            ],
+            [
+              76.674179,
+              21.032185
+            ],
+            [
+              76.673696,
+              21.032844
+            ],
+            [
+              76.674143,
+              21.034774
+            ],
+            [
+              76.674388,
+              21.035208
+            ],
+            [
+              76.674584,
+              21.035442
+            ],
+            [
+              76.675092,
+              21.036489
+            ],
+            [
+              76.675544,
+              21.039242
+            ],
+            [
+              76.67559,
+              21.039958
+            ],
+            [
+              76.675546,
+              21.04127
+            ],
+            [
+              76.675467,
+              21.042118
+            ],
+            [
+              76.675155,
+              21.04343
+            ],
+            [
+              76.674765,
+              21.044306
+            ],
+            [
+              76.663356,
+              21.044339
+            ],
+            [
+              76.660596,
+              21.035339
+            ],
+            [
+              76.66196,
+              21.03513
+            ],
+            [
+              76.66204,
+              21.031118
+            ],
+            [
+              76.663927,
+              21.031104
+            ],
+            [
+              76.671049,
+              21.03065
+            ],
+            [
+              76.671806,
+              21.030639
+            ],
+            [
+              76.672909,
+              21.030584
+            ],
+            [
+              76.673963,
+              21.030459
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Bus Stand (Jalgaon Jamod Road)",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sangrampur Np",
+        "parent_municipality_local": "Sangrampur Np",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0724,
+        "perimeter_km": 1.1044,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900226",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Sangrampur Np",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.674275,
+              21.03218
+            ],
+            [
+              76.674155,
+              21.031181
+            ],
+            [
+              76.674045,
+              21.030441
+            ],
+            [
+              76.674117,
+              21.030375
+            ],
+            [
+              76.67487,
+              21.030264
+            ],
+            [
+              76.675441,
+              21.030114
+            ],
+            [
+              76.675866,
+              21.030095
+            ],
+            [
+              76.676839,
+              21.029992
+            ],
+            [
+              76.677608,
+              21.029954
+            ],
+            [
+              76.67742,
+              21.030787
+            ],
+            [
+              76.67718,
+              21.03154
+            ],
+            [
+              76.676987,
+              21.031657
+            ],
+            [
+              76.676922,
+              21.032128
+            ],
+            [
+              76.675554,
+              21.032127
+            ],
+            [
+              76.674275,
+              21.03218
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Gajanan Maharaj Temple Area",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sangrampur Np",
+        "parent_municipality_local": "Sangrampur Np",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1144,
+        "perimeter_km": 1.667,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900226",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Sangrampur Np",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.677021,
+              21.032123
+            ],
+            [
+              76.677054,
+              21.031717
+            ],
+            [
+              76.677238,
+              21.03159
+            ],
+            [
+              76.677527,
+              21.030641
+            ],
+            [
+              76.67768,
+              21.029947
+            ],
+            [
+              76.677884,
+              21.029924
+            ],
+            [
+              76.678593,
+              21.029742
+            ],
+            [
+              76.678766,
+              21.02919
+            ],
+            [
+              76.678995,
+              21.028703
+            ],
+            [
+              76.679521,
+              21.028065
+            ],
+            [
+              76.679695,
+              21.027532
+            ],
+            [
+              76.679674,
+              21.027203
+            ],
+            [
+              76.680548,
+              21.027172
+            ],
+            [
+              76.680547,
+              21.028549
+            ],
+            [
+              76.680396,
+              21.028665
+            ],
+            [
+              76.680543,
+              21.031116
+            ],
+            [
+              76.680447,
+              21.031327
+            ],
+            [
+              76.67961,
+              21.031402
+            ],
+            [
+              76.679658,
+              21.032124
+            ],
+            [
+              76.677021,
+              21.032123
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "Panchayat Samiti Chowk Area",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sangrampur Np",
+        "parent_municipality_local": "Sangrampur Np",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.6265,
+        "perimeter_km": 4.3454,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900226",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Sangrampur Np",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.679729,
+              21.03212
+            ],
+            [
+              76.679675,
+              21.03146
+            ],
+            [
+              76.680492,
+              21.031384
+            ],
+            [
+              76.680633,
+              21.031163
+            ],
+            [
+              76.680453,
+              21.028699
+            ],
+            [
+              76.680621,
+              21.028582
+            ],
+            [
+              76.68061,
+              21.027195
+            ],
+            [
+              76.683123,
+              21.027124
+            ],
+            [
+              76.684292,
+              21.026954
+            ],
+            [
+              76.68822,
+              21.026896
+            ],
+            [
+              76.69253,
+              21.026802
+            ],
+            [
+              76.692848,
+              21.026247
+            ],
+            [
+              76.693612,
+              21.025715
+            ],
+            [
+              76.693691,
+              21.02534
+            ],
+            [
+              76.694047,
+              21.024714
+            ],
+            [
+              76.694349,
+              21.023992
+            ],
+            [
+              76.694925,
+              21.024376
+            ],
+            [
+              76.695233,
+              21.02482
+            ],
+            [
+              76.695256,
+              21.025423
+            ],
+            [
+              76.695108,
+              21.025869
+            ],
+            [
+              76.694689,
+              21.026553
+            ],
+            [
+              76.694784,
+              21.026982
+            ],
+            [
+              76.691655,
+              21.028946
+            ],
+            [
+              76.687866,
+              21.031004
+            ],
+            [
+              76.684806,
+              21.031687
+            ],
+            [
+              76.682438,
+              21.032169
+            ],
+            [
+              76.679729,
+              21.03212
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

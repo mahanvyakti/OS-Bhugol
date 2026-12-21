@@ -1,0 +1,2453 @@
+{
+  "type": "FeatureCollection",
+  "name": "Uran Municipal Council Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Ward 1",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Uran Municipal Council",
+        "parent_municipality_local": "Uran Municipal Council",
+        "district": "Mumbai",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1567,
+        "perimeter_km": 1.6666,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802795",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Uran Municipal Council",
+        "district_mr": "मुंबई",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.92617,
+              18.907725
+            ],
+            [
+              72.926267,
+              18.907274
+            ],
+            [
+              72.926369,
+              18.906783
+            ],
+            [
+              72.926626,
+              18.906491
+            ],
+            [
+              72.927201,
+              18.906327
+            ],
+            [
+              72.928152,
+              18.907099
+            ],
+            [
+              72.929905,
+              18.90844
+            ],
+            [
+              72.929788,
+              18.909326
+            ],
+            [
+              72.928785,
+              18.909774
+            ],
+            [
+              72.928511,
+              18.910509
+            ],
+            [
+              72.927268,
+              18.910083
+            ],
+            [
+              72.924647,
+              18.910273
+            ],
+            [
+              72.924877,
+              18.909133
+            ],
+            [
+              72.925104,
+              18.908055
+            ],
+            [
+              72.92617,
+              18.907725
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Ward 2",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Uran Municipal Council",
+        "parent_municipality_local": "Uran Municipal Council",
+        "district": "Mumbai",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2217,
+        "perimeter_km": 2.0837,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802795",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Uran Municipal Council",
+        "district_mr": "मुंबई",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.92989,
+              18.908315
+            ],
+            [
+              72.927139,
+              18.906123
+            ],
+            [
+              72.926806,
+              18.906181
+            ],
+            [
+              72.927036,
+              18.904536
+            ],
+            [
+              72.928177,
+              18.902224
+            ],
+            [
+              72.928561,
+              18.901311
+            ],
+            [
+              72.929774,
+              18.901601
+            ],
+            [
+              72.93122,
+              18.901343
+            ],
+            [
+              72.931162,
+              18.903297
+            ],
+            [
+              72.93049,
+              18.90427
+            ],
+            [
+              72.930618,
+              18.904773
+            ],
+            [
+              72.930387,
+              18.905036
+            ],
+            [
+              72.930237,
+              18.906896
+            ],
+            [
+              72.92989,
+              18.908315
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Ward 3",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Uran Municipal Council",
+        "parent_municipality_local": "Uran Municipal Council",
+        "district": "Mumbai",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.067,
+        "perimeter_km": 1.743,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802795",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Uran Municipal Council",
+        "district_mr": "मुंबई",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.930021,
+              18.899057
+            ],
+            [
+              72.930159,
+              18.898365
+            ],
+            [
+              72.930263,
+              18.898012
+            ],
+            [
+              72.930252,
+              18.89748
+            ],
+            [
+              72.930355,
+              18.897129
+            ],
+            [
+              72.930424,
+              18.896788
+            ],
+            [
+              72.930538,
+              18.896446
+            ],
+            [
+              72.930715,
+              18.896203
+            ],
+            [
+              72.930859,
+              18.89555
+            ],
+            [
+              72.931184,
+              18.895477
+            ],
+            [
+              72.931932,
+              18.89526
+            ],
+            [
+              72.931608,
+              18.896132
+            ],
+            [
+              72.931766,
+              18.896241
+            ],
+            [
+              72.930909,
+              18.898814
+            ],
+            [
+              72.930595,
+              18.899198
+            ],
+            [
+              72.930604,
+              18.900359
+            ],
+            [
+              72.930899,
+              18.899928
+            ],
+            [
+              72.931074,
+              18.899928
+            ],
+            [
+              72.931208,
+              18.90118
+            ],
+            [
+              72.929879,
+              18.901417
+            ],
+            [
+              72.930021,
+              18.899057
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Wani Ali To Hanuman Koliwada",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Uran Municipal Council",
+        "parent_municipality_local": "Uran Municipal Council",
+        "district": "Mumbai",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2429,
+        "perimeter_km": 4.3364,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802795",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Uran Municipal Council",
+        "district_mr": "मुंबई",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.931857,
+              18.895258
+            ],
+            [
+              72.930932,
+              18.895456
+            ],
+            [
+              72.931254,
+              18.894884
+            ],
+            [
+              72.93133,
+              18.894612
+            ],
+            [
+              72.932043,
+              18.892798
+            ],
+            [
+              72.932254,
+              18.892004
+            ],
+            [
+              72.932371,
+              18.891585
+            ],
+            [
+              72.9328,
+              18.890672
+            ],
+            [
+              72.933485,
+              18.890101
+            ],
+            [
+              72.934033,
+              18.889604
+            ],
+            [
+              72.934986,
+              18.888009
+            ],
+            [
+              72.93528,
+              18.887385
+            ],
+            [
+              72.935445,
+              18.886658
+            ],
+            [
+              72.935492,
+              18.885223
+            ],
+            [
+              72.936135,
+              18.885106
+            ],
+            [
+              72.936052,
+              18.884179
+            ],
+            [
+              72.935802,
+              18.883389
+            ],
+            [
+              72.93548,
+              18.881871
+            ],
+            [
+              72.935464,
+              18.88123
+            ],
+            [
+              72.935858,
+              18.879746
+            ],
+            [
+              72.936881,
+              18.879924
+            ],
+            [
+              72.937548,
+              18.879892
+            ],
+            [
+              72.937938,
+              18.880105
+            ],
+            [
+              72.937909,
+              18.880177
+            ],
+            [
+              72.937998,
+              18.880326
+            ],
+            [
+              72.938159,
+              18.880851
+            ],
+            [
+              72.937918,
+              18.881599
+            ],
+            [
+              72.938104,
+              18.882371
+            ],
+            [
+              72.938758,
+              18.883024
+            ],
+            [
+              72.93853,
+              18.883395
+            ],
+            [
+              72.937956,
+              18.883811
+            ],
+            [
+              72.937009,
+              18.88422
+            ],
+            [
+              72.936772,
+              18.884413
+            ],
+            [
+              72.936714,
+              18.884832
+            ],
+            [
+              72.936624,
+              18.885268
+            ],
+            [
+              72.936637,
+              18.887243
+            ],
+            [
+              72.936484,
+              18.887772
+            ],
+            [
+              72.936229,
+              18.88771
+            ],
+            [
+              72.93575,
+              18.887871
+            ],
+            [
+              72.934976,
+              18.889129
+            ],
+            [
+              72.934975,
+              18.889492
+            ],
+            [
+              72.934769,
+              18.889829
+            ],
+            [
+              72.934549,
+              18.889977
+            ],
+            [
+              72.934394,
+              18.889945
+            ],
+            [
+              72.933354,
+              18.891608
+            ],
+            [
+              72.933176,
+              18.891631
+            ],
+            [
+              72.933124,
+              18.891924
+            ],
+            [
+              72.933254,
+              18.89264
+            ],
+            [
+              72.933191,
+              18.892805
+            ],
+            [
+              72.932869,
+              18.892757
+            ],
+            [
+              72.931857,
+              18.895258
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Masjid Mohalla",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Uran Municipal Council",
+        "parent_municipality_local": "Uran Municipal Council",
+        "district": "Mumbai",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0372,
+        "perimeter_km": 0.958,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802795",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Uran Municipal Council",
+        "district_mr": "मुंबई",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.938798,
+              18.882957
+            ],
+            [
+              72.938248,
+              18.882406
+            ],
+            [
+              72.938037,
+              18.881589
+            ],
+            [
+              72.938127,
+              18.881153
+            ],
+            [
+              72.93823,
+              18.880851
+            ],
+            [
+              72.938075,
+              18.880402
+            ],
+            [
+              72.937962,
+              18.880189
+            ],
+            [
+              72.938203,
+              18.879848
+            ],
+            [
+              72.938126,
+              18.879429
+            ],
+            [
+              72.938159,
+              18.87943
+            ],
+            [
+              72.938194,
+              18.879423
+            ],
+            [
+              72.938422,
+              18.879434
+            ],
+            [
+              72.938547,
+              18.879425
+            ],
+            [
+              72.93875,
+              18.879425
+            ],
+            [
+              72.939037,
+              18.879423
+            ],
+            [
+              72.939137,
+              18.87989
+            ],
+            [
+              72.93909,
+              18.880226
+            ],
+            [
+              72.938952,
+              18.880914
+            ],
+            [
+              72.939034,
+              18.881162
+            ],
+            [
+              72.939166,
+              18.881258
+            ],
+            [
+              72.939371,
+              18.881758
+            ],
+            [
+              72.939221,
+              18.881786
+            ],
+            [
+              72.939217,
+              18.882108
+            ],
+            [
+              72.938798,
+              18.882957
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Baudhawada Koliwada",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Uran Municipal Council",
+        "parent_municipality_local": "Uran Municipal Council",
+        "district": "Mumbai",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0562,
+        "perimeter_km": 1.0026,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802795",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Uran Municipal Council",
+        "district_mr": "मुंबई",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.939963,
+              18.882142
+            ],
+            [
+              72.939571,
+              18.881722
+            ],
+            [
+              72.939412,
+              18.881766
+            ],
+            [
+              72.9392,
+              18.881221
+            ],
+            [
+              72.939056,
+              18.881116
+            ],
+            [
+              72.939011,
+              18.880886
+            ],
+            [
+              72.93918,
+              18.87988
+            ],
+            [
+              72.939089,
+              18.879465
+            ],
+            [
+              72.939718,
+              18.879691
+            ],
+            [
+              72.940465,
+              18.879247
+            ],
+            [
+              72.940972,
+              18.879308
+            ],
+            [
+              72.94098,
+              18.879554
+            ],
+            [
+              72.940935,
+              18.880247
+            ],
+            [
+              72.941136,
+              18.880338
+            ],
+            [
+              72.941031,
+              18.881145
+            ],
+            [
+              72.941044,
+              18.882079
+            ],
+            [
+              72.940684,
+              18.882175
+            ],
+            [
+              72.939963,
+              18.882142
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Bazarpeth Uran",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Uran Municipal Council",
+        "parent_municipality_local": "Uran Municipal Council",
+        "district": "Mumbai",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0081,
+        "perimeter_km": 0.5375,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802795",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Uran Municipal Council",
+        "district_mr": "मुंबई",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.938106,
+              18.879404
+            ],
+            [
+              72.938158,
+              18.879829
+            ],
+            [
+              72.937953,
+              18.880083
+            ],
+            [
+              72.937554,
+              18.879862
+            ],
+            [
+              72.937314,
+              18.879879
+            ],
+            [
+              72.937295,
+              18.87982
+            ],
+            [
+              72.937869,
+              18.87957
+            ],
+            [
+              72.937936,
+              18.879395
+            ],
+            [
+              72.938038,
+              18.879222
+            ],
+            [
+              72.938473,
+              18.878919
+            ],
+            [
+              72.938659,
+              18.878857
+            ],
+            [
+              72.938903,
+              18.878825
+            ],
+            [
+              72.939022,
+              18.879399
+            ],
+            [
+              72.938106,
+              18.879404
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Kotgaon",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Uran Municipal Council",
+        "parent_municipality_local": "Uran Municipal Council",
+        "district": "Mumbai",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0482,
+        "perimeter_km": 1.1019,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802795",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Uran Municipal Council",
+        "district_mr": "मुंबई",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.941157,
+              18.880306
+            ],
+            [
+              72.940966,
+              18.880222
+            ],
+            [
+              72.94102,
+              18.879658
+            ],
+            [
+              72.941028,
+              18.879407
+            ],
+            [
+              72.941224,
+              18.878786
+            ],
+            [
+              72.941239,
+              18.878419
+            ],
+            [
+              72.941391,
+              18.878407
+            ],
+            [
+              72.941726,
+              18.878367
+            ],
+            [
+              72.941762,
+              18.878368
+            ],
+            [
+              72.941792,
+              18.878354
+            ],
+            [
+              72.941794,
+              18.878357
+            ],
+            [
+              72.941823,
+              18.878357
+            ],
+            [
+              72.941854,
+              18.878351
+            ],
+            [
+              72.941883,
+              18.878347
+            ],
+            [
+              72.941888,
+              18.878352
+            ],
+            [
+              72.941883,
+              18.878361
+            ],
+            [
+              72.941939,
+              18.878339
+            ],
+            [
+              72.942008,
+              18.878341
+            ],
+            [
+              72.942054,
+              18.87833
+            ],
+            [
+              72.942082,
+              18.878342
+            ],
+            [
+              72.94212,
+              18.878324
+            ],
+            [
+              72.942194,
+              18.878319
+            ],
+            [
+              72.942282,
+              18.878578
+            ],
+            [
+              72.9424,
+              18.878699
+            ],
+            [
+              72.942644,
+              18.878805
+            ],
+            [
+              72.942754,
+              18.878988
+            ],
+            [
+              72.942681,
+              18.879377
+            ],
+            [
+              72.942188,
+              18.879454
+            ],
+            [
+              72.942148,
+              18.87964
+            ],
+            [
+              72.942216,
+              18.880181
+            ],
+            [
+              72.942073,
+              18.880822
+            ],
+            [
+              72.942162,
+              18.881792
+            ],
+            [
+              72.941083,
+              18.882075
+            ],
+            [
+              72.941157,
+              18.880306
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Burudali",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Uran Municipal Council",
+        "parent_municipality_local": "Uran Municipal Council",
+        "district": "Mumbai",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0342,
+        "perimeter_km": 0.8492,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802795",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Uran Municipal Council",
+        "district_mr": "मुंबई",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.940476,
+              18.879219
+            ],
+            [
+              72.939736,
+              18.879624
+            ],
+            [
+              72.939066,
+              18.879404
+            ],
+            [
+              72.938971,
+              18.879009
+            ],
+            [
+              72.938967,
+              18.878791
+            ],
+            [
+              72.939134,
+              18.878716
+            ],
+            [
+              72.939181,
+              18.878677
+            ],
+            [
+              72.93921,
+              18.878579
+            ],
+            [
+              72.939224,
+              18.878544
+            ],
+            [
+              72.939246,
+              18.878519
+            ],
+            [
+              72.939258,
+              18.878494
+            ],
+            [
+              72.939322,
+              18.878369
+            ],
+            [
+              72.939361,
+              18.878315
+            ],
+            [
+              72.939403,
+              18.878275
+            ],
+            [
+              72.939426,
+              18.878229
+            ],
+            [
+              72.939705,
+              18.877902
+            ],
+            [
+              72.939839,
+              18.877599
+            ],
+            [
+              72.940002,
+              18.877352
+            ],
+            [
+              72.940362,
+              18.877403
+            ],
+            [
+              72.940451,
+              18.877421
+            ],
+            [
+              72.940464,
+              18.877682
+            ],
+            [
+              72.940532,
+              18.877676
+            ],
+            [
+              72.940623,
+              18.877789
+            ],
+            [
+              72.940676,
+              18.87786
+            ],
+            [
+              72.940695,
+              18.877887
+            ],
+            [
+              72.940685,
+              18.877932
+            ],
+            [
+              72.940696,
+              18.877963
+            ],
+            [
+              72.940685,
+              18.877987
+            ],
+            [
+              72.94067,
+              18.878024
+            ],
+            [
+              72.940628,
+              18.87805
+            ],
+            [
+              72.940468,
+              18.878204
+            ],
+            [
+              72.940464,
+              18.878371
+            ],
+            [
+              72.940582,
+              18.878371
+            ],
+            [
+              72.940606,
+              18.878448
+            ],
+            [
+              72.941068,
+              18.878433
+            ],
+            [
+              72.941196,
+              18.878412
+            ],
+            [
+              72.941178,
+              18.878786
+            ],
+            [
+              72.941047,
+              18.879271
+            ],
+            [
+              72.940476,
+              18.879219
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Kasambhat -Burud Ali",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Uran Municipal Council",
+        "parent_municipality_local": "Uran Municipal Council",
+        "district": "Mumbai",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0305,
+        "perimeter_km": 0.9869,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802795",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Uran Municipal Council",
+        "district_mr": "मुंबई",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.940506,
+              18.878212
+            ],
+            [
+              72.940637,
+              18.878076
+            ],
+            [
+              72.940682,
+              18.878039
+            ],
+            [
+              72.940718,
+              18.877988
+            ],
+            [
+              72.940721,
+              18.877924
+            ],
+            [
+              72.940719,
+              18.877861
+            ],
+            [
+              72.940551,
+              18.877652
+            ],
+            [
+              72.940489,
+              18.877647
+            ],
+            [
+              72.940488,
+              18.877404
+            ],
+            [
+              72.94034,
+              18.877368
+            ],
+            [
+              72.940001,
+              18.877317
+            ],
+            [
+              72.940093,
+              18.877014
+            ],
+            [
+              72.940169,
+              18.876814
+            ],
+            [
+              72.940529,
+              18.875702
+            ],
+            [
+              72.940773,
+              18.875796
+            ],
+            [
+              72.940886,
+              18.875967
+            ],
+            [
+              72.940893,
+              18.876191
+            ],
+            [
+              72.940884,
+              18.876344
+            ],
+            [
+              72.941001,
+              18.877334
+            ],
+            [
+              72.941364,
+              18.877054
+            ],
+            [
+              72.941753,
+              18.877028
+            ],
+            [
+              72.941927,
+              18.877917
+            ],
+            [
+              72.942045,
+              18.878111
+            ],
+            [
+              72.942177,
+              18.878273
+            ],
+            [
+              72.941367,
+              18.878347
+            ],
+            [
+              72.941098,
+              18.878375
+            ],
+            [
+              72.940867,
+              18.878408
+            ],
+            [
+              72.940639,
+              18.878409
+            ],
+            [
+              72.940622,
+              18.878322
+            ],
+            [
+              72.940506,
+              18.878323
+            ],
+            [
+              72.940506,
+              18.878212
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Anandnagar-Palvi Hospital",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Uran Municipal Council",
+        "parent_municipality_local": "Uran Municipal Council",
+        "district": "Mumbai",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0521,
+        "perimeter_km": 1.1591,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802795",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Uran Municipal Council",
+        "district_mr": "मुंबई",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.940432,
+              18.875639
+            ],
+            [
+              72.940482,
+              18.875692
+            ],
+            [
+              72.94036,
+              18.876027
+            ],
+            [
+              72.94024,
+              18.876325
+            ],
+            [
+              72.939956,
+              18.877032
+            ],
+            [
+              72.939663,
+              18.877738
+            ],
+            [
+              72.939353,
+              18.877633
+            ],
+            [
+              72.939389,
+              18.877527
+            ],
+            [
+              72.938992,
+              18.87735
+            ],
+            [
+              72.938554,
+              18.877228
+            ],
+            [
+              72.938541,
+              18.877035
+            ],
+            [
+              72.937847,
+              18.876319
+            ],
+            [
+              72.937921,
+              18.875843
+            ],
+            [
+              72.937716,
+              18.875578
+            ],
+            [
+              72.937491,
+              18.874972
+            ],
+            [
+              72.938013,
+              18.874792
+            ],
+            [
+              72.9381,
+              18.875271
+            ],
+            [
+              72.938999,
+              18.875609
+            ],
+            [
+              72.939452,
+              18.875632
+            ],
+            [
+              72.939443,
+              18.875415
+            ],
+            [
+              72.939636,
+              18.875422
+            ],
+            [
+              72.939661,
+              18.875507
+            ],
+            [
+              72.93991,
+              18.875531
+            ],
+            [
+              72.939966,
+              18.875214
+            ],
+            [
+              72.940504,
+              18.87526
+            ],
+            [
+              72.940432,
+              18.875639
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Deulwadi",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Uran Municipal Council",
+        "parent_municipality_local": "Uran Municipal Council",
+        "district": "Mumbai",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.082,
+        "perimeter_km": 1.8057,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802795",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Uran Municipal Council",
+        "district_mr": "मुंबई",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.93705,
+              18.874996
+            ],
+            [
+              72.937119,
+              18.875149
+            ],
+            [
+              72.937673,
+              18.875625
+            ],
+            [
+              72.937779,
+              18.875861
+            ],
+            [
+              72.937833,
+              18.876413
+            ],
+            [
+              72.938442,
+              18.87708
+            ],
+            [
+              72.938614,
+              18.877366
+            ],
+            [
+              72.939208,
+              18.87751
+            ],
+            [
+              72.939269,
+              18.87768
+            ],
+            [
+              72.939463,
+              18.877822
+            ],
+            [
+              72.939351,
+              18.877988
+            ],
+            [
+              72.939213,
+              18.878263
+            ],
+            [
+              72.939104,
+              18.878412
+            ],
+            [
+              72.938936,
+              18.878492
+            ],
+            [
+              72.93879,
+              18.878646
+            ],
+            [
+              72.938535,
+              18.878729
+            ],
+            [
+              72.938311,
+              18.87884
+            ],
+            [
+              72.93816,
+              18.87897
+            ],
+            [
+              72.937921,
+              18.879193
+            ],
+            [
+              72.937836,
+              18.879491
+            ],
+            [
+              72.937662,
+              18.879517
+            ],
+            [
+              72.936833,
+              18.879767
+            ],
+            [
+              72.936393,
+              18.879701
+            ],
+            [
+              72.936619,
+              18.879387
+            ],
+            [
+              72.93746,
+              18.878869
+            ],
+            [
+              72.937027,
+              18.878065
+            ],
+            [
+              72.936213,
+              18.877969
+            ],
+            [
+              72.936151,
+              18.877142
+            ],
+            [
+              72.93585,
+              18.876318
+            ],
+            [
+              72.935797,
+              18.876209
+            ],
+            [
+              72.935828,
+              18.876147
+            ],
+            [
+              72.935726,
+              18.875988
+            ],
+            [
+              72.935799,
+              18.875945
+            ],
+            [
+              72.935972,
+              18.8764
+            ],
+            [
+              72.936149,
+              18.876326
+            ],
+            [
+              72.936284,
+              18.876541
+            ],
+            [
+              72.937163,
+              18.876349
+            ],
+            [
+              72.937305,
+              18.875613
+            ],
+            [
+              72.936837,
+              18.875117
+            ],
+            [
+              72.93705,
+              18.874996
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Satrahati",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Uran Municipal Council",
+        "parent_municipality_local": "Uran Municipal Council",
+        "district": "Mumbai",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1037,
+        "perimeter_km": 1.8096,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802795",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Uran Municipal Council",
+        "district_mr": "मुंबई",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.937372,
+              18.878899
+            ],
+            [
+              72.936447,
+              18.879322
+            ],
+            [
+              72.9363,
+              18.879743
+            ],
+            [
+              72.935841,
+              18.879665
+            ],
+            [
+              72.93565,
+              18.88026
+            ],
+            [
+              72.935215,
+              18.880287
+            ],
+            [
+              72.934619,
+              18.880307
+            ],
+            [
+              72.933994,
+              18.880354
+            ],
+            [
+              72.933752,
+              18.879455
+            ],
+            [
+              72.93379,
+              18.879312
+            ],
+            [
+              72.933927,
+              18.879041
+            ],
+            [
+              72.93447,
+              18.87901
+            ],
+            [
+              72.934495,
+              18.878569
+            ],
+            [
+              72.935145,
+              18.878524
+            ],
+            [
+              72.934702,
+              18.878202
+            ],
+            [
+              72.934041,
+              18.877718
+            ],
+            [
+              72.933071,
+              18.876987
+            ],
+            [
+              72.933319,
+              18.876946
+            ],
+            [
+              72.933374,
+              18.876823
+            ],
+            [
+              72.93346,
+              18.876748
+            ],
+            [
+              72.933556,
+              18.876835
+            ],
+            [
+              72.934259,
+              18.876669
+            ],
+            [
+              72.934645,
+              18.876586
+            ],
+            [
+              72.935159,
+              18.876264
+            ],
+            [
+              72.934958,
+              18.876178
+            ],
+            [
+              72.934952,
+              18.876147
+            ],
+            [
+              72.935299,
+              18.876175
+            ],
+            [
+              72.935684,
+              18.876212
+            ],
+            [
+              72.935938,
+              18.876951
+            ],
+            [
+              72.936053,
+              18.877536
+            ],
+            [
+              72.936095,
+              18.878114
+            ],
+            [
+              72.937041,
+              18.878204
+            ],
+            [
+              72.937372,
+              18.878899
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Borikumbhar Wada Omkar Colony",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Uran Municipal Council",
+        "parent_municipality_local": "Uran Municipal Council",
+        "district": "Mumbai",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3075,
+        "perimeter_km": 2.5967,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802795",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Uran Municipal Council",
+        "district_mr": "मुंबई",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.928914,
+              18.880782
+            ],
+            [
+              72.928771,
+              18.879493
+            ],
+            [
+              72.929398,
+              18.878727
+            ],
+            [
+              72.92956,
+              18.878251
+            ],
+            [
+              72.929926,
+              18.877873
+            ],
+            [
+              72.930357,
+              18.877241
+            ],
+            [
+              72.930692,
+              18.877321
+            ],
+            [
+              72.931502,
+              18.877135
+            ],
+            [
+              72.931608,
+              18.877208
+            ],
+            [
+              72.933019,
+              18.877043
+            ],
+            [
+              72.93495,
+              18.878466
+            ],
+            [
+              72.934416,
+              18.878497
+            ],
+            [
+              72.934383,
+              18.878953
+            ],
+            [
+              72.933841,
+              18.878966
+            ],
+            [
+              72.933645,
+              18.879507
+            ],
+            [
+              72.933962,
+              18.880471
+            ],
+            [
+              72.935625,
+              18.880316
+            ],
+            [
+              72.935356,
+              18.88119
+            ],
+            [
+              72.935397,
+              18.881983
+            ],
+            [
+              72.933226,
+              18.881863
+            ],
+            [
+              72.930911,
+              18.882482
+            ],
+            [
+              72.929461,
+              18.882711
+            ],
+            [
+              72.929443,
+              18.882181
+            ],
+            [
+              72.928955,
+              18.88131
+            ],
+            [
+              72.928758,
+              18.881353
+            ],
+            [
+              72.928677,
+              18.881021
+            ],
+            [
+              72.928914,
+              18.880782
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Bori  Inamdar Nagar",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Uran Municipal Council",
+        "parent_municipality_local": "Uran Municipal Council",
+        "district": "Mumbai",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.5029,
+        "perimeter_km": 3.9167,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802795",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Uran Municipal Council",
+        "district_mr": "मुंबई",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.932218,
+              18.888621
+            ],
+            [
+              72.931515,
+              18.888493
+            ],
+            [
+              72.930839,
+              18.889413
+            ],
+            [
+              72.930632,
+              18.889485
+            ],
+            [
+              72.929819,
+              18.889343
+            ],
+            [
+              72.929695,
+              18.888387
+            ],
+            [
+              72.930799,
+              18.886716
+            ],
+            [
+              72.930904,
+              18.885737
+            ],
+            [
+              72.930588,
+              18.885414
+            ],
+            [
+              72.929614,
+              18.885443
+            ],
+            [
+              72.929056,
+              18.885244
+            ],
+            [
+              72.928745,
+              18.884969
+            ],
+            [
+              72.928732,
+              18.884464
+            ],
+            [
+              72.929005,
+              18.884029
+            ],
+            [
+              72.92949,
+              18.883429
+            ],
+            [
+              72.929522,
+              18.882816
+            ],
+            [
+              72.933176,
+              18.882025
+            ],
+            [
+              72.934214,
+              18.882041
+            ],
+            [
+              72.935403,
+              18.882117
+            ],
+            [
+              72.93579,
+              18.883733
+            ],
+            [
+              72.935941,
+              18.884171
+            ],
+            [
+              72.93602,
+              18.884983
+            ],
+            [
+              72.935349,
+              18.885105
+            ],
+            [
+              72.93509,
+              18.887367
+            ],
+            [
+              72.934216,
+              18.889134
+            ],
+            [
+              72.932654,
+              18.890575
+            ],
+            [
+              72.932248,
+              18.891511
+            ],
+            [
+              72.931644,
+              18.893291
+            ],
+            [
+              72.930838,
+              18.893042
+            ],
+            [
+              72.931117,
+              18.890914
+            ],
+            [
+              72.931701,
+              18.88943
+            ],
+            [
+              72.932218,
+              18.888621
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Bhavara Masjid",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Uran Municipal Council",
+        "parent_municipality_local": "Uran Municipal Council",
+        "district": "Mumbai",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1086,
+        "perimeter_km": 1.8195,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802795",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Uran Municipal Council",
+        "district_mr": "मुंबई",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.929821,
+              18.892001
+            ],
+            [
+              72.929687,
+              18.892807
+            ],
+            [
+              72.929646,
+              18.893093
+            ],
+            [
+              72.929746,
+              18.893082
+            ],
+            [
+              72.929806,
+              18.893103
+            ],
+            [
+              72.929904,
+              18.893103
+            ],
+            [
+              72.930028,
+              18.893133
+            ],
+            [
+              72.930226,
+              18.893164
+            ],
+            [
+              72.930376,
+              18.893195
+            ],
+            [
+              72.930517,
+              18.893184
+            ],
+            [
+              72.930616,
+              18.893236
+            ],
+            [
+              72.930626,
+              18.893225
+            ],
+            [
+              72.930651,
+              18.893225
+            ],
+            [
+              72.93082,
+              18.893246
+            ],
+            [
+              72.931481,
+              18.893566
+            ],
+            [
+              72.930982,
+              18.894571
+            ],
+            [
+              72.930982,
+              18.894939
+            ],
+            [
+              72.93069,
+              18.895103
+            ],
+            [
+              72.930573,
+              18.895832
+            ],
+            [
+              72.930301,
+              18.896523
+            ],
+            [
+              72.929372,
+              18.897357
+            ],
+            [
+              72.928477,
+              18.897451
+            ],
+            [
+              72.928396,
+              18.897063
+            ],
+            [
+              72.928923,
+              18.895103
+            ],
+            [
+              72.928306,
+              18.895131
+            ],
+            [
+              72.92976,
+              18.891157
+            ],
+            [
+              72.92995,
+              18.891418
+            ],
+            [
+              72.929821,
+              18.892001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "Sangharsh Nagar",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Uran Municipal Council",
+        "parent_municipality_local": "Uran Municipal Council",
+        "district": "Mumbai",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0618,
+        "perimeter_km": 1.2834,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802795",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Uran Municipal Council",
+        "district_mr": "मुंबई",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.930399,
+              18.896649
+            ],
+            [
+              72.930166,
+              18.897481
+            ],
+            [
+              72.930228,
+              18.897973
+            ],
+            [
+              72.929994,
+              18.898656
+            ],
+            [
+              72.92995,
+              18.899348
+            ],
+            [
+              72.929806,
+              18.901349
+            ],
+            [
+              72.929285,
+              18.901349
+            ],
+            [
+              72.92868,
+              18.9011
+            ],
+            [
+              72.928651,
+              18.900692
+            ],
+            [
+              72.928854,
+              18.90032
+            ],
+            [
+              72.928846,
+              18.899774
+            ],
+            [
+              72.928627,
+              18.899199
+            ],
+            [
+              72.928517,
+              18.898508
+            ],
+            [
+              72.928499,
+              18.897627
+            ],
+            [
+              72.929495,
+              18.89743
+            ],
+            [
+              72.930399,
+              18.896649
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

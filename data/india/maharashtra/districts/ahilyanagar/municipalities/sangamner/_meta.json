@@ -1,0 +1,50 @@
+{
+  "name": "Sangamner",
+  "name_local": "Sangamner",
+  "type": "nagar_panchayat",
+  "parent": {
+    "district": "Ahilyanagar",
+    "state": "Maharashtra",
+    "country": "India"
+  },
+  "location": {
+    "lat": 19.57163,
+    "lng": 74.21078
+  },
+  "units": {
+    "wards": 14
+  },
+  "sources": [
+    {
+      "title": "Swachh Bharat Mission (Urban) Official ULB Wards GIS",
+      "type": "official_gis_archive",
+      "url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+      "accessed": "2026-12-22",
+      "department": "Ministry of Housing and Urban Affairs (MoHUA), Govt. of India"
+    }
+  ],
+  "data_files": {
+    "wards": {
+      "geojson": "wards/wards.geojson"
+    }
+  },
+  "contributors": [
+    "@mahanvyakti",
+    "BhugolForge"
+  ],
+  "created": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "ulb_code": "802822",
+  "quality_metrics": {
+    "wards": {
+      "ward_count": 14,
+      "area_sq_km": 5.99,
+      "overlap_ratio_pct": 0.1377,
+      "invalid_geometries": 0,
+      "ward_system": "electoral",
+      "data_year": 2022
+    }
+  },
+  "notes": "Official geographic ward & municipal boundary data for Sangamner, topology-validated for OS-Bhugol.",
+  "known_issues": []
+}

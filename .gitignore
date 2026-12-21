@@ -22,10 +22,18 @@ desktop.ini
 *.bak
 *.log
 
+# BhugolForge local caches, benchmarks & training bank
+.cache/
+.benchmarks/
+training_bank/
+*.review.html
+*.shp.zip
+
 # Build artifacts
 dist/
 build/
 *.egg-info/
+site/public/generated/ulbs/
 
 # Keep these
 !.gitkeep

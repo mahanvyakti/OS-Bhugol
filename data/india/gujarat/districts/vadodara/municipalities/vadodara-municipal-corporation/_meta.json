@@ -1,0 +1,52 @@
+{
+  "name": "Vadodara Municipal Corporation",
+  "name_local": "Vadodara Municipal Corporation",
+  "type": "municipal_corporation",
+  "parent": {
+    "district": "Vadodara",
+    "state": "Gujarat",
+    "country": "India"
+  },
+  "location": {
+    "lat": 22.30031,
+    "lng": 73.18493
+  },
+  "units": {
+    "wards": 19
+  },
+  "sources": [
+    {
+      "title": "Esri India Living Atlas — Vadodara_Ward_map",
+      "type": "official_gis_archive",
+      "url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+      "accessed": "2026-12-22",
+      "department": "Vadodara Municipal Corporation / Esri India Living Atlas"
+    }
+  ],
+  "data_files": {
+    "wards": {
+      "geojson": "wards/wards.geojson",
+      "kml": "wards/wards.kml",
+      "topojson": "wards/wards.topojson"
+    }
+  },
+  "contributors": [
+    "@mahanvyakti",
+    "BhugolForge"
+  ],
+  "created": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "ulb_code": "35335",
+  "quality_metrics": {
+    "wards": {
+      "ward_count": 19,
+      "area_sq_km": 209.3351,
+      "overlap_ratio_pct": 0.0005,
+      "invalid_geometries": 0,
+      "ward_system": "electoral",
+      "data_year": 2021
+    }
+  },
+  "notes": "Official geographic ward & municipal boundary data for Vadodara Municipal Corporation, topology-validated for OS-Bhugol.",
+  "known_issues": []
+}

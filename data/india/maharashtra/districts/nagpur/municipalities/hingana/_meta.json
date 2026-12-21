@@ -1,0 +1,50 @@
+{
+  "name": "Hingana",
+  "name_local": "Hingana",
+  "type": "nagar_panchayat",
+  "parent": {
+    "district": "Nagpur",
+    "state": "Maharashtra",
+    "country": "India"
+  },
+  "location": {
+    "lat": 21.06982,
+    "lng": 78.95713
+  },
+  "units": {
+    "wards": 17
+  },
+  "sources": [
+    {
+      "title": "Swachh Bharat Mission (Urban) Official ULB Wards GIS",
+      "type": "official_gis_archive",
+      "url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+      "accessed": "2026-12-22",
+      "department": "Ministry of Housing and Urban Affairs (MoHUA), Govt. of India"
+    }
+  ],
+  "data_files": {
+    "wards": {
+      "geojson": "wards/wards.geojson"
+    }
+  },
+  "contributors": [
+    "@mahanvyakti",
+    "BhugolForge"
+  ],
+  "created": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "ulb_code": "900308",
+  "quality_metrics": {
+    "wards": {
+      "ward_count": 17,
+      "area_sq_km": 7.3908,
+      "overlap_ratio_pct": 0.0,
+      "invalid_geometries": 0,
+      "ward_system": "electoral",
+      "data_year": 2022
+    }
+  },
+  "notes": "Official geographic ward & municipal boundary data for Hingana, topology-validated for OS-Bhugol.",
+  "known_issues": []
+}

@@ -1,0 +1,2553 @@
+{
+  "type": "FeatureCollection",
+  "name": "Surgana Np Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Ward 1",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Surgana Np",
+        "parent_municipality_local": "Surgana Np",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1047,
+        "perimeter_km": 1.5832,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900343",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Surgana Np",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.635724,
+              20.563533
+            ],
+            [
+              73.635117,
+              20.56352
+            ],
+            [
+              73.634456,
+              20.563775
+            ],
+            [
+              73.633912,
+              20.564394
+            ],
+            [
+              73.633521,
+              20.565054
+            ],
+            [
+              73.633136,
+              20.565339
+            ],
+            [
+              73.632582,
+              20.565594
+            ],
+            [
+              73.631375,
+              20.565328
+            ],
+            [
+              73.630618,
+              20.565091
+            ],
+            [
+              73.630646,
+              20.564902
+            ],
+            [
+              73.630754,
+              20.564508
+            ],
+            [
+              73.630754,
+              20.564343
+            ],
+            [
+              73.630957,
+              20.563876
+            ],
+            [
+              73.631458,
+              20.563843
+            ],
+            [
+              73.632304,
+              20.563107
+            ],
+            [
+              73.633913,
+              20.562739
+            ],
+            [
+              73.63477,
+              20.562525
+            ],
+            [
+              73.634947,
+              20.562381
+            ],
+            [
+              73.634921,
+              20.562157
+            ],
+            [
+              73.634883,
+              20.562007
+            ],
+            [
+              73.634894,
+              20.561829
+            ],
+            [
+              73.6351,
+              20.561856
+            ],
+            [
+              73.635188,
+              20.561918
+            ],
+            [
+              73.635378,
+              20.561985
+            ],
+            [
+              73.635403,
+              20.562056
+            ],
+            [
+              73.635452,
+              20.562207
+            ],
+            [
+              73.635529,
+              20.562395
+            ],
+            [
+              73.635642,
+              20.562508
+            ],
+            [
+              73.635742,
+              20.562572
+            ],
+            [
+              73.635931,
+              20.562552
+            ],
+            [
+              73.636101,
+              20.563231
+            ],
+            [
+              73.635724,
+              20.563533
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Ward 2",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Surgana Np",
+        "parent_municipality_local": "Surgana Np",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0083,
+        "perimeter_km": 0.4243,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900343",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Surgana Np",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.635392,
+              20.562035
+            ],
+            [
+              73.635682,
+              20.561979
+            ],
+            [
+              73.636018,
+              20.561918
+            ],
+            [
+              73.636386,
+              20.561908
+            ],
+            [
+              73.636813,
+              20.56185
+            ],
+            [
+              73.63702,
+              20.561807
+            ],
+            [
+              73.637052,
+              20.561805
+            ],
+            [
+              73.637117,
+              20.561864
+            ],
+            [
+              73.636994,
+              20.56201
+            ],
+            [
+              73.636819,
+              20.562127
+            ],
+            [
+              73.636582,
+              20.562268
+            ],
+            [
+              73.636397,
+              20.562363
+            ],
+            [
+              73.636085,
+              20.56249
+            ],
+            [
+              73.635945,
+              20.56256
+            ],
+            [
+              73.635738,
+              20.562566
+            ],
+            [
+              73.635522,
+              20.562403
+            ],
+            [
+              73.635392,
+              20.562035
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Ward 3",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Surgana Np",
+        "parent_municipality_local": "Surgana Np",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0089,
+        "perimeter_km": 0.6865,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900343",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Surgana Np",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.637759,
+              20.561494
+            ],
+            [
+              73.638098,
+              20.561413
+            ],
+            [
+              73.638312,
+              20.56138
+            ],
+            [
+              73.638473,
+              20.561307
+            ],
+            [
+              73.638639,
+              20.561193
+            ],
+            [
+              73.638643,
+              20.561114
+            ],
+            [
+              73.638488,
+              20.560715
+            ],
+            [
+              73.638686,
+              20.560578
+            ],
+            [
+              73.63875,
+              20.560507
+            ],
+            [
+              73.638833,
+              20.560384
+            ],
+            [
+              73.63888,
+              20.560269
+            ],
+            [
+              73.638887,
+              20.560143
+            ],
+            [
+              73.638892,
+              20.56009
+            ],
+            [
+              73.638922,
+              20.560019
+            ],
+            [
+              73.638983,
+              20.559978
+            ],
+            [
+              73.639127,
+              20.55996
+            ],
+            [
+              73.639192,
+              20.559873
+            ],
+            [
+              73.639311,
+              20.559743
+            ],
+            [
+              73.63952,
+              20.559788
+            ],
+            [
+              73.639523,
+              20.559808
+            ],
+            [
+              73.639596,
+              20.559975
+            ],
+            [
+              73.639506,
+              20.560225
+            ],
+            [
+              73.639335,
+              20.560513
+            ],
+            [
+              73.638923,
+              20.560901
+            ],
+            [
+              73.638633,
+              20.561288
+            ],
+            [
+              73.638445,
+              20.561395
+            ],
+            [
+              73.638174,
+              20.561482
+            ],
+            [
+              73.637893,
+              20.561527
+            ],
+            [
+              73.637608,
+              20.561633
+            ],
+            [
+              73.637476,
+              20.561578
+            ],
+            [
+              73.637759,
+              20.561494
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Ward 4",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Surgana Np",
+        "parent_municipality_local": "Surgana Np",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0103,
+        "perimeter_km": 0.5328,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900343",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Surgana Np",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.637473,
+              20.561574
+            ],
+            [
+              73.637215,
+              20.560417
+            ],
+            [
+              73.637362,
+              20.560385
+            ],
+            [
+              73.637415,
+              20.560357
+            ],
+            [
+              73.637523,
+              20.560326
+            ],
+            [
+              73.637585,
+              20.560529
+            ],
+            [
+              73.637737,
+              20.560471
+            ],
+            [
+              73.637793,
+              20.560736
+            ],
+            [
+              73.637806,
+              20.56084
+            ],
+            [
+              73.637912,
+              20.560853
+            ],
+            [
+              73.638064,
+              20.56107
+            ],
+            [
+              73.638108,
+              20.561049
+            ],
+            [
+              73.638167,
+              20.561022
+            ],
+            [
+              73.638355,
+              20.560838
+            ],
+            [
+              73.638419,
+              20.560791
+            ],
+            [
+              73.638456,
+              20.560753
+            ],
+            [
+              73.638488,
+              20.560712
+            ],
+            [
+              73.638644,
+              20.561117
+            ],
+            [
+              73.638643,
+              20.561185
+            ],
+            [
+              73.638473,
+              20.561306
+            ],
+            [
+              73.638319,
+              20.561372
+            ],
+            [
+              73.638138,
+              20.5614
+            ],
+            [
+              73.637473,
+              20.561574
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Ward 5",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Surgana Np",
+        "parent_municipality_local": "Surgana Np",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0187,
+        "perimeter_km": 0.645,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900343",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Surgana Np",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.637207,
+              20.561699
+            ],
+            [
+              73.637227,
+              20.561754
+            ],
+            [
+              73.637103,
+              20.561849
+            ],
+            [
+              73.637054,
+              20.561799
+            ],
+            [
+              73.636961,
+              20.561809
+            ],
+            [
+              73.6366,
+              20.561876
+            ],
+            [
+              73.636333,
+              20.561913
+            ],
+            [
+              73.636045,
+              20.561913
+            ],
+            [
+              73.635395,
+              20.562026
+            ],
+            [
+              73.635382,
+              20.56198
+            ],
+            [
+              73.635208,
+              20.56193
+            ],
+            [
+              73.635177,
+              20.561915
+            ],
+            [
+              73.635106,
+              20.561851
+            ],
+            [
+              73.634902,
+              20.561823
+            ],
+            [
+              73.634883,
+              20.561635
+            ],
+            [
+              73.634952,
+              20.561538
+            ],
+            [
+              73.63537,
+              20.56139
+            ],
+            [
+              73.635471,
+              20.561371
+            ],
+            [
+              73.635646,
+              20.561334
+            ],
+            [
+              73.635818,
+              20.561297
+            ],
+            [
+              73.636012,
+              20.561274
+            ],
+            [
+              73.636052,
+              20.561268
+            ],
+            [
+              73.63624,
+              20.561171
+            ],
+            [
+              73.636338,
+              20.561163
+            ],
+            [
+              73.636362,
+              20.56097
+            ],
+            [
+              73.636848,
+              20.560865
+            ],
+            [
+              73.636995,
+              20.560821
+            ],
+            [
+              73.637043,
+              20.560816
+            ],
+            [
+              73.637155,
+              20.561307
+            ],
+            [
+              73.637192,
+              20.561504
+            ],
+            [
+              73.637207,
+              20.561699
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Ward 6",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Surgana Np",
+        "parent_municipality_local": "Surgana Np",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0324,
+        "perimeter_km": 0.8514,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900343",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Surgana Np",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.634196,
+              20.562201
+            ],
+            [
+              73.634175,
+              20.562298
+            ],
+            [
+              73.634134,
+              20.562458
+            ],
+            [
+              73.633763,
+              20.562606
+            ],
+            [
+              73.633291,
+              20.56273
+            ],
+            [
+              73.632364,
+              20.562901
+            ],
+            [
+              73.631524,
+              20.563066
+            ],
+            [
+              73.630983,
+              20.563237
+            ],
+            [
+              73.630961,
+              20.562405
+            ],
+            [
+              73.631977,
+              20.562106
+            ],
+            [
+              73.63284,
+              20.561878
+            ],
+            [
+              73.633408,
+              20.561771
+            ],
+            [
+              73.633822,
+              20.561667
+            ],
+            [
+              73.634175,
+              20.561867
+            ],
+            [
+              73.634196,
+              20.562201
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Ward 7",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Surgana Np",
+        "parent_municipality_local": "Surgana Np",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.019,
+        "perimeter_km": 0.7464,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900343",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Surgana Np",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.635004,
+              20.561522
+            ],
+            [
+              73.634969,
+              20.561452
+            ],
+            [
+              73.63497,
+              20.561448
+            ],
+            [
+              73.634957,
+              20.561297
+            ],
+            [
+              73.634875,
+              20.561195
+            ],
+            [
+              73.634852,
+              20.561187
+            ],
+            [
+              73.635001,
+              20.561089
+            ],
+            [
+              73.635148,
+              20.561025
+            ],
+            [
+              73.63511,
+              20.560865
+            ],
+            [
+              73.635363,
+              20.560793
+            ],
+            [
+              73.635528,
+              20.560699
+            ],
+            [
+              73.635669,
+              20.560633
+            ],
+            [
+              73.635738,
+              20.560626
+            ],
+            [
+              73.635813,
+              20.560612
+            ],
+            [
+              73.635828,
+              20.560609
+            ],
+            [
+              73.636021,
+              20.560489
+            ],
+            [
+              73.636033,
+              20.560411
+            ],
+            [
+              73.636017,
+              20.560303
+            ],
+            [
+              73.636046,
+              20.56025
+            ],
+            [
+              73.636207,
+              20.560186
+            ],
+            [
+              73.636382,
+              20.560042
+            ],
+            [
+              73.63632,
+              20.559884
+            ],
+            [
+              73.636389,
+              20.559627
+            ],
+            [
+              73.636522,
+              20.55945
+            ],
+            [
+              73.636536,
+              20.559447
+            ],
+            [
+              73.636543,
+              20.559456
+            ],
+            [
+              73.636573,
+              20.559609
+            ],
+            [
+              73.636755,
+              20.559983
+            ],
+            [
+              73.636866,
+              20.560315
+            ],
+            [
+              73.63694,
+              20.560507
+            ],
+            [
+              73.637036,
+              20.560814
+            ],
+            [
+              73.636867,
+              20.560845
+            ],
+            [
+              73.636687,
+              20.560907
+            ],
+            [
+              73.636556,
+              20.560913
+            ],
+            [
+              73.636441,
+              20.56095
+            ],
+            [
+              73.636374,
+              20.560956
+            ],
+            [
+              73.636337,
+              20.561169
+            ],
+            [
+              73.636245,
+              20.561173
+            ],
+            [
+              73.636137,
+              20.56123
+            ],
+            [
+              73.636048,
+              20.561273
+            ],
+            [
+              73.635804,
+              20.561292
+            ],
+            [
+              73.635394,
+              20.561387
+            ],
+            [
+              73.635004,
+              20.561522
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Ward 8",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Surgana Np",
+        "parent_municipality_local": "Surgana Np",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1121,
+        "perimeter_km": 1.3496,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900343",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Surgana Np",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.632182,
+              20.56167
+            ],
+            [
+              73.631058,
+              20.561655
+            ],
+            [
+              73.63082,
+              20.561019
+            ],
+            [
+              73.630507,
+              20.559981
+            ],
+            [
+              73.630988,
+              20.559865
+            ],
+            [
+              73.63384,
+              20.55862
+            ],
+            [
+              73.635005,
+              20.559455
+            ],
+            [
+              73.635322,
+              20.560953
+            ],
+            [
+              73.632182,
+              20.56167
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Ward 9",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Surgana Np",
+        "parent_municipality_local": "Surgana Np",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0141,
+        "perimeter_km": 0.5343,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900343",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Surgana Np",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.635135,
+              20.558055
+            ],
+            [
+              73.63516,
+              20.558625
+            ],
+            [
+              73.635211,
+              20.559184
+            ],
+            [
+              73.635296,
+              20.559404
+            ],
+            [
+              73.635239,
+              20.559419
+            ],
+            [
+              73.635112,
+              20.559472
+            ],
+            [
+              73.635023,
+              20.559465
+            ],
+            [
+              73.63487,
+              20.559381
+            ],
+            [
+              73.63456,
+              20.559472
+            ],
+            [
+              73.634337,
+              20.559312
+            ],
+            [
+              73.634472,
+              20.55908
+            ],
+            [
+              73.634334,
+              20.558971
+            ],
+            [
+              73.634126,
+              20.558785
+            ],
+            [
+              73.634211,
+              20.558661
+            ],
+            [
+              73.634134,
+              20.55854
+            ],
+            [
+              73.63401,
+              20.558421
+            ],
+            [
+              73.634105,
+              20.558353
+            ],
+            [
+              73.634047,
+              20.558253
+            ],
+            [
+              73.634092,
+              20.558196
+            ],
+            [
+              73.634326,
+              20.558194
+            ],
+            [
+              73.634545,
+              20.55818
+            ],
+            [
+              73.635135,
+              20.558055
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Ward 10",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Surgana Np",
+        "parent_municipality_local": "Surgana Np",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0358,
+        "perimeter_km": 1.3003,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900343",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Surgana Np",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.635306,
+              20.559413
+            ],
+            [
+              73.635209,
+              20.559181
+            ],
+            [
+              73.635181,
+              20.558737
+            ],
+            [
+              73.63516,
+              20.55846
+            ],
+            [
+              73.63514,
+              20.558068
+            ],
+            [
+              73.635404,
+              20.557997
+            ],
+            [
+              73.635451,
+              20.557755
+            ],
+            [
+              73.635452,
+              20.557513
+            ],
+            [
+              73.635842,
+              20.557437
+            ],
+            [
+              73.636255,
+              20.557395
+            ],
+            [
+              73.636478,
+              20.557884
+            ],
+            [
+              73.636658,
+              20.558299
+            ],
+            [
+              73.636726,
+              20.558738
+            ],
+            [
+              73.636757,
+              20.55909
+            ],
+            [
+              73.636872,
+              20.559431
+            ],
+            [
+              73.637146,
+              20.560225
+            ],
+            [
+              73.63726,
+              20.560605
+            ],
+            [
+              73.637333,
+              20.560986
+            ],
+            [
+              73.637471,
+              20.561586
+            ],
+            [
+              73.637224,
+              20.56175
+            ],
+            [
+              73.637194,
+              20.561644
+            ],
+            [
+              73.637189,
+              20.561462
+            ],
+            [
+              73.63704,
+              20.560825
+            ],
+            [
+              73.636926,
+              20.560474
+            ],
+            [
+              73.636833,
+              20.560245
+            ],
+            [
+              73.636765,
+              20.560003
+            ],
+            [
+              73.63656,
+              20.559607
+            ],
+            [
+              73.636512,
+              20.559452
+            ],
+            [
+              73.636239,
+              20.558878
+            ],
+            [
+              73.636005,
+              20.558985
+            ],
+            [
+              73.635987,
+              20.559199
+            ],
+            [
+              73.635851,
+              20.559223
+            ],
+            [
+              73.635666,
+              20.559373
+            ],
+            [
+              73.635628,
+              20.559341
+            ],
+            [
+              73.635457,
+              20.55937
+            ],
+            [
+              73.635306,
+              20.559413
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Ward 11",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Surgana Np",
+        "parent_municipality_local": "Surgana Np",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0123,
+        "perimeter_km": 0.5511,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900343",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Surgana Np",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.636749,
+              20.559014
+            ],
+            [
+              73.636673,
+              20.558404
+            ],
+            [
+              73.636908,
+              20.558376
+            ],
+            [
+              73.637251,
+              20.55836
+            ],
+            [
+              73.637345,
+              20.558772
+            ],
+            [
+              73.637389,
+              20.55902
+            ],
+            [
+              73.637479,
+              20.559361
+            ],
+            [
+              73.637453,
+              20.559556
+            ],
+            [
+              73.637519,
+              20.559842
+            ],
+            [
+              73.637483,
+              20.55998
+            ],
+            [
+              73.637414,
+              20.560068
+            ],
+            [
+              73.637506,
+              20.56022
+            ],
+            [
+              73.637491,
+              20.560346
+            ],
+            [
+              73.637218,
+              20.560428
+            ],
+            [
+              73.636749,
+              20.559014
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Ward 12",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Surgana Np",
+        "parent_municipality_local": "Surgana Np",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0173,
+        "perimeter_km": 0.5733,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900343",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Surgana Np",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.6374,
+              20.559047
+            ],
+            [
+              73.637253,
+              20.558364
+            ],
+            [
+              73.637446,
+              20.558329
+            ],
+            [
+              73.638011,
+              20.558252
+            ],
+            [
+              73.638152,
+              20.558263
+            ],
+            [
+              73.638201,
+              20.558327
+            ],
+            [
+              73.638272,
+              20.558541
+            ],
+            [
+              73.638321,
+              20.558744
+            ],
+            [
+              73.638321,
+              20.559028
+            ],
+            [
+              73.638334,
+              20.559556
+            ],
+            [
+              73.63825,
+              20.559647
+            ],
+            [
+              73.638165,
+              20.55973
+            ],
+            [
+              73.638124,
+              20.559785
+            ],
+            [
+              73.638104,
+              20.559805
+            ],
+            [
+              73.638027,
+              20.55991
+            ],
+            [
+              73.637899,
+              20.559942
+            ],
+            [
+              73.6377,
+              20.560089
+            ],
+            [
+              73.637509,
+              20.560218
+            ],
+            [
+              73.637396,
+              20.560074
+            ],
+            [
+              73.637478,
+              20.559958
+            ],
+            [
+              73.63752,
+              20.559836
+            ],
+            [
+              73.637438,
+              20.559566
+            ],
+            [
+              73.63748,
+              20.559359
+            ],
+            [
+              73.6374,
+              20.559047
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Ward 13",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Surgana Np",
+        "parent_municipality_local": "Surgana Np",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0138,
+        "perimeter_km": 0.6886,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900343",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Surgana Np",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.639128,
+              20.55996
+            ],
+            [
+              73.638994,
+              20.559971
+            ],
+            [
+              73.638952,
+              20.559999
+            ],
+            [
+              73.63892,
+              20.560022
+            ],
+            [
+              73.638895,
+              20.560082
+            ],
+            [
+              73.638886,
+              20.560142
+            ],
+            [
+              73.638759,
+              20.559957
+            ],
+            [
+              73.638726,
+              20.559879
+            ],
+            [
+              73.638587,
+              20.559791
+            ],
+            [
+              73.638445,
+              20.559687
+            ],
+            [
+              73.638387,
+              20.559421
+            ],
+            [
+              73.638533,
+              20.559373
+            ],
+            [
+              73.638578,
+              20.559245
+            ],
+            [
+              73.638719,
+              20.559156
+            ],
+            [
+              73.63893,
+              20.559065
+            ],
+            [
+              73.639046,
+              20.558999
+            ],
+            [
+              73.639165,
+              20.558945
+            ],
+            [
+              73.639201,
+              20.55881
+            ],
+            [
+              73.639352,
+              20.558816
+            ],
+            [
+              73.639389,
+              20.559194
+            ],
+            [
+              73.63944,
+              20.55948
+            ],
+            [
+              73.639465,
+              20.55955
+            ],
+            [
+              73.639549,
+              20.559624
+            ],
+            [
+              73.639565,
+              20.559647
+            ],
+            [
+              73.639732,
+              20.559648
+            ],
+            [
+              73.640493,
+              20.559542
+            ],
+            [
+              73.640593,
+              20.559942
+            ],
+            [
+              73.640324,
+              20.560115
+            ],
+            [
+              73.639519,
+              20.559787
+            ],
+            [
+              73.639306,
+              20.559741
+            ],
+            [
+              73.639128,
+              20.55996
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Ward 14",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Surgana Np",
+        "parent_municipality_local": "Surgana Np",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2632,
+        "perimeter_km": 2.2674,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900343",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Surgana Np",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.639354,
+              20.558827
+            ],
+            [
+              73.639201,
+              20.558808
+            ],
+            [
+              73.639151,
+              20.558957
+            ],
+            [
+              73.639084,
+              20.558808
+            ],
+            [
+              73.638968,
+              20.558719
+            ],
+            [
+              73.638941,
+              20.558552
+            ],
+            [
+              73.638923,
+              20.558342
+            ],
+            [
+              73.638847,
+              20.558192
+            ],
+            [
+              73.638846,
+              20.558075
+            ],
+            [
+              73.638863,
+              20.558033
+            ],
+            [
+              73.639198,
+              20.551945
+            ],
+            [
+              73.640719,
+              20.551388
+            ],
+            [
+              73.641994,
+              20.551701
+            ],
+            [
+              73.64276,
+              20.552445
+            ],
+            [
+              73.642874,
+              20.552925
+            ],
+            [
+              73.642352,
+              20.554607
+            ],
+            [
+              73.641576,
+              20.55691
+            ],
+            [
+              73.641483,
+              20.557832
+            ],
+            [
+              73.640463,
+              20.559536
+            ],
+            [
+              73.639745,
+              20.559634
+            ],
+            [
+              73.639558,
+              20.559639
+            ],
+            [
+              73.639448,
+              20.559515
+            ],
+            [
+              73.639366,
+              20.55891
+            ],
+            [
+              73.639354,
+              20.558827
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Ward 15",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Surgana Np",
+        "parent_municipality_local": "Surgana Np",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0807,
+        "perimeter_km": 1.698,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900343",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Surgana Np",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.638387,
+              20.559437
+            ],
+            [
+              73.63838,
+              20.559085
+            ],
+            [
+              73.638352,
+              20.558616
+            ],
+            [
+              73.638222,
+              20.558291
+            ],
+            [
+              73.637382,
+              20.553018
+            ],
+            [
+              73.638178,
+              20.552661
+            ],
+            [
+              73.639016,
+              20.552728
+            ],
+            [
+              73.638936,
+              20.555754
+            ],
+            [
+              73.63886,
+              20.558012
+            ],
+            [
+              73.638861,
+              20.558215
+            ],
+            [
+              73.638934,
+              20.558376
+            ],
+            [
+              73.63896,
+              20.558706
+            ],
+            [
+              73.63909,
+              20.558813
+            ],
+            [
+              73.639152,
+              20.558954
+            ],
+            [
+              73.638989,
+              20.559022
+            ],
+            [
+              73.638755,
+              20.55915
+            ],
+            [
+              73.638576,
+              20.559244
+            ],
+            [
+              73.638523,
+              20.559383
+            ],
+            [
+              73.638387,
+              20.559437
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Ward 16",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Surgana Np",
+        "parent_municipality_local": "Surgana Np",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2863,
+        "perimeter_km": 3.4848,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900343",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Surgana Np",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.638061,
+              20.561066
+            ],
+            [
+              73.637914,
+              20.560857
+            ],
+            [
+              73.637796,
+              20.560843
+            ],
+            [
+              73.637738,
+              20.560462
+            ],
+            [
+              73.637584,
+              20.560521
+            ],
+            [
+              73.637533,
+              20.560332
+            ],
+            [
+              73.6375,
+              20.560333
+            ],
+            [
+              73.637503,
+              20.560228
+            ],
+            [
+              73.637882,
+              20.559952
+            ],
+            [
+              73.63801,
+              20.559913
+            ],
+            [
+              73.638029,
+              20.559902
+            ],
+            [
+              73.638199,
+              20.559692
+            ],
+            [
+              73.638348,
+              20.559541
+            ],
+            [
+              73.638321,
+              20.558813
+            ],
+            [
+              73.638124,
+              20.558241
+            ],
+            [
+              73.637529,
+              20.558314
+            ],
+            [
+              73.637273,
+              20.558347
+            ],
+            [
+              73.637118,
+              20.558379
+            ],
+            [
+              73.636692,
+              20.558401
+            ],
+            [
+              73.636502,
+              20.557925
+            ],
+            [
+              73.636222,
+              20.55737
+            ],
+            [
+              73.636256,
+              20.556832
+            ],
+            [
+              73.63632,
+              20.556252
+            ],
+            [
+              73.636217,
+              20.555845
+            ],
+            [
+              73.636125,
+              20.555478
+            ],
+            [
+              73.633449,
+              20.550958
+            ],
+            [
+              73.632759,
+              20.549666
+            ],
+            [
+              73.63285,
+              20.549023
+            ],
+            [
+              73.633552,
+              20.549083
+            ],
+            [
+              73.635304,
+              20.549387
+            ],
+            [
+              73.635965,
+              20.549534
+            ],
+            [
+              73.636214,
+              20.549548
+            ],
+            [
+              73.636902,
+              20.549401
+            ],
+            [
+              73.637476,
+              20.553149
+            ],
+            [
+              73.637851,
+              20.555943
+            ],
+            [
+              73.638144,
+              20.557814
+            ],
+            [
+              73.638204,
+              20.55816
+            ],
+            [
+              73.638211,
+              20.558224
+            ],
+            [
+              73.63829,
+              20.558459
+            ],
+            [
+              73.638361,
+              20.558623
+            ],
+            [
+              73.638384,
+              20.55923
+            ],
+            [
+              73.638388,
+              20.559435
+            ],
+            [
+              73.638454,
+              20.559703
+            ],
+            [
+              73.638756,
+              20.559894
+            ],
+            [
+              73.638876,
+              20.560144
+            ],
+            [
+              73.638858,
+              20.5603
+            ],
+            [
+              73.638793,
+              20.560444
+            ],
+            [
+              73.638663,
+              20.560604
+            ],
+            [
+              73.638483,
+              20.560725
+            ],
+            [
+              73.638271,
+              20.560913
+            ],
+            [
+              73.638163,
+              20.56102
+            ],
+            [
+              73.638061,
+              20.561066
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "Ward 17",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Surgana Np",
+        "parent_municipality_local": "Surgana Np",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.5889,
+        "perimeter_km": 3.9869,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900343",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Surgana Np",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.632839,
+              20.549038
+            ],
+            [
+              73.632758,
+              20.549681
+            ],
+            [
+              73.633592,
+              20.5512
+            ],
+            [
+              73.634462,
+              20.552698
+            ],
+            [
+              73.636128,
+              20.555484
+            ],
+            [
+              73.636317,
+              20.556281
+            ],
+            [
+              73.636217,
+              20.557382
+            ],
+            [
+              73.635437,
+              20.557511
+            ],
+            [
+              73.635437,
+              20.557762
+            ],
+            [
+              73.635398,
+              20.558001
+            ],
+            [
+              73.635134,
+              20.558072
+            ],
+            [
+              73.634683,
+              20.558159
+            ],
+            [
+              73.634467,
+              20.558178
+            ],
+            [
+              73.634186,
+              20.558199
+            ],
+            [
+              73.634097,
+              20.558178
+            ],
+            [
+              73.634037,
+              20.558245
+            ],
+            [
+              73.634099,
+              20.55836
+            ],
+            [
+              73.634011,
+              20.558419
+            ],
+            [
+              73.63413,
+              20.558533
+            ],
+            [
+              73.634211,
+              20.558664
+            ],
+            [
+              73.634124,
+              20.558788
+            ],
+            [
+              73.634475,
+              20.559087
+            ],
+            [
+              73.634327,
+              20.559318
+            ],
+            [
+              73.634161,
+              20.559454
+            ],
+            [
+              73.63416,
+              20.559534
+            ],
+            [
+              73.634024,
+              20.55962
+            ],
+            [
+              73.633781,
+              20.559404
+            ],
+            [
+              73.633373,
+              20.559116
+            ],
+            [
+              73.633335,
+              20.55907
+            ],
+            [
+              73.633019,
+              20.558975
+            ],
+            [
+              73.63259,
+              20.558916
+            ],
+            [
+              73.632257,
+              20.558976
+            ],
+            [
+              73.632189,
+              20.559084
+            ],
+            [
+              73.632255,
+              20.560329
+            ],
+            [
+              73.632215,
+              20.560713
+            ],
+            [
+              73.632092,
+              20.561058
+            ],
+            [
+              73.631997,
+              20.560924
+            ],
+            [
+              73.631988,
+              20.560324
+            ],
+            [
+              73.631905,
+              20.559983
+            ],
+            [
+              73.63191,
+              20.559649
+            ],
+            [
+              73.631836,
+              20.559419
+            ],
+            [
+              73.630925,
+              20.559334
+            ],
+            [
+              73.630966,
+              20.559297
+            ],
+            [
+              73.630296,
+              20.556338
+            ],
+            [
+              73.62991,
+              20.55531
+            ],
+            [
+              73.629506,
+              20.553897
+            ],
+            [
+              73.629075,
+              20.553277
+            ],
+            [
+              73.629463,
+              20.553345
+            ],
+            [
+              73.629357,
+              20.552112
+            ],
+            [
+              73.62942,
+              20.551531
+            ],
+            [
+              73.62962,
+              20.551311
+            ],
+            [
+              73.629434,
+              20.550332
+            ],
+            [
+              73.629275,
+              20.549691
+            ],
+            [
+              73.629138,
+              20.549067
+            ],
+            [
+              73.629122,
+              20.548633
+            ],
+            [
+              73.629362,
+              20.54862
+            ],
+            [
+              73.629535,
+              20.548801
+            ],
+            [
+              73.630259,
+              20.54864
+            ],
+            [
+              73.630921,
+              20.549069
+            ],
+            [
+              73.630904,
+              20.548831
+            ],
+            [
+              73.632134,
+              20.548559
+            ],
+            [
+              73.632541,
+              20.548964
+            ],
+            [
+              73.63286,
+              20.549
+            ],
+            [
+              73.632839,
+              20.549038
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

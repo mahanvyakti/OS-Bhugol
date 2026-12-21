@@ -1,0 +1,479 @@
+[
+  {
+    "rank": 1,
+    "slug": "brihanmumbai-municipal-corporation",
+    "sbm": [
+      [
+        "Municipal Corporation Of Greater Mumbai",
+        "802794",
+        19
+      ],
+      [
+        "Municipal Corporation Of Mumbai",
+        "802794",
+        2
+      ]
+    ],
+    "living_atlas": [
+      [
+        "Greater Mumbai Wards",
+        227
+      ]
+    ]
+  },
+  {
+    "rank": 2,
+    "slug": "pune-municipal-corporation",
+    "sbm": [
+      [
+        "Pune",
+        "802814",
+        42
+      ],
+      [
+        "Shirur_Pune",
+        "802807",
+        10
+      ]
+    ],
+    "living_atlas": []
+  },
+  {
+    "rank": 3,
+    "slug": "nagpur-municipal-corporation",
+    "sbm": [
+      [
+        "Nagpur",
+        "802710",
+        30
+      ],
+      [
+        "Nagpur",
+        "802710",
+        12
+      ]
+    ],
+    "living_atlas": [
+      [
+        "Nagpur Wards",
+        128
+      ]
+    ]
+  },
+  {
+    "rank": 4,
+    "slug": "thane-municipal-corporation",
+    "sbm": [
+      [
+        "Thane",
+        "802787",
+        33
+      ]
+    ],
+    "living_atlas": [
+      [
+        "Thane_Ward_Boundary",
+        47
+      ],
+      [
+        "Thanesar Ward Boundary",
+        33
+      ]
+    ]
+  },
+  {
+    "rank": 5,
+    "slug": "pimpri-chinchwad-municipal-corporation",
+    "sbm": [
+      [
+        "Pimpri Chinchwad",
+        "802811",
+        32
+      ]
+    ],
+    "living_atlas": []
+  },
+  {
+    "rank": 6,
+    "slug": "nashik-municipal-corporation",
+    "sbm": [
+      [
+        "Nashik Municipal Corporation",
+        "802776",
+        23
+      ],
+      [
+        "Nashik Municipal Corproation",
+        "802776",
+        3
+      ]
+    ],
+    "living_atlas": [
+      [
+        "Nashik_Ward_Boundary",
+        44
+      ]
+    ]
+  },
+  {
+    "rank": 7,
+    "slug": "kalyan-dombivli-municipal-corporation",
+    "sbm": [
+      [
+        "Kalyan Dombivali",
+        "802790",
+        122
+      ]
+    ],
+    "living_atlas": [
+      [
+        "Kalyan Dombivli Ward Boundary",
+        123
+      ]
+    ]
+  },
+  {
+    "rank": 8,
+    "slug": "vasai-virar-city-municipal-corporation",
+    "sbm": [
+      [
+        "Vasaivirar",
+        "802785",
+        115
+      ]
+    ],
+    "living_atlas": [
+      [
+        "Vasai_Virar_Ward_Boundary",
+        50
+      ]
+    ]
+  },
+  {
+    "rank": 9,
+    "slug": "navi-mumbai-municipal-corporation",
+    "sbm": [
+      [
+        "Navi Mumbai Municiple Corp.",
+        "802788",
+        111
+      ]
+    ],
+    "living_atlas": []
+  },
+  {
+    "rank": 10,
+    "slug": "chhatrapati-sambhajinagar-municipal-corporation",
+    "sbm": [
+      [
+        "Aurangabad",
+        "802765",
+        115
+      ],
+      [
+        "Aurangabad Cantonment Board",
+        "802766",
+        6
+      ]
+    ],
+    "living_atlas": [
+      [
+        "Aurangabad_Ward_Boundary",
+        115
+      ]
+    ]
+  },
+  {
+    "rank": 11,
+    "slug": "solapur-municipal-corporation",
+    "sbm": [
+      [
+        "Solapur",
+        "802856",
+        26
+      ]
+    ],
+    "living_atlas": [
+      [
+        "Solapur Ward Boundary",
+        38
+      ]
+    ]
+  },
+  {
+    "rank": 12,
+    "slug": "mira-bhayandar-municipal-corporation",
+    "sbm": [
+      [
+        "Mira-Bhayandar",
+        "802786",
+        24
+      ],
+      [
+        "Sangli Miraj Kupwad",
+        "802895",
+        20
+      ]
+    ],
+    "living_atlas": []
+  },
+  {
+    "rank": 13,
+    "slug": "bhiwandi-nizampur-city-municipal-corporation",
+    "sbm": [
+      [
+        "Bhiwandi Nizampur City Municipal Corporation",
+        "802789",
+        23
+      ]
+    ],
+    "living_atlas": []
+  },
+  {
+    "rank": 14,
+    "slug": "amravati-municipal-corporation",
+    "sbm": [
+      [
+        "Amravati Municipal Corporation",
+        "802690",
+        22
+      ]
+    ],
+    "living_atlas": [
+      [
+        "Amravati Ward Boundary",
+        33
+      ]
+    ]
+  },
+  {
+    "rank": 15,
+    "slug": "nanded-waghala-city-municipal-corporation",
+    "sbm": [
+      [
+        "Nanded Waghala City Municipal Corporation, Nanded",
+        "802737",
+        19
+      ],
+      [
+        "Nanded",
+        "802737",
+        1
+      ]
+    ],
+    "living_atlas": [
+      [
+        "Nanded Waghala Ward Boundary",
+        31
+      ]
+    ]
+  },
+  {
+    "rank": 16,
+    "slug": "kolhapur-municipal-corporation",
+    "sbm": [
+      [
+        "Kmc",
+        "802887",
+        81
+      ]
+    ],
+    "living_atlas": [
+      [
+        "Kohlapur Ward Boundary",
+        81
+      ]
+    ]
+  },
+  {
+    "rank": 17,
+    "slug": "ulhasnagar-municipal-corporation",
+    "sbm": [
+      [
+        "Ulhasnagar",
+        "802791",
+        20
+      ]
+    ],
+    "living_atlas": []
+  },
+  {
+    "rank": 18,
+    "slug": "sangli-miraj-kupwad-city-municipal-corporation",
+    "sbm": [
+      [
+        "Sangli Miraj Kupwad",
+        "802895",
+        20
+      ]
+    ],
+    "living_atlas": [
+      [
+        "Sangli Ward Boundary",
+        69
+      ]
+    ]
+  },
+  {
+    "rank": 19,
+    "slug": "malegaon-municipal-corporation",
+    "sbm": [
+      [
+        "Malegaon",
+        "802772",
+        21
+      ],
+      [
+        "Malegaon",
+        "900752",
+        17
+      ]
+    ],
+    "living_atlas": []
+  },
+  {
+    "rank": 20,
+    "slug": "jalgaon-city-municipal-corporation",
+    "sbm": [
+      [
+        "Jalgaon City Municipal Corporation",
+        "802653",
+        19
+      ],
+      [
+        "Majalgaon",
+        "802834",
+        1
+      ]
+    ],
+    "living_atlas": []
+  },
+  {
+    "rank": 21,
+    "slug": "akola-municipal-corporation",
+    "sbm": [
+      [
+        "Akola Municpal Corporation",
+        "802676",
+        19
+      ],
+      [
+        "Akola Municipal Corporation",
+        "802676",
+        1
+      ]
+    ],
+    "living_atlas": []
+  },
+  {
+    "rank": 22,
+    "slug": "latur-city-municipal-corporation",
+    "sbm": [
+      [
+        "Latur Municipal Corporation",
+        "802840",
+        16
+      ],
+      [
+        "Latur Munipal Corporation",
+        "802840",
+        1
+      ]
+    ],
+    "living_atlas": []
+  },
+  {
+    "rank": 23,
+    "slug": "dhule-municipal-corporation",
+    "sbm": [
+      [
+        "Dhule Municipal Corporation",
+        "802646",
+        16
+      ],
+      [
+        "Dhule Municipal Corporation",
+        "802646",
+        3
+      ]
+    ],
+    "living_atlas": []
+  },
+  {
+    "rank": 24,
+    "slug": "ahilyanagar-municipal-corporation",
+    "sbm": [
+      [
+        "Ahmednagarcb",
+        "802829",
+        7
+      ]
+    ],
+    "living_atlas": []
+  },
+  {
+    "rank": 25,
+    "slug": "chandrapur-city-municipal-corporation",
+    "sbm": [
+      [
+        "Chandrapur_M",
+        "802722",
+        17
+      ]
+    ],
+    "living_atlas": []
+  },
+  {
+    "rank": 26,
+    "slug": "parbhani-municipal-corporation",
+    "sbm": [
+      [
+        "Parbhani",
+        "802753",
+        16
+      ]
+    ],
+    "living_atlas": []
+  },
+  {
+    "rank": 27,
+    "slug": "panvel-municipal-corporation",
+    "sbm": [
+      [
+        "Panvel",
+        "802796",
+        20
+      ]
+    ],
+    "living_atlas": []
+  },
+  {
+    "rank": 28,
+    "slug": "ichalkaranji-municipal-corporation",
+    "sbm": [
+      [
+        "Ichalkaranji Municipal Council",
+        "802884",
+        31
+      ]
+    ],
+    "living_atlas": []
+  },
+  {
+    "rank": 29,
+    "slug": "jalna-city-municipal-corporation",
+    "sbm": [
+      [
+        "Jalna",
+        "802760",
+        30
+      ]
+    ],
+    "living_atlas": [
+      [
+        "Jalna Ward Boundary",
+        31
+      ]
+    ]
+  }
+]

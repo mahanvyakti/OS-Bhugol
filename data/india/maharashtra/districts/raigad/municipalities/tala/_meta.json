@@ -1,0 +1,50 @@
+{
+  "name": "Tala",
+  "name_local": "Tala",
+  "type": "nagar_panchayat",
+  "parent": {
+    "district": "Raigad",
+    "state": "Maharashtra",
+    "country": "India"
+  },
+  "location": {
+    "lat": 18.28935,
+    "lng": 73.14253
+  },
+  "units": {
+    "wards": 17
+  },
+  "sources": [
+    {
+      "title": "Swachh Bharat Mission (Urban) Official ULB Wards GIS",
+      "type": "official_gis_archive",
+      "url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+      "accessed": "2026-12-22",
+      "department": "Ministry of Housing and Urban Affairs (MoHUA), Govt. of India"
+    }
+  ],
+  "data_files": {
+    "wards": {
+      "geojson": "wards/wards.geojson"
+    }
+  },
+  "contributors": [
+    "@mahanvyakti",
+    "BhugolForge"
+  ],
+  "created": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "ulb_code": "900279",
+  "quality_metrics": {
+    "wards": {
+      "ward_count": 17,
+      "area_sq_km": 14.5289,
+      "overlap_ratio_pct": 0.1028,
+      "invalid_geometries": 0,
+      "ward_system": "electoral",
+      "data_year": 2022
+    }
+  },
+  "notes": "Official geographic ward & municipal boundary data for Tala, topology-validated for OS-Bhugol.",
+  "known_issues": []
+}

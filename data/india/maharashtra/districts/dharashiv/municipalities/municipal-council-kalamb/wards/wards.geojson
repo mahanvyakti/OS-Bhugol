@@ -1,0 +1,790 @@
+{
+  "type": "FeatureCollection",
+  "name": "Municipal Council Kalamb Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Dakshinmukhi Hanuman Mandir",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Kalamb",
+        "parent_municipality_local": "Municipal Council Kalamb",
+        "district": "Dharashiv",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3367,
+        "perimeter_km": 2.8703,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802847",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Municipal Council Kalamb",
+        "district_mr": "धाराशिव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.016697,
+              18.587512
+            ],
+            [
+              76.016412,
+              18.577028
+            ],
+            [
+              76.018456,
+              18.576789
+            ],
+            [
+              76.019295,
+              18.578305
+            ],
+            [
+              76.019506,
+              18.578747
+            ],
+            [
+              76.019674,
+              18.579807
+            ],
+            [
+              76.019942,
+              18.579826
+            ],
+            [
+              76.020423,
+              18.580832
+            ],
+            [
+              76.020554,
+              18.582047
+            ],
+            [
+              76.020902,
+              18.582258
+            ],
+            [
+              76.020905,
+              18.582575
+            ],
+            [
+              76.020146,
+              18.582639
+            ],
+            [
+              76.019288,
+              18.583247
+            ],
+            [
+              76.018467,
+              18.586123
+            ],
+            [
+              76.016697,
+              18.587512
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Kathale Chowk Dayanand Chowk Vibhag",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Kalamb",
+        "parent_municipality_local": "Municipal Council Kalamb",
+        "district": "Dharashiv",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1272,
+        "perimeter_km": 1.9073,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802847",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Municipal Council Kalamb",
+        "district_mr": "धाराशिव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.021134,
+              18.581233
+            ],
+            [
+              76.020834,
+              18.581344
+            ],
+            [
+              76.02094,
+              18.582266
+            ],
+            [
+              76.020568,
+              18.582036
+            ],
+            [
+              76.020436,
+              18.580835
+            ],
+            [
+              76.019947,
+              18.579818
+            ],
+            [
+              76.019683,
+              18.579799
+            ],
+            [
+              76.019521,
+              18.578737
+            ],
+            [
+              76.019335,
+              18.578306
+            ],
+            [
+              76.02054,
+              18.578096
+            ],
+            [
+              76.020589,
+              18.575973
+            ],
+            [
+              76.023428,
+              18.577479
+            ],
+            [
+              76.022851,
+              18.578497
+            ],
+            [
+              76.021988,
+              18.578549
+            ],
+            [
+              76.022058,
+              18.580461
+            ],
+            [
+              76.021134,
+              18.581233
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Bhim Nagar Sathe Nagar Vibhag",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Kalamb",
+        "parent_municipality_local": "Municipal Council Kalamb",
+        "district": "Dharashiv",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.907,
+        "perimeter_km": 4.3096,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802847",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Municipal Council Kalamb",
+        "district_mr": "धाराशिव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.02184,
+              18.582672
+            ],
+            [
+              76.021695,
+              18.582597
+            ],
+            [
+              76.021015,
+              18.582637
+            ],
+            [
+              76.020845,
+              18.581351
+            ],
+            [
+              76.021136,
+              18.581242
+            ],
+            [
+              76.022092,
+              18.580514
+            ],
+            [
+              76.022092,
+              18.580479
+            ],
+            [
+              76.022021,
+              18.57857
+            ],
+            [
+              76.022875,
+              18.578522
+            ],
+            [
+              76.023459,
+              18.57752
+            ],
+            [
+              76.025143,
+              18.578699
+            ],
+            [
+              76.031745,
+              18.576144
+            ],
+            [
+              76.031297,
+              18.581005
+            ],
+            [
+              76.031005,
+              18.584227
+            ],
+            [
+              76.030913,
+              18.58484
+            ],
+            [
+              76.029964,
+              18.588753
+            ],
+            [
+              76.029918,
+              18.588812
+            ],
+            [
+              76.02184,
+              18.582672
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Sawargaon Hanuman Mandir, Bhdh Vibhar",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Kalamb",
+        "parent_municipality_local": "Municipal Council Kalamb",
+        "district": "Dharashiv",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.262,
+        "perimeter_km": 2.3039,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802847",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Municipal Council Kalamb",
+        "district_mr": "धाराशिव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.025143,
+              18.57866
+            ],
+            [
+              76.023481,
+              18.5775
+            ],
+            [
+              76.023718,
+              18.5752
+            ],
+            [
+              76.026601,
+              18.575141
+            ],
+            [
+              76.0284,
+              18.574686
+            ],
+            [
+              76.028796,
+              18.574506
+            ],
+            [
+              76.030549,
+              18.5743
+            ],
+            [
+              76.031888,
+              18.574279
+            ],
+            [
+              76.031745,
+              18.576119
+            ],
+            [
+              76.025143,
+              18.57866
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Sawargaon Punarvasan Vibhag, Market Yard",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Kalamb",
+        "parent_municipality_local": "Municipal Council Kalamb",
+        "district": "Dharashiv",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3623,
+        "perimeter_km": 3.3108,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802847",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Municipal Council Kalamb",
+        "district_mr": "धाराशिव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.023418,
+              18.577441
+            ],
+            [
+              76.020666,
+              18.575961
+            ],
+            [
+              76.020691,
+              18.572976
+            ],
+            [
+              76.023851,
+              18.573037
+            ],
+            [
+              76.024083,
+              18.571395
+            ],
+            [
+              76.026767,
+              18.572056
+            ],
+            [
+              76.029385,
+              18.572588
+            ],
+            [
+              76.031704,
+              18.572979
+            ],
+            [
+              76.031932,
+              18.572973
+            ],
+            [
+              76.031893,
+              18.574263
+            ],
+            [
+              76.030535,
+              18.574244
+            ],
+            [
+              76.028811,
+              18.574453
+            ],
+            [
+              76.028161,
+              18.574707
+            ],
+            [
+              76.026514,
+              18.575082
+            ],
+            [
+              76.023648,
+              18.575129
+            ],
+            [
+              76.023418,
+              18.577441
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Indra Nagar Vibhag",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Kalamb",
+        "parent_municipality_local": "Municipal Council Kalamb",
+        "district": "Dharashiv",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.4373,
+        "perimeter_km": 5.0254,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802847",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Municipal Council Kalamb",
+        "district_mr": "धाराशिव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.01898,
+              18.57301
+            ],
+            [
+              76.020611,
+              18.573002
+            ],
+            [
+              76.020523,
+              18.578087
+            ],
+            [
+              76.019325,
+              18.578292
+            ],
+            [
+              76.018481,
+              18.576756
+            ],
+            [
+              76.016365,
+              18.577007
+            ],
+            [
+              76.016581,
+              18.582557
+            ],
+            [
+              76.01664,
+              18.587539
+            ],
+            [
+              76.016335,
+              18.58774
+            ],
+            [
+              76.014906,
+              18.587732
+            ],
+            [
+              76.014956,
+              18.581743
+            ],
+            [
+              76.014743,
+              18.575249
+            ],
+            [
+              76.016855,
+              18.575234
+            ],
+            [
+              76.018283,
+              18.573601
+            ],
+            [
+              76.016789,
+              18.572314
+            ],
+            [
+              76.017628,
+              18.571564
+            ],
+            [
+              76.01898,
+              18.57301
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Datta Nagar Vibhag",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Kalamb",
+        "parent_municipality_local": "Municipal Council Kalamb",
+        "district": "Dharashiv",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.5067,
+        "perimeter_km": 4.1565,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802847",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Municipal Council Kalamb",
+        "district_mr": "धाराशिव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.011394,
+              18.586672
+            ],
+            [
+              76.01193,
+              18.579895
+            ],
+            [
+              76.011859,
+              18.575568
+            ],
+            [
+              76.012869,
+              18.575508
+            ],
+            [
+              76.012962,
+              18.57345
+            ],
+            [
+              76.013203,
+              18.572922
+            ],
+            [
+              76.015635,
+              18.572878
+            ],
+            [
+              76.016733,
+              18.575149
+            ],
+            [
+              76.014685,
+              18.575197
+            ],
+            [
+              76.01474,
+              18.587812
+            ],
+            [
+              76.012752,
+              18.587447
+            ],
+            [
+              76.011394,
+              18.586672
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Kalpna Nagar, Pardhi Vasti Vibhag",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Kalamb",
+        "parent_municipality_local": "Municipal Council Kalamb",
+        "district": "Dharashiv",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3993,
+        "perimeter_km": 3.9549,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802847",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Municipal Council Kalamb",
+        "district_mr": "धाराशिव",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.019285,
+              18.57291
+            ],
+            [
+              76.017617,
+              18.571461
+            ],
+            [
+              76.016702,
+              18.572321
+            ],
+            [
+              76.017899,
+              18.573464
+            ],
+            [
+              76.01676,
+              18.575138
+            ],
+            [
+              76.015683,
+              18.572876
+            ],
+            [
+              76.015635,
+              18.572796
+            ],
+            [
+              76.01464,
+              18.571298
+            ],
+            [
+              76.013329,
+              18.57154
+            ],
+            [
+              76.012749,
+              18.570354
+            ],
+            [
+              76.012406,
+              18.57019
+            ],
+            [
+              76.012402,
+              18.569807
+            ],
+            [
+              76.012269,
+              18.567981
+            ],
+            [
+              76.013811,
+              18.569405
+            ],
+            [
+              76.016539,
+              18.568949
+            ],
+            [
+              76.018354,
+              18.568827
+            ],
+            [
+              76.019938,
+              18.568922
+            ],
+            [
+              76.019884,
+              18.570174
+            ],
+            [
+              76.020747,
+              18.570466
+            ],
+            [
+              76.024008,
+              18.571366
+            ],
+            [
+              76.023808,
+              18.572974
+            ],
+            [
+              76.019285,
+              18.57291
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

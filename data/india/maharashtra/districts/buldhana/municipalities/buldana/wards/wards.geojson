@@ -1,0 +1,3190 @@
+{
+  "type": "FeatureCollection",
+  "name": "Buldana Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Samrat Ashok Nagar",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Buldana",
+        "parent_municipality_local": "Buldana",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.6466,
+        "perimeter_km": 9.0317,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802669",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Buldana",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.177897,
+              20.542034
+            ],
+            [
+              76.180293,
+              20.539638
+            ],
+            [
+              76.180573,
+              20.538595
+            ],
+            [
+              76.181809,
+              20.539007
+            ],
+            [
+              76.181606,
+              20.540635
+            ],
+            [
+              76.182779,
+              20.541891
+            ],
+            [
+              76.181647,
+              20.543797
+            ],
+            [
+              76.184671,
+              20.546632
+            ],
+            [
+              76.18368,
+              20.54729
+            ],
+            [
+              76.181311,
+              20.546902
+            ],
+            [
+              76.181299,
+              20.548217
+            ],
+            [
+              76.180888,
+              20.549307
+            ],
+            [
+              76.181292,
+              20.549578
+            ],
+            [
+              76.178924,
+              20.550713
+            ],
+            [
+              76.180367,
+              20.552199
+            ],
+            [
+              76.180306,
+              20.552606
+            ],
+            [
+              76.177862,
+              20.554902
+            ],
+            [
+              76.177605,
+              20.55316
+            ],
+            [
+              76.176525,
+              20.552962
+            ],
+            [
+              76.175756,
+              20.553156
+            ],
+            [
+              76.174396,
+              20.552959
+            ],
+            [
+              76.172456,
+              20.553932
+            ],
+            [
+              76.17185,
+              20.551865
+            ],
+            [
+              76.172927,
+              20.550157
+            ],
+            [
+              76.173137,
+              20.548913
+            ],
+            [
+              76.172025,
+              20.548484
+            ],
+            [
+              76.171527,
+              20.547523
+            ],
+            [
+              76.171606,
+              20.545826
+            ],
+            [
+              76.171104,
+              20.545289
+            ],
+            [
+              76.169764,
+              20.54526
+            ],
+            [
+              76.169465,
+              20.544783
+            ],
+            [
+              76.169067,
+              20.544467
+            ],
+            [
+              76.167958,
+              20.544652
+            ],
+            [
+              76.167092,
+              20.546267
+            ],
+            [
+              76.167002,
+              20.546747
+            ],
+            [
+              76.166213,
+              20.54731
+            ],
+            [
+              76.166075,
+              20.548109
+            ],
+            [
+              76.165896,
+              20.548486
+            ],
+            [
+              76.165877,
+              20.549223
+            ],
+            [
+              76.16568,
+              20.549914
+            ],
+            [
+              76.163946,
+              20.552307
+            ],
+            [
+              76.163187,
+              20.551533
+            ],
+            [
+              76.163659,
+              20.551076
+            ],
+            [
+              76.164816,
+              20.549
+            ],
+            [
+              76.164774,
+              20.546075
+            ],
+            [
+              76.164982,
+              20.545453
+            ],
+            [
+              76.164591,
+              20.5428
+            ],
+            [
+              76.174553,
+              20.54235
+            ],
+            [
+              76.177897,
+              20.542034
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Ganesh Nagar Buldana",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Buldana",
+        "parent_municipality_local": "Buldana",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0535,
+        "perimeter_km": 0.9348,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802669",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Buldana",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.18213,
+              20.538887
+            ],
+            [
+              76.182503,
+              20.538924
+            ],
+            [
+              76.183297,
+              20.539015
+            ],
+            [
+              76.184138,
+              20.539033
+            ],
+            [
+              76.184077,
+              20.539789
+            ],
+            [
+              76.18391,
+              20.540231
+            ],
+            [
+              76.183647,
+              20.541227
+            ],
+            [
+              76.183229,
+              20.541878
+            ],
+            [
+              76.183112,
+              20.541838
+            ],
+            [
+              76.182705,
+              20.541409
+            ],
+            [
+              76.182207,
+              20.540919
+            ],
+            [
+              76.181867,
+              20.540497
+            ],
+            [
+              76.18213,
+              20.538887
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Mirza Nagar ,Buldaa",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Buldana",
+        "parent_municipality_local": "Buldana",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1082,
+        "perimeter_km": 1.3594,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802669",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Buldana",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.182096,
+              20.538872
+            ],
+            [
+              76.183303,
+              20.538931
+            ],
+            [
+              76.185018,
+              20.539042
+            ],
+            [
+              76.185153,
+              20.542006
+            ],
+            [
+              76.184805,
+              20.542024
+            ],
+            [
+              76.184838,
+              20.542776
+            ],
+            [
+              76.184156,
+              20.542423
+            ],
+            [
+              76.183362,
+              20.54187
+            ],
+            [
+              76.18322,
+              20.54193
+            ],
+            [
+              76.18269,
+              20.541635
+            ],
+            [
+              76.182115,
+              20.540902
+            ],
+            [
+              76.181774,
+              20.540509
+            ],
+            [
+              76.182096,
+              20.538872
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Near Dini Arbi Madrasa Ikbal Nagar Buldana",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Buldana",
+        "parent_municipality_local": "Buldana",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1423,
+        "perimeter_km": 1.7218,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802669",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Buldana",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.185416,
+              20.551345
+            ],
+            [
+              76.185559,
+              20.553194
+            ],
+            [
+              76.184641,
+              20.553833
+            ],
+            [
+              76.18073,
+              20.551964
+            ],
+            [
+              76.17937,
+              20.550727
+            ],
+            [
+              76.181532,
+              20.5497
+            ],
+            [
+              76.181547,
+              20.550352
+            ],
+            [
+              76.185416,
+              20.551345
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Ikbal Nagar Ward No.6,Buldana",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Buldana",
+        "parent_municipality_local": "Buldana",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0493,
+        "perimeter_km": 0.9699,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802669",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Buldana",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.185142,
+              20.543017
+            ],
+            [
+              76.184919,
+              20.542833
+            ],
+            [
+              76.184822,
+              20.54205
+            ],
+            [
+              76.185181,
+              20.542031
+            ],
+            [
+              76.18515,
+              20.54086
+            ],
+            [
+              76.186689,
+              20.540671
+            ],
+            [
+              76.186693,
+              20.540458
+            ],
+            [
+              76.187009,
+              20.540484
+            ],
+            [
+              76.187027,
+              20.54162
+            ],
+            [
+              76.18696,
+              20.541745
+            ],
+            [
+              76.186891,
+              20.54219
+            ],
+            [
+              76.186703,
+              20.54224
+            ],
+            [
+              76.186695,
+              20.543075
+            ],
+            [
+              76.185142,
+              20.543017
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Abdul Hameed Chauk,Buldana",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Buldana",
+        "parent_municipality_local": "Buldana",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.1164,
+        "perimeter_km": 5.5366,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802669",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Buldana",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.183086,
+              20.542002
+            ],
+            [
+              76.185158,
+              20.543086
+            ],
+            [
+              76.18677,
+              20.543164
+            ],
+            [
+              76.186803,
+              20.542311
+            ],
+            [
+              76.186936,
+              20.542232
+            ],
+            [
+              76.187043,
+              20.541797
+            ],
+            [
+              76.187127,
+              20.541572
+            ],
+            [
+              76.187062,
+              20.540197
+            ],
+            [
+              76.187327,
+              20.540175
+            ],
+            [
+              76.18738,
+              20.540324
+            ],
+            [
+              76.188026,
+              20.540301
+            ],
+            [
+              76.188103,
+              20.541246
+            ],
+            [
+              76.18813,
+              20.541556
+            ],
+            [
+              76.188137,
+              20.542103
+            ],
+            [
+              76.188682,
+              20.54268
+            ],
+            [
+              76.189705,
+              20.54172
+            ],
+            [
+              76.19016,
+              20.541881
+            ],
+            [
+              76.190454,
+              20.542712
+            ],
+            [
+              76.195433,
+              20.550799
+            ],
+            [
+              76.193045,
+              20.550742
+            ],
+            [
+              76.191469,
+              20.552393
+            ],
+            [
+              76.185935,
+              20.553066
+            ],
+            [
+              76.18557,
+              20.551198
+            ],
+            [
+              76.181807,
+              20.550083
+            ],
+            [
+              76.18185,
+              20.547604
+            ],
+            [
+              76.18369,
+              20.547774
+            ],
+            [
+              76.185156,
+              20.546854
+            ],
+            [
+              76.183856,
+              20.545286
+            ],
+            [
+              76.18201,
+              20.543781
+            ],
+            [
+              76.183086,
+              20.542002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Near Kondwada ,Pardeshi Pura,Buldana",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Buldana",
+        "parent_municipality_local": "Buldana",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0447,
+        "perimeter_km": 1.3044,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802669",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Buldana",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.186686,
+              20.539833
+            ],
+            [
+              76.186824,
+              20.539825
+            ],
+            [
+              76.186813,
+              20.539226
+            ],
+            [
+              76.188386,
+              20.539138
+            ],
+            [
+              76.188316,
+              20.538671
+            ],
+            [
+              76.188314,
+              20.538448
+            ],
+            [
+              76.18844,
+              20.538454
+            ],
+            [
+              76.188412,
+              20.539752
+            ],
+            [
+              76.189438,
+              20.539675
+            ],
+            [
+              76.189543,
+              20.540984
+            ],
+            [
+              76.189557,
+              20.541185
+            ],
+            [
+              76.188995,
+              20.541053
+            ],
+            [
+              76.18889,
+              20.541217
+            ],
+            [
+              76.188382,
+              20.541444
+            ],
+            [
+              76.18819,
+              20.541531
+            ],
+            [
+              76.188049,
+              20.540289
+            ],
+            [
+              76.187388,
+              20.540305
+            ],
+            [
+              76.18735,
+              20.540153
+            ],
+            [
+              76.187001,
+              20.540166
+            ],
+            [
+              76.186997,
+              20.540446
+            ],
+            [
+              76.186716,
+              20.540437
+            ],
+            [
+              76.186686,
+              20.539833
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Near Saw Mill Ikbal Chauk Buldana",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Buldana",
+        "parent_municipality_local": "Buldana",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0707,
+        "perimeter_km": 1.6685,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802669",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Buldana",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.185072,
+              20.538684
+            ],
+            [
+              76.185073,
+              20.537912
+            ],
+            [
+              76.186623,
+              20.537918
+            ],
+            [
+              76.187805,
+              20.537927
+            ],
+            [
+              76.188264,
+              20.537924
+            ],
+            [
+              76.188213,
+              20.537375
+            ],
+            [
+              76.187975,
+              20.537338
+            ],
+            [
+              76.187951,
+              20.537097
+            ],
+            [
+              76.189115,
+              20.53711
+            ],
+            [
+              76.189235,
+              20.539249
+            ],
+            [
+              76.188479,
+              20.539666
+            ],
+            [
+              76.188481,
+              20.538434
+            ],
+            [
+              76.188259,
+              20.538371
+            ],
+            [
+              76.188318,
+              20.539122
+            ],
+            [
+              76.186785,
+              20.539181
+            ],
+            [
+              76.18678,
+              20.53979
+            ],
+            [
+              76.185072,
+              20.538684
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Shivneri Nagar,Buldana",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Buldana",
+        "parent_municipality_local": "Buldana",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2547,
+        "perimeter_km": 2.4522,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802669",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Buldana",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.179665,
+              20.538159
+            ],
+            [
+              76.182931,
+              20.534412
+            ],
+            [
+              76.183982,
+              20.534483
+            ],
+            [
+              76.185091,
+              20.534387
+            ],
+            [
+              76.185108,
+              20.535891
+            ],
+            [
+              76.18659,
+              20.535544
+            ],
+            [
+              76.186609,
+              20.535955
+            ],
+            [
+              76.186873,
+              20.536049
+            ],
+            [
+              76.18739,
+              20.536797
+            ],
+            [
+              76.187633,
+              20.536861
+            ],
+            [
+              76.187907,
+              20.537338
+            ],
+            [
+              76.188166,
+              20.537408
+            ],
+            [
+              76.188186,
+              20.537828
+            ],
+            [
+              76.186965,
+              20.537878
+            ],
+            [
+              76.185047,
+              20.537858
+            ],
+            [
+              76.185024,
+              20.537904
+            ],
+            [
+              76.185011,
+              20.53865
+            ],
+            [
+              76.185081,
+              20.538988
+            ],
+            [
+              76.183072,
+              20.538855
+            ],
+            [
+              76.181431,
+              20.538649
+            ],
+            [
+              76.180452,
+              20.538321
+            ],
+            [
+              76.179665,
+              20.538159
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Shivneri Nagar,Buldana",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Buldana",
+        "parent_municipality_local": "Buldana",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.5495,
+        "perimeter_km": 3.3023,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802669",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Buldana",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.16374,
+              20.537827
+            ],
+            [
+              76.171804,
+              20.53717
+            ],
+            [
+              76.172392,
+              20.538784
+            ],
+            [
+              76.173889,
+              20.538475
+            ],
+            [
+              76.173831,
+              20.538226
+            ],
+            [
+              76.174417,
+              20.538113
+            ],
+            [
+              76.17446,
+              20.54214
+            ],
+            [
+              76.164499,
+              20.542576
+            ],
+            [
+              76.164353,
+              20.540515
+            ],
+            [
+              76.16374,
+              20.537827
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Kaikadipura, Junagaon Buldana",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Buldana",
+        "parent_municipality_local": "Buldana",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1125,
+        "perimeter_km": 1.7866,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802669",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Buldana",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.174487,
+              20.538376
+            ],
+            [
+              76.175156,
+              20.538008
+            ],
+            [
+              76.175756,
+              20.537908
+            ],
+            [
+              76.175834,
+              20.539624
+            ],
+            [
+              76.176781,
+              20.539687
+            ],
+            [
+              76.177186,
+              20.539702
+            ],
+            [
+              76.177407,
+              20.538733
+            ],
+            [
+              76.177888,
+              20.53886
+            ],
+            [
+              76.17768,
+              20.540725
+            ],
+            [
+              76.178376,
+              20.540871
+            ],
+            [
+              76.178245,
+              20.541347
+            ],
+            [
+              76.174561,
+              20.542152
+            ],
+            [
+              76.174487,
+              20.538376
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Junagaon Shivaji Nagar Buldana",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Buldana",
+        "parent_municipality_local": "Buldana",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0612,
+        "perimeter_km": 1.4471,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802669",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Buldana",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.180045,
+              20.536343
+            ],
+            [
+              76.180464,
+              20.536739
+            ],
+            [
+              76.17987,
+              20.537551
+            ],
+            [
+              76.179516,
+              20.538142
+            ],
+            [
+              76.179339,
+              20.538761
+            ],
+            [
+              76.178546,
+              20.540764
+            ],
+            [
+              76.177808,
+              20.540645
+            ],
+            [
+              76.177967,
+              20.539269
+            ],
+            [
+              76.178076,
+              20.538647
+            ],
+            [
+              76.177336,
+              20.53868
+            ],
+            [
+              76.177478,
+              20.537649
+            ],
+            [
+              76.178321,
+              20.537543
+            ],
+            [
+              76.17958,
+              20.537533
+            ],
+            [
+              76.179466,
+              20.536473
+            ],
+            [
+              76.180045,
+              20.536343
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Tilakwadi Junagaon Buldana",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Buldana",
+        "parent_municipality_local": "Buldana",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0352,
+        "perimeter_km": 1.0668,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802669",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Buldana",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.175824,
+              20.537825
+            ],
+            [
+              76.175156,
+              20.53789
+            ],
+            [
+              76.175085,
+              20.537111
+            ],
+            [
+              76.174804,
+              20.537147
+            ],
+            [
+              76.174839,
+              20.537014
+            ],
+            [
+              76.175821,
+              20.536955
+            ],
+            [
+              76.175786,
+              20.537769
+            ],
+            [
+              76.177396,
+              20.537924
+            ],
+            [
+              76.1773,
+              20.538652
+            ],
+            [
+              76.177236,
+              20.538948
+            ],
+            [
+              76.177089,
+              20.539651
+            ],
+            [
+              76.176469,
+              20.539567
+            ],
+            [
+              76.175941,
+              20.539532
+            ],
+            [
+              76.175824,
+              20.537825
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Bhilwada Junagaon Buldana",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Buldana",
+        "parent_municipality_local": "Buldana",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1191,
+        "perimeter_km": 1.9737,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802669",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Buldana",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.174274,
+              20.536832
+            ],
+            [
+              76.175874,
+              20.536695
+            ],
+            [
+              76.176183,
+              20.535197
+            ],
+            [
+              76.177246,
+              20.534293
+            ],
+            [
+              76.179955,
+              20.536297
+            ],
+            [
+              76.179434,
+              20.536446
+            ],
+            [
+              76.179512,
+              20.537498
+            ],
+            [
+              76.178286,
+              20.537524
+            ],
+            [
+              76.177458,
+              20.537634
+            ],
+            [
+              76.177384,
+              20.537869
+            ],
+            [
+              76.175916,
+              20.537661
+            ],
+            [
+              76.175866,
+              20.536927
+            ],
+            [
+              76.174814,
+              20.53696
+            ],
+            [
+              76.174767,
+              20.537209
+            ],
+            [
+              76.175052,
+              20.537174
+            ],
+            [
+              76.175071,
+              20.537904
+            ],
+            [
+              76.174477,
+              20.538229
+            ],
+            [
+              76.174274,
+              20.536832
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Wavare Lay Out",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Buldana",
+        "parent_municipality_local": "Buldana",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3923,
+        "perimeter_km": 3.228,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802669",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Buldana",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.180632,
+              20.536653
+            ],
+            [
+              76.177465,
+              20.534306
+            ],
+            [
+              76.178898,
+              20.534171
+            ],
+            [
+              76.178972,
+              20.533666
+            ],
+            [
+              76.179283,
+              20.533455
+            ],
+            [
+              76.178119,
+              20.531657
+            ],
+            [
+              76.177056,
+              20.530956
+            ],
+            [
+              76.177785,
+              20.528439
+            ],
+            [
+              76.178518,
+              20.52961
+            ],
+            [
+              76.180704,
+              20.529402
+            ],
+            [
+              76.180575,
+              20.52832
+            ],
+            [
+              76.18115,
+              20.528288
+            ],
+            [
+              76.181152,
+              20.528045
+            ],
+            [
+              76.182712,
+              20.527979
+            ],
+            [
+              76.182771,
+              20.529167
+            ],
+            [
+              76.183013,
+              20.531326
+            ],
+            [
+              76.183844,
+              20.531302
+            ],
+            [
+              76.183196,
+              20.533127
+            ],
+            [
+              76.182644,
+              20.534568
+            ],
+            [
+              76.180632,
+              20.536653
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Pawar Lay Out, Near Hanuman Mandir ,Buldana",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Buldana",
+        "parent_municipality_local": "Buldana",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 2.7172,
+        "perimeter_km": 9.9809,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802669",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Buldana",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.188065,
+              20.531578
+            ],
+            [
+              76.188089,
+              20.532473
+            ],
+            [
+              76.193288,
+              20.531474
+            ],
+            [
+              76.193817,
+              20.532515
+            ],
+            [
+              76.198063,
+              20.531581
+            ],
+            [
+              76.199098,
+              20.53339
+            ],
+            [
+              76.196906,
+              20.534819
+            ],
+            [
+              76.194646,
+              20.534998
+            ],
+            [
+              76.195845,
+              20.53723
+            ],
+            [
+              76.199012,
+              20.53623
+            ],
+            [
+              76.200581,
+              20.535548
+            ],
+            [
+              76.199831,
+              20.537917
+            ],
+            [
+              76.199871,
+              20.53906
+            ],
+            [
+              76.202,
+              20.538528
+            ],
+            [
+              76.203278,
+              20.539192
+            ],
+            [
+              76.203372,
+              20.54028
+            ],
+            [
+              76.201715,
+              20.542468
+            ],
+            [
+              76.205763,
+              20.542254
+            ],
+            [
+              76.204996,
+              20.54568
+            ],
+            [
+              76.204838,
+              20.548726
+            ],
+            [
+              76.203759,
+              20.548933
+            ],
+            [
+              76.203248,
+              20.552323
+            ],
+            [
+              76.203146,
+              20.553456
+            ],
+            [
+              76.20148,
+              20.552316
+            ],
+            [
+              76.198738,
+              20.551893
+            ],
+            [
+              76.197912,
+              20.551781
+            ],
+            [
+              76.196976,
+              20.550601
+            ],
+            [
+              76.195725,
+              20.550642
+            ],
+            [
+              76.193524,
+              20.547299
+            ],
+            [
+              76.190679,
+              20.542045
+            ],
+            [
+              76.189895,
+              20.541606
+            ],
+            [
+              76.189569,
+              20.539914
+            ],
+            [
+              76.189629,
+              20.538209
+            ],
+            [
+              76.189174,
+              20.537019
+            ],
+            [
+              76.187827,
+              20.536972
+            ],
+            [
+              76.187314,
+              20.536427
+            ],
+            [
+              76.186794,
+              20.535582
+            ],
+            [
+              76.186565,
+              20.535372
+            ],
+            [
+              76.185239,
+              20.535727
+            ],
+            [
+              76.185241,
+              20.534326
+            ],
+            [
+              76.182985,
+              20.534266
+            ],
+            [
+              76.183887,
+              20.531604
+            ],
+            [
+              76.188065,
+              20.531578
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "Vaibhav Gruh Shobha, Suvarn Nagar Buldana",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Buldana",
+        "parent_municipality_local": "Buldana",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1093,
+        "perimeter_km": 1.9335,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802669",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Buldana",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.186559,
+              20.527098
+            ],
+            [
+              76.187852,
+              20.52729
+            ],
+            [
+              76.188498,
+              20.527645
+            ],
+            [
+              76.188855,
+              20.528436
+            ],
+            [
+              76.188449,
+              20.529034
+            ],
+            [
+              76.188618,
+              20.529768
+            ],
+            [
+              76.188361,
+              20.529865
+            ],
+            [
+              76.188279,
+              20.530493
+            ],
+            [
+              76.186524,
+              20.531106
+            ],
+            [
+              76.186429,
+              20.53142
+            ],
+            [
+              76.18595,
+              20.531448
+            ],
+            [
+              76.184882,
+              20.531467
+            ],
+            [
+              76.184871,
+              20.531042
+            ],
+            [
+              76.187079,
+              20.530764
+            ],
+            [
+              76.186971,
+              20.530327
+            ],
+            [
+              76.186773,
+              20.529621
+            ],
+            [
+              76.185339,
+              20.529643
+            ],
+            [
+              76.18514,
+              20.529825
+            ],
+            [
+              76.184807,
+              20.529757
+            ],
+            [
+              76.186559,
+              20.527098
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 18,
+        "ward_name_en": "Indira Nagar Buldana",
+        "ward_name_mr": "प्रभाग १८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Buldana",
+        "parent_municipality_local": "Buldana",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.403,
+        "perimeter_km": 3.4441,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802669",
+        "sbm_ward_code": "18",
+        "name": "Ward18",
+        "parent_municipality_mr": "Buldana",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.186553,
+              20.531121
+            ],
+            [
+              76.188336,
+              20.530593
+            ],
+            [
+              76.188418,
+              20.529922
+            ],
+            [
+              76.188743,
+              20.529787
+            ],
+            [
+              76.188533,
+              20.529129
+            ],
+            [
+              76.188936,
+              20.528487
+            ],
+            [
+              76.188951,
+              20.527782
+            ],
+            [
+              76.187892,
+              20.527184
+            ],
+            [
+              76.186722,
+              20.527076
+            ],
+            [
+              76.189245,
+              20.524888
+            ],
+            [
+              76.189775,
+              20.524108
+            ],
+            [
+              76.191653,
+              20.527659
+            ],
+            [
+              76.194953,
+              20.528003
+            ],
+            [
+              76.195727,
+              20.529996
+            ],
+            [
+              76.195147,
+              20.530711
+            ],
+            [
+              76.193345,
+              20.531
+            ],
+            [
+              76.19318,
+              20.531281
+            ],
+            [
+              76.192313,
+              20.531454
+            ],
+            [
+              76.189294,
+              20.532078
+            ],
+            [
+              76.188269,
+              20.532343
+            ],
+            [
+              76.188242,
+              20.531485
+            ],
+            [
+              76.186548,
+              20.531531
+            ],
+            [
+              76.186553,
+              20.531121
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 19,
+        "ward_name_en": "Hajam Galli Buldana",
+        "ward_name_mr": "प्रभाग १९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Buldana",
+        "parent_municipality_local": "Buldana",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.304,
+        "perimeter_km": 2.8886,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802669",
+        "sbm_ward_code": "19",
+        "name": "Ward19",
+        "parent_municipality_mr": "Buldana",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.16539,
+              20.534844
+            ],
+            [
+              76.170988,
+              20.534622
+            ],
+            [
+              76.171168,
+              20.535107
+            ],
+            [
+              76.171647,
+              20.535174
+            ],
+            [
+              76.171863,
+              20.535522
+            ],
+            [
+              76.174005,
+              20.535354
+            ],
+            [
+              76.174164,
+              20.536816
+            ],
+            [
+              76.174148,
+              20.53782
+            ],
+            [
+              76.173777,
+              20.538184
+            ],
+            [
+              76.173633,
+              20.538326
+            ],
+            [
+              76.172516,
+              20.538662
+            ],
+            [
+              76.171901,
+              20.537022
+            ],
+            [
+              76.163756,
+              20.537773
+            ],
+            [
+              76.163642,
+              20.536261
+            ],
+            [
+              76.16539,
+              20.534844
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 20,
+        "ward_name_en": "Lande Lay Out,Near Chinchole Hospital",
+        "ward_name_mr": "प्रभाग २०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Buldana",
+        "parent_municipality_local": "Buldana",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2265,
+        "perimeter_km": 2.7531,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802669",
+        "sbm_ward_code": "20",
+        "name": "Ward20",
+        "parent_municipality_mr": "Buldana",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.169676,
+              20.532396
+            ],
+            [
+              76.169618,
+              20.531698
+            ],
+            [
+              76.171713,
+              20.53258
+            ],
+            [
+              76.171942,
+              20.532013
+            ],
+            [
+              76.174272,
+              20.533036
+            ],
+            [
+              76.17426,
+              20.534084
+            ],
+            [
+              76.174761,
+              20.534108
+            ],
+            [
+              76.17482,
+              20.535017
+            ],
+            [
+              76.1758,
+              20.534992
+            ],
+            [
+              76.17605,
+              20.535169
+            ],
+            [
+              76.175824,
+              20.536664
+            ],
+            [
+              76.174295,
+              20.536796
+            ],
+            [
+              76.174175,
+              20.535225
+            ],
+            [
+              76.171844,
+              20.535478
+            ],
+            [
+              76.171648,
+              20.534925
+            ],
+            [
+              76.171209,
+              20.535024
+            ],
+            [
+              76.170982,
+              20.534428
+            ],
+            [
+              76.170271,
+              20.534416
+            ],
+            [
+              76.167656,
+              20.534632
+            ],
+            [
+              76.167872,
+              20.532547
+            ],
+            [
+              76.169676,
+              20.532396
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 21,
+        "ward_name_en": "Chaitanywadi, Buldana",
+        "ward_name_mr": "प्रभाग २१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Buldana",
+        "parent_municipality_local": "Buldana",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2421,
+        "perimeter_km": 2.8964,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802669",
+        "sbm_ward_code": "21",
+        "name": "Ward21",
+        "parent_municipality_mr": "Buldana",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.170401,
+              20.529156
+            ],
+            [
+              76.171238,
+              20.528909
+            ],
+            [
+              76.171681,
+              20.528984
+            ],
+            [
+              76.172292,
+              20.529413
+            ],
+            [
+              76.172896,
+              20.529981
+            ],
+            [
+              76.173659,
+              20.530628
+            ],
+            [
+              76.174223,
+              20.531242
+            ],
+            [
+              76.177081,
+              20.534257
+            ],
+            [
+              76.176095,
+              20.535088
+            ],
+            [
+              76.175809,
+              20.534945
+            ],
+            [
+              76.174879,
+              20.534939
+            ],
+            [
+              76.174826,
+              20.534096
+            ],
+            [
+              76.174362,
+              20.534005
+            ],
+            [
+              76.174343,
+              20.532969
+            ],
+            [
+              76.171943,
+              20.531955
+            ],
+            [
+              76.171668,
+              20.532517
+            ],
+            [
+              76.169704,
+              20.531691
+            ],
+            [
+              76.169711,
+              20.53097
+            ],
+            [
+              76.16786,
+              20.530149
+            ],
+            [
+              76.167879,
+              20.530078
+            ],
+            [
+              76.167882,
+              20.530011
+            ],
+            [
+              76.167464,
+              20.529838
+            ],
+            [
+              76.169028,
+              20.528891
+            ],
+            [
+              76.168739,
+              20.528561
+            ],
+            [
+              76.168674,
+              20.528438
+            ],
+            [
+              76.169516,
+              20.528143
+            ],
+            [
+              76.170401,
+              20.529156
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 22,
+        "ward_name_en": "Lande Lay Out ,Chaynywadi Buldana",
+        "ward_name_mr": "प्रभाग २२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Buldana",
+        "parent_municipality_local": "Buldana",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1561,
+        "perimeter_km": 2.4475,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802669",
+        "sbm_ward_code": "22",
+        "name": "Ward22",
+        "parent_municipality_mr": "Buldana",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.166796,
+              20.529203
+            ],
+            [
+              76.167752,
+              20.528538
+            ],
+            [
+              76.168677,
+              20.528088
+            ],
+            [
+              76.169183,
+              20.52773
+            ],
+            [
+              76.169617,
+              20.52773
+            ],
+            [
+              76.169605,
+              20.527967
+            ],
+            [
+              76.168497,
+              20.528408
+            ],
+            [
+              76.168902,
+              20.528869
+            ],
+            [
+              76.167355,
+              20.529859
+            ],
+            [
+              76.16783,
+              20.53004
+            ],
+            [
+              76.167734,
+              20.530204
+            ],
+            [
+              76.167995,
+              20.530314
+            ],
+            [
+              76.169567,
+              20.531001
+            ],
+            [
+              76.169606,
+              20.53233
+            ],
+            [
+              76.167822,
+              20.532524
+            ],
+            [
+              76.167568,
+              20.53462
+            ],
+            [
+              76.165459,
+              20.534639
+            ],
+            [
+              76.166796,
+              20.529203
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 23,
+        "ward_name_en": "Savitribai Fule Nagar,Buldana",
+        "ward_name_mr": "प्रभाग २३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Buldana",
+        "parent_municipality_local": "Buldana",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3823,
+        "perimeter_km": 3.0991,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802669",
+        "sbm_ward_code": "23",
+        "name": "Ward23",
+        "parent_municipality_mr": "Buldana",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.170327,
+              20.527214
+            ],
+            [
+              76.171173,
+              20.527121
+            ],
+            [
+              76.172009,
+              20.526874
+            ],
+            [
+              76.173544,
+              20.52641
+            ],
+            [
+              76.174075,
+              20.526517
+            ],
+            [
+              76.177326,
+              20.52605
+            ],
+            [
+              76.177491,
+              20.526339
+            ],
+            [
+              76.177582,
+              20.527018
+            ],
+            [
+              76.177647,
+              20.527483
+            ],
+            [
+              76.177739,
+              20.528397
+            ],
+            [
+              76.176935,
+              20.53101
+            ],
+            [
+              76.177445,
+              20.531346
+            ],
+            [
+              76.178093,
+              20.531837
+            ],
+            [
+              76.179001,
+              20.53332
+            ],
+            [
+              76.178801,
+              20.53358
+            ],
+            [
+              76.178698,
+              20.534008
+            ],
+            [
+              76.178271,
+              20.534061
+            ],
+            [
+              76.177455,
+              20.534189
+            ],
+            [
+              76.173743,
+              20.530382
+            ],
+            [
+              76.172668,
+              20.529235
+            ],
+            [
+              76.171771,
+              20.528633
+            ],
+            [
+              76.171374,
+              20.528588
+            ],
+            [
+              76.171018,
+              20.528561
+            ],
+            [
+              76.170469,
+              20.528872
+            ],
+            [
+              76.169926,
+              20.528199
+            ],
+            [
+              76.169941,
+              20.527429
+            ],
+            [
+              76.170327,
+              20.527214
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 24,
+        "ward_name_en": "Milind Nagar,Buldana",
+        "ward_name_mr": "प्रभाग २४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Buldana",
+        "parent_municipality_local": "Buldana",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3438,
+        "perimeter_km": 3.6523,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802669",
+        "sbm_ward_code": "24",
+        "name": "Ward24",
+        "parent_municipality_mr": "Buldana",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.177802,
+              20.526555
+            ],
+            [
+              76.179235,
+              20.526582
+            ],
+            [
+              76.18104,
+              20.526264
+            ],
+            [
+              76.182493,
+              20.525837
+            ],
+            [
+              76.185448,
+              20.524959
+            ],
+            [
+              76.187358,
+              20.523995
+            ],
+            [
+              76.188797,
+              20.523802
+            ],
+            [
+              76.18945,
+              20.523926
+            ],
+            [
+              76.188813,
+              20.524751
+            ],
+            [
+              76.18564,
+              20.527302
+            ],
+            [
+              76.183784,
+              20.531022
+            ],
+            [
+              76.183218,
+              20.531094
+            ],
+            [
+              76.182874,
+              20.527717
+            ],
+            [
+              76.18108,
+              20.528016
+            ],
+            [
+              76.181019,
+              20.528232
+            ],
+            [
+              76.180523,
+              20.528303
+            ],
+            [
+              76.180608,
+              20.52937
+            ],
+            [
+              76.178533,
+              20.529523
+            ],
+            [
+              76.177995,
+              20.528397
+            ],
+            [
+              76.177802,
+              20.526555
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 25,
+        "ward_name_en": "Aai Keshav Nagar, Buldana",
+        "ward_name_mr": "प्रभाग २५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Buldana",
+        "parent_municipality_local": "Buldana",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.191,
+        "perimeter_km": 2.1365,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802669",
+        "sbm_ward_code": "25",
+        "name": "Ward25",
+        "parent_municipality_mr": "Buldana",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.184286,
+              20.524422
+            ],
+            [
+              76.185185,
+              20.524079
+            ],
+            [
+              76.185055,
+              20.522976
+            ],
+            [
+              76.184935,
+              20.522986
+            ],
+            [
+              76.18481,
+              20.521993
+            ],
+            [
+              76.184326,
+              20.521886
+            ],
+            [
+              76.184306,
+              20.521482
+            ],
+            [
+              76.184952,
+              20.521149
+            ],
+            [
+              76.186137,
+              20.52087
+            ],
+            [
+              76.186997,
+              20.520535
+            ],
+            [
+              76.186855,
+              20.519931
+            ],
+            [
+              76.188539,
+              20.519417
+            ],
+            [
+              76.189631,
+              20.523737
+            ],
+            [
+              76.189068,
+              20.523605
+            ],
+            [
+              76.187683,
+              20.523694
+            ],
+            [
+              76.186509,
+              20.524142
+            ],
+            [
+              76.185413,
+              20.524736
+            ],
+            [
+              76.184339,
+              20.524981
+            ],
+            [
+              76.184286,
+              20.524422
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 26,
+        "ward_name_en": "Sarswati Nagar,Buldana",
+        "ward_name_mr": "प्रभाग २६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Buldana",
+        "parent_municipality_local": "Buldana",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1213,
+        "perimeter_km": 1.9828,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802669",
+        "sbm_ward_code": "26",
+        "name": "Ward26",
+        "parent_municipality_mr": "Buldana",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.186812,
+              20.519943
+            ],
+            [
+              76.186898,
+              20.520525
+            ],
+            [
+              76.186156,
+              20.520827
+            ],
+            [
+              76.18571,
+              20.520941
+            ],
+            [
+              76.184968,
+              20.521094
+            ],
+            [
+              76.184691,
+              20.521226
+            ],
+            [
+              76.184252,
+              20.521465
+            ],
+            [
+              76.184307,
+              20.521909
+            ],
+            [
+              76.184788,
+              20.522019
+            ],
+            [
+              76.184917,
+              20.523014
+            ],
+            [
+              76.185012,
+              20.523019
+            ],
+            [
+              76.185149,
+              20.52405
+            ],
+            [
+              76.18426,
+              20.524388
+            ],
+            [
+              76.184312,
+              20.524995
+            ],
+            [
+              76.183968,
+              20.525097
+            ],
+            [
+              76.182753,
+              20.525498
+            ],
+            [
+              76.182371,
+              20.521937
+            ],
+            [
+              76.182248,
+              20.521651
+            ],
+            [
+              76.183528,
+              20.520992
+            ],
+            [
+              76.186812,
+              20.519943
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 27,
+        "ward_name_en": "Ekta Nagar,Buldana",
+        "ward_name_mr": "प्रभाग २७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Buldana",
+        "parent_municipality_local": "Buldana",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2335,
+        "perimeter_km": 1.9359,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802669",
+        "sbm_ward_code": "27",
+        "name": "Ward27",
+        "parent_municipality_mr": "Buldana",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.176597,
+              20.523141
+            ],
+            [
+              76.178277,
+              20.522754
+            ],
+            [
+              76.181001,
+              20.522123
+            ],
+            [
+              76.182123,
+              20.521743
+            ],
+            [
+              76.182306,
+              20.521932
+            ],
+            [
+              76.182484,
+              20.523997
+            ],
+            [
+              76.182667,
+              20.525482
+            ],
+            [
+              76.180913,
+              20.526044
+            ],
+            [
+              76.17935,
+              20.526373
+            ],
+            [
+              76.177622,
+              20.526387
+            ],
+            [
+              76.176597,
+              20.523141
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 28,
+        "ward_name_en": "Ramnagar Cerculer Road , Buldana",
+        "ward_name_mr": "प्रभाग २८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Buldana",
+        "parent_municipality_local": "Buldana",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1715,
+        "perimeter_km": 1.8654,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802669",
+        "sbm_ward_code": "28",
+        "name": "Ward28",
+        "parent_municipality_mr": "Buldana",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.17161,
+              20.524519
+            ],
+            [
+              76.174904,
+              20.523456
+            ],
+            [
+              76.176473,
+              20.52312
+            ],
+            [
+              76.17738,
+              20.525957
+            ],
+            [
+              76.174088,
+              20.526391
+            ],
+            [
+              76.173506,
+              20.526282
+            ],
+            [
+              76.172501,
+              20.526401
+            ],
+            [
+              76.170617,
+              20.526937
+            ],
+            [
+              76.17161,
+              20.524519
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

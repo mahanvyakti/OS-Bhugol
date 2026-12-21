@@ -23,13 +23,19 @@ from pathlib import Path
 REQUIRED_FIELDS = {
     'ward': ['ward_number', 'ward_name_en', 'entity_type', 'district', 'state'],
     'municipal_corporation': ['name_en', 'entity_type', 'district', 'state'],
+    'municipal_council': ['name_en', 'entity_type', 'district', 'state'],
+    'nagar_panchayat': ['name_en', 'entity_type', 'district', 'state'],
+    'cantonment_board': ['name_en', 'entity_type', 'district', 'state'],
     'tehsil': ['name_en', 'entity_type', 'district', 'state'],
     'district': ['name_en', 'entity_type', 'state']
 }
 
+# India geographic bounding box (WGS84 EPSG:4326) with generous margin for islands
+INDIA_BOUNDS = (68.0, 6.5, 97.6, 37.5)
+
 
 def validate_polygon_closes(coordinates):
-    """Check if polygon coordinates form a closed ring."""
+    """Check if polygon coordinates form a closed ring within valid WGS84 India bounds."""
     if not coordinates or len(coordinates) < 4:
         return False, "Polygon must have at least 4 coordinates"
     
@@ -38,6 +44,11 @@ def validate_polygon_closes(coordinates):
     
     if first[0] != last[0] or first[1] != last[1]:
         return False, f"Polygon does not close: first={first}, last={last}"
+
+    for pt in coordinates:
+        lon, lat = pt[0], pt[1]
+        if not (INDIA_BOUNDS[0] <= lon <= INDIA_BOUNDS[2] and INDIA_BOUNDS[1] <= lat <= INDIA_BOUNDS[3]):
+            return False, f"Coordinate outside India WGS84 bounds: [{lon}, {lat}]"
     
     return True, None
 

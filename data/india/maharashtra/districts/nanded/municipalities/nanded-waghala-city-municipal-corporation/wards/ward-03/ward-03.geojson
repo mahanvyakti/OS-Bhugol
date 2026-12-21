@@ -19,7 +19,8 @@
         "author": "MC Nanded Waghala",
         "source_url": "https://www.google.com/maps/d/viewer?mid=1_8SZuP7IvR3SbZuBo75ICCO2JWaXeb8",
         "created_date": "2026-01-20",
-        "data_year": 2025
+        "data_year": 2025,
+        "name": "Ward03"
       },
       "geometry": {
         "type": "Polygon",

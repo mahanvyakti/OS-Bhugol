@@ -13,7 +13,9 @@
   },
   "units": {
     "wards_2022": 58,
-    "wards": 41
+    "wards": 41,
+    "sbm_mohua": 42,
+    "administrative": 15
   },
   "sources": [
     {
@@ -31,6 +33,20 @@
       "url": "https://data.opencity.in/dataset/pune-wards-info/resource/2badcc86-489c-4b7e-b7dd-a273ef01b798",
       "accessed": "2025-11-02",
       "department": "Pune Municipal Corporation"
+    },
+    {
+      "title": "Swachh Bharat Mission (Urban) Official ULB Wards GIS",
+      "type": "official_gis_archive",
+      "url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+      "accessed": "2026-12-22",
+      "department": "Ministry of Housing and Urban Affairs (MoHUA), Govt. of India"
+    },
+    {
+      "title": "PMC Administrative Ward Offices (DataMeet Pune)",
+      "type": "official_gis_archive",
+      "url": "https://raw.githubusercontent.com/datameet/Pune_wards/master/GeoData/pune-admin-wards.geojson",
+      "accessed": "2026-12-22",
+      "department": "Pune Municipal Corporation / DataMeet"
     }
   ],
   "data_files": {
@@ -41,11 +57,44 @@
     "wards": {
       "kml": "wards/wards.kml",
       "geojson": "wards/wards.geojson"
+    },
+    "sbm_mohua": {
+      "geojson": "history/sbm_mohua/wards.geojson",
+      "kml": "history/sbm_mohua/wards.kml",
+      "topojson": "history/sbm_mohua/wards.topojson"
+    },
+    "administrative": {
+      "geojson": "history/administrative/wards.geojson",
+      "kml": "history/administrative/wards.kml",
+      "topojson": "history/administrative/wards.topojson"
     }
   },
-  "contributors": ["Nikhil VJ", "Parisar", "mahanvyakti"],
+  "contributors": [
+    "Nikhil VJ",
+    "Parisar",
+    "mahanvyakti"
+  ],
   "created": "2025-11-02",
-  "last_updated": "2025-11-02",
+  "last_updated": "2026-12-22",
   "notes": "Electoral wards data sourced from OpenCity.in, credited to Nikhil VJ (2022) and Parisar (2025). Added by mahanvyakti.",
-  "known_issues": []
+  "known_issues": [],
+  "ulb_code": "802814",
+  "quality_metrics": {
+    "sbm_mohua": {
+      "ward_count": 42,
+      "area_sq_km": 276.5828,
+      "overlap_ratio_pct": 0.004,
+      "invalid_geometries": 0,
+      "ward_system": "electoral",
+      "data_year": 2022
+    },
+    "administrative": {
+      "ward_count": 15,
+      "area_sq_km": 251.1325,
+      "overlap_ratio_pct": 0.0062,
+      "invalid_geometries": 0,
+      "ward_system": "administrative",
+      "data_year": 2017
+    }
+  }
 }

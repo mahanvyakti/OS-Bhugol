@@ -1,0 +1,2015 @@
+{
+  "type": "FeatureCollection",
+  "name": "Bhokar Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Said Nagar",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Bhokar",
+        "parent_municipality_local": "Bhokar",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 2.4392,
+        "perimeter_km": 6.513,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802739",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Bhokar",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.662844,
+              19.23746
+            ],
+            [
+              77.658077,
+              19.237246
+            ],
+            [
+              77.655134,
+              19.236711
+            ],
+            [
+              77.652106,
+              19.23497
+            ],
+            [
+              77.650981,
+              19.233517
+            ],
+            [
+              77.649887,
+              19.231698
+            ],
+            [
+              77.649109,
+              19.229833
+            ],
+            [
+              77.648563,
+              19.227859
+            ],
+            [
+              77.658065,
+              19.224234
+            ],
+            [
+              77.66331,
+              19.222356
+            ],
+            [
+              77.666484,
+              19.221795
+            ],
+            [
+              77.66691,
+              19.221737
+            ],
+            [
+              77.666749,
+              19.222005
+            ],
+            [
+              77.666471,
+              19.222265
+            ],
+            [
+              77.666121,
+              19.222463
+            ],
+            [
+              77.665941,
+              19.222885
+            ],
+            [
+              77.665942,
+              19.22314
+            ],
+            [
+              77.665972,
+              19.223464
+            ],
+            [
+              77.66612,
+              19.224203
+            ],
+            [
+              77.665857,
+              19.224296
+            ],
+            [
+              77.665792,
+              19.224818
+            ],
+            [
+              77.665852,
+              19.225351
+            ],
+            [
+              77.66564,
+              19.225631
+            ],
+            [
+              77.665647,
+              19.226479
+            ],
+            [
+              77.666166,
+              19.226477
+            ],
+            [
+              77.667363,
+              19.226344
+            ],
+            [
+              77.667254,
+              19.229908
+            ],
+            [
+              77.666914,
+              19.233952
+            ],
+            [
+              77.666652,
+              19.237314
+            ],
+            [
+              77.662844,
+              19.23746
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Chikhalwadi",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Bhokar",
+        "parent_municipality_local": "Bhokar",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0743,
+        "perimeter_km": 1.8104,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802739",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Bhokar",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.665994,
+              19.224429
+            ],
+            [
+              77.666244,
+              19.2242
+            ],
+            [
+              77.666123,
+              19.223594
+            ],
+            [
+              77.666129,
+              19.222635
+            ],
+            [
+              77.666403,
+              19.222481
+            ],
+            [
+              77.666785,
+              19.22209
+            ],
+            [
+              77.667013,
+              19.221726
+            ],
+            [
+              77.666868,
+              19.2215
+            ],
+            [
+              77.666693,
+              19.221373
+            ],
+            [
+              77.666569,
+              19.220735
+            ],
+            [
+              77.666377,
+              19.219414
+            ],
+            [
+              77.667035,
+              19.21938
+            ],
+            [
+              77.667214,
+              19.221781
+            ],
+            [
+              77.667259,
+              19.223265
+            ],
+            [
+              77.667301,
+              19.224049
+            ],
+            [
+              77.667347,
+              19.226175
+            ],
+            [
+              77.667058,
+              19.226232
+            ],
+            [
+              77.665825,
+              19.226274
+            ],
+            [
+              77.665994,
+              19.224429
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Pawar Colony",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Bhokar",
+        "parent_municipality_local": "Bhokar",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0322,
+        "perimeter_km": 0.7251,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802739",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Bhokar",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.66752,
+              19.224218
+            ],
+            [
+              77.667968,
+              19.22411
+            ],
+            [
+              77.668409,
+              19.224031
+            ],
+            [
+              77.66935,
+              19.22394
+            ],
+            [
+              77.6695,
+              19.224026
+            ],
+            [
+              77.66939,
+              19.224311
+            ],
+            [
+              77.66928,
+              19.224708
+            ],
+            [
+              77.669391,
+              19.225459
+            ],
+            [
+              77.668886,
+              19.225604
+            ],
+            [
+              77.667814,
+              19.225803
+            ],
+            [
+              77.66752,
+              19.224218
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Shaikh Farid Nagar",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Bhokar",
+        "parent_municipality_local": "Bhokar",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.3067,
+        "perimeter_km": 4.7722,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802739",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Bhokar",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.667635,
+              19.225894
+            ],
+            [
+              77.669483,
+              19.225631
+            ],
+            [
+              77.669477,
+              19.226068
+            ],
+            [
+              77.669645,
+              19.226333
+            ],
+            [
+              77.670434,
+              19.226134
+            ],
+            [
+              77.671605,
+              19.22593
+            ],
+            [
+              77.672067,
+              19.225771
+            ],
+            [
+              77.673278,
+              19.226252
+            ],
+            [
+              77.675222,
+              19.228134
+            ],
+            [
+              77.676433,
+              19.22904
+            ],
+            [
+              77.68008,
+              19.233589
+            ],
+            [
+              77.680868,
+              19.234734
+            ],
+            [
+              77.681291,
+              19.235405
+            ],
+            [
+              77.67872,
+              19.236487
+            ],
+            [
+              77.667119,
+              19.237164
+            ],
+            [
+              77.667457,
+              19.234316
+            ],
+            [
+              77.667635,
+              19.225894
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Ward 5",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Bhokar",
+        "parent_municipality_local": "Bhokar",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0697,
+        "perimeter_km": 1.3095,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802739",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Bhokar",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.669659,
+              19.224214
+            ],
+            [
+              77.669803,
+              19.221764
+            ],
+            [
+              77.669864,
+              19.221353
+            ],
+            [
+              77.670272,
+              19.221402
+            ],
+            [
+              77.670612,
+              19.222165
+            ],
+            [
+              77.670797,
+              19.222908
+            ],
+            [
+              77.670916,
+              19.223673
+            ],
+            [
+              77.671818,
+              19.225763
+            ],
+            [
+              77.670979,
+              19.225895
+            ],
+            [
+              77.669663,
+              19.226087
+            ],
+            [
+              77.669659,
+              19.224214
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Ward 6",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Bhokar",
+        "parent_municipality_local": "Bhokar",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.0224,
+        "perimeter_km": 4.5047,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802739",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Bhokar",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.672821,
+              19.225911
+            ],
+            [
+              77.67184,
+              19.225334
+            ],
+            [
+              77.671711,
+              19.224926
+            ],
+            [
+              77.671213,
+              19.22388
+            ],
+            [
+              77.671019,
+              19.223078
+            ],
+            [
+              77.671379,
+              19.223008
+            ],
+            [
+              77.67244,
+              19.223068
+            ],
+            [
+              77.673851,
+              19.22308
+            ],
+            [
+              77.674252,
+              19.222911
+            ],
+            [
+              77.674968,
+              19.222482
+            ],
+            [
+              77.675466,
+              19.222737
+            ],
+            [
+              77.676153,
+              19.222587
+            ],
+            [
+              77.678821,
+              19.223275
+            ],
+            [
+              77.682761,
+              19.223879
+            ],
+            [
+              77.684771,
+              19.224912
+            ],
+            [
+              77.684766,
+              19.226171
+            ],
+            [
+              77.684552,
+              19.2284
+            ],
+            [
+              77.684144,
+              19.230721
+            ],
+            [
+              77.682095,
+              19.234702
+            ],
+            [
+              77.681431,
+              19.235049
+            ],
+            [
+              77.680634,
+              19.233741
+            ],
+            [
+              77.679738,
+              19.232365
+            ],
+            [
+              77.677703,
+              19.229799
+            ],
+            [
+              77.673779,
+              19.226251
+            ],
+            [
+              77.67377,
+              19.226275
+            ],
+            [
+              77.672821,
+              19.225911
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Ward 7",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Bhokar",
+        "parent_municipality_local": "Bhokar",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.4781,
+        "perimeter_km": 3.51,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802739",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Bhokar",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.675224,
+              19.222081
+            ],
+            [
+              77.675065,
+              19.220902
+            ],
+            [
+              77.675762,
+              19.220534
+            ],
+            [
+              77.675843,
+              19.220253
+            ],
+            [
+              77.675667,
+              19.219579
+            ],
+            [
+              77.675505,
+              19.219116
+            ],
+            [
+              77.675373,
+              19.219008
+            ],
+            [
+              77.677297,
+              19.219333
+            ],
+            [
+              77.679863,
+              19.21941
+            ],
+            [
+              77.68049,
+              19.219387
+            ],
+            [
+              77.681104,
+              19.219255
+            ],
+            [
+              77.681142,
+              19.21893
+            ],
+            [
+              77.683296,
+              19.216867
+            ],
+            [
+              77.684298,
+              19.215805
+            ],
+            [
+              77.684789,
+              19.224373
+            ],
+            [
+              77.682489,
+              19.22352
+            ],
+            [
+              77.675224,
+              19.222081
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Ward 8",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Bhokar",
+        "parent_municipality_local": "Bhokar",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0198,
+        "perimeter_km": 0.5891,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802739",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Bhokar",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.674476,
+              19.220547
+            ],
+            [
+              77.674545,
+              19.220116
+            ],
+            [
+              77.674684,
+              19.219756
+            ],
+            [
+              77.674759,
+              19.219078
+            ],
+            [
+              77.674821,
+              19.218741
+            ],
+            [
+              77.675319,
+              19.218771
+            ],
+            [
+              77.675331,
+              19.218878
+            ],
+            [
+              77.675327,
+              19.21899
+            ],
+            [
+              77.675367,
+              19.21905
+            ],
+            [
+              77.675438,
+              19.219116
+            ],
+            [
+              77.675504,
+              19.219251
+            ],
+            [
+              77.675644,
+              19.219689
+            ],
+            [
+              77.675742,
+              19.220093
+            ],
+            [
+              77.675717,
+              19.220324
+            ],
+            [
+              77.675641,
+              19.220519
+            ],
+            [
+              77.675367,
+              19.220657
+            ],
+            [
+              77.675183,
+              19.220648
+            ],
+            [
+              77.674904,
+              19.220572
+            ],
+            [
+              77.67465,
+              19.220592
+            ],
+            [
+              77.674476,
+              19.220547
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Ward 9",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Bhokar",
+        "parent_municipality_local": "Bhokar",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0249,
+        "perimeter_km": 1.0779,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802739",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Bhokar",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.667158,
+              19.218896
+            ],
+            [
+              77.667819,
+              19.218866
+            ],
+            [
+              77.667946,
+              19.220126
+            ],
+            [
+              77.667653,
+              19.220188
+            ],
+            [
+              77.667637,
+              19.22033
+            ],
+            [
+              77.667646,
+              19.220566
+            ],
+            [
+              77.667795,
+              19.220699
+            ],
+            [
+              77.669742,
+              19.220442
+            ],
+            [
+              77.669834,
+              19.220835
+            ],
+            [
+              77.667469,
+              19.221299
+            ],
+            [
+              77.667158,
+              19.218896
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Ward 10",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Bhokar",
+        "parent_municipality_local": "Bhokar",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1693,
+        "perimeter_km": 1.8652,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802739",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Bhokar",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.669721,
+              19.220328
+            ],
+            [
+              77.669506,
+              19.220372
+            ],
+            [
+              77.667749,
+              19.220555
+            ],
+            [
+              77.667741,
+              19.220273
+            ],
+            [
+              77.668036,
+              19.220168
+            ],
+            [
+              77.667977,
+              19.219894
+            ],
+            [
+              77.667913,
+              19.218888
+            ],
+            [
+              77.668947,
+              19.218727
+            ],
+            [
+              77.669228,
+              19.218584
+            ],
+            [
+              77.669509,
+              19.218424
+            ],
+            [
+              77.670753,
+              19.218097
+            ],
+            [
+              77.671529,
+              19.21813
+            ],
+            [
+              77.671737,
+              19.218118
+            ],
+            [
+              77.672306,
+              19.218243
+            ],
+            [
+              77.674581,
+              19.218409
+            ],
+            [
+              77.674656,
+              19.218738
+            ],
+            [
+              77.674693,
+              19.219149
+            ],
+            [
+              77.674542,
+              19.219621
+            ],
+            [
+              77.674348,
+              19.220378
+            ],
+            [
+              77.674075,
+              19.220499
+            ],
+            [
+              77.672192,
+              19.22062
+            ],
+            [
+              77.670426,
+              19.220789
+            ],
+            [
+              77.669721,
+              19.220328
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Ward 11",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Bhokar",
+        "parent_municipality_local": "Bhokar",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0955,
+        "perimeter_km": 1.6256,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802739",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Bhokar",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.666965,
+              19.213875
+            ],
+            [
+              77.668301,
+              19.213815
+            ],
+            [
+              77.668679,
+              19.215681
+            ],
+            [
+              77.668809,
+              19.215996
+            ],
+            [
+              77.668905,
+              19.216373
+            ],
+            [
+              77.668977,
+              19.216661
+            ],
+            [
+              77.668217,
+              19.217408
+            ],
+            [
+              77.668813,
+              19.21724
+            ],
+            [
+              77.669288,
+              19.217021
+            ],
+            [
+              77.669429,
+              19.217409
+            ],
+            [
+              77.669637,
+              19.217841
+            ],
+            [
+              77.669323,
+              19.218356
+            ],
+            [
+              77.6685,
+              19.218514
+            ],
+            [
+              77.667306,
+              19.218783
+            ],
+            [
+              77.666965,
+              19.213875
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Ward 12",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Bhokar",
+        "parent_municipality_local": "Bhokar",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0625,
+        "perimeter_km": 1.0077,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802739",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Bhokar",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.66734,
+              19.221666
+            ],
+            [
+              77.669549,
+              19.221204
+            ],
+            [
+              77.669621,
+              19.221278
+            ],
+            [
+              77.669646,
+              19.221585
+            ],
+            [
+              77.669557,
+              19.222929
+            ],
+            [
+              77.669496,
+              19.223827
+            ],
+            [
+              77.669069,
+              19.223863
+            ],
+            [
+              77.667614,
+              19.224136
+            ],
+            [
+              77.66734,
+              19.221666
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Ward 13",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Bhokar",
+        "parent_municipality_local": "Bhokar",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.3288,
+        "perimeter_km": 5.332,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802739",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Bhokar",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.664105,
+              19.221979
+            ],
+            [
+              77.663199,
+              19.22213
+            ],
+            [
+              77.659163,
+              19.223314
+            ],
+            [
+              77.648353,
+              19.227453
+            ],
+            [
+              77.648646,
+              19.217017
+            ],
+            [
+              77.649084,
+              19.216989
+            ],
+            [
+              77.656725,
+              19.217457
+            ],
+            [
+              77.659525,
+              19.217797
+            ],
+            [
+              77.662395,
+              19.218315
+            ],
+            [
+              77.665613,
+              19.218979
+            ],
+            [
+              77.665728,
+              19.219387
+            ],
+            [
+              77.666287,
+              19.219393
+            ],
+            [
+              77.666487,
+              19.220865
+            ],
+            [
+              77.666548,
+              19.221563
+            ],
+            [
+              77.664105,
+              19.221979
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Ward 14",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Bhokar",
+        "parent_municipality_local": "Bhokar",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 2.9632,
+        "perimeter_km": 6.9989,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802739",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Bhokar",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.665711,
+              19.218892
+            ],
+            [
+              77.665387,
+              19.218799
+            ],
+            [
+              77.663877,
+              19.218455
+            ],
+            [
+              77.66168,
+              19.217921
+            ],
+            [
+              77.659686,
+              19.217644
+            ],
+            [
+              77.65784,
+              19.217248
+            ],
+            [
+              77.654537,
+              19.217223
+            ],
+            [
+              77.651598,
+              19.216923
+            ],
+            [
+              77.648706,
+              19.21647
+            ],
+            [
+              77.648815,
+              19.215885
+            ],
+            [
+              77.648773,
+              19.215298
+            ],
+            [
+              77.648965,
+              19.212701
+            ],
+            [
+              77.649641,
+              19.210674
+            ],
+            [
+              77.651844,
+              19.207664
+            ],
+            [
+              77.653693,
+              19.204906
+            ],
+            [
+              77.655415,
+              19.203254
+            ],
+            [
+              77.656805,
+              19.201936
+            ],
+            [
+              77.660267,
+              19.20009
+            ],
+            [
+              77.661374,
+              19.1995
+            ],
+            [
+              77.663101,
+              19.198649
+            ],
+            [
+              77.664855,
+              19.200153
+            ],
+            [
+              77.665835,
+              19.202335
+            ],
+            [
+              77.666249,
+              19.207264
+            ],
+            [
+              77.666629,
+              19.212359
+            ],
+            [
+              77.666928,
+              19.217344
+            ],
+            [
+              77.667022,
+              19.219174
+            ],
+            [
+              77.666653,
+              19.219206
+            ],
+            [
+              77.666309,
+              19.219278
+            ],
+            [
+              77.665886,
+              19.21924
+            ],
+            [
+              77.665711,
+              19.218892
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Ward 15",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Bhokar",
+        "parent_municipality_local": "Bhokar",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0529,
+        "perimeter_km": 1.0237,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802739",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Bhokar",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.670881,
+              19.215044
+            ],
+            [
+              77.67116,
+              19.21456
+            ],
+            [
+              77.671337,
+              19.214228
+            ],
+            [
+              77.672194,
+              19.213223
+            ],
+            [
+              77.67271,
+              19.212568
+            ],
+            [
+              77.673143,
+              19.212321
+            ],
+            [
+              77.673468,
+              19.212395
+            ],
+            [
+              77.673642,
+              19.212857
+            ],
+            [
+              77.674066,
+              19.213891
+            ],
+            [
+              77.674139,
+              19.214315
+            ],
+            [
+              77.67415,
+              19.214495
+            ],
+            [
+              77.673154,
+              19.214687
+            ],
+            [
+              77.672369,
+              19.214706
+            ],
+            [
+              77.672035,
+              19.214639
+            ],
+            [
+              77.670881,
+              19.215044
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Ward 16",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Bhokar",
+        "parent_municipality_local": "Bhokar",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1835,
+        "perimeter_km": 2.0605,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802739",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Bhokar",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.668513,
+              19.213701
+            ],
+            [
+              77.668248,
+              19.213616
+            ],
+            [
+              77.667604,
+              19.213473
+            ],
+            [
+              77.667067,
+              19.213499
+            ],
+            [
+              77.666852,
+              19.212309
+            ],
+            [
+              77.666973,
+              19.211928
+            ],
+            [
+              77.668696,
+              19.211859
+            ],
+            [
+              77.669241,
+              19.211732
+            ],
+            [
+              77.669457,
+              19.211272
+            ],
+            [
+              77.670966,
+              19.211348
+            ],
+            [
+              77.673065,
+              19.211207
+            ],
+            [
+              77.672963,
+              19.211803
+            ],
+            [
+              77.671719,
+              19.213408
+            ],
+            [
+              77.671073,
+              19.214128
+            ],
+            [
+              77.670322,
+              19.215121
+            ],
+            [
+              77.66982,
+              19.216049
+            ],
+            [
+              77.669603,
+              19.216561
+            ],
+            [
+              77.669528,
+              19.216541
+            ],
+            [
+              77.669416,
+              19.216466
+            ],
+            [
+              77.669342,
+              19.216332
+            ],
+            [
+              77.669159,
+              19.21616
+            ],
+            [
+              77.668513,
+              19.213701
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "Ward 17",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Bhokar",
+        "parent_municipality_local": "Bhokar",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.167,
+        "perimeter_km": 1.6496,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802739",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Bhokar",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.674684,
+              19.218068
+            ],
+            [
+              77.671765,
+              19.217635
+            ],
+            [
+              77.669968,
+              19.218018
+            ],
+            [
+              77.669608,
+              19.216888
+            ],
+            [
+              77.670301,
+              19.215574
+            ],
+            [
+              77.671611,
+              19.214831
+            ],
+            [
+              77.672863,
+              19.214936
+            ],
+            [
+              77.673809,
+              19.214747
+            ],
+            [
+              77.674291,
+              19.214715
+            ],
+            [
+              77.674947,
+              19.215881
+            ],
+            [
+              77.675106,
+              19.216085
+            ],
+            [
+              77.675158,
+              19.216207
+            ],
+            [
+              77.675229,
+              19.216385
+            ],
+            [
+              77.675258,
+              19.216475
+            ],
+            [
+              77.674684,
+              19.218068
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 18,
+        "ward_name_en": "Ward 18",
+        "ward_name_mr": "प्रभाग १८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Bhokar",
+        "parent_municipality_local": "Bhokar",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 2.0309,
+        "perimeter_km": 6.3369,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802739",
+        "sbm_ward_code": "18",
+        "name": "Ward18",
+        "parent_municipality_mr": "Bhokar",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.674928,
+              19.21834
+            ],
+            [
+              77.675506,
+              19.216578
+            ],
+            [
+              77.674157,
+              19.21394
+            ],
+            [
+              77.673428,
+              19.211694
+            ],
+            [
+              77.676154,
+              19.200301
+            ],
+            [
+              77.67679,
+              19.197365
+            ],
+            [
+              77.677442,
+              19.194652
+            ],
+            [
+              77.679585,
+              19.195325
+            ],
+            [
+              77.681771,
+              19.198307
+            ],
+            [
+              77.683652,
+              19.208636
+            ],
+            [
+              77.683945,
+              19.21504
+            ],
+            [
+              77.680675,
+              19.218328
+            ],
+            [
+              77.674928,
+              19.21834
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 19,
+        "ward_name_en": "Ward 19",
+        "ward_name_mr": "प्रभाग १९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Bhokar",
+        "parent_municipality_local": "Bhokar",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.5244,
+        "perimeter_km": 5.4023,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802739",
+        "sbm_ward_code": "19",
+        "name": "Ward19",
+        "parent_municipality_mr": "Bhokar",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.666049,
+              19.201451
+            ],
+            [
+              77.665456,
+              19.200045
+            ],
+            [
+              77.663882,
+              19.198511
+            ],
+            [
+              77.664683,
+              19.198162
+            ],
+            [
+              77.66654,
+              19.197207
+            ],
+            [
+              77.669912,
+              19.195592
+            ],
+            [
+              77.672606,
+              19.195218
+            ],
+            [
+              77.676948,
+              19.194784
+            ],
+            [
+              77.676222,
+              19.197684
+            ],
+            [
+              77.675233,
+              19.202058
+            ],
+            [
+              77.673919,
+              19.20731
+            ],
+            [
+              77.673111,
+              19.210645
+            ],
+            [
+              77.670994,
+              19.21055
+            ],
+            [
+              77.669517,
+              19.210239
+            ],
+            [
+              77.668857,
+              19.211085
+            ],
+            [
+              77.667491,
+              19.21125
+            ],
+            [
+              77.666049,
+              19.201451
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,1615 @@
+{
+  "type": "FeatureCollection",
+  "name": "Korchi Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Paknabhatti",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Korchi",
+        "parent_municipality_local": "Korchi",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.7378,
+        "perimeter_km": 4.0267,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900303",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Korchi",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.456397,
+              20.723111
+            ],
+            [
+              80.462167,
+              20.720764
+            ],
+            [
+              80.465638,
+              20.720105
+            ],
+            [
+              80.465449,
+              20.7209
+            ],
+            [
+              80.471967,
+              20.728429
+            ],
+            [
+              80.46332,
+              20.726694
+            ],
+            [
+              80.458789,
+              20.726345
+            ],
+            [
+              80.457333,
+              20.724998
+            ],
+            [
+              80.456397,
+              20.723111
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Gramin Bank Area",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Korchi",
+        "parent_municipality_local": "Korchi",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0526,
+        "perimeter_km": 0.9518,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900303",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Korchi",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.466521,
+              20.715468
+            ],
+            [
+              80.468513,
+              20.714685
+            ],
+            [
+              80.468586,
+              20.717586
+            ],
+            [
+              80.466286,
+              20.716815
+            ],
+            [
+              80.466521,
+              20.715468
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Masjid Chowk",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Korchi",
+        "parent_municipality_local": "Korchi",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2066,
+        "perimeter_km": 1.8153,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900303",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Korchi",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.46898,
+              20.717587
+            ],
+            [
+              80.468036,
+              20.717253
+            ],
+            [
+              80.467594,
+              20.716657
+            ],
+            [
+              80.467531,
+              20.715411
+            ],
+            [
+              80.468584,
+              20.714726
+            ],
+            [
+              80.470128,
+              20.714109
+            ],
+            [
+              80.470707,
+              20.713896
+            ],
+            [
+              80.471724,
+              20.713314
+            ],
+            [
+              80.472155,
+              20.714469
+            ],
+            [
+              80.473379,
+              20.717785
+            ],
+            [
+              80.472464,
+              20.718032
+            ],
+            [
+              80.471554,
+              20.717982
+            ],
+            [
+              80.47085,
+              20.718059
+            ],
+            [
+              80.470008,
+              20.71786
+            ],
+            [
+              80.469678,
+              20.717735
+            ],
+            [
+              80.469311,
+              20.717607
+            ],
+            [
+              80.46898,
+              20.717587
+            ]
+          ],
+          [
+            [
+              80.469311,
+              20.717607
+            ],
+            [
+              80.469407,
+              20.717613
+            ],
+            [
+              80.469187,
+              20.717564
+            ],
+            [
+              80.469311,
+              20.717607
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Sarkari Godown Chowk Area",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Korchi",
+        "parent_municipality_local": "Korchi",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1882,
+        "perimeter_km": 1.777,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900303",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Korchi",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.472129,
+              20.712573
+            ],
+            [
+              80.473024,
+              20.711789
+            ],
+            [
+              80.474059,
+              20.712779
+            ],
+            [
+              80.475741,
+              20.715219
+            ],
+            [
+              80.476574,
+              20.717145
+            ],
+            [
+              80.47583,
+              20.717293
+            ],
+            [
+              80.475356,
+              20.717384
+            ],
+            [
+              80.4749,
+              20.717425
+            ],
+            [
+              80.473618,
+              20.717738
+            ],
+            [
+              80.47287,
+              20.716658
+            ],
+            [
+              80.47196,
+              20.71521
+            ],
+            [
+              80.471763,
+              20.714174
+            ],
+            [
+              80.471835,
+              20.713331
+            ],
+            [
+              80.472129,
+              20.712573
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Co Operatvie Bank Square",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Korchi",
+        "parent_municipality_local": "Korchi",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1172,
+        "perimeter_km": 1.5087,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900303",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Korchi",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.475592,
+              20.713356
+            ],
+            [
+              80.476415,
+              20.71371
+            ],
+            [
+              80.476673,
+              20.714087
+            ],
+            [
+              80.477163,
+              20.714397
+            ],
+            [
+              80.478257,
+              20.714804
+            ],
+            [
+              80.478585,
+              20.715853
+            ],
+            [
+              80.479787,
+              20.716438
+            ],
+            [
+              80.479594,
+              20.716527
+            ],
+            [
+              80.47868,
+              20.716687
+            ],
+            [
+              80.478029,
+              20.716886
+            ],
+            [
+              80.477629,
+              20.716934
+            ],
+            [
+              80.477103,
+              20.716985
+            ],
+            [
+              80.476743,
+              20.716962
+            ],
+            [
+              80.476303,
+              20.716602
+            ],
+            [
+              80.475771,
+              20.716244
+            ],
+            [
+              80.475139,
+              20.715648
+            ],
+            [
+              80.474605,
+              20.714728
+            ],
+            [
+              80.47462,
+              20.713629
+            ],
+            [
+              80.47483,
+              20.713236
+            ],
+            [
+              80.475056,
+              20.713159
+            ],
+            [
+              80.475592,
+              20.713356
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Shatkari Krushi Kendr Area",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Korchi",
+        "parent_municipality_local": "Korchi",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1326,
+        "perimeter_km": 1.6027,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900303",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Korchi",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.475112,
+              20.71308
+            ],
+            [
+              80.476194,
+              20.712484
+            ],
+            [
+              80.476165,
+              20.711881
+            ],
+            [
+              80.477714,
+              20.711574
+            ],
+            [
+              80.478412,
+              20.712714
+            ],
+            [
+              80.480086,
+              20.714219
+            ],
+            [
+              80.480753,
+              20.714805
+            ],
+            [
+              80.48055,
+              20.715111
+            ],
+            [
+              80.480412,
+              20.715517
+            ],
+            [
+              80.479855,
+              20.715769
+            ],
+            [
+              80.479462,
+              20.716007
+            ],
+            [
+              80.478737,
+              20.715604
+            ],
+            [
+              80.477033,
+              20.714572
+            ],
+            [
+              80.475112,
+              20.71308
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Hanuman Mandir Bazar Chowk",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Korchi",
+        "parent_municipality_local": "Korchi",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1001,
+        "perimeter_km": 1.3843,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900303",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Korchi",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.479721,
+              20.711623
+            ],
+            [
+              80.480095,
+              20.711569
+            ],
+            [
+              80.480596,
+              20.71186
+            ],
+            [
+              80.481443,
+              20.71245
+            ],
+            [
+              80.482301,
+              20.713139
+            ],
+            [
+              80.48252,
+              20.713558
+            ],
+            [
+              80.482753,
+              20.714144
+            ],
+            [
+              80.482814,
+              20.714578
+            ],
+            [
+              80.482677,
+              20.714663
+            ],
+            [
+              80.482535,
+              20.714713
+            ],
+            [
+              80.482385,
+              20.714711
+            ],
+            [
+              80.482222,
+              20.71469
+            ],
+            [
+              80.481968,
+              20.714668
+            ],
+            [
+              80.481673,
+              20.714717
+            ],
+            [
+              80.481338,
+              20.714659
+            ],
+            [
+              80.48053,
+              20.714421
+            ],
+            [
+              80.478545,
+              20.71271
+            ],
+            [
+              80.477815,
+              20.711441
+            ],
+            [
+              80.479721,
+              20.711623
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Bus Stand Market Area",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Korchi",
+        "parent_municipality_local": "Korchi",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0703,
+        "perimeter_km": 1.2078,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900303",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Korchi",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.478183,
+              20.710874
+            ],
+            [
+              80.478736,
+              20.710223
+            ],
+            [
+              80.479839,
+              20.709691
+            ],
+            [
+              80.480753,
+              20.709865
+            ],
+            [
+              80.481459,
+              20.710387
+            ],
+            [
+              80.482121,
+              20.710935
+            ],
+            [
+              80.482636,
+              20.71159
+            ],
+            [
+              80.482799,
+              20.712141
+            ],
+            [
+              80.482592,
+              20.712566
+            ],
+            [
+              80.481443,
+              20.71207
+            ],
+            [
+              80.479915,
+              20.711312
+            ],
+            [
+              80.478183,
+              20.710874
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Bazrang Medical Area",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Korchi",
+        "parent_municipality_local": "Korchi",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2795,
+        "perimeter_km": 2.3348,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900303",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Korchi",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.471852,
+              20.711179
+            ],
+            [
+              80.472117,
+              20.710841
+            ],
+            [
+              80.470417,
+              20.708743
+            ],
+            [
+              80.470857,
+              20.708588
+            ],
+            [
+              80.471047,
+              20.708604
+            ],
+            [
+              80.471317,
+              20.708557
+            ],
+            [
+              80.47157,
+              20.70843
+            ],
+            [
+              80.47177,
+              20.7084
+            ],
+            [
+              80.471897,
+              20.708325
+            ],
+            [
+              80.471999,
+              20.708295
+            ],
+            [
+              80.47219,
+              20.708192
+            ],
+            [
+              80.472237,
+              20.708192
+            ],
+            [
+              80.472338,
+              20.708163
+            ],
+            [
+              80.472511,
+              20.708073
+            ],
+            [
+              80.473035,
+              20.707904
+            ],
+            [
+              80.474275,
+              20.707524
+            ],
+            [
+              80.475663,
+              20.706744
+            ],
+            [
+              80.476898,
+              20.706225
+            ],
+            [
+              80.477482,
+              20.706459
+            ],
+            [
+              80.47797,
+              20.707242
+            ],
+            [
+              80.478518,
+              20.707804
+            ],
+            [
+              80.479052,
+              20.708819
+            ],
+            [
+              80.472369,
+              20.711976
+            ],
+            [
+              80.471852,
+              20.711179
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Gaury Chowk",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Korchi",
+        "parent_municipality_local": "Korchi",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1702,
+        "perimeter_km": 1.9912,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900303",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Korchi",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.470389,
+              20.708396
+            ],
+            [
+              80.470456,
+              20.70792
+            ],
+            [
+              80.470646,
+              20.706985
+            ],
+            [
+              80.470633,
+              20.706122
+            ],
+            [
+              80.470384,
+              20.705723
+            ],
+            [
+              80.470508,
+              20.705244
+            ],
+            [
+              80.470857,
+              20.705127
+            ],
+            [
+              80.472822,
+              20.704599
+            ],
+            [
+              80.474026,
+              20.704464
+            ],
+            [
+              80.474064,
+              20.703358
+            ],
+            [
+              80.47446,
+              20.702897
+            ],
+            [
+              80.475368,
+              20.704058
+            ],
+            [
+              80.476429,
+              20.705624
+            ],
+            [
+              80.470389,
+              20.708396
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Bus Stand Square",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Korchi",
+        "parent_municipality_local": "Korchi",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0688,
+        "perimeter_km": 1.338,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900303",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Korchi",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.468617,
+              20.71402
+            ],
+            [
+              80.469772,
+              20.712655
+            ],
+            [
+              80.470552,
+              20.71167
+            ],
+            [
+              80.470731,
+              20.711505
+            ],
+            [
+              80.470977,
+              20.711296
+            ],
+            [
+              80.471145,
+              20.711195
+            ],
+            [
+              80.471391,
+              20.711082
+            ],
+            [
+              80.471522,
+              20.711055
+            ],
+            [
+              80.471606,
+              20.711016
+            ],
+            [
+              80.471703,
+              20.711008
+            ],
+            [
+              80.471792,
+              20.711102
+            ],
+            [
+              80.471924,
+              20.711393
+            ],
+            [
+              80.472086,
+              20.711673
+            ],
+            [
+              80.472141,
+              20.712256
+            ],
+            [
+              80.471966,
+              20.712564
+            ],
+            [
+              80.47184,
+              20.712955
+            ],
+            [
+              80.471223,
+              20.713445
+            ],
+            [
+              80.470189,
+              20.713952
+            ],
+            [
+              80.468465,
+              20.714714
+            ],
+            [
+              80.467824,
+              20.715123
+            ],
+            [
+              80.468617,
+              20.71402
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Teacher Colony",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Korchi",
+        "parent_municipality_local": "Korchi",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.161,
+        "perimeter_km": 1.8501,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900303",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Korchi",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.466649,
+              20.715123
+            ],
+            [
+              80.466291,
+              20.71304
+            ],
+            [
+              80.465981,
+              20.711817
+            ],
+            [
+              80.465682,
+              20.710621
+            ],
+            [
+              80.465539,
+              20.709714
+            ],
+            [
+              80.465335,
+              20.709037
+            ],
+            [
+              80.465693,
+              20.709072
+            ],
+            [
+              80.466003,
+              20.709035
+            ],
+            [
+              80.466291,
+              20.709034
+            ],
+            [
+              80.46654,
+              20.708983
+            ],
+            [
+              80.466931,
+              20.708865
+            ],
+            [
+              80.467363,
+              20.70873
+            ],
+            [
+              80.467906,
+              20.708617
+            ],
+            [
+              80.468694,
+              20.708521
+            ],
+            [
+              80.468565,
+              20.709861
+            ],
+            [
+              80.468264,
+              20.713081
+            ],
+            [
+              80.467861,
+              20.714311
+            ],
+            [
+              80.466649,
+              20.715123
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Darro Toli Shivaji Chawk",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Korchi",
+        "parent_municipality_local": "Korchi",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0373,
+        "perimeter_km": 0.813,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900303",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Korchi",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.46881,
+              20.708423
+            ],
+            [
+              80.46931,
+              20.708254
+            ],
+            [
+              80.469827,
+              20.708107
+            ],
+            [
+              80.470079,
+              20.708557
+            ],
+            [
+              80.47048,
+              20.709403
+            ],
+            [
+              80.4706,
+              20.709603
+            ],
+            [
+              80.470207,
+              20.709802
+            ],
+            [
+              80.469825,
+              20.710026
+            ],
+            [
+              80.469648,
+              20.710224
+            ],
+            [
+              80.469688,
+              20.710163
+            ],
+            [
+              80.469512,
+              20.710303
+            ],
+            [
+              80.469437,
+              20.710351
+            ],
+            [
+              80.469348,
+              20.710414
+            ],
+            [
+              80.469299,
+              20.710429
+            ],
+            [
+              80.469197,
+              20.710494
+            ],
+            [
+              80.469094,
+              20.710559
+            ],
+            [
+              80.469031,
+              20.710591
+            ],
+            [
+              80.468955,
+              20.710622
+            ],
+            [
+              80.468674,
+              20.710767
+            ],
+            [
+              80.4686,
+              20.710155
+            ],
+            [
+              80.468697,
+              20.709074
+            ],
+            [
+              80.46881,
+              20.708423
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Tukdoji Maharaj",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Korchi",
+        "parent_municipality_local": "Korchi",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0677,
+        "perimeter_km": 0.9891,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900303",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Korchi",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.466365,
+              20.707706
+            ],
+            [
+              80.466283,
+              20.707456
+            ],
+            [
+              80.466231,
+              20.707127
+            ],
+            [
+              80.466157,
+              20.706868
+            ],
+            [
+              80.466106,
+              20.706486
+            ],
+            [
+              80.466076,
+              20.70631
+            ],
+            [
+              80.466213,
+              20.706192
+            ],
+            [
+              80.466478,
+              20.705952
+            ],
+            [
+              80.466935,
+              20.705787
+            ],
+            [
+              80.467543,
+              20.70572
+            ],
+            [
+              80.46827,
+              20.705849
+            ],
+            [
+              80.468997,
+              20.706111
+            ],
+            [
+              80.469144,
+              20.706883
+            ],
+            [
+              80.468932,
+              20.707737
+            ],
+            [
+              80.46754,
+              20.707947
+            ],
+            [
+              80.466726,
+              20.708305
+            ],
+            [
+              80.466365,
+              20.707706
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "Phule Chowk",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Korchi",
+        "parent_municipality_local": "Korchi",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0422,
+        "perimeter_km": 0.9556,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900303",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Korchi",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.47218,
+                20.702458
+              ],
+              [
+                80.472186,
+                20.702441
+              ],
+              [
+                80.472193,
+                20.702431
+              ],
+              [
+                80.472196,
+                20.702432
+              ],
+              [
+                80.472188,
+                20.702461
+              ],
+              [
+                80.472187,
+                20.702466
+              ],
+              [
+                80.47218,
+                20.702458
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                80.47218,
+                20.702458
+              ],
+              [
+                80.472173,
+                20.702481
+              ],
+              [
+                80.472183,
+                20.7025
+              ],
+              [
+                80.472187,
+                20.702466
+              ],
+              [
+                80.472197,
+                20.702481
+              ],
+              [
+                80.472199,
+                20.702433
+              ],
+              [
+                80.472383,
+                20.702481
+              ],
+              [
+                80.472727,
+                20.702903
+              ],
+              [
+                80.470441,
+                20.70403
+              ],
+              [
+                80.470177,
+                20.703865
+              ],
+              [
+                80.469986,
+                20.703627
+              ],
+              [
+                80.469578,
+                20.703308
+              ],
+              [
+                80.469208,
+                20.703082
+              ],
+              [
+                80.469088,
+                20.703002
+              ],
+              [
+                80.469034,
+                20.702879
+              ],
+              [
+                80.469062,
+                20.7027
+              ],
+              [
+                80.469191,
+                20.702675
+              ],
+              [
+                80.469441,
+                20.702681
+              ],
+              [
+                80.469651,
+                20.702648
+              ],
+              [
+                80.469915,
+                20.702365
+              ],
+              [
+                80.470245,
+                20.702186
+              ],
+              [
+                80.470645,
+                20.702189
+              ],
+              [
+                80.471626,
+                20.702626
+              ],
+              [
+                80.471997,
+                20.702558
+              ],
+              [
+                80.472161,
+                20.702431
+              ],
+              [
+                80.47218,
+                20.702458
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                80.472196,
+                20.702432
+              ],
+              [
+                80.4722,
+                20.702421
+              ],
+              [
+                80.472199,
+                20.702433
+              ],
+              [
+                80.472196,
+                20.702432
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

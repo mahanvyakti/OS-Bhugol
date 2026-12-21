@@ -1,0 +1,1374 @@
+{
+  "type": "FeatureCollection",
+  "name": "Sengaon Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Mahesh Nagar",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sengaon",
+        "parent_municipality_local": "Sengaon",
+        "district": "Hingoli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1019,
+        "perimeter_km": 1.6909,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900316",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Sengaon",
+        "district_mr": "हिंगोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.89167,
+              19.794055
+            ],
+            [
+              76.892225,
+              19.793814
+            ],
+            [
+              76.892445,
+              19.795493
+            ],
+            [
+              76.893476,
+              19.795263
+            ],
+            [
+              76.893857,
+              19.795778
+            ],
+            [
+              76.893026,
+              19.796355
+            ],
+            [
+              76.891372,
+              19.797364
+            ],
+            [
+              76.890543,
+              19.796912
+            ],
+            [
+              76.888025,
+              19.796171
+            ],
+            [
+              76.888164,
+              19.795223
+            ],
+            [
+              76.890494,
+              19.795634
+            ],
+            [
+              76.89167,
+              19.794055
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Ward 2",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sengaon",
+        "parent_municipality_local": "Sengaon",
+        "district": "Hingoli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0124,
+        "perimeter_km": 0.5286,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900316",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Sengaon",
+        "district_mr": "हिंगोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.894854,
+              19.795552
+            ],
+            [
+              76.894866,
+              19.795653
+            ],
+            [
+              76.894987,
+              19.795978
+            ],
+            [
+              76.895246,
+              19.796269
+            ],
+            [
+              76.893861,
+              19.795781
+            ],
+            [
+              76.893471,
+              19.795267
+            ],
+            [
+              76.894817,
+              19.794949
+            ],
+            [
+              76.894854,
+              19.795552
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Ward 3",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sengaon",
+        "parent_municipality_local": "Sengaon",
+        "district": "Hingoli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0219,
+        "perimeter_km": 0.6041,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900316",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Sengaon",
+        "district_mr": "हिंगोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.895705,
+              19.794504
+            ],
+            [
+              76.896136,
+              19.796356
+            ],
+            [
+              76.895513,
+              19.796472
+            ],
+            [
+              76.895399,
+              19.796359
+            ],
+            [
+              76.895248,
+              19.796267
+            ],
+            [
+              76.894992,
+              19.795988
+            ],
+            [
+              76.894866,
+              19.795652
+            ],
+            [
+              76.894855,
+              19.795552
+            ],
+            [
+              76.894821,
+              19.79495
+            ],
+            [
+              76.894999,
+              19.794444
+            ],
+            [
+              76.895705,
+              19.794504
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Ward 4",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sengaon",
+        "parent_municipality_local": "Sengaon",
+        "district": "Hingoli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0098,
+        "perimeter_km": 0.4107,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900316",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Sengaon",
+        "district_mr": "हिंगोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.893895,
+              19.79516
+            ],
+            [
+              76.893771,
+              19.794619
+            ],
+            [
+              76.893713,
+              19.794474
+            ],
+            [
+              76.894998,
+              19.794137
+            ],
+            [
+              76.894996,
+              19.794447
+            ],
+            [
+              76.894819,
+              19.794949
+            ],
+            [
+              76.893895,
+              19.79516
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Ward 5",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sengaon",
+        "parent_municipality_local": "Sengaon",
+        "district": "Hingoli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0218,
+        "perimeter_km": 0.617,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900316",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Sengaon",
+        "district_mr": "हिंगोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.892449,
+              19.795488
+            ],
+            [
+              76.892224,
+              19.793813
+            ],
+            [
+              76.892948,
+              19.793813
+            ],
+            [
+              76.893069,
+              19.794121
+            ],
+            [
+              76.893215,
+              19.794264
+            ],
+            [
+              76.893517,
+              19.794279
+            ],
+            [
+              76.893706,
+              19.794472
+            ],
+            [
+              76.893771,
+              19.794638
+            ],
+            [
+              76.893894,
+              19.795168
+            ],
+            [
+              76.892449,
+              19.795488
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Ward 6",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sengaon",
+        "parent_municipality_local": "Sengaon",
+        "district": "Hingoli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.096,
+        "perimeter_km": 1.387,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900316",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Sengaon",
+        "district_mr": "हिंगोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.891869,
+              19.793397
+            ],
+            [
+              76.891828,
+              19.793681
+            ],
+            [
+              76.891668,
+              19.794031
+            ],
+            [
+              76.89049,
+              19.795628
+            ],
+            [
+              76.886706,
+              19.794982
+            ],
+            [
+              76.887614,
+              19.793617
+            ],
+            [
+              76.888022,
+              19.793503
+            ],
+            [
+              76.888755,
+              19.793473
+            ],
+            [
+              76.888963,
+              19.793483
+            ],
+            [
+              76.889197,
+              19.793637
+            ],
+            [
+              76.889263,
+              19.793058
+            ],
+            [
+              76.889539,
+              19.79319
+            ],
+            [
+              76.889781,
+              19.793259
+            ],
+            [
+              76.890615,
+              19.793304
+            ],
+            [
+              76.891558,
+              19.793344
+            ],
+            [
+              76.891869,
+              19.793397
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Ward 7",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sengaon",
+        "parent_municipality_local": "Sengaon",
+        "district": "Hingoli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0096,
+        "perimeter_km": 0.4166,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900316",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Sengaon",
+        "district_mr": "हिंगोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.88889,
+              19.79282
+            ],
+            [
+              76.889254,
+              19.793051
+            ],
+            [
+              76.889203,
+              19.79365
+            ],
+            [
+              76.88896,
+              19.793494
+            ],
+            [
+              76.888876,
+              19.793493
+            ],
+            [
+              76.888738,
+              19.79347
+            ],
+            [
+              76.888583,
+              19.79348
+            ],
+            [
+              76.888368,
+              19.793487
+            ],
+            [
+              76.888036,
+              19.793506
+            ],
+            [
+              76.888079,
+              19.793222
+            ],
+            [
+              76.888159,
+              19.7929
+            ],
+            [
+              76.888288,
+              19.792571
+            ],
+            [
+              76.88889,
+              19.79282
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Ward 8",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sengaon",
+        "parent_municipality_local": "Sengaon",
+        "district": "Hingoli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0951,
+        "perimeter_km": 1.5215,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900316",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Sengaon",
+        "district_mr": "हिंगोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.884505,
+              19.796831
+            ],
+            [
+              76.884321,
+              19.793567
+            ],
+            [
+              76.885362,
+              19.793431
+            ],
+            [
+              76.886054,
+              19.793041
+            ],
+            [
+              76.887235,
+              19.793197
+            ],
+            [
+              76.887914,
+              19.793223
+            ],
+            [
+              76.888127,
+              19.792495
+            ],
+            [
+              76.888283,
+              19.792578
+            ],
+            [
+              76.888165,
+              19.792883
+            ],
+            [
+              76.888073,
+              19.79326
+            ],
+            [
+              76.888033,
+              19.793501
+            ],
+            [
+              76.887606,
+              19.793615
+            ],
+            [
+              76.885635,
+              19.796649
+            ],
+            [
+              76.884505,
+              19.796831
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Ward 9",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sengaon",
+        "parent_municipality_local": "Sengaon",
+        "district": "Hingoli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.187,
+        "perimeter_km": 2.1225,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900316",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Sengaon",
+        "district_mr": "हिंगोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.888131,
+              19.792492
+            ],
+            [
+              76.888077,
+              19.792662
+            ],
+            [
+              76.887915,
+              19.793229
+            ],
+            [
+              76.887182,
+              19.793191
+            ],
+            [
+              76.886077,
+              19.793038
+            ],
+            [
+              76.885358,
+              19.793421
+            ],
+            [
+              76.884233,
+              19.793505
+            ],
+            [
+              76.884197,
+              19.794241
+            ],
+            [
+              76.883133,
+              19.794308
+            ],
+            [
+              76.882368,
+              19.794246
+            ],
+            [
+              76.88222,
+              19.792921
+            ],
+            [
+              76.881829,
+              19.789395
+            ],
+            [
+              76.88398,
+              19.78958
+            ],
+            [
+              76.884167,
+              19.790901
+            ],
+            [
+              76.886228,
+              19.791621
+            ],
+            [
+              76.888131,
+              19.792492
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Ward 10",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sengaon",
+        "parent_municipality_local": "Sengaon",
+        "district": "Hingoli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0708,
+        "perimeter_km": 1.487,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900316",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Sengaon",
+        "district_mr": "हिंगोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.884065,
+              19.789545
+            ],
+            [
+              76.884672,
+              19.789585
+            ],
+            [
+              76.884772,
+              19.789891
+            ],
+            [
+              76.885597,
+              19.790027
+            ],
+            [
+              76.886608,
+              19.790196
+            ],
+            [
+              76.886581,
+              19.790657
+            ],
+            [
+              76.886523,
+              19.790997
+            ],
+            [
+              76.888268,
+              19.79113
+            ],
+            [
+              76.889239,
+              19.791481
+            ],
+            [
+              76.888687,
+              19.792594
+            ],
+            [
+              76.88773,
+              19.792151
+            ],
+            [
+              76.887666,
+              19.792281
+            ],
+            [
+              76.886217,
+              19.791618
+            ],
+            [
+              76.884175,
+              19.790898
+            ],
+            [
+              76.884065,
+              19.789545
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Ward 11",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sengaon",
+        "parent_municipality_local": "Sengaon",
+        "district": "Hingoli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0857,
+        "perimeter_km": 1.5591,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900316",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Sengaon",
+        "district_mr": "हिंगोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.889238,
+              19.791486
+            ],
+            [
+              76.89053,
+              19.79139
+            ],
+            [
+              76.892404,
+              19.791419
+            ],
+            [
+              76.892664,
+              19.792689
+            ],
+            [
+              76.892712,
+              19.793262
+            ],
+            [
+              76.892775,
+              19.793733
+            ],
+            [
+              76.892956,
+              19.793818
+            ],
+            [
+              76.89222,
+              19.793815
+            ],
+            [
+              76.891666,
+              19.794056
+            ],
+            [
+              76.891819,
+              19.793697
+            ],
+            [
+              76.891865,
+              19.793396
+            ],
+            [
+              76.891553,
+              19.793339
+            ],
+            [
+              76.890635,
+              19.793304
+            ],
+            [
+              76.889772,
+              19.793248
+            ],
+            [
+              76.889545,
+              19.793198
+            ],
+            [
+              76.889262,
+              19.793051
+            ],
+            [
+              76.888913,
+              19.792816
+            ],
+            [
+              76.888628,
+              19.792724
+            ],
+            [
+              76.887661,
+              19.792276
+            ],
+            [
+              76.887727,
+              19.792158
+            ],
+            [
+              76.88869,
+              19.792589
+            ],
+            [
+              76.889238,
+              19.791486
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Ward 12",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sengaon",
+        "parent_municipality_local": "Sengaon",
+        "district": "Hingoli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0154,
+        "perimeter_km": 0.5384,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900316",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Sengaon",
+        "district_mr": "हिंगोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.89455,
+              19.793671
+            ],
+            [
+              76.893563,
+              19.79384
+            ],
+            [
+              76.892954,
+              19.793809
+            ],
+            [
+              76.89278,
+              19.793739
+            ],
+            [
+              76.892718,
+              19.793279
+            ],
+            [
+              76.893722,
+              19.793059
+            ],
+            [
+              76.893744,
+              19.792924
+            ],
+            [
+              76.894468,
+              19.792791
+            ],
+            [
+              76.89455,
+              19.793671
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Ward 13",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sengaon",
+        "parent_municipality_local": "Sengaon",
+        "district": "Hingoli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0118,
+        "perimeter_km": 0.5194,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900316",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Sengaon",
+        "district_mr": "हिंगोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.89494,
+              19.793678
+            ],
+            [
+              76.894997,
+              19.79412
+            ],
+            [
+              76.893718,
+              19.794459
+            ],
+            [
+              76.893524,
+              19.794276
+            ],
+            [
+              76.893221,
+              19.794267
+            ],
+            [
+              76.893069,
+              19.794127
+            ],
+            [
+              76.892948,
+              19.79381
+            ],
+            [
+              76.893575,
+              19.793843
+            ],
+            [
+              76.894542,
+              19.793675
+            ],
+            [
+              76.894685,
+              19.793703
+            ],
+            [
+              76.89494,
+              19.793678
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Ward 14",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sengaon",
+        "parent_municipality_local": "Sengaon",
+        "district": "Hingoli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0148,
+        "perimeter_km": 0.5492,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900316",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Sengaon",
+        "district_mr": "हिंगोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.895004,
+              19.794144
+            ],
+            [
+              76.894981,
+              19.793992
+            ],
+            [
+              76.89494,
+              19.793675
+            ],
+            [
+              76.894846,
+              19.792687
+            ],
+            [
+              76.89505,
+              19.792708
+            ],
+            [
+              76.895254,
+              19.792794
+            ],
+            [
+              76.895319,
+              19.79272
+            ],
+            [
+              76.895644,
+              19.792785
+            ],
+            [
+              76.895699,
+              19.794499
+            ],
+            [
+              76.895001,
+              19.794447
+            ],
+            [
+              76.895004,
+              19.794144
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Ward 15",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sengaon",
+        "parent_municipality_local": "Sengaon",
+        "district": "Hingoli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0153,
+        "perimeter_km": 0.7669,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900316",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Sengaon",
+        "district_mr": "हिंगोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.893835,
+              19.792562
+            ],
+            [
+              76.894619,
+              19.792381
+            ],
+            [
+              76.895532,
+              19.792144
+            ],
+            [
+              76.895836,
+              19.79222
+            ],
+            [
+              76.896021,
+              19.792619
+            ],
+            [
+              76.895646,
+              19.792789
+            ],
+            [
+              76.895311,
+              19.792728
+            ],
+            [
+              76.895257,
+              19.792799
+            ],
+            [
+              76.895054,
+              19.792708
+            ],
+            [
+              76.894846,
+              19.792692
+            ],
+            [
+              76.894938,
+              19.793677
+            ],
+            [
+              76.894693,
+              19.793705
+            ],
+            [
+              76.894548,
+              19.793674
+            ],
+            [
+              76.894467,
+              19.792791
+            ],
+            [
+              76.893744,
+              19.792925
+            ],
+            [
+              76.893835,
+              19.792562
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Ward 16",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sengaon",
+        "parent_municipality_local": "Sengaon",
+        "district": "Hingoli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0248,
+        "perimeter_km": 0.8136,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900316",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Sengaon",
+        "district_mr": "हिंगोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.892412,
+              19.79142
+            ],
+            [
+              76.893383,
+              19.791252
+            ],
+            [
+              76.893601,
+              19.792345
+            ],
+            [
+              76.894537,
+              19.792131
+            ],
+            [
+              76.894624,
+              19.792372
+            ],
+            [
+              76.893835,
+              19.792556
+            ],
+            [
+              76.893746,
+              19.792888
+            ],
+            [
+              76.893717,
+              19.793062
+            ],
+            [
+              76.892718,
+              19.793275
+            ],
+            [
+              76.892674,
+              19.792742
+            ],
+            [
+              76.892412,
+              19.79142
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

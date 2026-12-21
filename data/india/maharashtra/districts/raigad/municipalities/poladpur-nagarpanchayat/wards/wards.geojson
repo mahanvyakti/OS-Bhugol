@@ -1,0 +1,2901 @@
+{
+  "type": "FeatureCollection",
+  "name": "Poladpur Nagarpanchayat Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Npartekond/Sawantkond",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Poladpur Nagarpanchayat",
+        "parent_municipality_local": "Poladpur Nagarpanchayat",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.4454,
+        "perimeter_km": 5.5231,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900281",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Poladpur Nagarpanchayat",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.466926,
+              17.994746
+            ],
+            [
+              73.466769,
+              17.995267
+            ],
+            [
+              73.466535,
+              17.996436
+            ],
+            [
+              73.466129,
+              17.997272
+            ],
+            [
+              73.465686,
+              17.998965
+            ],
+            [
+              73.465696,
+              17.999862
+            ],
+            [
+              73.465323,
+              18.000023
+            ],
+            [
+              73.462934,
+              17.999153
+            ],
+            [
+              73.460883,
+              18.00089
+            ],
+            [
+              73.458377,
+              18.001135
+            ],
+            [
+              73.457939,
+              18.000537
+            ],
+            [
+              73.457663,
+              18.000014
+            ],
+            [
+              73.457283,
+              18.000123
+            ],
+            [
+              73.456649,
+              18.000628
+            ],
+            [
+              73.456518,
+              18.000969
+            ],
+            [
+              73.456147,
+              18.001284
+            ],
+            [
+              73.455852,
+              18.001572
+            ],
+            [
+              73.455611,
+              18.001634
+            ],
+            [
+              73.455367,
+              18.0016
+            ],
+            [
+              73.455017,
+              18.001631
+            ],
+            [
+              73.454701,
+              18.001542
+            ],
+            [
+              73.454192,
+              18.001542
+            ],
+            [
+              73.453917,
+              18.001441
+            ],
+            [
+              73.452742,
+              18.001275
+            ],
+            [
+              73.451271,
+              18.001047
+            ],
+            [
+              73.450205,
+              18.000419
+            ],
+            [
+              73.449432,
+              17.999782
+            ],
+            [
+              73.449309,
+              17.998123
+            ],
+            [
+              73.450377,
+              17.997145
+            ],
+            [
+              73.451346,
+              17.996341
+            ],
+            [
+              73.452446,
+              17.99494
+            ],
+            [
+              73.453594,
+              17.993841
+            ],
+            [
+              73.455417,
+              17.991814
+            ],
+            [
+              73.457233,
+              17.992551
+            ],
+            [
+              73.457536,
+              17.994039
+            ],
+            [
+              73.459295,
+              17.993171
+            ],
+            [
+              73.460339,
+              17.992342
+            ],
+            [
+              73.461452,
+              17.991567
+            ],
+            [
+              73.462342,
+              17.99171
+            ],
+            [
+              73.462357,
+              17.99172
+            ],
+            [
+              73.463833,
+              17.991778
+            ],
+            [
+              73.465207,
+              17.991816
+            ],
+            [
+              73.465218,
+              17.992135
+            ],
+            [
+              73.465472,
+              17.992941
+            ],
+            [
+              73.465586,
+              17.993392
+            ],
+            [
+              73.465979,
+              17.993083
+            ],
+            [
+              73.466792,
+              17.993071
+            ],
+            [
+              73.466926,
+              17.994746
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Hanuman Nagar",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Poladpur Nagarpanchayat",
+        "parent_municipality_local": "Poladpur Nagarpanchayat",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1422,
+        "perimeter_km": 1.8887,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900281",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Poladpur Nagarpanchayat",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.467105,
+              17.995973
+            ],
+            [
+              73.467067,
+              17.995758
+            ],
+            [
+              73.467021,
+              17.9947
+            ],
+            [
+              73.466976,
+              17.993344
+            ],
+            [
+              73.466874,
+              17.99294
+            ],
+            [
+              73.466799,
+              17.992641
+            ],
+            [
+              73.46671,
+              17.992693
+            ],
+            [
+              73.465581,
+              17.993063
+            ],
+            [
+              73.465409,
+              17.992595
+            ],
+            [
+              73.465263,
+              17.991988
+            ],
+            [
+              73.465327,
+              17.991715
+            ],
+            [
+              73.465758,
+              17.990393
+            ],
+            [
+              73.466667,
+              17.990519
+            ],
+            [
+              73.466923,
+              17.990541
+            ],
+            [
+              73.467355,
+              17.990578
+            ],
+            [
+              73.467484,
+              17.990589
+            ],
+            [
+              73.467687,
+              17.990488
+            ],
+            [
+              73.467806,
+              17.990458
+            ],
+            [
+              73.468111,
+              17.990387
+            ],
+            [
+              73.468338,
+              17.990318
+            ],
+            [
+              73.468688,
+              17.99036
+            ],
+            [
+              73.469496,
+              17.990437
+            ],
+            [
+              73.469422,
+              17.99104
+            ],
+            [
+              73.468701,
+              17.992994
+            ],
+            [
+              73.468273,
+              17.994097
+            ],
+            [
+              73.467105,
+              17.995973
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Rohidas Nagar",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Poladpur Nagarpanchayat",
+        "parent_municipality_local": "Poladpur Nagarpanchayat",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0768,
+        "perimeter_km": 1.4586,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900281",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Poladpur Nagarpanchayat",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.466672,
+              17.990461
+            ],
+            [
+              73.466694,
+              17.989725
+            ],
+            [
+              73.467357,
+              17.989737
+            ],
+            [
+              73.467934,
+              17.989381
+            ],
+            [
+              73.46795,
+              17.988856
+            ],
+            [
+              73.467851,
+              17.988255
+            ],
+            [
+              73.467591,
+              17.987124
+            ],
+            [
+              73.467734,
+              17.987068
+            ],
+            [
+              73.467632,
+              17.986697
+            ],
+            [
+              73.467625,
+              17.986565
+            ],
+            [
+              73.467665,
+              17.986342
+            ],
+            [
+              73.467733,
+              17.98626
+            ],
+            [
+              73.467949,
+              17.986251
+            ],
+            [
+              73.468698,
+              17.986404
+            ],
+            [
+              73.469048,
+              17.987364
+            ],
+            [
+              73.469219,
+              17.988288
+            ],
+            [
+              73.469362,
+              17.988976
+            ],
+            [
+              73.469442,
+              17.989537
+            ],
+            [
+              73.469585,
+              17.990376
+            ],
+            [
+              73.468361,
+              17.990238
+            ],
+            [
+              73.467957,
+              17.99035
+            ],
+            [
+              73.467423,
+              17.990536
+            ],
+            [
+              73.46704,
+              17.990482
+            ],
+            [
+              73.466672,
+              17.990461
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Bhairavnath Nagar",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Poladpur Nagarpanchayat",
+        "parent_municipality_local": "Poladpur Nagarpanchayat",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0517,
+        "perimeter_km": 0.9745,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900281",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Poladpur Nagarpanchayat",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.468709,
+              17.98632
+            ],
+            [
+              73.468475,
+              17.9863
+            ],
+            [
+              73.468035,
+              17.98622
+            ],
+            [
+              73.467718,
+              17.98622
+            ],
+            [
+              73.46762,
+              17.986317
+            ],
+            [
+              73.467592,
+              17.986664
+            ],
+            [
+              73.467513,
+              17.986693
+            ],
+            [
+              73.467439,
+              17.986652
+            ],
+            [
+              73.467331,
+              17.98666
+            ],
+            [
+              73.467198,
+              17.986711
+            ],
+            [
+              73.467117,
+              17.98639
+            ],
+            [
+              73.467065,
+              17.986176
+            ],
+            [
+              73.467003,
+              17.98587
+            ],
+            [
+              73.467019,
+              17.985805
+            ],
+            [
+              73.46711,
+              17.985597
+            ],
+            [
+              73.467132,
+              17.985389
+            ],
+            [
+              73.467108,
+              17.985105
+            ],
+            [
+              73.467013,
+              17.984501
+            ],
+            [
+              73.467039,
+              17.984424
+            ],
+            [
+              73.467159,
+              17.984359
+            ],
+            [
+              73.467181,
+              17.984298
+            ],
+            [
+              73.467247,
+              17.984253
+            ],
+            [
+              73.467341,
+              17.984198
+            ],
+            [
+              73.467448,
+              17.984122
+            ],
+            [
+              73.467541,
+              17.984077
+            ],
+            [
+              73.467685,
+              17.984041
+            ],
+            [
+              73.467767,
+              17.984032
+            ],
+            [
+              73.46792,
+              17.984028
+            ],
+            [
+              73.46805,
+              17.984051
+            ],
+            [
+              73.468129,
+              17.984053
+            ],
+            [
+              73.468143,
+              17.984176
+            ],
+            [
+              73.46824,
+              17.984172
+            ],
+            [
+              73.468301,
+              17.984168
+            ],
+            [
+              73.468698,
+              17.984202
+            ],
+            [
+              73.468881,
+              17.984236
+            ],
+            [
+              73.469457,
+              17.984431
+            ],
+            [
+              73.46917,
+              17.98498
+            ],
+            [
+              73.468968,
+              17.985617
+            ],
+            [
+              73.468709,
+              17.98632
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Prabhat Nagar",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Poladpur Nagarpanchayat",
+        "parent_municipality_local": "Poladpur Nagarpanchayat",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.064,
+        "perimeter_km": 1.2111,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900281",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Poladpur Nagarpanchayat",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.465572,
+              17.985728
+            ],
+            [
+              73.465737,
+              17.985663
+            ],
+            [
+              73.465901,
+              17.985697
+            ],
+            [
+              73.466069,
+              17.985884
+            ],
+            [
+              73.466435,
+              17.986105
+            ],
+            [
+              73.46666,
+              17.985994
+            ],
+            [
+              73.46696,
+              17.98589
+            ],
+            [
+              73.467165,
+              17.986751
+            ],
+            [
+              73.467287,
+              17.986706
+            ],
+            [
+              73.467354,
+              17.98668
+            ],
+            [
+              73.467444,
+              17.986678
+            ],
+            [
+              73.467511,
+              17.986707
+            ],
+            [
+              73.467605,
+              17.986708
+            ],
+            [
+              73.4677,
+              17.987046
+            ],
+            [
+              73.467547,
+              17.987083
+            ],
+            [
+              73.467588,
+              17.987241
+            ],
+            [
+              73.467666,
+              17.987549
+            ],
+            [
+              73.46769,
+              17.987709
+            ],
+            [
+              73.467783,
+              17.98817
+            ],
+            [
+              73.467885,
+              17.988782
+            ],
+            [
+              73.46789,
+              17.988974
+            ],
+            [
+              73.467832,
+              17.989304
+            ],
+            [
+              73.467344,
+              17.98965
+            ],
+            [
+              73.46665,
+              17.989669
+            ],
+            [
+              73.465572,
+              17.985728
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Hanuman Nagar",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Poladpur Nagarpanchayat",
+        "parent_municipality_local": "Poladpur Nagarpanchayat",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.5382,
+        "perimeter_km": 3.5638,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900281",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Poladpur Nagarpanchayat",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.465282,
+              17.9852
+            ],
+            [
+              73.465738,
+              17.986551
+            ],
+            [
+              73.466074,
+              17.987746
+            ],
+            [
+              73.466399,
+              17.988981
+            ],
+            [
+              73.466545,
+              17.989664
+            ],
+            [
+              73.466555,
+              17.990127
+            ],
+            [
+              73.46654,
+              17.990425
+            ],
+            [
+              73.465709,
+              17.990322
+            ],
+            [
+              73.465473,
+              17.990954
+            ],
+            [
+              73.465468,
+              17.991064
+            ],
+            [
+              73.4652,
+              17.991521
+            ],
+            [
+              73.464228,
+              17.991592
+            ],
+            [
+              73.461588,
+              17.991376
+            ],
+            [
+              73.459322,
+              17.992679
+            ],
+            [
+              73.457715,
+              17.993552
+            ],
+            [
+              73.457254,
+              17.992217
+            ],
+            [
+              73.455799,
+              17.991676
+            ],
+            [
+              73.455746,
+              17.990288
+            ],
+            [
+              73.457089,
+              17.989279
+            ],
+            [
+              73.457549,
+              17.988478
+            ],
+            [
+              73.458531,
+              17.988018
+            ],
+            [
+              73.460277,
+              17.987841
+            ],
+            [
+              73.460447,
+              17.98767
+            ],
+            [
+              73.460832,
+              17.987619
+            ],
+            [
+              73.46135,
+              17.987805
+            ],
+            [
+              73.461551,
+              17.987962
+            ],
+            [
+              73.461784,
+              17.988096
+            ],
+            [
+              73.46208,
+              17.98812
+            ],
+            [
+              73.46236,
+              17.988121
+            ],
+            [
+              73.462408,
+              17.987264
+            ],
+            [
+              73.462716,
+              17.986695
+            ],
+            [
+              73.462766,
+              17.986077
+            ],
+            [
+              73.463504,
+              17.986059
+            ],
+            [
+              73.463854,
+              17.986096
+            ],
+            [
+              73.463955,
+              17.986226
+            ],
+            [
+              73.464155,
+              17.986122
+            ],
+            [
+              73.464477,
+              17.985669
+            ],
+            [
+              73.464598,
+              17.985443
+            ],
+            [
+              73.464787,
+              17.985137
+            ],
+            [
+              73.465282,
+              17.9852
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Gokul Nagar",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Poladpur Nagarpanchayat",
+        "parent_municipality_local": "Poladpur Nagarpanchayat",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1592,
+        "perimeter_km": 2.3601,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900281",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Poladpur Nagarpanchayat",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.465029,
+              17.983638
+            ],
+            [
+              73.465021,
+              17.984035
+            ],
+            [
+              73.465078,
+              17.984485
+            ],
+            [
+              73.465212,
+              17.985057
+            ],
+            [
+              73.464761,
+              17.98512
+            ],
+            [
+              73.464597,
+              17.985357
+            ],
+            [
+              73.464509,
+              17.985555
+            ],
+            [
+              73.464272,
+              17.985844
+            ],
+            [
+              73.464178,
+              17.986003
+            ],
+            [
+              73.464098,
+              17.98611
+            ],
+            [
+              73.464036,
+              17.986123
+            ],
+            [
+              73.463947,
+              17.986165
+            ],
+            [
+              73.46387,
+              17.986021
+            ],
+            [
+              73.462672,
+              17.985981
+            ],
+            [
+              73.462622,
+              17.986645
+            ],
+            [
+              73.462354,
+              17.987265
+            ],
+            [
+              73.462325,
+              17.987731
+            ],
+            [
+              73.462228,
+              17.98797
+            ],
+            [
+              73.462014,
+              17.987987
+            ],
+            [
+              73.461324,
+              17.987626
+            ],
+            [
+              73.460845,
+              17.9875
+            ],
+            [
+              73.460468,
+              17.987596
+            ],
+            [
+              73.460189,
+              17.987792
+            ],
+            [
+              73.458563,
+              17.98794
+            ],
+            [
+              73.45753,
+              17.988347
+            ],
+            [
+              73.457673,
+              17.98672
+            ],
+            [
+              73.458774,
+              17.985583
+            ],
+            [
+              73.460964,
+              17.98586
+            ],
+            [
+              73.461945,
+              17.985588
+            ],
+            [
+              73.462379,
+              17.985369
+            ],
+            [
+              73.46276,
+              17.985014
+            ],
+            [
+              73.463002,
+              17.984743
+            ],
+            [
+              73.463444,
+              17.984635
+            ],
+            [
+              73.463834,
+              17.98428
+            ],
+            [
+              73.464189,
+              17.984339
+            ],
+            [
+              73.464432,
+              17.984191
+            ],
+            [
+              73.465029,
+              17.983638
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Sainik Nagar",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Poladpur Nagarpanchayat",
+        "parent_municipality_local": "Poladpur Nagarpanchayat",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1104,
+        "perimeter_km": 1.6565,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900281",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Poladpur Nagarpanchayat",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.463502,
+              17.982858
+            ],
+            [
+              73.463838,
+              17.983105
+            ],
+            [
+              73.464088,
+              17.983264
+            ],
+            [
+              73.464162,
+              17.983537
+            ],
+            [
+              73.464365,
+              17.983522
+            ],
+            [
+              73.464658,
+              17.98339
+            ],
+            [
+              73.464756,
+              17.983243
+            ],
+            [
+              73.465014,
+              17.983191
+            ],
+            [
+              73.465035,
+              17.983562
+            ],
+            [
+              73.464924,
+              17.983691
+            ],
+            [
+              73.464758,
+              17.983843
+            ],
+            [
+              73.464596,
+              17.983974
+            ],
+            [
+              73.464408,
+              17.984121
+            ],
+            [
+              73.464209,
+              17.984241
+            ],
+            [
+              73.464055,
+              17.984181
+            ],
+            [
+              73.463828,
+              17.984227
+            ],
+            [
+              73.463431,
+              17.984512
+            ],
+            [
+              73.462998,
+              17.98469
+            ],
+            [
+              73.462747,
+              17.984954
+            ],
+            [
+              73.462417,
+              17.98528
+            ],
+            [
+              73.461863,
+              17.985502
+            ],
+            [
+              73.461045,
+              17.985775
+            ],
+            [
+              73.458982,
+              17.985433
+            ],
+            [
+              73.459911,
+              17.983899
+            ],
+            [
+              73.459999,
+              17.983297
+            ],
+            [
+              73.462555,
+              17.983528
+            ],
+            [
+              73.462897,
+              17.982916
+            ],
+            [
+              73.463502,
+              17.982858
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Tambad Bhuvan",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Poladpur Nagarpanchayat",
+        "parent_municipality_local": "Poladpur Nagarpanchayat",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1768,
+        "perimeter_km": 1.8192,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900281",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Poladpur Nagarpanchayat",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.460163,
+              17.980598
+            ],
+            [
+              73.46054,
+              17.980432
+            ],
+            [
+              73.460771,
+              17.980281
+            ],
+            [
+              73.460837,
+              17.979804
+            ],
+            [
+              73.461133,
+              17.979299
+            ],
+            [
+              73.462019,
+              17.979068
+            ],
+            [
+              73.462288,
+              17.979245
+            ],
+            [
+              73.462539,
+              17.979664
+            ],
+            [
+              73.462788,
+              17.979908
+            ],
+            [
+              73.463257,
+              17.979914
+            ],
+            [
+              73.46352,
+              17.979942
+            ],
+            [
+              73.463693,
+              17.980027
+            ],
+            [
+              73.463911,
+              17.980095
+            ],
+            [
+              73.464031,
+              17.980239
+            ],
+            [
+              73.46425,
+              17.980389
+            ],
+            [
+              73.464181,
+              17.980591
+            ],
+            [
+              73.464163,
+              17.980815
+            ],
+            [
+              73.464234,
+              17.981026
+            ],
+            [
+              73.464505,
+              17.981653
+            ],
+            [
+              73.464578,
+              17.981819
+            ],
+            [
+              73.464859,
+              17.982428
+            ],
+            [
+              73.46499,
+              17.982724
+            ],
+            [
+              73.465054,
+              17.982976
+            ],
+            [
+              73.465025,
+              17.983157
+            ],
+            [
+              73.464936,
+              17.983173
+            ],
+            [
+              73.464824,
+              17.983193
+            ],
+            [
+              73.464731,
+              17.983234
+            ],
+            [
+              73.464671,
+              17.983336
+            ],
+            [
+              73.464602,
+              17.983366
+            ],
+            [
+              73.464513,
+              17.983408
+            ],
+            [
+              73.464383,
+              17.983471
+            ],
+            [
+              73.464256,
+              17.983459
+            ],
+            [
+              73.464123,
+              17.98322
+            ],
+            [
+              73.463978,
+              17.983069
+            ],
+            [
+              73.463509,
+              17.982773
+            ],
+            [
+              73.462862,
+              17.982853
+            ],
+            [
+              73.462485,
+              17.983437
+            ],
+            [
+              73.45998,
+              17.983213
+            ],
+            [
+              73.460192,
+              17.981798
+            ],
+            [
+              73.460163,
+              17.980598
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Mathgalli",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Poladpur Nagarpanchayat",
+        "parent_municipality_local": "Poladpur Nagarpanchayat",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0255,
+        "perimeter_km": 0.616,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900281",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Poladpur Nagarpanchayat",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.465233,
+              17.9836
+            ],
+            [
+              73.465128,
+              17.983567
+            ],
+            [
+              73.465099,
+              17.983342
+            ],
+            [
+              73.465115,
+              17.983023
+            ],
+            [
+              73.46511,
+              17.982757
+            ],
+            [
+              73.465109,
+              17.982752
+            ],
+            [
+              73.46527,
+              17.982581
+            ],
+            [
+              73.465453,
+              17.982521
+            ],
+            [
+              73.465771,
+              17.982434
+            ],
+            [
+              73.466142,
+              17.982376
+            ],
+            [
+              73.466357,
+              17.982344
+            ],
+            [
+              73.46645,
+              17.982331
+            ],
+            [
+              73.466566,
+              17.982315
+            ],
+            [
+              73.466871,
+              17.982707
+            ],
+            [
+              73.46698,
+              17.982846
+            ],
+            [
+              73.467217,
+              17.983083
+            ],
+            [
+              73.467136,
+              17.983273
+            ],
+            [
+              73.466916,
+              17.983512
+            ],
+            [
+              73.466308,
+              17.983645
+            ],
+            [
+              73.465233,
+              17.9836
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Aanand Nagar",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Poladpur Nagarpanchayat",
+        "parent_municipality_local": "Poladpur Nagarpanchayat",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0512,
+        "perimeter_km": 1.0237,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900281",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Poladpur Nagarpanchayat",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.465238,
+              17.984731
+            ],
+            [
+              73.46515,
+              17.983637
+            ],
+            [
+              73.465401,
+              17.983629
+            ],
+            [
+              73.465462,
+              17.983623
+            ],
+            [
+              73.465571,
+              17.983634
+            ],
+            [
+              73.465712,
+              17.983671
+            ],
+            [
+              73.466016,
+              17.983674
+            ],
+            [
+              73.466165,
+              17.983671
+            ],
+            [
+              73.466337,
+              17.983674
+            ],
+            [
+              73.466632,
+              17.983633
+            ],
+            [
+              73.467052,
+              17.983484
+            ],
+            [
+              73.467234,
+              17.983109
+            ],
+            [
+              73.467344,
+              17.98316
+            ],
+            [
+              73.467516,
+              17.983294
+            ],
+            [
+              73.46763,
+              17.983377
+            ],
+            [
+              73.467608,
+              17.983528
+            ],
+            [
+              73.467618,
+              17.983585
+            ],
+            [
+              73.467645,
+              17.983632
+            ],
+            [
+              73.467692,
+              17.983745
+            ],
+            [
+              73.467733,
+              17.983989
+            ],
+            [
+              73.467476,
+              17.984081
+            ],
+            [
+              73.467251,
+              17.984212
+            ],
+            [
+              73.467124,
+              17.984324
+            ],
+            [
+              73.467056,
+              17.984377
+            ],
+            [
+              73.466998,
+              17.984416
+            ],
+            [
+              73.466978,
+              17.984483
+            ],
+            [
+              73.466996,
+              17.984599
+            ],
+            [
+              73.46701,
+              17.984848
+            ],
+            [
+              73.467044,
+              17.985089
+            ],
+            [
+              73.467069,
+              17.985218
+            ],
+            [
+              73.467084,
+              17.985357
+            ],
+            [
+              73.467085,
+              17.985449
+            ],
+            [
+              73.467096,
+              17.985534
+            ],
+            [
+              73.467018,
+              17.985682
+            ],
+            [
+              73.466954,
+              17.985828
+            ],
+            [
+              73.466694,
+              17.985946
+            ],
+            [
+              73.466429,
+              17.986037
+            ],
+            [
+              73.466189,
+              17.985908
+            ],
+            [
+              73.466024,
+              17.985739
+            ],
+            [
+              73.465884,
+              17.985647
+            ],
+            [
+              73.465738,
+              17.985623
+            ],
+            [
+              73.46555,
+              17.985658
+            ],
+            [
+              73.465238,
+              17.984731
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Bajarpeth",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Poladpur Nagarpanchayat",
+        "parent_municipality_local": "Poladpur Nagarpanchayat",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0154,
+        "perimeter_km": 0.6362,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900281",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Poladpur Nagarpanchayat",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.468167,
+              17.984145
+            ],
+            [
+              73.468177,
+              17.984051
+            ],
+            [
+              73.468124,
+              17.984032
+            ],
+            [
+              73.467964,
+              17.984019
+            ],
+            [
+              73.467903,
+              17.983999
+            ],
+            [
+              73.467775,
+              17.984015
+            ],
+            [
+              73.467743,
+              17.983916
+            ],
+            [
+              73.467736,
+              17.983828
+            ],
+            [
+              73.467713,
+              17.983759
+            ],
+            [
+              73.467704,
+              17.983683
+            ],
+            [
+              73.467639,
+              17.983574
+            ],
+            [
+              73.467656,
+              17.98337
+            ],
+            [
+              73.467694,
+              17.983378
+            ],
+            [
+              73.467743,
+              17.983388
+            ],
+            [
+              73.467791,
+              17.983387
+            ],
+            [
+              73.467833,
+              17.983395
+            ],
+            [
+              73.467837,
+              17.983396
+            ],
+            [
+              73.4679,
+              17.983408
+            ],
+            [
+              73.467941,
+              17.983412
+            ],
+            [
+              73.46803,
+              17.983424
+            ],
+            [
+              73.468097,
+              17.983418
+            ],
+            [
+              73.468136,
+              17.983422
+            ],
+            [
+              73.468152,
+              17.983437
+            ],
+            [
+              73.468169,
+              17.983482
+            ],
+            [
+              73.468157,
+              17.983557
+            ],
+            [
+              73.468148,
+              17.983625
+            ],
+            [
+              73.468198,
+              17.983623
+            ],
+            [
+              73.468221,
+              17.983627
+            ],
+            [
+              73.468267,
+              17.983624
+            ],
+            [
+              73.468309,
+              17.983614
+            ],
+            [
+              73.468339,
+              17.983611
+            ],
+            [
+              73.468371,
+              17.98359
+            ],
+            [
+              73.468382,
+              17.983554
+            ],
+            [
+              73.46839,
+              17.983459
+            ],
+            [
+              73.468403,
+              17.98339
+            ],
+            [
+              73.468419,
+              17.983342
+            ],
+            [
+              73.468435,
+              17.983285
+            ],
+            [
+              73.468479,
+              17.983276
+            ],
+            [
+              73.468523,
+              17.983277
+            ],
+            [
+              73.468565,
+              17.983298
+            ],
+            [
+              73.468601,
+              17.983312
+            ],
+            [
+              73.468637,
+              17.983326
+            ],
+            [
+              73.468643,
+              17.983326
+            ],
+            [
+              73.468692,
+              17.9833
+            ],
+            [
+              73.468717,
+              17.98327
+            ],
+            [
+              73.46875,
+              17.983251
+            ],
+            [
+              73.468808,
+              17.983268
+            ],
+            [
+              73.46887,
+              17.983262
+            ],
+            [
+              73.468931,
+              17.983247
+            ],
+            [
+              73.469092,
+              17.983275
+            ],
+            [
+              73.469179,
+              17.98334
+            ],
+            [
+              73.469126,
+              17.983651
+            ],
+            [
+              73.469649,
+              17.984112
+            ],
+            [
+              73.469452,
+              17.984393
+            ],
+            [
+              73.468806,
+              17.984192
+            ],
+            [
+              73.468167,
+              17.984145
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Sidheshwar Ali",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Poladpur Nagarpanchayat",
+        "parent_municipality_local": "Poladpur Nagarpanchayat",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0274,
+        "perimeter_km": 0.7024,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900281",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Poladpur Nagarpanchayat",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.468951,
+              17.981927
+            ],
+            [
+              73.469066,
+              17.981931
+            ],
+            [
+              73.469202,
+              17.981987
+            ],
+            [
+              73.469208,
+              17.982114
+            ],
+            [
+              73.469247,
+              17.982859
+            ],
+            [
+              73.469178,
+              17.983252
+            ],
+            [
+              73.46896,
+              17.983211
+            ],
+            [
+              73.468925,
+              17.983222
+            ],
+            [
+              73.46888,
+              17.983229
+            ],
+            [
+              73.468851,
+              17.983247
+            ],
+            [
+              73.468789,
+              17.983246
+            ],
+            [
+              73.468743,
+              17.983232
+            ],
+            [
+              73.46872,
+              17.983242
+            ],
+            [
+              73.468695,
+              17.983277
+            ],
+            [
+              73.468674,
+              17.983282
+            ],
+            [
+              73.468639,
+              17.98331
+            ],
+            [
+              73.4686,
+              17.983298
+            ],
+            [
+              73.468559,
+              17.983273
+            ],
+            [
+              73.468538,
+              17.983263
+            ],
+            [
+              73.468516,
+              17.983255
+            ],
+            [
+              73.468469,
+              17.983263
+            ],
+            [
+              73.468445,
+              17.983265
+            ],
+            [
+              73.468419,
+              17.983276
+            ],
+            [
+              73.46841,
+              17.983304
+            ],
+            [
+              73.468397,
+              17.98335
+            ],
+            [
+              73.468374,
+              17.983391
+            ],
+            [
+              73.468365,
+              17.983437
+            ],
+            [
+              73.468349,
+              17.98349
+            ],
+            [
+              73.468341,
+              17.983537
+            ],
+            [
+              73.468333,
+              17.98357
+            ],
+            [
+              73.468307,
+              17.983584
+            ],
+            [
+              73.468275,
+              17.983586
+            ],
+            [
+              73.468228,
+              17.983585
+            ],
+            [
+              73.468203,
+              17.983582
+            ],
+            [
+              73.468188,
+              17.983542
+            ],
+            [
+              73.468181,
+              17.983486
+            ],
+            [
+              73.468176,
+              17.983437
+            ],
+            [
+              73.468171,
+              17.983388
+            ],
+            [
+              73.468115,
+              17.983368
+            ],
+            [
+              73.468082,
+              17.983388
+            ],
+            [
+              73.468029,
+              17.983387
+            ],
+            [
+              73.467996,
+              17.983386
+            ],
+            [
+              73.467947,
+              17.983381
+            ],
+            [
+              73.467849,
+              17.983359
+            ],
+            [
+              73.467715,
+              17.983349
+            ],
+            [
+              73.46763,
+              17.983319
+            ],
+            [
+              73.46752,
+              17.983242
+            ],
+            [
+              73.467448,
+              17.983178
+            ],
+            [
+              73.467311,
+              17.983107
+            ],
+            [
+              73.467276,
+              17.983047
+            ],
+            [
+              73.467314,
+              17.982977
+            ],
+            [
+              73.467344,
+              17.982866
+            ],
+            [
+              73.467416,
+              17.982776
+            ],
+            [
+              73.467472,
+              17.982652
+            ],
+            [
+              73.467492,
+              17.98257
+            ],
+            [
+              73.467511,
+              17.982507
+            ],
+            [
+              73.467524,
+              17.982418
+            ],
+            [
+              73.467531,
+              17.98234
+            ],
+            [
+              73.467556,
+              17.982262
+            ],
+            [
+              73.467552,
+              17.982162
+            ],
+            [
+              73.467557,
+              17.982099
+            ],
+            [
+              73.467559,
+              17.982045
+            ],
+            [
+              73.467585,
+              17.982026
+            ],
+            [
+              73.467638,
+              17.982038
+            ],
+            [
+              73.467686,
+              17.982053
+            ],
+            [
+              73.46773,
+              17.982081
+            ],
+            [
+              73.467856,
+              17.982068
+            ],
+            [
+              73.467934,
+              17.982066
+            ],
+            [
+              73.468094,
+              17.982051
+            ],
+            [
+              73.468223,
+              17.982005
+            ],
+            [
+              73.468299,
+              17.982009
+            ],
+            [
+              73.468951,
+              17.981927
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Shivaji Nagar (East)",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Poladpur Nagarpanchayat",
+        "parent_municipality_local": "Poladpur Nagarpanchayat",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0196,
+        "perimeter_km": 0.5769,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900281",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Poladpur Nagarpanchayat",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.469337,
+              17.980443
+            ],
+            [
+              73.469199,
+              17.981139
+            ],
+            [
+              73.469087,
+              17.981866
+            ],
+            [
+              73.468295,
+              17.981966
+            ],
+            [
+              73.468105,
+              17.980685
+            ],
+            [
+              73.469092,
+              17.979971
+            ],
+            [
+              73.469337,
+              17.980443
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Shivaji Nagar (West)",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Poladpur Nagarpanchayat",
+        "parent_municipality_local": "Poladpur Nagarpanchayat",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0186,
+        "perimeter_km": 0.68,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900281",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Poladpur Nagarpanchayat",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.468045,
+              17.98071
+            ],
+            [
+              73.468191,
+              17.981658
+            ],
+            [
+              73.468221,
+              17.98197
+            ],
+            [
+              73.467974,
+              17.982039
+            ],
+            [
+              73.46773,
+              17.982011
+            ],
+            [
+              73.467545,
+              17.981988
+            ],
+            [
+              73.467527,
+              17.982059
+            ],
+            [
+              73.467496,
+              17.982306
+            ],
+            [
+              73.467453,
+              17.982561
+            ],
+            [
+              73.467416,
+              17.982679
+            ],
+            [
+              73.467382,
+              17.982756
+            ],
+            [
+              73.467335,
+              17.982847
+            ],
+            [
+              73.46731,
+              17.982921
+            ],
+            [
+              73.467271,
+              17.982996
+            ],
+            [
+              73.467233,
+              17.983036
+            ],
+            [
+              73.467083,
+              17.982867
+            ],
+            [
+              73.467039,
+              17.982802
+            ],
+            [
+              73.467014,
+              17.982758
+            ],
+            [
+              73.466996,
+              17.982738
+            ],
+            [
+              73.466964,
+              17.98272
+            ],
+            [
+              73.466842,
+              17.982563
+            ],
+            [
+              73.466575,
+              17.982229
+            ],
+            [
+              73.466721,
+              17.982063
+            ],
+            [
+              73.466942,
+              17.981799
+            ],
+            [
+              73.467267,
+              17.981495
+            ],
+            [
+              73.467467,
+              17.981296
+            ],
+            [
+              73.467664,
+              17.981009
+            ],
+            [
+              73.468045,
+              17.98071
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Sayadri Nagar",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Poladpur Nagarpanchayat",
+        "parent_municipality_local": "Poladpur Nagarpanchayat",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1031,
+        "perimeter_km": 1.2351,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900281",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Poladpur Nagarpanchayat",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.467133,
+              17.981573
+            ],
+            [
+              73.46667,
+              17.982042
+            ],
+            [
+              73.464986,
+              17.982447
+            ],
+            [
+              73.464361,
+              17.981026
+            ],
+            [
+              73.464451,
+              17.980242
+            ],
+            [
+              73.464785,
+              17.979528
+            ],
+            [
+              73.465507,
+              17.978882
+            ],
+            [
+              73.466162,
+              17.978749
+            ],
+            [
+              73.466409,
+              17.978607
+            ],
+            [
+              73.466527,
+              17.978453
+            ],
+            [
+              73.466772,
+              17.978542
+            ],
+            [
+              73.466996,
+              17.978896
+            ],
+            [
+              73.467102,
+              17.979202
+            ],
+            [
+              73.466983,
+              17.979541
+            ],
+            [
+              73.467188,
+              17.979815
+            ],
+            [
+              73.467417,
+              17.980058
+            ],
+            [
+              73.467602,
+              17.980956
+            ],
+            [
+              73.467133,
+              17.981573
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "Gadital",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Poladpur Nagarpanchayat",
+        "parent_municipality_local": "Poladpur Nagarpanchayat",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1607,
+        "perimeter_km": 1.659,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900281",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Poladpur Nagarpanchayat",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.4666,
+              17.978309
+            ],
+            [
+              73.466875,
+              17.97766
+            ],
+            [
+              73.4673,
+              17.977109
+            ],
+            [
+              73.467895,
+              17.976973
+            ],
+            [
+              73.468942,
+              17.97645
+            ],
+            [
+              73.469834,
+              17.976216
+            ],
+            [
+              73.469853,
+              17.976207
+            ],
+            [
+              73.470606,
+              17.976199
+            ],
+            [
+              73.470926,
+              17.976505
+            ],
+            [
+              73.471311,
+              17.977417
+            ],
+            [
+              73.471258,
+              17.978759
+            ],
+            [
+              73.470554,
+              17.978862
+            ],
+            [
+              73.470285,
+              17.979505
+            ],
+            [
+              73.469436,
+              17.980227
+            ],
+            [
+              73.469209,
+              17.979829
+            ],
+            [
+              73.468789,
+              17.980007
+            ],
+            [
+              73.468088,
+              17.980572
+            ],
+            [
+              73.467698,
+              17.980776
+            ],
+            [
+              73.4676,
+              17.980071
+            ],
+            [
+              73.467156,
+              17.979529
+            ],
+            [
+              73.467229,
+              17.979142
+            ],
+            [
+              73.467028,
+              17.978689
+            ],
+            [
+              73.466868,
+              17.978519
+            ],
+            [
+              73.4666,
+              17.978309
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

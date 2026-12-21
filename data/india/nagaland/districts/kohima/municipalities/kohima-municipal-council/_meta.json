@@ -1,0 +1,51 @@
+{
+  "name": "Kohima Municipal Council",
+  "name_local": "Kohima Municipal Council",
+  "type": "municipal_corporation",
+  "parent": {
+    "district": "Kohima",
+    "state": "Nagaland",
+    "country": "India"
+  },
+  "location": {
+    "lat": 25.66527,
+    "lng": 94.10345
+  },
+  "units": {
+    "wards": 19
+  },
+  "sources": [
+    {
+      "title": "Esri India Living Atlas — Kohima_Ward_Boundary",
+      "type": "official_gis_archive",
+      "url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+      "accessed": "2026-12-22",
+      "department": "Kohima Municipal Council / Esri India Living Atlas"
+    }
+  ],
+  "data_files": {
+    "wards": {
+      "geojson": "wards/wards.geojson",
+      "kml": "wards/wards.kml",
+      "topojson": "wards/wards.topojson"
+    }
+  },
+  "contributors": [
+    "@mahanvyakti",
+    "BhugolForge"
+  ],
+  "created": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "quality_metrics": {
+    "wards": {
+      "ward_count": 19,
+      "area_sq_km": 11.027,
+      "overlap_ratio_pct": 0.0133,
+      "invalid_geometries": 0,
+      "ward_system": "electoral",
+      "data_year": 2021
+    }
+  },
+  "notes": "Official geographic ward & municipal boundary data for Kohima Municipal Council, topology-validated for OS-Bhugol.",
+  "known_issues": []
+}

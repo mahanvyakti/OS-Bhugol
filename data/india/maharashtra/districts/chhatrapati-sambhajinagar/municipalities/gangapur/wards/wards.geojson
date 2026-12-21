@@ -1,0 +1,938 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gangapur Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Shikshak Colony",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Gangapur",
+        "parent_municipality_local": "Gangapur",
+        "district": "Chhatrapati Sambhajinagar",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 2.4254,
+        "perimeter_km": 7.3154,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802769",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Gangapur",
+        "district_mr": "छत्रपती संभाजीनगर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.00069,
+              19.717057
+            ],
+            [
+              75.001244,
+              19.71432
+            ],
+            [
+              74.99871,
+              19.709291
+            ],
+            [
+              74.997323,
+              19.706724
+            ],
+            [
+              75.00264,
+              19.703618
+            ],
+            [
+              75.004529,
+              19.707057
+            ],
+            [
+              75.007685,
+              19.706238
+            ],
+            [
+              75.008166,
+              19.703114
+            ],
+            [
+              75.009855,
+              19.702507
+            ],
+            [
+              75.014088,
+              19.702154
+            ],
+            [
+              75.013318,
+              19.705453
+            ],
+            [
+              75.013439,
+              19.707226
+            ],
+            [
+              75.014243,
+              19.709977
+            ],
+            [
+              75.015296,
+              19.713109
+            ],
+            [
+              75.0181,
+              19.717409
+            ],
+            [
+              75.015291,
+              19.71805
+            ],
+            [
+              75.005679,
+              19.718069
+            ],
+            [
+              75.003195,
+              19.717868
+            ],
+            [
+              75.00069,
+              19.717057
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Pragati Colony",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Gangapur",
+        "parent_municipality_local": "Gangapur",
+        "district": "Chhatrapati Sambhajinagar",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.9256,
+        "perimeter_km": 6.6597,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802769",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Gangapur",
+        "district_mr": "छत्रपती संभाजीनगर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.010025,
+              19.702356
+            ],
+            [
+              75.010186,
+              19.698633
+            ],
+            [
+              75.01028,
+              19.697231
+            ],
+            [
+              75.0136,
+              19.696662
+            ],
+            [
+              75.014849,
+              19.695536
+            ],
+            [
+              75.017174,
+              19.696219
+            ],
+            [
+              75.021658,
+              19.701842
+            ],
+            [
+              75.025934,
+              19.702951
+            ],
+            [
+              75.026,
+              19.703935
+            ],
+            [
+              75.023064,
+              19.709495
+            ],
+            [
+              75.020814,
+              19.711378
+            ],
+            [
+              75.018072,
+              19.717255
+            ],
+            [
+              75.015488,
+              19.713046
+            ],
+            [
+              75.014562,
+              19.709971
+            ],
+            [
+              75.013706,
+              19.707035
+            ],
+            [
+              75.013519,
+              19.705259
+            ],
+            [
+              75.014209,
+              19.702021
+            ],
+            [
+              75.010025,
+              19.702356
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Nutan Colony",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Gangapur",
+        "parent_municipality_local": "Gangapur",
+        "district": "Chhatrapati Sambhajinagar",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.6444,
+        "perimeter_km": 3.4213,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802769",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Gangapur",
+        "district_mr": "छत्रपती संभाजीनगर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.000776,
+              19.700035
+            ],
+            [
+              75.008021,
+              19.69769
+            ],
+            [
+              75.010289,
+              19.69698
+            ],
+            [
+              75.010163,
+              19.69845
+            ],
+            [
+              75.010005,
+              19.702447
+            ],
+            [
+              75.008125,
+              19.703097
+            ],
+            [
+              75.007648,
+              19.706202
+            ],
+            [
+              75.004553,
+              19.707013
+            ],
+            [
+              75.002625,
+              19.703591
+            ],
+            [
+              75.000776,
+              19.700035
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Mayur Park",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Gangapur",
+        "parent_municipality_local": "Gangapur",
+        "district": "Chhatrapati Sambhajinagar",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.6815,
+        "perimeter_km": 5.9479,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802769",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Gangapur",
+        "district_mr": "छत्रपती संभाजीनगर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.989442,
+              19.712657
+            ],
+            [
+              74.98802,
+              19.708891
+            ],
+            [
+              74.989301,
+              19.703069
+            ],
+            [
+              74.990767,
+              19.702739
+            ],
+            [
+              74.996048,
+              19.701705
+            ],
+            [
+              75.000734,
+              19.700061
+            ],
+            [
+              75.002536,
+              19.703631
+            ],
+            [
+              74.997248,
+              19.706716
+            ],
+            [
+              74.9973,
+              19.706786
+            ],
+            [
+              75.001171,
+              19.714323
+            ],
+            [
+              75.000628,
+              19.717024
+            ],
+            [
+              74.989442,
+              19.712657
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Datta Nagar",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Gangapur",
+        "parent_municipality_local": "Gangapur",
+        "district": "Chhatrapati Sambhajinagar",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.3101,
+        "perimeter_km": 6.4581,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802769",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Gangapur",
+        "district_mr": "छत्रपती संभाजीनगर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.989398,
+              19.702895
+            ],
+            [
+              74.99051,
+              19.697395
+            ],
+            [
+              74.991906,
+              19.694932
+            ],
+            [
+              74.993068,
+              19.693063
+            ],
+            [
+              74.994582,
+              19.693207
+            ],
+            [
+              74.9945,
+              19.694657
+            ],
+            [
+              74.99829,
+              19.695321
+            ],
+            [
+              74.998758,
+              19.692792
+            ],
+            [
+              75.002186,
+              19.693644
+            ],
+            [
+              75.002444,
+              19.695487
+            ],
+            [
+              75.008514,
+              19.695103
+            ],
+            [
+              75.01093,
+              19.693711
+            ],
+            [
+              75.011137,
+              19.693271
+            ],
+            [
+              75.010436,
+              19.696878
+            ],
+            [
+              74.996073,
+              19.701632
+            ],
+            [
+              74.989398,
+              19.702895
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Ahilyadevi Nagar",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Gangapur",
+        "parent_municipality_local": "Gangapur",
+        "district": "Chhatrapati Sambhajinagar",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.3847,
+        "perimeter_km": 5.6083,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802769",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Gangapur",
+        "district_mr": "छत्रपती संभाजीनगर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.994927,
+              19.689588
+            ],
+            [
+              74.998938,
+              19.685955
+            ],
+            [
+              75.000468,
+              19.685511
+            ],
+            [
+              75.004829,
+              19.684286
+            ],
+            [
+              75.006055,
+              19.685734
+            ],
+            [
+              75.007988,
+              19.68827
+            ],
+            [
+              75.009295,
+              19.690531
+            ],
+            [
+              75.007479,
+              19.692046
+            ],
+            [
+              75.010991,
+              19.693323
+            ],
+            [
+              75.010392,
+              19.693922
+            ],
+            [
+              75.009622,
+              19.694383
+            ],
+            [
+              75.008403,
+              19.695008
+            ],
+            [
+              75.002589,
+              19.695335
+            ],
+            [
+              75.002338,
+              19.69364
+            ],
+            [
+              74.99876,
+              19.692839
+            ],
+            [
+              74.998234,
+              19.695176
+            ],
+            [
+              74.994651,
+              19.694555
+            ],
+            [
+              74.994582,
+              19.693207
+            ],
+            [
+              74.993067,
+              19.692968
+            ],
+            [
+              74.994927,
+              19.689588
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Marwadi Galli",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Gangapur",
+        "parent_municipality_local": "Gangapur",
+        "district": "Chhatrapati Sambhajinagar",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.1534,
+        "perimeter_km": 5.6164,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802769",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Gangapur",
+        "district_mr": "छत्रपती संभाजीनगर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.010478,
+              19.697151
+            ],
+            [
+              75.010439,
+              19.696934
+            ],
+            [
+              75.011166,
+              19.693419
+            ],
+            [
+              75.011401,
+              19.693025
+            ],
+            [
+              75.014442,
+              19.693583
+            ],
+            [
+              75.015282,
+              19.694084
+            ],
+            [
+              75.016137,
+              19.692191
+            ],
+            [
+              75.017774,
+              19.690284
+            ],
+            [
+              75.01889,
+              19.689376
+            ],
+            [
+              75.019455,
+              19.688768
+            ],
+            [
+              75.020889,
+              19.687987
+            ],
+            [
+              75.021246,
+              19.688188
+            ],
+            [
+              75.023119,
+              19.692721
+            ],
+            [
+              75.024789,
+              19.696678
+            ],
+            [
+              75.025904,
+              19.699446
+            ],
+            [
+              75.026074,
+              19.702954
+            ],
+            [
+              75.025363,
+              19.702744
+            ],
+            [
+              75.024023,
+              19.702402
+            ],
+            [
+              75.022927,
+              19.702147
+            ],
+            [
+              75.021705,
+              19.70183
+            ],
+            [
+              75.021236,
+              19.701245
+            ],
+            [
+              75.020167,
+              19.699875
+            ],
+            [
+              75.019723,
+              19.699389
+            ],
+            [
+              75.019298,
+              19.698841
+            ],
+            [
+              75.018931,
+              19.698357
+            ],
+            [
+              75.018308,
+              19.697567
+            ],
+            [
+              75.017872,
+              19.697024
+            ],
+            [
+              75.01762,
+              19.696668
+            ],
+            [
+              75.017215,
+              19.696214
+            ],
+            [
+              75.016432,
+              19.695965
+            ],
+            [
+              75.015429,
+              19.695676
+            ],
+            [
+              75.014847,
+              19.695494
+            ],
+            [
+              75.014046,
+              19.696202
+            ],
+            [
+              75.013554,
+              19.696633
+            ],
+            [
+              75.010478,
+              19.697151
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Ganpati Galli",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Gangapur",
+        "parent_municipality_local": "Gangapur",
+        "district": "Chhatrapati Sambhajinagar",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.15,
+        "perimeter_km": 4.7555,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802769",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Gangapur",
+        "district_mr": "छत्रपती संभाजीनगर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.011163,
+              19.682306
+            ],
+            [
+              75.011443,
+              19.682363
+            ],
+            [
+              75.014995,
+              19.684507
+            ],
+            [
+              75.019021,
+              19.686839
+            ],
+            [
+              75.020757,
+              19.687956
+            ],
+            [
+              75.019852,
+              19.688485
+            ],
+            [
+              75.019319,
+              19.688778
+            ],
+            [
+              75.019018,
+              19.689132
+            ],
+            [
+              75.018694,
+              19.689466
+            ],
+            [
+              75.018077,
+              19.689908
+            ],
+            [
+              75.017705,
+              19.690223
+            ],
+            [
+              75.01727,
+              19.690772
+            ],
+            [
+              75.016858,
+              19.691243
+            ],
+            [
+              75.016413,
+              19.691804
+            ],
+            [
+              75.015889,
+              19.692456
+            ],
+            [
+              75.015282,
+              19.69398
+            ],
+            [
+              75.014543,
+              19.693582
+            ],
+            [
+              75.01354,
+              19.693372
+            ],
+            [
+              75.012847,
+              19.693253
+            ],
+            [
+              75.011848,
+              19.693044
+            ],
+            [
+              75.011423,
+              19.69299
+            ],
+            [
+              75.011355,
+              19.693167
+            ],
+            [
+              75.011112,
+              19.693287
+            ],
+            [
+              75.010413,
+              19.693054
+            ],
+            [
+              75.009571,
+              19.692719
+            ],
+            [
+              75.008314,
+              19.692311
+            ],
+            [
+              75.008018,
+              19.692177
+            ],
+            [
+              75.007643,
+              19.69197
+            ],
+            [
+              75.009407,
+              19.690441
+            ],
+            [
+              75.008734,
+              19.689188
+            ],
+            [
+              75.007037,
+              19.686675
+            ],
+            [
+              75.004787,
+              19.684152
+            ],
+            [
+              75.011163,
+              19.682306
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,2429 @@
+{
+  "type": "FeatureCollection",
+  "name": "Ghansawangi Nagar Panchayat Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Tanda",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ghansawangi Nagar Panchayat",
+        "parent_municipality_local": "Ghansawangi Nagar Panchayat",
+        "district": "Jalna",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 11.1858,
+        "perimeter_km": 16.4744,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900336",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Ghansawangi Nagar Panchayat",
+        "district_mr": "जालना",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.965849,
+              19.530114
+            ],
+            [
+              75.976372,
+              19.526598
+            ],
+            [
+              75.981226,
+              19.525254
+            ],
+            [
+              75.985559,
+              19.521412
+            ],
+            [
+              75.987951,
+              19.522093
+            ],
+            [
+              75.987043,
+              19.522143
+            ],
+            [
+              75.986676,
+              19.523248
+            ],
+            [
+              75.986421,
+              19.523672
+            ],
+            [
+              75.985721,
+              19.524624
+            ],
+            [
+              75.986069,
+              19.525519
+            ],
+            [
+              75.986098,
+              19.527374
+            ],
+            [
+              75.986922,
+              19.527359
+            ],
+            [
+              75.987257,
+              19.527171
+            ],
+            [
+              75.988055,
+              19.527088
+            ],
+            [
+              75.988463,
+              19.524999
+            ],
+            [
+              75.989005,
+              19.524827
+            ],
+            [
+              75.989362,
+              19.524914
+            ],
+            [
+              75.989473,
+              19.524385
+            ],
+            [
+              75.990305,
+              19.524048
+            ],
+            [
+              75.990612,
+              19.524754
+            ],
+            [
+              75.990577,
+              19.525425
+            ],
+            [
+              75.99098,
+              19.525906
+            ],
+            [
+              75.991109,
+              19.526695
+            ],
+            [
+              75.99102,
+              19.530662
+            ],
+            [
+              75.991719,
+              19.534007
+            ],
+            [
+              75.992337,
+              19.534906
+            ],
+            [
+              75.992591,
+              19.536147
+            ],
+            [
+              75.992413,
+              19.540664
+            ],
+            [
+              75.992787,
+              19.545606
+            ],
+            [
+              75.992023,
+              19.548455
+            ],
+            [
+              75.99123,
+              19.551705
+            ],
+            [
+              75.989204,
+              19.558813
+            ],
+            [
+              75.989122,
+              19.562895
+            ],
+            [
+              75.989579,
+              19.562666
+            ],
+            [
+              75.990335,
+              19.5627
+            ],
+            [
+              75.990413,
+              19.563137
+            ],
+            [
+              75.991579,
+              19.562997
+            ],
+            [
+              75.991639,
+              19.564851
+            ],
+            [
+              75.991941,
+              19.566811
+            ],
+            [
+              75.992301,
+              19.570627
+            ],
+            [
+              75.987605,
+              19.570659
+            ],
+            [
+              75.982476,
+              19.571077
+            ],
+            [
+              75.973607,
+              19.570916
+            ],
+            [
+              75.97354,
+              19.570412
+            ],
+            [
+              75.972412,
+              19.570123
+            ],
+            [
+              75.972221,
+              19.569973
+            ],
+            [
+              75.971915,
+              19.569869
+            ],
+            [
+              75.972066,
+              19.568858
+            ],
+            [
+              75.972257,
+              19.567854
+            ],
+            [
+              75.972406,
+              19.567849
+            ],
+            [
+              75.972336,
+              19.566912
+            ],
+            [
+              75.972671,
+              19.566866
+            ],
+            [
+              75.973932,
+              19.561646
+            ],
+            [
+              75.972388,
+              19.561553
+            ],
+            [
+              75.971189,
+              19.555518
+            ],
+            [
+              75.969572,
+              19.548732
+            ],
+            [
+              75.969235,
+              19.540133
+            ],
+            [
+              75.967649,
+              19.536532
+            ],
+            [
+              75.966143,
+              19.532744
+            ],
+            [
+              75.965849,
+              19.530114
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Deshmukh Galli",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ghansawangi Nagar Panchayat",
+        "parent_municipality_local": "Ghansawangi Nagar Panchayat",
+        "district": "Jalna",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 2.0567,
+        "perimeter_km": 6.3713,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900336",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Ghansawangi Nagar Panchayat",
+        "district_mr": "जालना",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.994131,
+              19.523047
+            ],
+            [
+              76.000516,
+              19.522208
+            ],
+            [
+              76.001791,
+              19.524369
+            ],
+            [
+              76.004429,
+              19.525972
+            ],
+            [
+              76.007276,
+              19.527339
+            ],
+            [
+              76.009072,
+              19.530028
+            ],
+            [
+              76.009884,
+              19.532849
+            ],
+            [
+              76.007198,
+              19.532889
+            ],
+            [
+              76.003152,
+              19.533029
+            ],
+            [
+              75.999075,
+              19.533653
+            ],
+            [
+              75.999095,
+              19.534531
+            ],
+            [
+              75.993407,
+              19.535457
+            ],
+            [
+              75.992532,
+              19.535885
+            ],
+            [
+              75.99247,
+              19.53478
+            ],
+            [
+              75.991811,
+              19.533769
+            ],
+            [
+              75.991299,
+              19.531508
+            ],
+            [
+              75.991137,
+              19.53073
+            ],
+            [
+              75.991078,
+              19.528706
+            ],
+            [
+              75.991183,
+              19.526662
+            ],
+            [
+              75.991033,
+              19.525834
+            ],
+            [
+              75.990699,
+              19.525378
+            ],
+            [
+              75.990663,
+              19.524707
+            ],
+            [
+              75.990308,
+              19.523958
+            ],
+            [
+              75.99016,
+              19.523862
+            ],
+            [
+              75.990047,
+              19.523903
+            ],
+            [
+              75.989886,
+              19.523788
+            ],
+            [
+              75.989753,
+              19.523402
+            ],
+            [
+              75.990013,
+              19.523344
+            ],
+            [
+              75.989899,
+              19.52218
+            ],
+            [
+              75.990376,
+              19.522151
+            ],
+            [
+              75.991078,
+              19.522086
+            ],
+            [
+              75.991574,
+              19.522021
+            ],
+            [
+              75.992395,
+              19.521652
+            ],
+            [
+              75.994131,
+              19.523047
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Sathe Nagar",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ghansawangi Nagar Panchayat",
+        "parent_municipality_local": "Ghansawangi Nagar Panchayat",
+        "district": "Jalna",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0136,
+        "perimeter_km": 0.6454,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900336",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Ghansawangi Nagar Panchayat",
+        "district_mr": "जालना",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.988492,
+              19.52493
+            ],
+            [
+              75.988429,
+              19.524645
+            ],
+            [
+              75.988575,
+              19.524611
+            ],
+            [
+              75.988597,
+              19.524287
+            ],
+            [
+              75.989105,
+              19.52423
+            ],
+            [
+              75.989041,
+              19.523862
+            ],
+            [
+              75.988949,
+              19.523599
+            ],
+            [
+              75.989729,
+              19.523411
+            ],
+            [
+              75.989873,
+              19.523817
+            ],
+            [
+              75.990039,
+              19.52392
+            ],
+            [
+              75.990159,
+              19.523872
+            ],
+            [
+              75.990297,
+              19.523998
+            ],
+            [
+              75.990228,
+              19.524068
+            ],
+            [
+              75.98973,
+              19.524203
+            ],
+            [
+              75.989412,
+              19.524312
+            ],
+            [
+              75.989371,
+              19.524632
+            ],
+            [
+              75.989316,
+              19.524827
+            ],
+            [
+              75.988986,
+              19.524758
+            ],
+            [
+              75.988492,
+              19.52493
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Sathe Nagar Maroti Mandir",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ghansawangi Nagar Panchayat",
+        "parent_municipality_local": "Ghansawangi Nagar Panchayat",
+        "district": "Jalna",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0106,
+        "perimeter_km": 0.5792,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900336",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Ghansawangi Nagar Panchayat",
+        "district_mr": "जालना",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.988263,
+              19.524628
+            ],
+            [
+              75.988234,
+              19.524261
+            ],
+            [
+              75.987964,
+              19.524211
+            ],
+            [
+              75.987629,
+              19.524109
+            ],
+            [
+              75.98748,
+              19.524105
+            ],
+            [
+              75.987373,
+              19.523995
+            ],
+            [
+              75.987481,
+              19.523914
+            ],
+            [
+              75.987497,
+              19.523833
+            ],
+            [
+              75.988407,
+              19.523707
+            ],
+            [
+              75.988931,
+              19.523592
+            ],
+            [
+              75.98895,
+              19.523683
+            ],
+            [
+              75.988994,
+              19.523792
+            ],
+            [
+              75.989028,
+              19.523871
+            ],
+            [
+              75.989078,
+              19.524211
+            ],
+            [
+              75.988561,
+              19.524263
+            ],
+            [
+              75.988547,
+              19.524595
+            ],
+            [
+              75.988398,
+              19.524613
+            ],
+            [
+              75.988429,
+              19.524806
+            ],
+            [
+              75.988465,
+              19.524953
+            ],
+            [
+              75.9884,
+              19.524973
+            ],
+            [
+              75.988263,
+              19.524628
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Zopad Patti",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ghansawangi Nagar Panchayat",
+        "parent_municipality_local": "Ghansawangi Nagar Panchayat",
+        "district": "Jalna",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0793,
+        "perimeter_km": 1.1629,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900336",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Ghansawangi Nagar Panchayat",
+        "district_mr": "जालना",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.986033,
+              19.524236
+            ],
+            [
+              75.986193,
+              19.523999
+            ],
+            [
+              75.986263,
+              19.523871
+            ],
+            [
+              75.986397,
+              19.523738
+            ],
+            [
+              75.986917,
+              19.523768
+            ],
+            [
+              75.987476,
+              19.523791
+            ],
+            [
+              75.987471,
+              19.523885
+            ],
+            [
+              75.987337,
+              19.524002
+            ],
+            [
+              75.987379,
+              19.524059
+            ],
+            [
+              75.987467,
+              19.524122
+            ],
+            [
+              75.987613,
+              19.524124
+            ],
+            [
+              75.98769,
+              19.524155
+            ],
+            [
+              75.988053,
+              19.524254
+            ],
+            [
+              75.988202,
+              19.524273
+            ],
+            [
+              75.988238,
+              19.524611
+            ],
+            [
+              75.988266,
+              19.524766
+            ],
+            [
+              75.98839,
+              19.525044
+            ],
+            [
+              75.988296,
+              19.525485
+            ],
+            [
+              75.987977,
+              19.526966
+            ],
+            [
+              75.987325,
+              19.527019
+            ],
+            [
+              75.986864,
+              19.527249
+            ],
+            [
+              75.986146,
+              19.527264
+            ],
+            [
+              75.986127,
+              19.52551
+            ],
+            [
+              75.985776,
+              19.524651
+            ],
+            [
+              75.986033,
+              19.524236
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Ward 6",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ghansawangi Nagar Panchayat",
+        "parent_municipality_local": "Ghansawangi Nagar Panchayat",
+        "district": "Jalna",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0174,
+        "perimeter_km": 0.5737,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900336",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Ghansawangi Nagar Panchayat",
+        "district_mr": "जालना",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.987086,
+              19.522154
+            ],
+            [
+              75.987585,
+              19.522182
+            ],
+            [
+              75.987954,
+              19.522135
+            ],
+            [
+              75.988246,
+              19.522148
+            ],
+            [
+              75.988429,
+              19.522199
+            ],
+            [
+              75.988461,
+              19.522668
+            ],
+            [
+              75.988438,
+              19.522724
+            ],
+            [
+              75.988461,
+              19.522965
+            ],
+            [
+              75.98821,
+              19.523029
+            ],
+            [
+              75.988141,
+              19.523162
+            ],
+            [
+              75.98799,
+              19.523196
+            ],
+            [
+              75.987854,
+              19.523127
+            ],
+            [
+              75.987254,
+              19.523139
+            ],
+            [
+              75.98701,
+              19.523134
+            ],
+            [
+              75.986969,
+              19.523318
+            ],
+            [
+              75.986715,
+              19.523309
+            ],
+            [
+              75.987086,
+              19.522154
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Deshmukh Galli/ Vanjar Galli",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ghansawangi Nagar Panchayat",
+        "parent_municipality_local": "Ghansawangi Nagar Panchayat",
+        "district": "Jalna",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0163,
+        "perimeter_km": 0.7818,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900336",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Ghansawangi Nagar Panchayat",
+        "district_mr": "जालना",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.988735,
+              19.522257
+            ],
+            [
+              75.988628,
+              19.523652
+            ],
+            [
+              75.987576,
+              19.523817
+            ],
+            [
+              75.987476,
+              19.523774
+            ],
+            [
+              75.986445,
+              19.523738
+            ],
+            [
+              75.986668,
+              19.523343
+            ],
+            [
+              75.986687,
+              19.523316
+            ],
+            [
+              75.986849,
+              19.523343
+            ],
+            [
+              75.987008,
+              19.523334
+            ],
+            [
+              75.987037,
+              19.523142
+            ],
+            [
+              75.987218,
+              19.523158
+            ],
+            [
+              75.987323,
+              19.523142
+            ],
+            [
+              75.987841,
+              19.523152
+            ],
+            [
+              75.987994,
+              19.523198
+            ],
+            [
+              75.98819,
+              19.523176
+            ],
+            [
+              75.988191,
+              19.523103
+            ],
+            [
+              75.988222,
+              19.523056
+            ],
+            [
+              75.988265,
+              19.523014
+            ],
+            [
+              75.988482,
+              19.522991
+            ],
+            [
+              75.988472,
+              19.52288
+            ],
+            [
+              75.988466,
+              19.522697
+            ],
+            [
+              75.988487,
+              19.522673
+            ],
+            [
+              75.98845,
+              19.522188
+            ],
+            [
+              75.988735,
+              19.522257
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Kasar Galli",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ghansawangi Nagar Panchayat",
+        "parent_municipality_local": "Ghansawangi Nagar Panchayat",
+        "district": "Jalna",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0181,
+        "perimeter_km": 0.5444,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900336",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Ghansawangi Nagar Panchayat",
+        "district_mr": "जालना",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.989964,
+              19.523333
+            ],
+            [
+              75.988648,
+              19.52364
+            ],
+            [
+              75.988759,
+              19.522242
+            ],
+            [
+              75.989887,
+              19.522176
+            ],
+            [
+              75.989964,
+              19.523333
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Shivaji Nagar",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ghansawangi Nagar Panchayat",
+        "parent_municipality_local": "Ghansawangi Nagar Panchayat",
+        "district": "Jalna",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0174,
+        "perimeter_km": 0.595,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900336",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Ghansawangi Nagar Panchayat",
+        "district_mr": "जालना",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.988768,
+              19.521147
+            ],
+            [
+              75.988815,
+              19.520999
+            ],
+            [
+              75.988848,
+              19.520699
+            ],
+            [
+              75.989968,
+              19.520561
+            ],
+            [
+              75.990073,
+              19.52062
+            ],
+            [
+              75.990096,
+              19.520975
+            ],
+            [
+              75.98973,
+              19.521039
+            ],
+            [
+              75.989697,
+              19.521308
+            ],
+            [
+              75.989616,
+              19.521406
+            ],
+            [
+              75.989654,
+              19.521794
+            ],
+            [
+              75.989597,
+              19.52183
+            ],
+            [
+              75.989602,
+              19.522165
+            ],
+            [
+              75.988774,
+              19.5222
+            ],
+            [
+              75.988768,
+              19.521147
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Ambedkar Nagar",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ghansawangi Nagar Panchayat",
+        "parent_municipality_local": "Ghansawangi Nagar Panchayat",
+        "district": "Jalna",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0128,
+        "perimeter_km": 0.4596,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900336",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Ghansawangi Nagar Panchayat",
+        "district_mr": "जालना",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.989621,
+              19.521844
+            ],
+            [
+              75.989678,
+              19.521808
+            ],
+            [
+              75.98964,
+              19.521419
+            ],
+            [
+              75.989721,
+              19.52133
+            ],
+            [
+              75.98973,
+              19.521048
+            ],
+            [
+              75.99003,
+              19.521002
+            ],
+            [
+              75.990106,
+              19.521015
+            ],
+            [
+              75.990316,
+              19.521037
+            ],
+            [
+              75.99034,
+              19.521114
+            ],
+            [
+              75.990497,
+              19.521203
+            ],
+            [
+              75.990597,
+              19.521311
+            ],
+            [
+              75.990673,
+              19.521544
+            ],
+            [
+              75.990875,
+              19.522088
+            ],
+            [
+              75.989626,
+              19.522174
+            ],
+            [
+              75.989621,
+              19.521844
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Dhangar Galli",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ghansawangi Nagar Panchayat",
+        "parent_municipality_local": "Ghansawangi Nagar Panchayat",
+        "district": "Jalna",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0146,
+        "perimeter_km": 0.5531,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900336",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Ghansawangi Nagar Panchayat",
+        "district_mr": "जालना",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.990378,
+              19.520593
+            ],
+            [
+              75.990758,
+              19.520524
+            ],
+            [
+              75.99101,
+              19.520387
+            ],
+            [
+              75.991167,
+              19.520591
+            ],
+            [
+              75.991261,
+              19.520819
+            ],
+            [
+              75.991284,
+              19.521046
+            ],
+            [
+              75.991343,
+              19.521571
+            ],
+            [
+              75.991494,
+              19.521995
+            ],
+            [
+              75.990909,
+              19.522085
+            ],
+            [
+              75.990845,
+              19.521908
+            ],
+            [
+              75.990673,
+              19.52148
+            ],
+            [
+              75.990604,
+              19.521306
+            ],
+            [
+              75.9905,
+              19.52118
+            ],
+            [
+              75.99046,
+              19.521175
+            ],
+            [
+              75.990375,
+              19.521122
+            ],
+            [
+              75.990305,
+              19.521018
+            ],
+            [
+              75.990126,
+              19.521016
+            ],
+            [
+              75.990094,
+              19.520616
+            ],
+            [
+              75.990378,
+              19.520593
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Bajaj Nagar",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ghansawangi Nagar Panchayat",
+        "parent_municipality_local": "Ghansawangi Nagar Panchayat",
+        "district": "Jalna",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 2.7818,
+        "perimeter_km": 9.9389,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900336",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Ghansawangi Nagar Panchayat",
+        "district_mr": "जालना",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.991535,
+              19.522011
+            ],
+            [
+              75.991347,
+              19.521533
+            ],
+            [
+              75.991272,
+              19.520798
+            ],
+            [
+              75.99117,
+              19.520561
+            ],
+            [
+              75.990999,
+              19.520359
+            ],
+            [
+              75.990736,
+              19.520517
+            ],
+            [
+              75.990381,
+              19.520583
+            ],
+            [
+              75.990141,
+              19.519971
+            ],
+            [
+              75.989975,
+              19.519926
+            ],
+            [
+              75.989824,
+              19.519593
+            ],
+            [
+              75.989724,
+              19.51942
+            ],
+            [
+              75.989667,
+              19.519071
+            ],
+            [
+              75.989779,
+              19.518299
+            ],
+            [
+              75.989876,
+              19.517681
+            ],
+            [
+              75.989879,
+              19.517502
+            ],
+            [
+              75.989836,
+              19.517349
+            ],
+            [
+              75.990137,
+              19.51709
+            ],
+            [
+              75.990488,
+              19.516825
+            ],
+            [
+              75.991491,
+              19.516535
+            ],
+            [
+              75.992391,
+              19.516471
+            ],
+            [
+              75.993559,
+              19.516337
+            ],
+            [
+              75.996979,
+              19.516167
+            ],
+            [
+              75.999354,
+              19.516012
+            ],
+            [
+              76.00006,
+              19.515783
+            ],
+            [
+              76.001776,
+              19.514961
+            ],
+            [
+              76.003602,
+              19.513794
+            ],
+            [
+              76.005796,
+              19.512413
+            ],
+            [
+              76.006793,
+              19.511561
+            ],
+            [
+              76.007172,
+              19.511013
+            ],
+            [
+              76.007641,
+              19.509581
+            ],
+            [
+              76.008387,
+              19.507252
+            ],
+            [
+              76.011486,
+              19.498064
+            ],
+            [
+              76.011388,
+              19.500368
+            ],
+            [
+              76.01134,
+              19.502037
+            ],
+            [
+              76.011383,
+              19.502741
+            ],
+            [
+              76.011728,
+              19.504495
+            ],
+            [
+              76.013572,
+              19.511854
+            ],
+            [
+              76.014218,
+              19.516719
+            ],
+            [
+              76.011085,
+              19.517355
+            ],
+            [
+              76.009979,
+              19.517919
+            ],
+            [
+              76.010186,
+              19.518736
+            ],
+            [
+              76.009885,
+              19.519311
+            ],
+            [
+              76.010106,
+              19.521785
+            ],
+            [
+              76.010226,
+              19.52388
+            ],
+            [
+              76.010216,
+              19.526377
+            ],
+            [
+              76.009115,
+              19.526436
+            ],
+            [
+              76.00819,
+              19.526488
+            ],
+            [
+              76.004038,
+              19.525468
+            ],
+            [
+              76.001648,
+              19.524002
+            ],
+            [
+              76.000679,
+              19.52212
+            ],
+            [
+              75.999623,
+              19.522106
+            ],
+            [
+              75.996405,
+              19.522338
+            ],
+            [
+              75.994687,
+              19.522813
+            ],
+            [
+              75.993813,
+              19.522674
+            ],
+            [
+              75.993066,
+              19.521621
+            ],
+            [
+              75.992873,
+              19.521467
+            ],
+            [
+              75.992471,
+              19.521537
+            ],
+            [
+              75.991535,
+              19.522011
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Dhangar Galli/ Sonar Galli",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ghansawangi Nagar Panchayat",
+        "parent_municipality_local": "Ghansawangi Nagar Panchayat",
+        "district": "Jalna",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0602,
+        "perimeter_km": 1.2784,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900336",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Ghansawangi Nagar Panchayat",
+        "district_mr": "जालना",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.988083,
+              19.518832
+            ],
+            [
+              75.989818,
+              19.517412
+            ],
+            [
+              75.989834,
+              19.517614
+            ],
+            [
+              75.989632,
+              19.519064
+            ],
+            [
+              75.989742,
+              19.519522
+            ],
+            [
+              75.99,
+              19.519971
+            ],
+            [
+              75.990132,
+              19.520023
+            ],
+            [
+              75.990348,
+              19.520576
+            ],
+            [
+              75.989971,
+              19.520539
+            ],
+            [
+              75.988879,
+              19.520667
+            ],
+            [
+              75.988829,
+              19.52008
+            ],
+            [
+              75.988698,
+              19.520142
+            ],
+            [
+              75.988611,
+              19.520301
+            ],
+            [
+              75.988518,
+              19.52027
+            ],
+            [
+              75.988426,
+              19.520322
+            ],
+            [
+              75.987245,
+              19.520245
+            ],
+            [
+              75.986695,
+              19.520122
+            ],
+            [
+              75.988083,
+              19.518832
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Sonar Galli",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ghansawangi Nagar Panchayat",
+        "parent_municipality_local": "Ghansawangi Nagar Panchayat",
+        "district": "Jalna",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.008,
+        "perimeter_km": 0.7718,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900336",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Ghansawangi Nagar Panchayat",
+        "district_mr": "जालना",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.988304,
+              19.521868
+            ],
+            [
+              75.98831,
+              19.521326
+            ],
+            [
+              75.988361,
+              19.521164
+            ],
+            [
+              75.988416,
+              19.521124
+            ],
+            [
+              75.988485,
+              19.520709
+            ],
+            [
+              75.988573,
+              19.5205
+            ],
+            [
+              75.988641,
+              19.520285
+            ],
+            [
+              75.988686,
+              19.520199
+            ],
+            [
+              75.988814,
+              19.520125
+            ],
+            [
+              75.988818,
+              19.520687
+            ],
+            [
+              75.988767,
+              19.520944
+            ],
+            [
+              75.988804,
+              19.520158
+            ],
+            [
+              75.988748,
+              19.521125
+            ],
+            [
+              75.988705,
+              19.521545
+            ],
+            [
+              75.988731,
+              19.52198
+            ],
+            [
+              75.988726,
+              19.52216
+            ],
+            [
+              75.98827,
+              19.522147
+            ],
+            [
+              75.988291,
+              19.521489
+            ],
+            [
+              75.988304,
+              19.521868
+            ]
+          ],
+          [
+            [
+              75.9883,
+              19.522141
+            ],
+            [
+              75.988312,
+              19.522109
+            ],
+            [
+              75.988304,
+              19.521868
+            ],
+            [
+              75.9883,
+              19.522141
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Bajar Chowk",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ghansawangi Nagar Panchayat",
+        "parent_municipality_local": "Ghansawangi Nagar Panchayat",
+        "district": "Jalna",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0392,
+        "perimeter_km": 0.9807,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900336",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Ghansawangi Nagar Panchayat",
+        "district_mr": "जालना",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                75.987937,
+                19.520508
+              ],
+              [
+                75.987989,
+                19.520412
+              ],
+              [
+                75.988043,
+                19.520535
+              ],
+              [
+                75.988021,
+                19.520535
+              ],
+              [
+                75.987937,
+                19.520508
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                75.987937,
+                19.520508
+              ],
+              [
+                75.987843,
+                19.520681
+              ],
+              [
+                75.988059,
+                19.520572
+              ],
+              [
+                75.988301,
+                19.521124
+              ],
+              [
+                75.988141,
+                19.521048
+              ],
+              [
+                75.988239,
+                19.521986
+              ],
+              [
+                75.988182,
+                19.521869
+              ],
+              [
+                75.987094,
+                19.521827
+              ],
+              [
+                75.986407,
+                19.52166
+              ],
+              [
+                75.985286,
+                19.521317
+              ],
+              [
+                75.985932,
+                19.520678
+              ],
+              [
+                75.986674,
+                19.520162
+              ],
+              [
+                75.987233,
+                19.520284
+              ],
+              [
+                75.987937,
+                19.520508
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                75.987989,
+                19.520412
+              ],
+              [
+                75.987979,
+                19.52039
+              ],
+              [
+                75.98804,
+                19.520318
+              ],
+              [
+                75.987989,
+                19.520412
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                75.988043,
+                19.520535
+              ],
+              [
+                75.988131,
+                19.520536
+              ],
+              [
+                75.988059,
+                19.520572
+              ],
+              [
+                75.988043,
+                19.520535
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Madhav Nagar",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ghansawangi Nagar Panchayat",
+        "parent_municipality_local": "Ghansawangi Nagar Panchayat",
+        "district": "Jalna",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 3.415,
+        "perimeter_km": 8.4944,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900336",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Ghansawangi Nagar Panchayat",
+        "district_mr": "जालना",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.980989,
+              19.524697
+            ],
+            [
+              75.975027,
+              19.52686
+            ],
+            [
+              75.965962,
+              19.53008
+            ],
+            [
+              75.965559,
+              19.527537
+            ],
+            [
+              75.965655,
+              19.523466
+            ],
+            [
+              75.966807,
+              19.515398
+            ],
+            [
+              75.968296,
+              19.512689
+            ],
+            [
+              75.969494,
+              19.507921
+            ],
+            [
+              75.969819,
+              19.507989
+            ],
+            [
+              75.970108,
+              19.506729
+            ],
+            [
+              75.970251,
+              19.505781
+            ],
+            [
+              75.97025,
+              19.504299
+            ],
+            [
+              75.970997,
+              19.505192
+            ],
+            [
+              75.974041,
+              19.50806
+            ],
+            [
+              75.974797,
+              19.508207
+            ],
+            [
+              75.975711,
+              19.509046
+            ],
+            [
+              75.977961,
+              19.51129
+            ],
+            [
+              75.977669,
+              19.512925
+            ],
+            [
+              75.979691,
+              19.51347
+            ],
+            [
+              75.979668,
+              19.513869
+            ],
+            [
+              75.985641,
+              19.517298
+            ],
+            [
+              75.986881,
+              19.518148
+            ],
+            [
+              75.986864,
+              19.517161
+            ],
+            [
+              75.987622,
+              19.517161
+            ],
+            [
+              75.987741,
+              19.518582
+            ],
+            [
+              75.988005,
+              19.518777
+            ],
+            [
+              75.980989,
+              19.524697
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "Keshav Nagar",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ghansawangi Nagar Panchayat",
+        "parent_municipality_local": "Ghansawangi Nagar Panchayat",
+        "district": "Jalna",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 8.6606,
+        "perimeter_km": 12.9614,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900336",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Ghansawangi Nagar Panchayat",
+        "district_mr": "जालना",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.988031,
+              19.518747
+            ],
+            [
+              75.987786,
+              19.518577
+            ],
+            [
+              75.98767,
+              19.517108
+            ],
+            [
+              75.986848,
+              19.517132
+            ],
+            [
+              75.986796,
+              19.51809
+            ],
+            [
+              75.985219,
+              19.516926
+            ],
+            [
+              75.983033,
+              19.515691
+            ],
+            [
+              75.979738,
+              19.513814
+            ],
+            [
+              75.979777,
+              19.513413
+            ],
+            [
+              75.977797,
+              19.51289
+            ],
+            [
+              75.978084,
+              19.511329
+            ],
+            [
+              75.975138,
+              19.508151
+            ],
+            [
+              75.974062,
+              19.50786
+            ],
+            [
+              75.970319,
+              19.50429
+            ],
+            [
+              75.970136,
+              19.503396
+            ],
+            [
+              75.970012,
+              19.501724
+            ],
+            [
+              75.969921,
+              19.500267
+            ],
+            [
+              75.969884,
+              19.499604
+            ],
+            [
+              75.969793,
+              19.498788
+            ],
+            [
+              75.973918,
+              19.498206
+            ],
+            [
+              75.975591,
+              19.498385
+            ],
+            [
+              75.980864,
+              19.49802
+            ],
+            [
+              75.984557,
+              19.49692
+            ],
+            [
+              75.987225,
+              19.496542
+            ],
+            [
+              75.988114,
+              19.496268
+            ],
+            [
+              75.988452,
+              19.496612
+            ],
+            [
+              75.988962,
+              19.495864
+            ],
+            [
+              75.989143,
+              19.495041
+            ],
+            [
+              75.993624,
+              19.494348
+            ],
+            [
+              75.998147,
+              19.493782
+            ],
+            [
+              75.997851,
+              19.492403
+            ],
+            [
+              76.001158,
+              19.49181
+            ],
+            [
+              76.0013,
+              19.491408
+            ],
+            [
+              76.000982,
+              19.489787
+            ],
+            [
+              76.003161,
+              19.48922
+            ],
+            [
+              76.003768,
+              19.488871
+            ],
+            [
+              76.006147,
+              19.487922
+            ],
+            [
+              76.008657,
+              19.491353
+            ],
+            [
+              76.009297,
+              19.492385
+            ],
+            [
+              76.011497,
+              19.497557
+            ],
+            [
+              76.010859,
+              19.499561
+            ],
+            [
+              76.006885,
+              19.511329
+            ],
+            [
+              76.004221,
+              19.513264
+            ],
+            [
+              75.999297,
+              19.515923
+            ],
+            [
+              75.993288,
+              19.516415
+            ],
+            [
+              75.989954,
+              19.517042
+            ],
+            [
+              75.988031,
+              19.518747
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

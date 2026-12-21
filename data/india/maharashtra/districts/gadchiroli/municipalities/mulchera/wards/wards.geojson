@@ -1,0 +1,2801 @@
+{
+  "type": "FeatureCollection",
+  "name": "Mulchera Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Jay Seva Chouk Ambela Ward No.1",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mulchera",
+        "parent_municipality_local": "Mulchera",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0687,
+        "perimeter_km": 1.4564,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900362",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Mulchera",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.981915,
+              19.70678
+            ],
+            [
+              79.982527,
+              19.706525
+            ],
+            [
+              79.982987,
+              19.706279
+            ],
+            [
+              79.983393,
+              19.706045
+            ],
+            [
+              79.9837,
+              19.705747
+            ],
+            [
+              79.983705,
+              19.705515
+            ],
+            [
+              79.983726,
+              19.705386
+            ],
+            [
+              79.983834,
+              19.705396
+            ],
+            [
+              79.983939,
+              19.705433
+            ],
+            [
+              79.984071,
+              19.70546
+            ],
+            [
+              79.98433,
+              19.705564
+            ],
+            [
+              79.984466,
+              19.705634
+            ],
+            [
+              79.984636,
+              19.705683
+            ],
+            [
+              79.984952,
+              19.705634
+            ],
+            [
+              79.985298,
+              19.705529
+            ],
+            [
+              79.985717,
+              19.705396
+            ],
+            [
+              79.986105,
+              19.705268
+            ],
+            [
+              79.986362,
+              19.705151
+            ],
+            [
+              79.986493,
+              19.70501
+            ],
+            [
+              79.986928,
+              19.704814
+            ],
+            [
+              79.987618,
+              19.705021
+            ],
+            [
+              79.987932,
+              19.705285
+            ],
+            [
+              79.987008,
+              19.705703
+            ],
+            [
+              79.986357,
+              19.706445
+            ],
+            [
+              79.985813,
+              19.707042
+            ],
+            [
+              79.981915,
+              19.70678
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Gondwana Chouk Ambela Ward No.2",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mulchera",
+        "parent_municipality_local": "Mulchera",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 2.3826,
+        "perimeter_km": 7.6709,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900362",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Mulchera",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.981642,
+              19.706764
+            ],
+            [
+              79.980434,
+              19.706691
+            ],
+            [
+              79.978457,
+              19.70673
+            ],
+            [
+              79.978422,
+              19.706368
+            ],
+            [
+              79.978171,
+              19.70316
+            ],
+            [
+              79.977903,
+              19.699681
+            ],
+            [
+              79.978012,
+              19.696811
+            ],
+            [
+              79.976025,
+              19.693103
+            ],
+            [
+              79.975414,
+              19.690827
+            ],
+            [
+              79.974956,
+              19.689684
+            ],
+            [
+              79.975457,
+              19.688834
+            ],
+            [
+              79.975825,
+              19.686145
+            ],
+            [
+              79.985202,
+              19.684996
+            ],
+            [
+              79.985039,
+              19.686257
+            ],
+            [
+              79.984505,
+              19.687068
+            ],
+            [
+              79.98442,
+              19.689076
+            ],
+            [
+              79.985132,
+              19.692732
+            ],
+            [
+              79.984057,
+              19.695081
+            ],
+            [
+              79.984792,
+              19.69648
+            ],
+            [
+              79.986099,
+              19.696997
+            ],
+            [
+              79.986756,
+              19.698229
+            ],
+            [
+              79.987373,
+              19.698004
+            ],
+            [
+              79.988679,
+              19.698618
+            ],
+            [
+              79.989765,
+              19.699437
+            ],
+            [
+              79.991406,
+              19.699973
+            ],
+            [
+              79.991063,
+              19.702255
+            ],
+            [
+              79.991312,
+              19.703555
+            ],
+            [
+              79.991625,
+              19.704426
+            ],
+            [
+              79.991391,
+              19.705411
+            ],
+            [
+              79.990619,
+              19.705682
+            ],
+            [
+              79.989155,
+              19.704891
+            ],
+            [
+              79.988103,
+              19.705231
+            ],
+            [
+              79.987794,
+              19.70495
+            ],
+            [
+              79.986888,
+              19.704718
+            ],
+            [
+              79.986343,
+              19.705085
+            ],
+            [
+              79.985684,
+              19.705336
+            ],
+            [
+              79.984894,
+              19.705563
+            ],
+            [
+              79.984303,
+              19.705497
+            ],
+            [
+              79.983716,
+              19.705263
+            ],
+            [
+              79.983633,
+              19.705337
+            ],
+            [
+              79.983647,
+              19.70553
+            ],
+            [
+              79.983629,
+              19.70574
+            ],
+            [
+              79.982883,
+              19.70625
+            ],
+            [
+              79.981642,
+              19.706764
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Aadiwasi Chouk Ward No.3",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mulchera",
+        "parent_municipality_local": "Mulchera",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0074,
+        "perimeter_km": 0.3889,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900362",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Mulchera",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.996346,
+              19.683378
+            ],
+            [
+              79.996007,
+              19.683394
+            ],
+            [
+              79.995694,
+              19.683439
+            ],
+            [
+              79.995645,
+              19.683494
+            ],
+            [
+              79.995389,
+              19.683485
+            ],
+            [
+              79.995218,
+              19.683502
+            ],
+            [
+              79.995016,
+              19.683545
+            ],
+            [
+              79.994998,
+              19.683373
+            ],
+            [
+              79.994918,
+              19.683134
+            ],
+            [
+              79.995193,
+              19.68307
+            ],
+            [
+              79.995455,
+              19.683007
+            ],
+            [
+              79.995653,
+              19.682979
+            ],
+            [
+              79.995803,
+              19.682961
+            ],
+            [
+              79.995988,
+              19.682911
+            ],
+            [
+              79.996192,
+              19.682918
+            ],
+            [
+              79.996302,
+              19.68295
+            ],
+            [
+              79.996364,
+              19.683004
+            ],
+            [
+              79.996361,
+              19.683142
+            ],
+            [
+              79.996346,
+              19.683378
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Jay Seva Chouk Ward No.4",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mulchera",
+        "parent_municipality_local": "Mulchera",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.117,
+        "perimeter_km": 1.585,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900362",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Mulchera",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.996556,
+              19.685471
+            ],
+            [
+              79.997164,
+              19.684446
+            ],
+            [
+              79.997137,
+              19.684179
+            ],
+            [
+              79.996357,
+              19.683395
+            ],
+            [
+              79.996383,
+              19.682997
+            ],
+            [
+              79.996707,
+              19.682873
+            ],
+            [
+              79.996976,
+              19.68267
+            ],
+            [
+              79.997349,
+              19.682978
+            ],
+            [
+              79.999161,
+              19.68348
+            ],
+            [
+              80.000145,
+              19.684244
+            ],
+            [
+              80.000638,
+              19.684611
+            ],
+            [
+              80.001079,
+              19.684995
+            ],
+            [
+              80.001418,
+              19.685161
+            ],
+            [
+              80.001422,
+              19.685354
+            ],
+            [
+              80.001455,
+              19.685435
+            ],
+            [
+              80.00153,
+              19.685503
+            ],
+            [
+              80.001575,
+              19.685664
+            ],
+            [
+              80.001592,
+              19.685727
+            ],
+            [
+              80.001602,
+              19.685773
+            ],
+            [
+              80.001615,
+              19.68582
+            ],
+            [
+              80.001622,
+              19.685847
+            ],
+            [
+              80.00163,
+              19.685876
+            ],
+            [
+              80.001641,
+              19.685909
+            ],
+            [
+              80.001646,
+              19.685934
+            ],
+            [
+              80.001652,
+              19.685953
+            ],
+            [
+              80.001656,
+              19.685968
+            ],
+            [
+              80.001659,
+              19.685978
+            ],
+            [
+              80.001574,
+              19.685981
+            ],
+            [
+              80.001362,
+              19.68599
+            ],
+            [
+              80.000582,
+              19.686033
+            ],
+            [
+              80.000071,
+              19.68603
+            ],
+            [
+              79.999638,
+              19.686026
+            ],
+            [
+              79.997806,
+              19.6857
+            ],
+            [
+              79.99697,
+              19.685551
+            ],
+            [
+              79.996556,
+              19.685471
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Rani Durgavati Chouk Ward No.5",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mulchera",
+        "parent_municipality_local": "Mulchera",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1417,
+        "perimeter_km": 1.8138,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900362",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Mulchera",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.003572,
+              19.68259
+            ],
+            [
+              80.00361,
+              19.683942
+            ],
+            [
+              80.00295,
+              19.685899
+            ],
+            [
+              80.001659,
+              19.685978
+            ],
+            [
+              80.001533,
+              19.685506
+            ],
+            [
+              80.001457,
+              19.685441
+            ],
+            [
+              80.001423,
+              19.685352
+            ],
+            [
+              80.00142,
+              19.685162
+            ],
+            [
+              80.001087,
+              19.685
+            ],
+            [
+              80.000648,
+              19.684615
+            ],
+            [
+              79.999812,
+              19.683998
+            ],
+            [
+              79.999165,
+              19.68347
+            ],
+            [
+              79.99735,
+              19.682998
+            ],
+            [
+              79.997409,
+              19.682708
+            ],
+            [
+              79.997537,
+              19.682416
+            ],
+            [
+              79.998485,
+              19.682554
+            ],
+            [
+              79.999369,
+              19.682574
+            ],
+            [
+              80.000155,
+              19.682581
+            ],
+            [
+              80.000683,
+              19.682515
+            ],
+            [
+              80.00131,
+              19.682407
+            ],
+            [
+              80.001749,
+              19.682414
+            ],
+            [
+              80.002084,
+              19.68241
+            ],
+            [
+              80.002243,
+              19.682404
+            ],
+            [
+              80.002316,
+              19.682409
+            ],
+            [
+              80.002365,
+              19.682411
+            ],
+            [
+              80.002427,
+              19.682423
+            ],
+            [
+              80.002518,
+              19.68244
+            ],
+            [
+              80.002561,
+              19.682454
+            ],
+            [
+              80.002616,
+              19.682465
+            ],
+            [
+              80.002681,
+              19.682479
+            ],
+            [
+              80.002737,
+              19.682486
+            ],
+            [
+              80.002761,
+              19.68249
+            ],
+            [
+              80.002871,
+              19.682506
+            ],
+            [
+              80.002988,
+              19.682516
+            ],
+            [
+              80.003259,
+              19.682549
+            ],
+            [
+              80.003572,
+              19.68259
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Rani Durgavati Chouk Ward No.6",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mulchera",
+        "parent_municipality_local": "Mulchera",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0458,
+        "perimeter_km": 1.4087,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900362",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Mulchera",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.003548,
+              19.682123
+            ],
+            [
+              80.003569,
+              19.682589
+            ],
+            [
+              80.002673,
+              19.68248
+            ],
+            [
+              80.002358,
+              19.682409
+            ],
+            [
+              80.002068,
+              19.682405
+            ],
+            [
+              80.001821,
+              19.682417
+            ],
+            [
+              80.00153,
+              19.682408
+            ],
+            [
+              80.001319,
+              19.682408
+            ],
+            [
+              80.000749,
+              19.68251
+            ],
+            [
+              80.000096,
+              19.682582
+            ],
+            [
+              79.998517,
+              19.682564
+            ],
+            [
+              79.997559,
+              19.682415
+            ],
+            [
+              79.997771,
+              19.681846
+            ],
+            [
+              79.997921,
+              19.681602
+            ],
+            [
+              79.998067,
+              19.681326
+            ],
+            [
+              79.999323,
+              19.68164
+            ],
+            [
+              80.00031,
+              19.681892
+            ],
+            [
+              80.001192,
+              19.682121
+            ],
+            [
+              80.002064,
+              19.681968
+            ],
+            [
+              80.002579,
+              19.68194
+            ],
+            [
+              80.003023,
+              19.682025
+            ],
+            [
+              80.003316,
+              19.682082
+            ],
+            [
+              80.003548,
+              19.682123
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Rani Durgavati Chouk Ward No.7",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mulchera",
+        "parent_municipality_local": "Mulchera",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1112,
+        "perimeter_km": 1.4472,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900362",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Mulchera",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.001196,
+              19.682117
+            ],
+            [
+              79.998075,
+              19.681333
+            ],
+            [
+              79.998867,
+              19.680638
+            ],
+            [
+              79.999711,
+              19.680232
+            ],
+            [
+              80.000456,
+              19.679923
+            ],
+            [
+              80.001093,
+              19.679712
+            ],
+            [
+              80.001707,
+              19.679535
+            ],
+            [
+              80.001816,
+              19.67938
+            ],
+            [
+              80.002379,
+              19.679561
+            ],
+            [
+              80.003098,
+              19.679879
+            ],
+            [
+              80.003243,
+              19.680207
+            ],
+            [
+              80.003403,
+              19.68054
+            ],
+            [
+              80.003472,
+              19.681187
+            ],
+            [
+              80.003546,
+              19.682129
+            ],
+            [
+              80.002583,
+              19.68194
+            ],
+            [
+              80.002026,
+              19.681968
+            ],
+            [
+              80.001674,
+              19.682027
+            ],
+            [
+              80.001196,
+              19.682117
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Barsavada Chouk Ward No.8",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mulchera",
+        "parent_municipality_local": "Mulchera",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1323,
+        "perimeter_km": 1.8298,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900362",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Mulchera",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.036799,
+              19.654746
+            ],
+            [
+              80.037149,
+              19.654467
+            ],
+            [
+              80.036862,
+              19.654205
+            ],
+            [
+              80.036565,
+              19.653392
+            ],
+            [
+              80.036809,
+              19.653437
+            ],
+            [
+              80.037238,
+              19.653147
+            ],
+            [
+              80.037576,
+              19.65273
+            ],
+            [
+              80.037807,
+              19.652425
+            ],
+            [
+              80.03777,
+              19.651941
+            ],
+            [
+              80.038044,
+              19.651754
+            ],
+            [
+              80.038255,
+              19.651929
+            ],
+            [
+              80.038367,
+              19.651726
+            ],
+            [
+              80.038209,
+              19.65113
+            ],
+            [
+              80.03832,
+              19.650887
+            ],
+            [
+              80.038617,
+              19.650751
+            ],
+            [
+              80.039027,
+              19.650718
+            ],
+            [
+              80.039147,
+              19.650033
+            ],
+            [
+              80.03954,
+              19.649903
+            ],
+            [
+              80.03972,
+              19.650118
+            ],
+            [
+              80.039984,
+              19.650174
+            ],
+            [
+              80.040498,
+              19.650609
+            ],
+            [
+              80.040288,
+              19.650903
+            ],
+            [
+              80.040336,
+              19.651289
+            ],
+            [
+              80.040445,
+              19.651438
+            ],
+            [
+              80.040154,
+              19.651768
+            ],
+            [
+              80.040301,
+              19.652019
+            ],
+            [
+              80.04022,
+              19.652293
+            ],
+            [
+              80.040109,
+              19.65263
+            ],
+            [
+              80.039945,
+              19.65312
+            ],
+            [
+              80.040051,
+              19.653395
+            ],
+            [
+              80.040192,
+              19.653762
+            ],
+            [
+              80.039519,
+              19.654128
+            ],
+            [
+              80.038867,
+              19.654486
+            ],
+            [
+              80.038336,
+              19.654778
+            ],
+            [
+              80.037991,
+              19.655012
+            ],
+            [
+              80.037837,
+              19.655115
+            ],
+            [
+              80.037624,
+              19.655259
+            ],
+            [
+              80.037497,
+              19.655345
+            ],
+            [
+              80.037336,
+              19.655453
+            ],
+            [
+              80.037188,
+              19.655382
+            ],
+            [
+              80.036964,
+              19.655278
+            ],
+            [
+              80.036744,
+              19.655174
+            ],
+            [
+              80.036651,
+              19.65513
+            ],
+            [
+              80.036471,
+              19.655044
+            ],
+            [
+              80.036436,
+              19.655021
+            ],
+            [
+              80.036799,
+              19.654746
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Buddha Vihar Chouk Ward 9",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mulchera",
+        "parent_municipality_local": "Mulchera",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0173,
+        "perimeter_km": 0.5575,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900362",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Mulchera",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.001442,
+              19.679246
+            ],
+            [
+              80.001383,
+              19.67905
+            ],
+            [
+              80.001328,
+              19.679026
+            ],
+            [
+              80.001346,
+              19.678832
+            ],
+            [
+              80.001448,
+              19.678678
+            ],
+            [
+              80.001646,
+              19.678473
+            ],
+            [
+              80.001998,
+              19.678522
+            ],
+            [
+              80.002377,
+              19.678661
+            ],
+            [
+              80.002568,
+              19.678652
+            ],
+            [
+              80.002646,
+              19.678608
+            ],
+            [
+              80.002876,
+              19.678819
+            ],
+            [
+              80.003071,
+              19.679263
+            ],
+            [
+              80.003178,
+              19.679826
+            ],
+            [
+              80.003107,
+              19.679866
+            ],
+            [
+              80.00245,
+              19.679573
+            ],
+            [
+              80.001894,
+              19.679393
+            ],
+            [
+              80.001442,
+              19.679246
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Gondwana Chouk Ward No.10",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mulchera",
+        "parent_municipality_local": "Mulchera",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0333,
+        "perimeter_km": 1.0194,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900362",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Mulchera",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.001708,
+              19.679538
+            ],
+            [
+              80.001562,
+              19.679583
+            ],
+            [
+              80.001096,
+              19.679703
+            ],
+            [
+              80.000708,
+              19.679846
+            ],
+            [
+              80.000241,
+              19.680015
+            ],
+            [
+              79.999977,
+              19.680118
+            ],
+            [
+              79.999709,
+              19.680233
+            ],
+            [
+              79.999534,
+              19.680317
+            ],
+            [
+              79.999442,
+              19.680361
+            ],
+            [
+              79.999344,
+              19.680408
+            ],
+            [
+              79.999279,
+              19.68044
+            ],
+            [
+              79.999185,
+              19.680484
+            ],
+            [
+              79.999155,
+              19.680502
+            ],
+            [
+              79.999113,
+              19.680515
+            ],
+            [
+              79.999077,
+              19.680536
+            ],
+            [
+              79.998864,
+              19.680643
+            ],
+            [
+              79.998077,
+              19.681326
+            ],
+            [
+              79.997812,
+              19.68111
+            ],
+            [
+              79.998085,
+              19.680719
+            ],
+            [
+              79.998183,
+              19.680345
+            ],
+            [
+              79.9986,
+              19.679887
+            ],
+            [
+              79.998876,
+              19.679583
+            ],
+            [
+              79.999656,
+              19.679249
+            ],
+            [
+              80.000236,
+              19.679255
+            ],
+            [
+              80.000821,
+              19.679303
+            ],
+            [
+              80.001397,
+              19.679232
+            ],
+            [
+              80.001821,
+              19.679379
+            ],
+            [
+              80.001708,
+              19.679538
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Gondwana Chouk Ward No.11",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mulchera",
+        "parent_municipality_local": "Mulchera",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.005,
+        "perimeter_km": 0.3169,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900362",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Mulchera",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.000234,
+              19.679255
+            ],
+            [
+              80.000237,
+              19.679206
+            ],
+            [
+              80.000237,
+              19.679094
+            ],
+            [
+              80.000246,
+              19.678994
+            ],
+            [
+              80.00032,
+              19.678891
+            ],
+            [
+              80.000465,
+              19.678767
+            ],
+            [
+              80.000607,
+              19.67877
+            ],
+            [
+              80.000767,
+              19.678856
+            ],
+            [
+              80.000909,
+              19.678897
+            ],
+            [
+              80.001057,
+              19.678949
+            ],
+            [
+              80.001167,
+              19.679011
+            ],
+            [
+              80.001238,
+              19.679008
+            ],
+            [
+              80.001326,
+              19.679017
+            ],
+            [
+              80.001386,
+              19.679052
+            ],
+            [
+              80.001442,
+              19.679247
+            ],
+            [
+              80.001398,
+              19.67923
+            ],
+            [
+              80.001154,
+              19.679256
+            ],
+            [
+              80.000938,
+              19.67928
+            ],
+            [
+              80.000819,
+              19.679286
+            ],
+            [
+              80.000516,
+              19.679273
+            ],
+            [
+              80.000234,
+              19.679255
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Gondwana Chouk Ward No.12",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mulchera",
+        "parent_municipality_local": "Mulchera",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2498,
+        "perimeter_km": 2.2015,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900362",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Mulchera",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.002572,
+              19.678649
+            ],
+            [
+              80.002376,
+              19.678658
+            ],
+            [
+              80.001998,
+              19.678518
+            ],
+            [
+              80.001646,
+              19.678471
+            ],
+            [
+              80.001447,
+              19.678677
+            ],
+            [
+              80.001348,
+              19.678836
+            ],
+            [
+              80.001327,
+              19.67902
+            ],
+            [
+              80.001171,
+              19.679012
+            ],
+            [
+              80.00106,
+              19.678948
+            ],
+            [
+              80.000782,
+              19.67886
+            ],
+            [
+              80.000609,
+              19.678768
+            ],
+            [
+              80.000463,
+              19.678768
+            ],
+            [
+              80.00032,
+              19.678889
+            ],
+            [
+              80.000244,
+              19.67899
+            ],
+            [
+              80.000233,
+              19.679254
+            ],
+            [
+              80.000023,
+              19.67925
+            ],
+            [
+              79.999835,
+              19.67924
+            ],
+            [
+              79.999674,
+              19.679227
+            ],
+            [
+              79.999627,
+              19.679246
+            ],
+            [
+              79.999561,
+              19.679272
+            ],
+            [
+              79.999515,
+              19.679297
+            ],
+            [
+              79.999415,
+              19.679338
+            ],
+            [
+              79.999315,
+              19.679386
+            ],
+            [
+              79.99916,
+              19.679458
+            ],
+            [
+              79.998871,
+              19.679584
+            ],
+            [
+              79.998584,
+              19.679845
+            ],
+            [
+              79.998168,
+              19.680346
+            ],
+            [
+              79.997931,
+              19.68024
+            ],
+            [
+              79.996834,
+              19.679907
+            ],
+            [
+              79.995182,
+              19.67924
+            ],
+            [
+              79.995062,
+              19.677827
+            ],
+            [
+              79.996787,
+              19.675378
+            ],
+            [
+              79.997522,
+              19.675689
+            ],
+            [
+              79.99994,
+              19.675873
+            ],
+            [
+              79.99992,
+              19.676268
+            ],
+            [
+              80.000017,
+              19.676514
+            ],
+            [
+              80.000219,
+              19.676768
+            ],
+            [
+              80.000778,
+              19.677056
+            ],
+            [
+              80.001674,
+              19.677581
+            ],
+            [
+              80.002119,
+              19.678067
+            ],
+            [
+              80.002645,
+              19.678609
+            ],
+            [
+              80.002572,
+              19.678649
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Khalchi Vasti Ward No.13",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mulchera",
+        "parent_municipality_local": "Mulchera",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.536,
+        "perimeter_km": 3.2758,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900362",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Mulchera",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.994705,
+              19.684632
+            ],
+            [
+              79.993941,
+              19.684424
+            ],
+            [
+              79.99271,
+              19.684285
+            ],
+            [
+              79.99226,
+              19.684227
+            ],
+            [
+              79.99129,
+              19.684107
+            ],
+            [
+              79.990283,
+              19.683979
+            ],
+            [
+              79.989323,
+              19.682899
+            ],
+            [
+              79.988231,
+              19.68202
+            ],
+            [
+              79.986658,
+              19.681533
+            ],
+            [
+              79.987422,
+              19.679313
+            ],
+            [
+              79.991152,
+              19.678759
+            ],
+            [
+              79.993598,
+              19.678416
+            ],
+            [
+              79.994098,
+              19.678416
+            ],
+            [
+              79.994408,
+              19.678542
+            ],
+            [
+              79.994837,
+              19.678969
+            ],
+            [
+              79.995185,
+              19.679235
+            ],
+            [
+              79.996487,
+              19.679773
+            ],
+            [
+              79.997914,
+              19.680226
+            ],
+            [
+              79.998177,
+              19.680352
+            ],
+            [
+              79.998085,
+              19.680719
+            ],
+            [
+              79.997813,
+              19.681108
+            ],
+            [
+              79.997886,
+              19.681172
+            ],
+            [
+              79.997985,
+              19.681252
+            ],
+            [
+              79.998066,
+              19.681324
+            ],
+            [
+              79.998014,
+              19.681424
+            ],
+            [
+              79.997928,
+              19.681593
+            ],
+            [
+              79.997765,
+              19.681843
+            ],
+            [
+              79.99755,
+              19.6824
+            ],
+            [
+              79.997406,
+              19.68271
+            ],
+            [
+              79.997383,
+              19.682807
+            ],
+            [
+              79.997359,
+              19.682981
+            ],
+            [
+              79.996957,
+              19.68265
+            ],
+            [
+              79.996686,
+              19.682882
+            ],
+            [
+              79.996381,
+              19.683002
+            ],
+            [
+              79.996289,
+              19.682938
+            ],
+            [
+              79.996205,
+              19.682916
+            ],
+            [
+              79.996031,
+              19.682903
+            ],
+            [
+              79.995803,
+              19.682954
+            ],
+            [
+              79.995516,
+              19.683002
+            ],
+            [
+              79.995267,
+              19.683054
+            ],
+            [
+              79.994925,
+              19.68314
+            ],
+            [
+              79.994662,
+              19.683185
+            ],
+            [
+              79.994436,
+              19.683288
+            ],
+            [
+              79.99435,
+              19.683371
+            ],
+            [
+              79.994285,
+              19.683479
+            ],
+            [
+              79.994269,
+              19.683503
+            ],
+            [
+              79.994227,
+              19.683608
+            ],
+            [
+              79.994698,
+              19.683615
+            ],
+            [
+              79.994725,
+              19.684086
+            ],
+            [
+              79.994742,
+              19.684381
+            ],
+            [
+              79.994705,
+              19.684632
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Khalchi Vasti Ward No.14",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mulchera",
+        "parent_municipality_local": "Mulchera",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0434,
+        "perimeter_km": 0.9418,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900362",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Mulchera",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.994935,
+              19.683177
+            ],
+            [
+              79.994945,
+              19.68323
+            ],
+            [
+              79.994964,
+              19.683264
+            ],
+            [
+              79.994977,
+              19.683315
+            ],
+            [
+              79.994989,
+              19.683371
+            ],
+            [
+              79.995025,
+              19.683533
+            ],
+            [
+              79.995146,
+              19.68352
+            ],
+            [
+              79.995248,
+              19.683495
+            ],
+            [
+              79.995421,
+              19.683495
+            ],
+            [
+              79.995643,
+              19.683487
+            ],
+            [
+              79.995687,
+              19.683445
+            ],
+            [
+              79.99588,
+              19.683416
+            ],
+            [
+              79.996083,
+              19.6834
+            ],
+            [
+              79.996346,
+              19.68338
+            ],
+            [
+              79.99638,
+              19.683429
+            ],
+            [
+              79.996599,
+              19.683649
+            ],
+            [
+              79.997124,
+              19.684176
+            ],
+            [
+              79.997148,
+              19.684425
+            ],
+            [
+              79.99706,
+              19.684565
+            ],
+            [
+              79.996909,
+              19.684838
+            ],
+            [
+              79.996524,
+              19.685455
+            ],
+            [
+              79.995863,
+              19.685256
+            ],
+            [
+              79.995393,
+              19.684818
+            ],
+            [
+              79.995141,
+              19.684747
+            ],
+            [
+              79.994881,
+              19.684677
+            ],
+            [
+              79.994702,
+              19.68462
+            ],
+            [
+              79.994735,
+              19.684383
+            ],
+            [
+              79.994734,
+              19.684231
+            ],
+            [
+              79.994721,
+              19.684065
+            ],
+            [
+              79.994711,
+              19.683887
+            ],
+            [
+              79.994711,
+              19.683753
+            ],
+            [
+              79.994705,
+              19.68362
+            ],
+            [
+              79.994523,
+              19.683617
+            ],
+            [
+              79.994389,
+              19.683617
+            ],
+            [
+              79.994226,
+              19.683617
+            ],
+            [
+              79.99426,
+              19.683529
+            ],
+            [
+              79.994336,
+              19.683405
+            ],
+            [
+              79.994425,
+              19.683288
+            ],
+            [
+              79.994516,
+              19.683241
+            ],
+            [
+              79.994634,
+              19.683195
+            ],
+            [
+              79.994913,
+              19.683134
+            ],
+            [
+              79.994935,
+              19.683177
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Maal Chouk Ward No.15",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mulchera",
+        "parent_municipality_local": "Mulchera",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3385,
+        "perimeter_km": 2.3492,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900362",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Mulchera",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.971504,
+              19.681045
+            ],
+            [
+              79.971973,
+              19.680855
+            ],
+            [
+              79.972399,
+              19.68072
+            ],
+            [
+              79.972842,
+              19.680683
+            ],
+            [
+              79.973366,
+              19.680748
+            ],
+            [
+              79.97377,
+              19.680862
+            ],
+            [
+              79.974796,
+              19.680698
+            ],
+            [
+              79.974796,
+              19.682285
+            ],
+            [
+              79.974816,
+              19.682641
+            ],
+            [
+              79.975019,
+              19.683256
+            ],
+            [
+              79.975394,
+              19.684342
+            ],
+            [
+              79.97591,
+              19.686075
+            ],
+            [
+              79.973944,
+              19.68634
+            ],
+            [
+              79.971279,
+              19.686653
+            ],
+            [
+              79.970167,
+              19.686789
+            ],
+            [
+              79.969237,
+              19.684922
+            ],
+            [
+              79.969269,
+              19.683996
+            ],
+            [
+              79.969843,
+              19.683306
+            ],
+            [
+              79.970357,
+              19.682741
+            ],
+            [
+              79.970901,
+              19.682197
+            ],
+            [
+              79.971108,
+              19.681771
+            ],
+            [
+              79.971019,
+              19.681607
+            ],
+            [
+              79.970991,
+              19.681452
+            ],
+            [
+              79.970939,
+              19.681343
+            ],
+            [
+              79.97091,
+              19.681254
+            ],
+            [
+              79.971504,
+              19.681045
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Maal Chouk Ward No.16",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mulchera",
+        "parent_municipality_local": "Mulchera",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0607,
+        "perimeter_km": 1.3698,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900362",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Mulchera",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.970913,
+              19.681249
+            ],
+            [
+              79.970983,
+              19.681432
+            ],
+            [
+              79.971018,
+              19.681606
+            ],
+            [
+              79.971107,
+              19.681783
+            ],
+            [
+              79.970896,
+              19.682201
+            ],
+            [
+              79.970574,
+              19.682527
+            ],
+            [
+              79.970004,
+              19.683136
+            ],
+            [
+              79.969246,
+              19.684009
+            ],
+            [
+              79.969275,
+              19.682855
+            ],
+            [
+              79.969333,
+              19.682016
+            ],
+            [
+              79.969516,
+              19.68145
+            ],
+            [
+              79.969837,
+              19.680612
+            ],
+            [
+              79.970067,
+              19.679989
+            ],
+            [
+              79.97028,
+              19.679413
+            ],
+            [
+              79.9706,
+              19.679393
+            ],
+            [
+              79.971113,
+              19.679354
+            ],
+            [
+              79.971144,
+              19.679443
+            ],
+            [
+              79.971267,
+              19.6796
+            ],
+            [
+              79.97135,
+              19.679803
+            ],
+            [
+              79.971456,
+              19.679998
+            ],
+            [
+              79.971401,
+              19.680114
+            ],
+            [
+              79.971308,
+              19.680217
+            ],
+            [
+              79.971294,
+              19.68027
+            ],
+            [
+              79.971258,
+              19.680363
+            ],
+            [
+              79.971098,
+              19.680357
+            ],
+            [
+              79.970899,
+              19.680343
+            ],
+            [
+              79.97069,
+              19.680329
+            ],
+            [
+              79.970681,
+              19.680394
+            ],
+            [
+              79.970682,
+              19.680602
+            ],
+            [
+              79.970978,
+              19.680665
+            ],
+            [
+              79.971115,
+              19.680685
+            ],
+            [
+              79.971263,
+              19.68073
+            ],
+            [
+              79.971324,
+              19.6809
+            ],
+            [
+              79.971422,
+              19.68107
+            ],
+            [
+              79.970913,
+              19.681249
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "Maal Chouk Ward No.17",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mulchera",
+        "parent_municipality_local": "Mulchera",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.8868,
+        "perimeter_km": 4.6313,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900362",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Mulchera",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.971256,
+              19.680364
+            ],
+            [
+              79.971307,
+              19.680219
+            ],
+            [
+              79.971392,
+              19.680121
+            ],
+            [
+              79.971461,
+              19.679995
+            ],
+            [
+              79.971357,
+              19.679815
+            ],
+            [
+              79.971263,
+              19.679595
+            ],
+            [
+              79.971147,
+              19.679455
+            ],
+            [
+              79.971115,
+              19.679356
+            ],
+            [
+              79.97166,
+              19.679324
+            ],
+            [
+              79.972537,
+              19.679279
+            ],
+            [
+              79.972946,
+              19.679168
+            ],
+            [
+              79.973931,
+              19.679089
+            ],
+            [
+              79.975063,
+              19.678967
+            ],
+            [
+              79.976243,
+              19.67907
+            ],
+            [
+              79.979095,
+              19.67913
+            ],
+            [
+              79.981859,
+              19.679295
+            ],
+            [
+              79.984138,
+              19.679309
+            ],
+            [
+              79.987313,
+              19.67944
+            ],
+            [
+              79.986634,
+              19.681469
+            ],
+            [
+              79.98569,
+              19.683374
+            ],
+            [
+              79.985099,
+              19.684992
+            ],
+            [
+              79.981176,
+              19.685476
+            ],
+            [
+              79.977833,
+              19.685865
+            ],
+            [
+              79.97592,
+              19.686097
+            ],
+            [
+              79.975381,
+              19.684319
+            ],
+            [
+              79.974816,
+              19.682653
+            ],
+            [
+              79.974795,
+              19.680703
+            ],
+            [
+              79.973765,
+              19.68086
+            ],
+            [
+              79.973268,
+              19.680725
+            ],
+            [
+              79.972844,
+              19.680682
+            ],
+            [
+              79.972388,
+              19.680717
+            ],
+            [
+              79.972001,
+              19.680843
+            ],
+            [
+              79.971733,
+              19.680954
+            ],
+            [
+              79.971429,
+              19.681071
+            ],
+            [
+              79.971326,
+              19.680897
+            ],
+            [
+              79.971266,
+              19.68073
+            ],
+            [
+              79.971121,
+              19.680683
+            ],
+            [
+              79.970965,
+              19.680666
+            ],
+            [
+              79.970682,
+              19.680604
+            ],
+            [
+              79.970692,
+              19.680329
+            ],
+            [
+              79.971256,
+              19.680364
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

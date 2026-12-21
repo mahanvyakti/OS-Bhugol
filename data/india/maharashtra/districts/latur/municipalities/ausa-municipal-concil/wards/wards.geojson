@@ -1,0 +1,1084 @@
+{
+  "type": "FeatureCollection",
+  "name": "Ausa Municipal Concil Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Bhim Nagar, Fule Nagar, Sanjay Nagar",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ausa Municipal Concil",
+        "parent_municipality_local": "Ausa Municipal Concil",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1239,
+        "perimeter_km": 1.6527,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802842",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Ausa Municipal Concil",
+        "district_mr": "लातूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.498551,
+              18.252022
+            ],
+            [
+              76.498451,
+              18.252447
+            ],
+            [
+              76.498173,
+              18.252949
+            ],
+            [
+              76.498063,
+              18.253209
+            ],
+            [
+              76.498718,
+              18.253178
+            ],
+            [
+              76.499519,
+              18.253066
+            ],
+            [
+              76.49976,
+              18.254794
+            ],
+            [
+              76.499501,
+              18.254888
+            ],
+            [
+              76.499558,
+              18.255444
+            ],
+            [
+              76.497963,
+              18.255621
+            ],
+            [
+              76.497777,
+              18.256206
+            ],
+            [
+              76.497717,
+              18.256816
+            ],
+            [
+              76.496909,
+              18.256625
+            ],
+            [
+              76.496606,
+              18.255828
+            ],
+            [
+              76.496284,
+              18.255105
+            ],
+            [
+              76.496082,
+              18.254555
+            ],
+            [
+              76.495971,
+              18.254358
+            ],
+            [
+              76.496484,
+              18.253605
+            ],
+            [
+              76.496744,
+              18.252884
+            ],
+            [
+              76.49691,
+              18.25259
+            ],
+            [
+              76.497497,
+              18.25224
+            ],
+            [
+              76.498551,
+              18.252022
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Annapurna Nagar, Mukteshwar Road, Police Quarter",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ausa Municipal Concil",
+        "parent_municipality_local": "Ausa Municipal Concil",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.6133,
+        "perimeter_km": 3.8067,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802842",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Ausa Municipal Concil",
+        "district_mr": "लातूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.501464,
+              18.249991
+            ],
+            [
+              76.50217,
+              18.250726
+            ],
+            [
+              76.50458,
+              18.254252
+            ],
+            [
+              76.504982,
+              18.256413
+            ],
+            [
+              76.505799,
+              18.259549
+            ],
+            [
+              76.505987,
+              18.259931
+            ],
+            [
+              76.505353,
+              18.260227
+            ],
+            [
+              76.504269,
+              18.260541
+            ],
+            [
+              76.5038,
+              18.260639
+            ],
+            [
+              76.501854,
+              18.260703
+            ],
+            [
+              76.501463,
+              18.259814
+            ],
+            [
+              76.50113,
+              18.25848
+            ],
+            [
+              76.50005,
+              18.258629
+            ],
+            [
+              76.499145,
+              18.258635
+            ],
+            [
+              76.497875,
+              18.258611
+            ],
+            [
+              76.497496,
+              18.257924
+            ],
+            [
+              76.497146,
+              18.257022
+            ],
+            [
+              76.497776,
+              18.25707
+            ],
+            [
+              76.498036,
+              18.255718
+            ],
+            [
+              76.499627,
+              18.25549
+            ],
+            [
+              76.499607,
+              18.255
+            ],
+            [
+              76.499845,
+              18.254951
+            ],
+            [
+              76.499749,
+              18.254038
+            ],
+            [
+              76.499678,
+              18.252993
+            ],
+            [
+              76.498967,
+              18.252978
+            ],
+            [
+              76.498219,
+              18.253046
+            ],
+            [
+              76.498447,
+              18.252602
+            ],
+            [
+              76.498639,
+              18.252073
+            ],
+            [
+              76.501464,
+              18.249991
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Lecture Colony, Samta Nagar, Ganesh Nagar North Side, Pawar Nagar",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ausa Municipal Concil",
+        "parent_municipality_local": "Ausa Municipal Concil",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.4956,
+        "perimeter_km": 3.0885,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802842",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Ausa Municipal Concil",
+        "district_mr": "लातूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.508989,
+              18.247768
+            ],
+            [
+              76.509873,
+              18.25078
+            ],
+            [
+              76.508953,
+              18.252951
+            ],
+            [
+              76.508404,
+              18.254501
+            ],
+            [
+              76.507437,
+              18.25688
+            ],
+            [
+              76.506513,
+              18.257272
+            ],
+            [
+              76.505574,
+              18.257681
+            ],
+            [
+              76.505066,
+              18.254248
+            ],
+            [
+              76.503681,
+              18.252642
+            ],
+            [
+              76.50261,
+              18.251157
+            ],
+            [
+              76.501601,
+              18.249933
+            ],
+            [
+              76.508989,
+              18.247768
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Nath Nagar, Ganesh Nagar South Side, Vitthal Nagar,Jamal Nagar",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ausa Municipal Concil",
+        "parent_municipality_local": "Ausa Municipal Concil",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3429,
+        "perimeter_km": 3.3937,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802842",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Ausa Municipal Concil",
+        "district_mr": "लातूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.505237,
+              18.248573
+            ],
+            [
+              76.505435,
+              18.245488
+            ],
+            [
+              76.509442,
+              18.245136
+            ],
+            [
+              76.513813,
+              18.244053
+            ],
+            [
+              76.513716,
+              18.246486
+            ],
+            [
+              76.511327,
+              18.246867
+            ],
+            [
+              76.511994,
+              18.250226
+            ],
+            [
+              76.512901,
+              18.250456
+            ],
+            [
+              76.512704,
+              18.251117
+            ],
+            [
+              76.511933,
+              18.250981
+            ],
+            [
+              76.510788,
+              18.250638
+            ],
+            [
+              76.510078,
+              18.25065
+            ],
+            [
+              76.509829,
+              18.249903
+            ],
+            [
+              76.509459,
+              18.248905
+            ],
+            [
+              76.509087,
+              18.247531
+            ],
+            [
+              76.505237,
+              18.248573
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Kazi Galli, Khatik Galli",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ausa Municipal Concil",
+        "parent_municipality_local": "Ausa Municipal Concil",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1566,
+        "perimeter_km": 1.6041,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802842",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Ausa Municipal Concil",
+        "district_mr": "लातूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.505143,
+              18.248567
+            ],
+            [
+              76.50164,
+              18.249616
+            ],
+            [
+              76.501467,
+              18.249292
+            ],
+            [
+              76.501465,
+              18.24909
+            ],
+            [
+              76.501389,
+              18.248734
+            ],
+            [
+              76.50119,
+              18.248546
+            ],
+            [
+              76.501017,
+              18.248293
+            ],
+            [
+              76.500967,
+              18.247808
+            ],
+            [
+              76.500993,
+              18.247481
+            ],
+            [
+              76.500872,
+              18.246922
+            ],
+            [
+              76.501728,
+              18.246863
+            ],
+            [
+              76.501949,
+              18.246476
+            ],
+            [
+              76.502431,
+              18.245661
+            ],
+            [
+              76.505296,
+              18.245417
+            ],
+            [
+              76.505229,
+              18.247373
+            ],
+            [
+              76.505143,
+              18.248567
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Bhoi Galli, Kalan Galli, Momin Galli, Dhor Galli",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ausa Municipal Concil",
+        "parent_municipality_local": "Ausa Municipal Concil",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0794,
+        "perimeter_km": 1.1529,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802842",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Ausa Municipal Concil",
+        "district_mr": "लातूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.498945,
+              18.251697
+            ],
+            [
+              76.498756,
+              18.251016
+            ],
+            [
+              76.498828,
+              18.249896
+            ],
+            [
+              76.499019,
+              18.248244
+            ],
+            [
+              76.499232,
+              18.248149
+            ],
+            [
+              76.499819,
+              18.247952
+            ],
+            [
+              76.500807,
+              18.24796
+            ],
+            [
+              76.500986,
+              18.248347
+            ],
+            [
+              76.501266,
+              18.248686
+            ],
+            [
+              76.501387,
+              18.248972
+            ],
+            [
+              76.50143,
+              18.249327
+            ],
+            [
+              76.501615,
+              18.249666
+            ],
+            [
+              76.498945,
+              18.251697
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Mali Galli, Bramhan Galli, Patil Galli, Karanje Galli,",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ausa Municipal Concil",
+        "parent_municipality_local": "Ausa Municipal Concil",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1508,
+        "perimeter_km": 1.7567,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802842",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Ausa Municipal Concil",
+        "district_mr": "लातूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.498715,
+              18.250544
+            ],
+            [
+              76.498634,
+              18.251894
+            ],
+            [
+              76.497938,
+              18.252026
+            ],
+            [
+              76.497238,
+              18.252252
+            ],
+            [
+              76.496603,
+              18.252601
+            ],
+            [
+              76.496275,
+              18.253775
+            ],
+            [
+              76.495813,
+              18.254202
+            ],
+            [
+              76.495682,
+              18.253464
+            ],
+            [
+              76.495506,
+              18.253181
+            ],
+            [
+              76.49536,
+              18.252225
+            ],
+            [
+              76.494915,
+              18.251095
+            ],
+            [
+              76.496407,
+              18.249119
+            ],
+            [
+              76.497488,
+              18.248572
+            ],
+            [
+              76.498177,
+              18.248443
+            ],
+            [
+              76.49897,
+              18.248258
+            ],
+            [
+              76.498715,
+              18.250544
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Kevalram Galli, Mahadev Galli, More Galli,",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ausa Municipal Concil",
+        "parent_municipality_local": "Ausa Municipal Concil",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1911,
+        "perimeter_km": 1.8195,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802842",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Ausa Municipal Concil",
+        "district_mr": "लातूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.498961,
+              18.248166
+            ],
+            [
+              76.49756,
+              18.248441
+            ],
+            [
+              76.496877,
+              18.248732
+            ],
+            [
+              76.495937,
+              18.249074
+            ],
+            [
+              76.495757,
+              18.248286
+            ],
+            [
+              76.495502,
+              18.247248
+            ],
+            [
+              76.495566,
+              18.246186
+            ],
+            [
+              76.495899,
+              18.244584
+            ],
+            [
+              76.496501,
+              18.242663
+            ],
+            [
+              76.497913,
+              18.243965
+            ],
+            [
+              76.499176,
+              18.244579
+            ],
+            [
+              76.499068,
+              18.246645
+            ],
+            [
+              76.498961,
+              18.248166
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Navi Peth, Katgar Galli, Old Post Office,",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ausa Municipal Concil",
+        "parent_municipality_local": "Ausa Municipal Concil",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.161,
+        "perimeter_km": 1.7868,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802842",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Ausa Municipal Concil",
+        "district_mr": "लातूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.499214,
+              18.244651
+            ],
+            [
+              76.499844,
+              18.244127
+            ],
+            [
+              76.500382,
+              18.243474
+            ],
+            [
+              76.501084,
+              18.242584
+            ],
+            [
+              76.501531,
+              18.242235
+            ],
+            [
+              76.502018,
+              18.242164
+            ],
+            [
+              76.502486,
+              18.242219
+            ],
+            [
+              76.502537,
+              18.242555
+            ],
+            [
+              76.502532,
+              18.243812
+            ],
+            [
+              76.502587,
+              18.244774
+            ],
+            [
+              76.502141,
+              18.245644
+            ],
+            [
+              76.50201,
+              18.246102
+            ],
+            [
+              76.501647,
+              18.246813
+            ],
+            [
+              76.500804,
+              18.246891
+            ],
+            [
+              76.500924,
+              18.247475
+            ],
+            [
+              76.500895,
+              18.247923
+            ],
+            [
+              76.499779,
+              18.247887
+            ],
+            [
+              76.499035,
+              18.248113
+            ],
+            [
+              76.499214,
+              18.244651
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Indira Nagar, Khandak Galli",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Ausa Municipal Concil",
+        "parent_municipality_local": "Ausa Municipal Concil",
+        "district": "Latur",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.572,
+        "perimeter_km": 4.1687,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802842",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Ausa Municipal Concil",
+        "district_mr": "लातूर",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.49649,
+              18.242584
+            ],
+            [
+              76.496784,
+              18.241321
+            ],
+            [
+              76.497138,
+              18.241488
+            ],
+            [
+              76.498152,
+              18.239588
+            ],
+            [
+              76.499088,
+              18.239274
+            ],
+            [
+              76.500627,
+              18.238045
+            ],
+            [
+              76.501409,
+              18.235995
+            ],
+            [
+              76.50159,
+              18.237376
+            ],
+            [
+              76.502419,
+              18.238306
+            ],
+            [
+              76.503345,
+              18.239154
+            ],
+            [
+              76.504343,
+              18.240109
+            ],
+            [
+              76.506287,
+              18.242062
+            ],
+            [
+              76.509145,
+              18.244848
+            ],
+            [
+              76.508622,
+              18.245041
+            ],
+            [
+              76.506613,
+              18.245202
+            ],
+            [
+              76.504316,
+              18.245267
+            ],
+            [
+              76.502669,
+              18.24544
+            ],
+            [
+              76.502669,
+              18.24413
+            ],
+            [
+              76.502645,
+              18.242889
+            ],
+            [
+              76.502568,
+              18.242169
+            ],
+            [
+              76.501726,
+              18.242064
+            ],
+            [
+              76.501075,
+              18.242358
+            ],
+            [
+              76.500108,
+              18.243574
+            ],
+            [
+              76.499222,
+              18.244478
+            ],
+            [
+              76.49782,
+              18.243732
+            ],
+            [
+              76.49649,
+              18.242584
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

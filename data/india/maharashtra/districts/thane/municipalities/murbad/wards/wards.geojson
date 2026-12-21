@@ -1,0 +1,2561 @@
+{
+  "type": "FeatureCollection",
+  "name": "Murbad Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Nagachakhadak",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Murbad",
+        "parent_municipality_local": "Murbad",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 2.3162,
+        "perimeter_km": 7.0391,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900288",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Murbad",
+        "district_mr": "ठाणे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.380811,
+              19.255487
+            ],
+            [
+              73.381981,
+              19.255833
+            ],
+            [
+              73.382812,
+              19.256104
+            ],
+            [
+              73.383276,
+              19.256128
+            ],
+            [
+              73.38367,
+              19.256158
+            ],
+            [
+              73.384035,
+              19.256438
+            ],
+            [
+              73.384848,
+              19.256953
+            ],
+            [
+              73.38511,
+              19.257155
+            ],
+            [
+              73.385501,
+              19.257445
+            ],
+            [
+              73.38566,
+              19.257582
+            ],
+            [
+              73.385647,
+              19.257804
+            ],
+            [
+              73.385852,
+              19.258029
+            ],
+            [
+              73.385944,
+              19.258172
+            ],
+            [
+              73.387885,
+              19.25833
+            ],
+            [
+              73.389487,
+              19.258577
+            ],
+            [
+              73.390006,
+              19.258688
+            ],
+            [
+              73.393467,
+              19.258367
+            ],
+            [
+              73.400014,
+              19.257797
+            ],
+            [
+              73.401378,
+              19.257671
+            ],
+            [
+              73.401246,
+              19.258807
+            ],
+            [
+              73.400326,
+              19.260589
+            ],
+            [
+              73.400416,
+              19.270328
+            ],
+            [
+              73.394825,
+              19.268554
+            ],
+            [
+              73.390588,
+              19.267696
+            ],
+            [
+              73.388536,
+              19.267108
+            ],
+            [
+              73.386917,
+              19.268177
+            ],
+            [
+              73.382302,
+              19.267392
+            ],
+            [
+              73.381859,
+              19.265608
+            ],
+            [
+              73.381444,
+              19.26165
+            ],
+            [
+              73.381282,
+              19.259274
+            ],
+            [
+              73.381077,
+              19.258757
+            ],
+            [
+              73.381108,
+              19.25821
+            ],
+            [
+              73.381031,
+              19.257623
+            ],
+            [
+              73.380983,
+              19.257307
+            ],
+            [
+              73.380943,
+              19.256891
+            ],
+            [
+              73.380897,
+              19.256504
+            ],
+            [
+              73.380828,
+              19.256129
+            ],
+            [
+              73.380811,
+              19.255487
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Kharbawadi",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Murbad",
+        "parent_municipality_local": "Murbad",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.8568,
+        "perimeter_km": 7.9219,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900288",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Murbad",
+        "district_mr": "ठाणे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.400423,
+              19.262284
+            ],
+            [
+              73.400424,
+              19.260595
+            ],
+            [
+              73.401392,
+              19.258833
+            ],
+            [
+              73.401721,
+              19.2576
+            ],
+            [
+              73.401275,
+              19.257454
+            ],
+            [
+              73.397002,
+              19.257806
+            ],
+            [
+              73.391411,
+              19.258264
+            ],
+            [
+              73.393937,
+              19.255169
+            ],
+            [
+              73.395592,
+              19.253087
+            ],
+            [
+              73.396384,
+              19.253454
+            ],
+            [
+              73.396758,
+              19.253383
+            ],
+            [
+              73.397183,
+              19.252458
+            ],
+            [
+              73.396407,
+              19.252056
+            ],
+            [
+              73.397462,
+              19.250816
+            ],
+            [
+              73.398103,
+              19.250788
+            ],
+            [
+              73.399887,
+              19.250658
+            ],
+            [
+              73.400672,
+              19.250209
+            ],
+            [
+              73.40201,
+              19.250121
+            ],
+            [
+              73.40209,
+              19.250388
+            ],
+            [
+              73.40429,
+              19.250258
+            ],
+            [
+              73.402975,
+              19.253588
+            ],
+            [
+              73.403189,
+              19.254361
+            ],
+            [
+              73.403742,
+              19.256106
+            ],
+            [
+              73.404715,
+              19.257442
+            ],
+            [
+              73.405478,
+              19.25848
+            ],
+            [
+              73.406751,
+              19.259083
+            ],
+            [
+              73.407813,
+              19.259298
+            ],
+            [
+              73.407817,
+              19.26178
+            ],
+            [
+              73.408816,
+              19.265717
+            ],
+            [
+              73.40556,
+              19.272218
+            ],
+            [
+              73.403844,
+              19.271513
+            ],
+            [
+              73.401632,
+              19.271693
+            ],
+            [
+              73.400738,
+              19.270623
+            ],
+            [
+              73.400423,
+              19.262284
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Shelakepada",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Murbad",
+        "parent_municipality_local": "Murbad",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0773,
+        "perimeter_km": 1.2874,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900288",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Murbad",
+        "district_mr": "ठाणे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.387717,
+              19.257081
+            ],
+            [
+              73.387879,
+              19.256852
+            ],
+            [
+              73.387922,
+              19.256846
+            ],
+            [
+              73.389067,
+              19.25683
+            ],
+            [
+              73.389529,
+              19.256906
+            ],
+            [
+              73.38962,
+              19.256231
+            ],
+            [
+              73.389984,
+              19.256266
+            ],
+            [
+              73.390739,
+              19.256429
+            ],
+            [
+              73.391261,
+              19.256358
+            ],
+            [
+              73.392086,
+              19.256386
+            ],
+            [
+              73.391254,
+              19.25756
+            ],
+            [
+              73.390945,
+              19.258285
+            ],
+            [
+              73.389701,
+              19.258394
+            ],
+            [
+              73.388862,
+              19.258355
+            ],
+            [
+              73.388081,
+              19.258254
+            ],
+            [
+              73.387357,
+              19.258128
+            ],
+            [
+              73.387717,
+              19.257081
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Hanumanaali",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Murbad",
+        "parent_municipality_local": "Murbad",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2423,
+        "perimeter_km": 3.0981,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900288",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Murbad",
+        "district_mr": "ठाणे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.39128,
+              19.257614
+            ],
+            [
+              73.391574,
+              19.257165
+            ],
+            [
+              73.39208,
+              19.256481
+            ],
+            [
+              73.392162,
+              19.256339
+            ],
+            [
+              73.391273,
+              19.256315
+            ],
+            [
+              73.390695,
+              19.256337
+            ],
+            [
+              73.389713,
+              19.256155
+            ],
+            [
+              73.389947,
+              19.255095
+            ],
+            [
+              73.390052,
+              19.253911
+            ],
+            [
+              73.390158,
+              19.253307
+            ],
+            [
+              73.390209,
+              19.253145
+            ],
+            [
+              73.390406,
+              19.25242
+            ],
+            [
+              73.390754,
+              19.252396
+            ],
+            [
+              73.391355,
+              19.252603
+            ],
+            [
+              73.391821,
+              19.252666
+            ],
+            [
+              73.392307,
+              19.25283
+            ],
+            [
+              73.392488,
+              19.252689
+            ],
+            [
+              73.393194,
+              19.251894
+            ],
+            [
+              73.393587,
+              19.251793
+            ],
+            [
+              73.393907,
+              19.251551
+            ],
+            [
+              73.394222,
+              19.251918
+            ],
+            [
+              73.39468,
+              19.252157
+            ],
+            [
+              73.395276,
+              19.252501
+            ],
+            [
+              73.396549,
+              19.250838
+            ],
+            [
+              73.396907,
+              19.250875
+            ],
+            [
+              73.397092,
+              19.250931
+            ],
+            [
+              73.396217,
+              19.252018
+            ],
+            [
+              73.396385,
+              19.25208
+            ],
+            [
+              73.397146,
+              19.252477
+            ],
+            [
+              73.396735,
+              19.253347
+            ],
+            [
+              73.396377,
+              19.253407
+            ],
+            [
+              73.395612,
+              19.253048
+            ],
+            [
+              73.39545,
+              19.253003
+            ],
+            [
+              73.392235,
+              19.25706
+            ],
+            [
+              73.391753,
+              19.257692
+            ],
+            [
+              73.391388,
+              19.258226
+            ],
+            [
+              73.391001,
+              19.258254
+            ],
+            [
+              73.39128,
+              19.257614
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Sambhajinagar",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Murbad",
+        "parent_municipality_local": "Murbad",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0363,
+        "perimeter_km": 0.9178,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900288",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Murbad",
+        "district_mr": "ठाणे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.393122,
+              19.250806
+            ],
+            [
+              73.393633,
+              19.250753
+            ],
+            [
+              73.394164,
+              19.250799
+            ],
+            [
+              73.39491,
+              19.250865
+            ],
+            [
+              73.395371,
+              19.250868
+            ],
+            [
+              73.395586,
+              19.250806
+            ],
+            [
+              73.396013,
+              19.250801
+            ],
+            [
+              73.396503,
+              19.250856
+            ],
+            [
+              73.39584,
+              19.25173
+            ],
+            [
+              73.395466,
+              19.252213
+            ],
+            [
+              73.395273,
+              19.252451
+            ],
+            [
+              73.394619,
+              19.252089
+            ],
+            [
+              73.394291,
+              19.251927
+            ],
+            [
+              73.394085,
+              19.251716
+            ],
+            [
+              73.393936,
+              19.25153
+            ],
+            [
+              73.393848,
+              19.251461
+            ],
+            [
+              73.393632,
+              19.251322
+            ],
+            [
+              73.393291,
+              19.251148
+            ],
+            [
+              73.392982,
+              19.250991
+            ],
+            [
+              73.392848,
+              19.250898
+            ],
+            [
+              73.393122,
+              19.250806
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Ambedakarnagar",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Murbad",
+        "parent_municipality_local": "Murbad",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0391,
+        "perimeter_km": 0.8348,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900288",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Murbad",
+        "district_mr": "ठाणे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.393306,
+              19.251188
+            ],
+            [
+              73.3937,
+              19.251396
+            ],
+            [
+              73.393809,
+              19.251477
+            ],
+            [
+              73.393883,
+              19.251528
+            ],
+            [
+              73.393651,
+              19.25169
+            ],
+            [
+              73.393234,
+              19.251825
+            ],
+            [
+              73.393156,
+              19.251858
+            ],
+            [
+              73.392541,
+              19.252567
+            ],
+            [
+              73.392309,
+              19.25279
+            ],
+            [
+              73.39193,
+              19.252673
+            ],
+            [
+              73.391729,
+              19.252619
+            ],
+            [
+              73.39136,
+              19.25259
+            ],
+            [
+              73.391076,
+              19.25249
+            ],
+            [
+              73.390764,
+              19.252389
+            ],
+            [
+              73.390713,
+              19.252375
+            ],
+            [
+              73.390725,
+              19.252229
+            ],
+            [
+              73.390783,
+              19.251831
+            ],
+            [
+              73.390897,
+              19.25173
+            ],
+            [
+              73.390999,
+              19.251537
+            ],
+            [
+              73.391078,
+              19.251419
+            ],
+            [
+              73.391279,
+              19.251409
+            ],
+            [
+              73.391396,
+              19.251401
+            ],
+            [
+              73.391612,
+              19.251323
+            ],
+            [
+              73.39192,
+              19.251183
+            ],
+            [
+              73.392272,
+              19.251048
+            ],
+            [
+              73.39265,
+              19.250988
+            ],
+            [
+              73.392788,
+              19.250945
+            ],
+            [
+              73.392885,
+              19.250982
+            ],
+            [
+              73.393054,
+              19.25108
+            ],
+            [
+              73.393306,
+              19.251188
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Devichi Aali",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Murbad",
+        "parent_municipality_local": "Murbad",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0474,
+        "perimeter_km": 1.2714,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900288",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Murbad",
+        "district_mr": "ठाणे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.3896,
+              19.254001
+            ],
+            [
+              73.389315,
+              19.254025
+            ],
+            [
+              73.38928,
+              19.254201
+            ],
+            [
+              73.389245,
+              19.254333
+            ],
+            [
+              73.389128,
+              19.254324
+            ],
+            [
+              73.388799,
+              19.254392
+            ],
+            [
+              73.388545,
+              19.254385
+            ],
+            [
+              73.388216,
+              19.25434
+            ],
+            [
+              73.3888,
+              19.253606
+            ],
+            [
+              73.388884,
+              19.253038
+            ],
+            [
+              73.389214,
+              19.252997
+            ],
+            [
+              73.389225,
+              19.252962
+            ],
+            [
+              73.388568,
+              19.252673
+            ],
+            [
+              73.387921,
+              19.252378
+            ],
+            [
+              73.38706,
+              19.251978
+            ],
+            [
+              73.387152,
+              19.251844
+            ],
+            [
+              73.387556,
+              19.251401
+            ],
+            [
+              73.388855,
+              19.251891
+            ],
+            [
+              73.389756,
+              19.252035
+            ],
+            [
+              73.389817,
+              19.252471
+            ],
+            [
+              73.38993,
+              19.252717
+            ],
+            [
+              73.390295,
+              19.252641
+            ],
+            [
+              73.390183,
+              19.253013
+            ],
+            [
+              73.389991,
+              19.254018
+            ],
+            [
+              73.3896,
+              19.254001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Taad Aali",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Murbad",
+        "parent_municipality_local": "Murbad",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0435,
+        "perimeter_km": 1.0759,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900288",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Murbad",
+        "district_mr": "ठाणे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.387947,
+              19.256559
+            ],
+            [
+              73.387877,
+              19.256183
+            ],
+            [
+              73.387785,
+              19.25583
+            ],
+            [
+              73.388101,
+              19.255762
+            ],
+            [
+              73.388543,
+              19.255669
+            ],
+            [
+              73.388787,
+              19.255619
+            ],
+            [
+              73.388784,
+              19.255505
+            ],
+            [
+              73.388772,
+              19.255386
+            ],
+            [
+              73.388727,
+              19.25525
+            ],
+            [
+              73.388662,
+              19.255047
+            ],
+            [
+              73.388591,
+              19.254818
+            ],
+            [
+              73.388513,
+              19.254648
+            ],
+            [
+              73.388194,
+              19.254392
+            ],
+            [
+              73.388397,
+              19.254411
+            ],
+            [
+              73.388638,
+              19.254445
+            ],
+            [
+              73.388749,
+              19.254445
+            ],
+            [
+              73.389026,
+              19.254397
+            ],
+            [
+              73.389156,
+              19.254371
+            ],
+            [
+              73.38927,
+              19.254379
+            ],
+            [
+              73.389312,
+              19.254272
+            ],
+            [
+              73.389338,
+              19.2541
+            ],
+            [
+              73.389383,
+              19.254043
+            ],
+            [
+              73.389941,
+              19.254044
+            ],
+            [
+              73.390015,
+              19.254052
+            ],
+            [
+              73.389912,
+              19.254931
+            ],
+            [
+              73.389798,
+              19.255374
+            ],
+            [
+              73.389594,
+              19.256227
+            ],
+            [
+              73.389498,
+              19.256874
+            ],
+            [
+              73.389414,
+              19.256862
+            ],
+            [
+              73.389032,
+              19.256806
+            ],
+            [
+              73.388665,
+              19.256804
+            ],
+            [
+              73.387944,
+              19.256808
+            ],
+            [
+              73.387947,
+              19.256559
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Matanagar",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Murbad",
+        "parent_municipality_local": "Murbad",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0664,
+        "perimeter_km": 1.3529,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900288",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Murbad",
+        "district_mr": "ठाणे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.386556,
+              19.255838
+            ],
+            [
+              73.386625,
+              19.25565
+            ],
+            [
+              73.386097,
+              19.255345
+            ],
+            [
+              73.386388,
+              19.254854
+            ],
+            [
+              73.38699,
+              19.255213
+            ],
+            [
+              73.387302,
+              19.255361
+            ],
+            [
+              73.38781,
+              19.254923
+            ],
+            [
+              73.388139,
+              19.254414
+            ],
+            [
+              73.388571,
+              19.254835
+            ],
+            [
+              73.388756,
+              19.255417
+            ],
+            [
+              73.388764,
+              19.255601
+            ],
+            [
+              73.388297,
+              19.255704
+            ],
+            [
+              73.387759,
+              19.255814
+            ],
+            [
+              73.387929,
+              19.256562
+            ],
+            [
+              73.387924,
+              19.25674
+            ],
+            [
+              73.387887,
+              19.256801
+            ],
+            [
+              73.387728,
+              19.25699
+            ],
+            [
+              73.387647,
+              19.257189
+            ],
+            [
+              73.3876,
+              19.25729
+            ],
+            [
+              73.387428,
+              19.257813
+            ],
+            [
+              73.387291,
+              19.258141
+            ],
+            [
+              73.386649,
+              19.258109
+            ],
+            [
+              73.386014,
+              19.258078
+            ],
+            [
+              73.385898,
+              19.257994
+            ],
+            [
+              73.385674,
+              19.257771
+            ],
+            [
+              73.385694,
+              19.257559
+            ],
+            [
+              73.386556,
+              19.255838
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Sonarpada",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Murbad",
+        "parent_municipality_local": "Murbad",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0542,
+        "perimeter_km": 1.0012,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900288",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Murbad",
+        "district_mr": "ठाणे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.384961,
+              19.254863
+            ],
+            [
+              73.385242,
+              19.254622
+            ],
+            [
+              73.385475,
+              19.254389
+            ],
+            [
+              73.386358,
+              19.25484
+            ],
+            [
+              73.386022,
+              19.255387
+            ],
+            [
+              73.386567,
+              19.255692
+            ],
+            [
+              73.385856,
+              19.25705
+            ],
+            [
+              73.38567,
+              19.257522
+            ],
+            [
+              73.38509,
+              19.25704
+            ],
+            [
+              73.384377,
+              19.256589
+            ],
+            [
+              73.38364,
+              19.256049
+            ],
+            [
+              73.384961,
+              19.254863
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Ganesh Nagar",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Murbad",
+        "parent_municipality_local": "Murbad",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0749,
+        "perimeter_km": 1.112,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900288",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Murbad",
+        "district_mr": "ठाणे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.38574,
+              19.253759
+            ],
+            [
+              73.386106,
+              19.253244
+            ],
+            [
+              73.387034,
+              19.252003
+            ],
+            [
+              73.387271,
+              19.252139
+            ],
+            [
+              73.389194,
+              19.252972
+            ],
+            [
+              73.38886,
+              19.253015
+            ],
+            [
+              73.388848,
+              19.253114
+            ],
+            [
+              73.388785,
+              19.253557
+            ],
+            [
+              73.38868,
+              19.253692
+            ],
+            [
+              73.388317,
+              19.254116
+            ],
+            [
+              73.388056,
+              19.254479
+            ],
+            [
+              73.387918,
+              19.254687
+            ],
+            [
+              73.3878,
+              19.254878
+            ],
+            [
+              73.387285,
+              19.255288
+            ],
+            [
+              73.385548,
+              19.254326
+            ],
+            [
+              73.38574,
+              19.253759
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Malipada",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Murbad",
+        "parent_municipality_local": "Murbad",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.6015,
+        "perimeter_km": 3.4124,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900288",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Murbad",
+        "district_mr": "ठाणे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.380558,
+              19.245999
+            ],
+            [
+              73.381912,
+              19.245469
+            ],
+            [
+              73.382015,
+              19.245662
+            ],
+            [
+              73.382498,
+              19.246691
+            ],
+            [
+              73.382715,
+              19.247011
+            ],
+            [
+              73.385816,
+              19.248222
+            ],
+            [
+              73.388709,
+              19.248606
+            ],
+            [
+              73.38912,
+              19.248678
+            ],
+            [
+              73.388139,
+              19.250631
+            ],
+            [
+              73.386985,
+              19.251994
+            ],
+            [
+              73.385692,
+              19.2537
+            ],
+            [
+              73.385453,
+              19.25422
+            ],
+            [
+              73.385141,
+              19.254664
+            ],
+            [
+              73.383748,
+              19.255637
+            ],
+            [
+              73.383264,
+              19.256026
+            ],
+            [
+              73.382732,
+              19.256033
+            ],
+            [
+              73.380874,
+              19.255397
+            ],
+            [
+              73.3812,
+              19.25329
+            ],
+            [
+              73.380956,
+              19.250216
+            ],
+            [
+              73.380679,
+              19.249418
+            ],
+            [
+              73.380173,
+              19.248399
+            ],
+            [
+              73.380387,
+              19.247452
+            ],
+            [
+              73.380572,
+              19.246414
+            ],
+            [
+              73.380558,
+              19.245999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Ugale Aali",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Murbad",
+        "parent_municipality_local": "Murbad",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0697,
+        "perimeter_km": 1.198,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900288",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Murbad",
+        "district_mr": "ठाणे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.389941,
+              19.252699
+            ],
+            [
+              73.389836,
+              19.252471
+            ],
+            [
+              73.389831,
+              19.252394
+            ],
+            [
+              73.389781,
+              19.252014
+            ],
+            [
+              73.389547,
+              19.251977
+            ],
+            [
+              73.388873,
+              19.251869
+            ],
+            [
+              73.388291,
+              19.251633
+            ],
+            [
+              73.387618,
+              19.251342
+            ],
+            [
+              73.388232,
+              19.250569
+            ],
+            [
+              73.389168,
+              19.248715
+            ],
+            [
+              73.38943,
+              19.248726
+            ],
+            [
+              73.389679,
+              19.249027
+            ],
+            [
+              73.390061,
+              19.249399
+            ],
+            [
+              73.390229,
+              19.24953
+            ],
+            [
+              73.390338,
+              19.249528
+            ],
+            [
+              73.390306,
+              19.250182
+            ],
+            [
+              73.39029,
+              19.250584
+            ],
+            [
+              73.390304,
+              19.25113
+            ],
+            [
+              73.390325,
+              19.251404
+            ],
+            [
+              73.390372,
+              19.252076
+            ],
+            [
+              73.390367,
+              19.252281
+            ],
+            [
+              73.390334,
+              19.252581
+            ],
+            [
+              73.389941,
+              19.252699
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Sonar Aali",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Murbad",
+        "parent_municipality_local": "Murbad",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0329,
+        "perimeter_km": 1.0378,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900288",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Murbad",
+        "district_mr": "ठाणे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.390369,
+              19.249514
+            ],
+            [
+              73.391062,
+              19.24942
+            ],
+            [
+              73.391157,
+              19.250089
+            ],
+            [
+              73.391161,
+              19.250287
+            ],
+            [
+              73.391136,
+              19.250458
+            ],
+            [
+              73.391778,
+              19.250489
+            ],
+            [
+              73.392289,
+              19.250637
+            ],
+            [
+              73.392557,
+              19.25072
+            ],
+            [
+              73.392675,
+              19.250769
+            ],
+            [
+              73.392793,
+              19.250818
+            ],
+            [
+              73.392789,
+              19.2509
+            ],
+            [
+              73.392286,
+              19.251006
+            ],
+            [
+              73.391919,
+              19.251136
+            ],
+            [
+              73.391417,
+              19.251358
+            ],
+            [
+              73.391054,
+              19.251395
+            ],
+            [
+              73.390814,
+              19.251772
+            ],
+            [
+              73.390731,
+              19.251804
+            ],
+            [
+              73.390681,
+              19.25237
+            ],
+            [
+              73.390415,
+              19.252382
+            ],
+            [
+              73.390386,
+              19.251631
+            ],
+            [
+              73.390377,
+              19.251263
+            ],
+            [
+              73.390343,
+              19.250975
+            ],
+            [
+              73.39033,
+              19.250668
+            ],
+            [
+              73.390336,
+              19.250383
+            ],
+            [
+              73.390361,
+              19.249915
+            ],
+            [
+              73.390369,
+              19.249514
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Tondlikar Nagar",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Murbad",
+        "parent_municipality_local": "Murbad",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.5107,
+        "perimeter_km": 3.2071,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900288",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Murbad",
+        "district_mr": "ठाणे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.392866,
+              19.250802
+            ],
+            [
+              73.392989,
+              19.250103
+            ],
+            [
+              73.393002,
+              19.250075
+            ],
+            [
+              73.392821,
+              19.249952
+            ],
+            [
+              73.392566,
+              19.249779
+            ],
+            [
+              73.39248,
+              19.249589
+            ],
+            [
+              73.392488,
+              19.249464
+            ],
+            [
+              73.39258,
+              19.249293
+            ],
+            [
+              73.392804,
+              19.249044
+            ],
+            [
+              73.392885,
+              19.24881
+            ],
+            [
+              73.393095,
+              19.248129
+            ],
+            [
+              73.393206,
+              19.248033
+            ],
+            [
+              73.394041,
+              19.247741
+            ],
+            [
+              73.395001,
+              19.247101
+            ],
+            [
+              73.396619,
+              19.245994
+            ],
+            [
+              73.397135,
+              19.245677
+            ],
+            [
+              73.403473,
+              19.246254
+            ],
+            [
+              73.402955,
+              19.247822
+            ],
+            [
+              73.403636,
+              19.249027
+            ],
+            [
+              73.404253,
+              19.250081
+            ],
+            [
+              73.401725,
+              19.250047
+            ],
+            [
+              73.400861,
+              19.250099
+            ],
+            [
+              73.400672,
+              19.250094
+            ],
+            [
+              73.399893,
+              19.250599
+            ],
+            [
+              73.397471,
+              19.250756
+            ],
+            [
+              73.397303,
+              19.250917
+            ],
+            [
+              73.39655,
+              19.250804
+            ],
+            [
+              73.396253,
+              19.250791
+            ],
+            [
+              73.395888,
+              19.250741
+            ],
+            [
+              73.395484,
+              19.250763
+            ],
+            [
+              73.395109,
+              19.250795
+            ],
+            [
+              73.394936,
+              19.250821
+            ],
+            [
+              73.394391,
+              19.250781
+            ],
+            [
+              73.394056,
+              19.250746
+            ],
+            [
+              73.39358,
+              19.25072
+            ],
+            [
+              73.393304,
+              19.250735
+            ],
+            [
+              73.39309,
+              19.250783
+            ],
+            [
+              73.392866,
+              19.250802
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Goryachapada",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Murbad",
+        "parent_municipality_local": "Murbad",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 2.15,
+        "perimeter_km": 6.5093,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900288",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Murbad",
+        "district_mr": "ठाणे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.38973,
+              19.248902
+            ],
+            [
+              73.389889,
+              19.248152
+            ],
+            [
+              73.38979,
+              19.247726
+            ],
+            [
+              73.389957,
+              19.24704
+            ],
+            [
+              73.389721,
+              19.245297
+            ],
+            [
+              73.389395,
+              19.243606
+            ],
+            [
+              73.387249,
+              19.241691
+            ],
+            [
+              73.388565,
+              19.240075
+            ],
+            [
+              73.389752,
+              19.238442
+            ],
+            [
+              73.391257,
+              19.236584
+            ],
+            [
+              73.394679,
+              19.23293
+            ],
+            [
+              73.397653,
+              19.234714
+            ],
+            [
+              73.398518,
+              19.235471
+            ],
+            [
+              73.399134,
+              19.235612
+            ],
+            [
+              73.400262,
+              19.235488
+            ],
+            [
+              73.402883,
+              19.23523
+            ],
+            [
+              73.40609,
+              19.237079
+            ],
+            [
+              73.404206,
+              19.243653
+            ],
+            [
+              73.403344,
+              19.245963
+            ],
+            [
+              73.399939,
+              19.245736
+            ],
+            [
+              73.398219,
+              19.24565
+            ],
+            [
+              73.39754,
+              19.245599
+            ],
+            [
+              73.397147,
+              19.245592
+            ],
+            [
+              73.396767,
+              19.245853
+            ],
+            [
+              73.394042,
+              19.247725
+            ],
+            [
+              73.393344,
+              19.247964
+            ],
+            [
+              73.393083,
+              19.248032
+            ],
+            [
+              73.392924,
+              19.248385
+            ],
+            [
+              73.3927,
+              19.249051
+            ],
+            [
+              73.392529,
+              19.24928
+            ],
+            [
+              73.392432,
+              19.249494
+            ],
+            [
+              73.392428,
+              19.249598
+            ],
+            [
+              73.392526,
+              19.249845
+            ],
+            [
+              73.392949,
+              19.250101
+            ],
+            [
+              73.392896,
+              19.250365
+            ],
+            [
+              73.392832,
+              19.250786
+            ],
+            [
+              73.391807,
+              19.250473
+            ],
+            [
+              73.391153,
+              19.250445
+            ],
+            [
+              73.391181,
+              19.250249
+            ],
+            [
+              73.391183,
+              19.250078
+            ],
+            [
+              73.391147,
+              19.249887
+            ],
+            [
+              73.391107,
+              19.249589
+            ],
+            [
+              73.39108,
+              19.249389
+            ],
+            [
+              73.390874,
+              19.249415
+            ],
+            [
+              73.390251,
+              19.249476
+            ],
+            [
+              73.38973,
+              19.248902
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "Shashtrinagar",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Murbad",
+        "parent_municipality_local": "Murbad",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3689,
+        "perimeter_km": 2.5495,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900288",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Murbad",
+        "district_mr": "ठाणे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.388742,
+              19.248499
+            ],
+            [
+              73.388076,
+              19.248292
+            ],
+            [
+              73.385962,
+              19.248122
+            ],
+            [
+              73.382739,
+              19.246903
+            ],
+            [
+              73.38199,
+              19.245526
+            ],
+            [
+              73.382603,
+              19.245185
+            ],
+            [
+              73.383247,
+              19.24491
+            ],
+            [
+              73.383666,
+              19.244711
+            ],
+            [
+              73.384139,
+              19.24451
+            ],
+            [
+              73.38478,
+              19.244204
+            ],
+            [
+              73.385377,
+              19.243978
+            ],
+            [
+              73.385862,
+              19.243744
+            ],
+            [
+              73.386054,
+              19.243163
+            ],
+            [
+              73.38639,
+              19.242726
+            ],
+            [
+              73.386617,
+              19.241969
+            ],
+            [
+              73.38689,
+              19.241564
+            ],
+            [
+              73.387366,
+              19.241875
+            ],
+            [
+              73.387775,
+              19.242256
+            ],
+            [
+              73.388294,
+              19.242711
+            ],
+            [
+              73.388422,
+              19.242837
+            ],
+            [
+              73.388524,
+              19.242923
+            ],
+            [
+              73.388618,
+              19.242994
+            ],
+            [
+              73.388735,
+              19.243105
+            ],
+            [
+              73.388824,
+              19.243156
+            ],
+            [
+              73.388889,
+              19.243218
+            ],
+            [
+              73.388965,
+              19.243294
+            ],
+            [
+              73.389071,
+              19.243391
+            ],
+            [
+              73.3892,
+              19.243493
+            ],
+            [
+              73.389329,
+              19.243635
+            ],
+            [
+              73.389379,
+              19.243807
+            ],
+            [
+              73.389415,
+              19.244027
+            ],
+            [
+              73.389446,
+              19.244241
+            ],
+            [
+              73.38945,
+              19.244412
+            ],
+            [
+              73.389549,
+              19.244804
+            ],
+            [
+              73.389646,
+              19.245553
+            ],
+            [
+              73.389788,
+              19.246493
+            ],
+            [
+              73.389871,
+              19.246937
+            ],
+            [
+              73.389747,
+              19.247275
+            ],
+            [
+              73.389729,
+              19.247973
+            ],
+            [
+              73.389742,
+              19.248401
+            ],
+            [
+              73.389469,
+              19.24863
+            ],
+            [
+              73.388742,
+              19.248499
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

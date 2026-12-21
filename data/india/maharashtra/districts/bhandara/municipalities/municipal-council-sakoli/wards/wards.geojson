@@ -1,0 +1,1074 @@
+{
+  "type": "FeatureCollection",
+  "name": "Municipal Council Sakoli Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Ward 1",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Sakoli",
+        "parent_municipality_local": "Municipal Council Sakoli",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.8416,
+        "perimeter_km": 6.3675,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900258",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Municipal Council Sakoli",
+        "district_mr": "भंडारा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.995213,
+              21.086958
+            ],
+            [
+              79.995541,
+              21.086983
+            ],
+            [
+              79.997824,
+              21.087142
+            ],
+            [
+              80.002556,
+              21.087193
+            ],
+            [
+              80.006304,
+              21.087038
+            ],
+            [
+              80.008976,
+              21.087158
+            ],
+            [
+              80.010674,
+              21.087334
+            ],
+            [
+              80.012439,
+              21.087667
+            ],
+            [
+              80.013874,
+              21.087906
+            ],
+            [
+              80.014186,
+              21.088317
+            ],
+            [
+              80.014801,
+              21.089255
+            ],
+            [
+              80.015302,
+              21.090446
+            ],
+            [
+              80.015579,
+              21.092037
+            ],
+            [
+              80.015725,
+              21.093262
+            ],
+            [
+              80.016005,
+              21.094812
+            ],
+            [
+              80.016152,
+              21.096242
+            ],
+            [
+              80.016351,
+              21.097519
+            ],
+            [
+              80.01408,
+              21.097614
+            ],
+            [
+              80.011183,
+              21.097747
+            ],
+            [
+              80.010006,
+              21.097623
+            ],
+            [
+              80.008007,
+              21.097315
+            ],
+            [
+              80.006007,
+              21.096744
+            ],
+            [
+              80.005374,
+              21.095922
+            ],
+            [
+              80.004489,
+              21.093745
+            ],
+            [
+              80.004213,
+              21.091981
+            ],
+            [
+              80.00359,
+              21.091916
+            ],
+            [
+              80.001327,
+              21.092259
+            ],
+            [
+              79.999852,
+              21.092226
+            ],
+            [
+              79.998189,
+              21.092415
+            ],
+            [
+              79.994911,
+              21.092627
+            ],
+            [
+              79.993974,
+              21.091668
+            ],
+            [
+              79.995213,
+              21.086958
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Ward 2",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Sakoli",
+        "parent_municipality_local": "Municipal Council Sakoli",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.5471,
+        "perimeter_km": 5.2457,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900258",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Municipal Council Sakoli",
+        "district_mr": "भंडारा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.016953,
+              21.09492
+            ],
+            [
+              80.016947,
+              21.094955
+            ],
+            [
+              80.016119,
+              21.090071
+            ],
+            [
+              80.015175,
+              21.087947
+            ],
+            [
+              80.015154,
+              21.086118
+            ],
+            [
+              80.016193,
+              21.085398
+            ],
+            [
+              80.017536,
+              21.084111
+            ],
+            [
+              80.01879,
+              21.084431
+            ],
+            [
+              80.022563,
+              21.084874
+            ],
+            [
+              80.02376,
+              21.089898
+            ],
+            [
+              80.025252,
+              21.090975
+            ],
+            [
+              80.027124,
+              21.091532
+            ],
+            [
+              80.02789,
+              21.092788
+            ],
+            [
+              80.029652,
+              21.094244
+            ],
+            [
+              80.030604,
+              21.09568
+            ],
+            [
+              80.030162,
+              21.096534
+            ],
+            [
+              80.027782,
+              21.098399
+            ],
+            [
+              80.018831,
+              21.09782
+            ],
+            [
+              80.017218,
+              21.097434
+            ],
+            [
+              80.016953,
+              21.09492
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Ward 3",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Sakoli",
+        "parent_municipality_local": "Municipal Council Sakoli",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.4814,
+        "perimeter_km": 5.6083,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900258",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Municipal Council Sakoli",
+        "district_mr": "भंडारा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.004821,
+              21.079581
+            ],
+            [
+              80.004832,
+              21.078128
+            ],
+            [
+              80.006815,
+              21.07837
+            ],
+            [
+              80.009152,
+              21.078058
+            ],
+            [
+              80.011058,
+              21.079008
+            ],
+            [
+              80.014032,
+              21.077691
+            ],
+            [
+              80.016486,
+              21.077278
+            ],
+            [
+              80.01988,
+              21.076768
+            ],
+            [
+              80.021293,
+              21.077274
+            ],
+            [
+              80.022724,
+              21.077799
+            ],
+            [
+              80.0233,
+              21.078024
+            ],
+            [
+              80.022975,
+              21.079566
+            ],
+            [
+              80.022572,
+              21.081327
+            ],
+            [
+              80.022446,
+              21.082339
+            ],
+            [
+              80.022668,
+              21.08291
+            ],
+            [
+              80.023215,
+              21.083953
+            ],
+            [
+              80.023049,
+              21.084289
+            ],
+            [
+              80.020788,
+              21.083992
+            ],
+            [
+              80.018095,
+              21.083604
+            ],
+            [
+              80.017179,
+              21.083622
+            ],
+            [
+              80.016809,
+              21.083364
+            ],
+            [
+              80.015942,
+              21.083713
+            ],
+            [
+              80.015956,
+              21.084707
+            ],
+            [
+              80.014581,
+              21.085269
+            ],
+            [
+              80.013886,
+              21.08668
+            ],
+            [
+              80.006502,
+              21.086047
+            ],
+            [
+              80.004821,
+              21.079581
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Ward 4",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Sakoli",
+        "parent_municipality_local": "Municipal Council Sakoli",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.5517,
+        "perimeter_km": 3.7306,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900258",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Municipal Council Sakoli",
+        "district_mr": "भंडारा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.994886,
+              21.08342
+            ],
+            [
+              79.997577,
+              21.083376
+            ],
+            [
+              79.997738,
+              21.082792
+            ],
+            [
+              80.000201,
+              21.082854
+            ],
+            [
+              80.000434,
+              21.080527
+            ],
+            [
+              80.002339,
+              21.079914
+            ],
+            [
+              80.00337,
+              21.079836
+            ],
+            [
+              80.004436,
+              21.07984
+            ],
+            [
+              80.004752,
+              21.081064
+            ],
+            [
+              80.005005,
+              21.082198
+            ],
+            [
+              80.005385,
+              21.083448
+            ],
+            [
+              80.005822,
+              21.084746
+            ],
+            [
+              80.005636,
+              21.086287
+            ],
+            [
+              80.004321,
+              21.086447
+            ],
+            [
+              80.002229,
+              21.086435
+            ],
+            [
+              80.001406,
+              21.086569
+            ],
+            [
+              80.000855,
+              21.085067
+            ],
+            [
+              79.999801,
+              21.085124
+            ],
+            [
+              79.999251,
+              21.086507
+            ],
+            [
+              79.994404,
+              21.086201
+            ],
+            [
+              79.994886,
+              21.08342
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Ward 5",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Sakoli",
+        "parent_municipality_local": "Municipal Council Sakoli",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1039,
+        "perimeter_km": 1.4375,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900258",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Municipal Council Sakoli",
+        "district_mr": "भंडारा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.994867,
+              21.083106
+            ],
+            [
+              79.995097,
+              21.081368
+            ],
+            [
+              79.995282,
+              21.080108
+            ],
+            [
+              79.995543,
+              21.078662
+            ],
+            [
+              79.996341,
+              21.078938
+            ],
+            [
+              79.996308,
+              21.079263
+            ],
+            [
+              79.996888,
+              21.079305
+            ],
+            [
+              79.997188,
+              21.079624
+            ],
+            [
+              79.997195,
+              21.080317
+            ],
+            [
+              79.997646,
+              21.080334
+            ],
+            [
+              79.997586,
+              21.08128
+            ],
+            [
+              79.997422,
+              21.08128
+            ],
+            [
+              79.997348,
+              21.083128
+            ],
+            [
+              79.996033,
+              21.083127
+            ],
+            [
+              79.994867,
+              21.083106
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Ward 6",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Sakoli",
+        "parent_municipality_local": "Municipal Council Sakoli",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.7979,
+        "perimeter_km": 4.9504,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900258",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Municipal Council Sakoli",
+        "district_mr": "भंडारा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.977907,
+              21.083263
+            ],
+            [
+              79.983211,
+              21.084651
+            ],
+            [
+              79.988523,
+              21.085774
+            ],
+            [
+              79.994277,
+              21.086685
+            ],
+            [
+              79.994078,
+              21.08801
+            ],
+            [
+              79.993937,
+              21.089614
+            ],
+            [
+              79.993646,
+              21.090172
+            ],
+            [
+              79.99257,
+              21.092064
+            ],
+            [
+              79.99144,
+              21.093213
+            ],
+            [
+              79.990022,
+              21.094674
+            ],
+            [
+              79.988428,
+              21.092586
+            ],
+            [
+              79.987181,
+              21.090491
+            ],
+            [
+              79.988495,
+              21.089639
+            ],
+            [
+              79.987518,
+              21.089396
+            ],
+            [
+              79.986761,
+              21.089895
+            ],
+            [
+              79.986008,
+              21.089503
+            ],
+            [
+              79.984244,
+              21.088472
+            ],
+            [
+              79.982063,
+              21.08715
+            ],
+            [
+              79.979495,
+              21.085103
+            ],
+            [
+              79.977548,
+              21.08312
+            ],
+            [
+              79.977907,
+              21.083263
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Ward 7",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Sakoli",
+        "parent_municipality_local": "Municipal Council Sakoli",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.4587,
+        "perimeter_km": 7.0009,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900258",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Municipal Council Sakoli",
+        "district_mr": "भंडारा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.976906,
+              21.078202
+            ],
+            [
+              79.979347,
+              21.076008
+            ],
+            [
+              79.98232,
+              21.074049
+            ],
+            [
+              79.986274,
+              21.07134
+            ],
+            [
+              79.98728,
+              21.074434
+            ],
+            [
+              79.986691,
+              21.075413
+            ],
+            [
+              79.987168,
+              21.076708
+            ],
+            [
+              79.98725,
+              21.078269
+            ],
+            [
+              79.98686,
+              21.079876
+            ],
+            [
+              79.986232,
+              21.081085
+            ],
+            [
+              79.985598,
+              21.083088
+            ],
+            [
+              79.986386,
+              21.083923
+            ],
+            [
+              79.98865,
+              21.082714
+            ],
+            [
+              79.988352,
+              21.081735
+            ],
+            [
+              79.989644,
+              21.08089
+            ],
+            [
+              79.993275,
+              21.079753
+            ],
+            [
+              79.994895,
+              21.080428
+            ],
+            [
+              79.99386,
+              21.085859
+            ],
+            [
+              79.987883,
+              21.084965
+            ],
+            [
+              79.981335,
+              21.08362
+            ],
+            [
+              79.974269,
+              21.081034
+            ],
+            [
+              79.976906,
+              21.078202
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Ward 8",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Sakoli",
+        "parent_municipality_local": "Municipal Council Sakoli",
+        "district": "Bhandara",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.7886,
+        "perimeter_km": 6.6381,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900258",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Municipal Council Sakoli",
+        "district_mr": "भंडारा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.99301,
+              21.068244
+            ],
+            [
+              79.99437,
+              21.069027
+            ],
+            [
+              79.995822,
+              21.070137
+            ],
+            [
+              79.996871,
+              21.070863
+            ],
+            [
+              79.997813,
+              21.071592
+            ],
+            [
+              79.998594,
+              21.071047
+            ],
+            [
+              79.999924,
+              21.071164
+            ],
+            [
+              80.000507,
+              21.071391
+            ],
+            [
+              80.002238,
+              21.07242
+            ],
+            [
+              80.002952,
+              21.073039
+            ],
+            [
+              80.003513,
+              21.074133
+            ],
+            [
+              80.003992,
+              21.075544
+            ],
+            [
+              80.00413,
+              21.077251
+            ],
+            [
+              80.004133,
+              21.0792
+            ],
+            [
+              80.003156,
+              21.079243
+            ],
+            [
+              80.002435,
+              21.079374
+            ],
+            [
+              80.000184,
+              21.079801
+            ],
+            [
+              79.999884,
+              21.082336
+            ],
+            [
+              79.997717,
+              21.082366
+            ],
+            [
+              79.997823,
+              21.081621
+            ],
+            [
+              79.997806,
+              21.079919
+            ],
+            [
+              79.997391,
+              21.079855
+            ],
+            [
+              79.997329,
+              21.07919
+            ],
+            [
+              79.996464,
+              21.078914
+            ],
+            [
+              79.995677,
+              21.077981
+            ],
+            [
+              79.995163,
+              21.079669
+            ],
+            [
+              79.993407,
+              21.079114
+            ],
+            [
+              79.992578,
+              21.079368
+            ],
+            [
+              79.990177,
+              21.08006
+            ],
+            [
+              79.988334,
+              21.080791
+            ],
+            [
+              79.98777,
+              21.080747
+            ],
+            [
+              79.987494,
+              21.081626
+            ],
+            [
+              79.986508,
+              21.081689
+            ],
+            [
+              79.987813,
+              21.078897
+            ],
+            [
+              79.987848,
+              21.076718
+            ],
+            [
+              79.987309,
+              21.075406
+            ],
+            [
+              79.987917,
+              21.074213
+            ],
+            [
+              79.986927,
+              21.071182
+            ],
+            [
+              79.99301,
+              21.068244
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

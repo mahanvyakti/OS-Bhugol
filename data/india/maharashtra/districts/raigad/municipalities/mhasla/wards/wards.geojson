@@ -1,0 +1,2389 @@
+{
+  "type": "FeatureCollection",
+  "name": "Mhasla Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Ward 1",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mhasla",
+        "parent_municipality_local": "Mhasla",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1481,
+        "perimeter_km": 2.1683,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900282",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Mhasla",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.105103,
+              18.137135
+            ],
+            [
+              73.105712,
+              18.13675
+            ],
+            [
+              73.1062,
+              18.136595
+            ],
+            [
+              73.107432,
+              18.136054
+            ],
+            [
+              73.10873,
+              18.135655
+            ],
+            [
+              73.109406,
+              18.134821
+            ],
+            [
+              73.110413,
+              18.134015
+            ],
+            [
+              73.111143,
+              18.134207
+            ],
+            [
+              73.110822,
+              18.13459
+            ],
+            [
+              73.110714,
+              18.134821
+            ],
+            [
+              73.110718,
+              18.135308
+            ],
+            [
+              73.110987,
+              18.135437
+            ],
+            [
+              73.110746,
+              18.136208
+            ],
+            [
+              73.111031,
+              18.136324
+            ],
+            [
+              73.109895,
+              18.138214
+            ],
+            [
+              73.109287,
+              18.138049
+            ],
+            [
+              73.109003,
+              18.137856
+            ],
+            [
+              73.108854,
+              18.137753
+            ],
+            [
+              73.107919,
+              18.137058
+            ],
+            [
+              73.107635,
+              18.137097
+            ],
+            [
+              73.106741,
+              18.137678
+            ],
+            [
+              73.10628,
+              18.138103
+            ],
+            [
+              73.106158,
+              18.138451
+            ],
+            [
+              73.10613,
+              18.139056
+            ],
+            [
+              73.104775,
+              18.138258
+            ],
+            [
+              73.104734,
+              18.138142
+            ],
+            [
+              73.104612,
+              18.137742
+            ],
+            [
+              73.105103,
+              18.137135
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Ward 2",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mhasla",
+        "parent_municipality_local": "Mhasla",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0677,
+        "perimeter_km": 1.2983,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900282",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Mhasla",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.110127,
+              18.13788
+            ],
+            [
+              73.111078,
+              18.136323
+            ],
+            [
+              73.110779,
+              18.136188
+            ],
+            [
+              73.111073,
+              18.135483
+            ],
+            [
+              73.111042,
+              18.135424
+            ],
+            [
+              73.110725,
+              18.135271
+            ],
+            [
+              73.110786,
+              18.134756
+            ],
+            [
+              73.111154,
+              18.134289
+            ],
+            [
+              73.111323,
+              18.134373
+            ],
+            [
+              73.112303,
+              18.134419
+            ],
+            [
+              73.112349,
+              18.13463
+            ],
+            [
+              73.112417,
+              18.1348
+            ],
+            [
+              73.112351,
+              18.135203
+            ],
+            [
+              73.11213,
+              18.135756
+            ],
+            [
+              73.112131,
+              18.135969
+            ],
+            [
+              73.112132,
+              18.136246
+            ],
+            [
+              73.112133,
+              18.136609
+            ],
+            [
+              73.112251,
+              18.137552
+            ],
+            [
+              73.112294,
+              18.137956
+            ],
+            [
+              73.111709,
+              18.138126
+            ],
+            [
+              73.111484,
+              18.138104
+            ],
+            [
+              73.110878,
+              18.138253
+            ],
+            [
+              73.110372,
+              18.138249
+            ],
+            [
+              73.109979,
+              18.138208
+            ],
+            [
+              73.110127,
+              18.13788
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Ward 3",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mhasla",
+        "parent_municipality_local": "Mhasla",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0669,
+        "perimeter_km": 1.1123,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900282",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Mhasla",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.112345,
+              18.134426
+            ],
+            [
+              73.112552,
+              18.134426
+            ],
+            [
+              73.113163,
+              18.134567
+            ],
+            [
+              73.113386,
+              18.134609
+            ],
+            [
+              73.113465,
+              18.134617
+            ],
+            [
+              73.113932,
+              18.13475
+            ],
+            [
+              73.114508,
+              18.135024
+            ],
+            [
+              73.114391,
+              18.135399
+            ],
+            [
+              73.114217,
+              18.135542
+            ],
+            [
+              73.114297,
+              18.135703
+            ],
+            [
+              73.114092,
+              18.136387
+            ],
+            [
+              73.114052,
+              18.13673
+            ],
+            [
+              73.113737,
+              18.136779
+            ],
+            [
+              73.11361,
+              18.137031
+            ],
+            [
+              73.113617,
+              18.137167
+            ],
+            [
+              73.113378,
+              18.137454
+            ],
+            [
+              73.113194,
+              18.137567
+            ],
+            [
+              73.113082,
+              18.137678
+            ],
+            [
+              73.113006,
+              18.137801
+            ],
+            [
+              73.112892,
+              18.137921
+            ],
+            [
+              73.112798,
+              18.137922
+            ],
+            [
+              73.112492,
+              18.13805
+            ],
+            [
+              73.1123,
+              18.138046
+            ],
+            [
+              73.112302,
+              18.137959
+            ],
+            [
+              73.112242,
+              18.137421
+            ],
+            [
+              73.112176,
+              18.136835
+            ],
+            [
+              73.112141,
+              18.13661
+            ],
+            [
+              73.112138,
+              18.135817
+            ],
+            [
+              73.11238,
+              18.135134
+            ],
+            [
+              73.112423,
+              18.134798
+            ],
+            [
+              73.112359,
+              18.134636
+            ],
+            [
+              73.112345,
+              18.134426
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Ward 4",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mhasla",
+        "parent_municipality_local": "Mhasla",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.509,
+        "perimeter_km": 4.1522,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900282",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Mhasla",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.114412,
+              18.136549
+            ],
+            [
+              73.114108,
+              18.136358
+            ],
+            [
+              73.114318,
+              18.135696
+            ],
+            [
+              73.114247,
+              18.135541
+            ],
+            [
+              73.114401,
+              18.135406
+            ],
+            [
+              73.114524,
+              18.135028
+            ],
+            [
+              73.119547,
+              18.137536
+            ],
+            [
+              73.120019,
+              18.137612
+            ],
+            [
+              73.120557,
+              18.137629
+            ],
+            [
+              73.120776,
+              18.137673
+            ],
+            [
+              73.121188,
+              18.13784
+            ],
+            [
+              73.121448,
+              18.13805
+            ],
+            [
+              73.12156,
+              18.138166
+            ],
+            [
+              73.121692,
+              18.138331
+            ],
+            [
+              73.121765,
+              18.138806
+            ],
+            [
+              73.123241,
+              18.139027
+            ],
+            [
+              73.126604,
+              18.139869
+            ],
+            [
+              73.128447,
+              18.140328
+            ],
+            [
+              73.12831,
+              18.141291
+            ],
+            [
+              73.128052,
+              18.142482
+            ],
+            [
+              73.127693,
+              18.143629
+            ],
+            [
+              73.127439,
+              18.144437
+            ],
+            [
+              73.127449,
+              18.145063
+            ],
+            [
+              73.125635,
+              18.145021
+            ],
+            [
+              73.123948,
+              18.144385
+            ],
+            [
+              73.123072,
+              18.143377
+            ],
+            [
+              73.12242,
+              18.142757
+            ],
+            [
+              73.121411,
+              18.141289
+            ],
+            [
+              73.120896,
+              18.140403
+            ],
+            [
+              73.119756,
+              18.139034
+            ],
+            [
+              73.118647,
+              18.138207
+            ],
+            [
+              73.116864,
+              18.138149
+            ],
+            [
+              73.115954,
+              18.137395
+            ],
+            [
+              73.114412,
+              18.136549
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Ward 5",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mhasla",
+        "parent_municipality_local": "Mhasla",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2533,
+        "perimeter_km": 2.1324,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900282",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Mhasla",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.117303,
+              18.133797
+            ],
+            [
+              73.117046,
+              18.133731
+            ],
+            [
+              73.117414,
+              18.132628
+            ],
+            [
+              73.11839,
+              18.132523
+            ],
+            [
+              73.118806,
+              18.132792
+            ],
+            [
+              73.119121,
+              18.133117
+            ],
+            [
+              73.11973,
+              18.133084
+            ],
+            [
+              73.120623,
+              18.13318
+            ],
+            [
+              73.121425,
+              18.133713
+            ],
+            [
+              73.121687,
+              18.134085
+            ],
+            [
+              73.121828,
+              18.134486
+            ],
+            [
+              73.122613,
+              18.135011
+            ],
+            [
+              73.122944,
+              18.135235
+            ],
+            [
+              73.122918,
+              18.135301
+            ],
+            [
+              73.122899,
+              18.135567
+            ],
+            [
+              73.122828,
+              18.135698
+            ],
+            [
+              73.122597,
+              18.135824
+            ],
+            [
+              73.122384,
+              18.13591
+            ],
+            [
+              73.121918,
+              18.136433
+            ],
+            [
+              73.122128,
+              18.136517
+            ],
+            [
+              73.121962,
+              18.136702
+            ],
+            [
+              73.122072,
+              18.136851
+            ],
+            [
+              73.121757,
+              18.13709
+            ],
+            [
+              73.121707,
+              18.137194
+            ],
+            [
+              73.121404,
+              18.137708
+            ],
+            [
+              73.121403,
+              18.137979
+            ],
+            [
+              73.12116,
+              18.137815
+            ],
+            [
+              73.12084,
+              18.137678
+            ],
+            [
+              73.120568,
+              18.137621
+            ],
+            [
+              73.120039,
+              18.137611
+            ],
+            [
+              73.119561,
+              18.137538
+            ],
+            [
+              73.11891,
+              18.137212
+            ],
+            [
+              73.117552,
+              18.136556
+            ],
+            [
+              73.117155,
+              18.136365
+            ],
+            [
+              73.116331,
+              18.135959
+            ],
+            [
+              73.116682,
+              18.135316
+            ],
+            [
+              73.116794,
+              18.135272
+            ],
+            [
+              73.116851,
+              18.134973
+            ],
+            [
+              73.117039,
+              18.134891
+            ],
+            [
+              73.117095,
+              18.134754
+            ],
+            [
+              73.117303,
+              18.133797
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Ward 6",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mhasla",
+        "parent_municipality_local": "Mhasla",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0991,
+        "perimeter_km": 1.3764,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900282",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Mhasla",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.11356,
+              18.133661
+            ],
+            [
+              73.113769,
+              18.133267
+            ],
+            [
+              73.114052,
+              18.133382
+            ],
+            [
+              73.114316,
+              18.133503
+            ],
+            [
+              73.114532,
+              18.133211
+            ],
+            [
+              73.115062,
+              18.132517
+            ],
+            [
+              73.115921,
+              18.132724
+            ],
+            [
+              73.116176,
+              18.132828
+            ],
+            [
+              73.117387,
+              18.132626
+            ],
+            [
+              73.117004,
+              18.13374
+            ],
+            [
+              73.117285,
+              18.133815
+            ],
+            [
+              73.117023,
+              18.134874
+            ],
+            [
+              73.116829,
+              18.134943
+            ],
+            [
+              73.116829,
+              18.134974
+            ],
+            [
+              73.116773,
+              18.135256
+            ],
+            [
+              73.116668,
+              18.135294
+            ],
+            [
+              73.116327,
+              18.135919
+            ],
+            [
+              73.115767,
+              18.135623
+            ],
+            [
+              73.114804,
+              18.13513
+            ],
+            [
+              73.113866,
+              18.134716
+            ],
+            [
+              73.113395,
+              18.134579
+            ],
+            [
+              73.11356,
+              18.133661
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Ward 7",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mhasla",
+        "parent_municipality_local": "Mhasla",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0192,
+        "perimeter_km": 0.5965,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900282",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Mhasla",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.111692,
+              18.133471
+            ],
+            [
+              73.111954,
+              18.133507
+            ],
+            [
+              73.112116,
+              18.133549
+            ],
+            [
+              73.11236,
+              18.133562
+            ],
+            [
+              73.112453,
+              18.13347
+            ],
+            [
+              73.11357,
+              18.133638
+            ],
+            [
+              73.113367,
+              18.134546
+            ],
+            [
+              73.1131,
+              18.134487
+            ],
+            [
+              73.112536,
+              18.134392
+            ],
+            [
+              73.112345,
+              18.134382
+            ],
+            [
+              73.111939,
+              18.134369
+            ],
+            [
+              73.111551,
+              18.134305
+            ],
+            [
+              73.111692,
+              18.133471
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Ward 8",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mhasla",
+        "parent_municipality_local": "Mhasla",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0081,
+        "perimeter_km": 0.3981,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900282",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Mhasla",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.110445,
+              18.133457
+            ],
+            [
+              73.110602,
+              18.133407
+            ],
+            [
+              73.110802,
+              18.133228
+            ],
+            [
+              73.111121,
+              18.133303
+            ],
+            [
+              73.111095,
+              18.133575
+            ],
+            [
+              73.111103,
+              18.133649
+            ],
+            [
+              73.111099,
+              18.133711
+            ],
+            [
+              73.111315,
+              18.133933
+            ],
+            [
+              73.11139,
+              18.134083
+            ],
+            [
+              73.111441,
+              18.1341
+            ],
+            [
+              73.111402,
+              18.13427
+            ],
+            [
+              73.111157,
+              18.134204
+            ],
+            [
+              73.110172,
+              18.133917
+            ],
+            [
+              73.110445,
+              18.133457
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Ward 9",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mhasla",
+        "parent_municipality_local": "Mhasla",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0536,
+        "perimeter_km": 1.0947,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900282",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Mhasla",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.107387,
+              18.132006
+            ],
+            [
+              73.10749,
+              18.131913
+            ],
+            [
+              73.108779,
+              18.132473
+            ],
+            [
+              73.108832,
+              18.132451
+            ],
+            [
+              73.109624,
+              18.132077
+            ],
+            [
+              73.111241,
+              18.132945
+            ],
+            [
+              73.111102,
+              18.133289
+            ],
+            [
+              73.110802,
+              18.133224
+            ],
+            [
+              73.110601,
+              18.133404
+            ],
+            [
+              73.110445,
+              18.133451
+            ],
+            [
+              73.110164,
+              18.133916
+            ],
+            [
+              73.107133,
+              18.133068
+            ],
+            [
+              73.107387,
+              18.132006
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Ward 10",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mhasla",
+        "parent_municipality_local": "Mhasla",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.075,
+        "perimeter_km": 1.336,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900282",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Mhasla",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.106722,
+              18.134319
+            ],
+            [
+              73.106749,
+              18.134049
+            ],
+            [
+              73.107253,
+              18.13407
+            ],
+            [
+              73.107771,
+              18.134257
+            ],
+            [
+              73.107913,
+              18.134153
+            ],
+            [
+              73.109228,
+              18.134257
+            ],
+            [
+              73.109431,
+              18.13375
+            ],
+            [
+              73.110358,
+              18.134009
+            ],
+            [
+              73.109413,
+              18.134758
+            ],
+            [
+              73.108712,
+              18.135631
+            ],
+            [
+              73.107403,
+              18.136038
+            ],
+            [
+              73.106459,
+              18.136445
+            ],
+            [
+              73.106118,
+              18.135877
+            ],
+            [
+              73.10579,
+              18.135475
+            ],
+            [
+              73.105773,
+              18.135056
+            ],
+            [
+              73.105839,
+              18.135035
+            ],
+            [
+              73.105764,
+              18.134297
+            ],
+            [
+              73.106722,
+              18.134319
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Ward 11",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mhasla",
+        "parent_municipality_local": "Mhasla",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0721,
+        "perimeter_km": 1.1927,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900282",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Mhasla",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.104972,
+              18.134253
+            ],
+            [
+              73.105052,
+              18.134297
+            ],
+            [
+              73.105539,
+              18.134361
+            ],
+            [
+              73.105635,
+              18.134286
+            ],
+            [
+              73.105743,
+              18.134286
+            ],
+            [
+              73.10581,
+              18.135026
+            ],
+            [
+              73.105754,
+              18.135015
+            ],
+            [
+              73.105764,
+              18.135478
+            ],
+            [
+              73.106071,
+              18.135856
+            ],
+            [
+              73.106441,
+              18.136451
+            ],
+            [
+              73.105768,
+              18.136701
+            ],
+            [
+              73.105097,
+              18.137123
+            ],
+            [
+              73.104605,
+              18.137655
+            ],
+            [
+              73.104414,
+              18.137516
+            ],
+            [
+              73.104522,
+              18.137024
+            ],
+            [
+              73.104253,
+              18.137079
+            ],
+            [
+              73.10421,
+              18.136551
+            ],
+            [
+              73.103577,
+              18.13601
+            ],
+            [
+              73.103651,
+              18.135967
+            ],
+            [
+              73.103611,
+              18.135566
+            ],
+            [
+              73.103425,
+              18.135318
+            ],
+            [
+              73.1034,
+              18.135221
+            ],
+            [
+              73.1037,
+              18.134315
+            ],
+            [
+              73.104972,
+              18.134253
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Ward 12",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mhasla",
+        "parent_municipality_local": "Mhasla",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0775,
+        "perimeter_km": 1.5042,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900282",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Mhasla",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.103753,
+              18.134284
+            ],
+            [
+              73.103779,
+              18.133999
+            ],
+            [
+              73.103724,
+              18.133727
+            ],
+            [
+              73.103801,
+              18.133545
+            ],
+            [
+              73.103807,
+              18.133299
+            ],
+            [
+              73.103734,
+              18.133118
+            ],
+            [
+              73.10365,
+              18.133017
+            ],
+            [
+              73.103661,
+              18.132876
+            ],
+            [
+              73.104289,
+              18.132744
+            ],
+            [
+              73.104363,
+              18.132679
+            ],
+            [
+              73.104534,
+              18.132538
+            ],
+            [
+              73.104821,
+              18.132616
+            ],
+            [
+              73.105232,
+              18.132541
+            ],
+            [
+              73.105477,
+              18.132413
+            ],
+            [
+              73.105652,
+              18.132695
+            ],
+            [
+              73.105889,
+              18.132862
+            ],
+            [
+              73.106242,
+              18.132979
+            ],
+            [
+              73.107628,
+              18.13321
+            ],
+            [
+              73.10941,
+              18.133701
+            ],
+            [
+              73.109202,
+              18.134231
+            ],
+            [
+              73.107918,
+              18.134128
+            ],
+            [
+              73.107761,
+              18.134193
+            ],
+            [
+              73.107228,
+              18.134037
+            ],
+            [
+              73.106697,
+              18.134012
+            ],
+            [
+              73.106731,
+              18.134167
+            ],
+            [
+              73.106676,
+              18.13431
+            ],
+            [
+              73.10562,
+              18.134258
+            ],
+            [
+              73.105518,
+              18.134322
+            ],
+            [
+              73.105055,
+              18.13427
+            ],
+            [
+              73.104946,
+              18.134206
+            ],
+            [
+              73.104522,
+              18.134232
+            ],
+            [
+              73.104024,
+              18.134284
+            ],
+            [
+              73.103753,
+              18.134284
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Ward 13",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mhasla",
+        "parent_municipality_local": "Mhasla",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.065,
+        "perimeter_km": 1.1183,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900282",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Mhasla",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.106047,
+              18.129903
+            ],
+            [
+              73.106284,
+              18.130024
+            ],
+            [
+              73.106455,
+              18.13015
+            ],
+            [
+              73.106633,
+              18.130286
+            ],
+            [
+              73.106867,
+              18.130717
+            ],
+            [
+              73.107482,
+              18.130771
+            ],
+            [
+              73.107632,
+              18.131033
+            ],
+            [
+              73.107555,
+              18.13184
+            ],
+            [
+              73.107358,
+              18.131997
+            ],
+            [
+              73.107095,
+              18.133084
+            ],
+            [
+              73.105987,
+              18.132864
+            ],
+            [
+              73.105707,
+              18.132686
+            ],
+            [
+              73.105487,
+              18.132373
+            ],
+            [
+              73.104926,
+              18.132576
+            ],
+            [
+              73.104464,
+              18.132467
+            ],
+            [
+              73.104528,
+              18.132357
+            ],
+            [
+              73.104486,
+              18.132213
+            ],
+            [
+              73.104641,
+              18.132136
+            ],
+            [
+              73.105084,
+              18.131664
+            ],
+            [
+              73.105876,
+              18.130309
+            ],
+            [
+              73.106047,
+              18.129903
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Ward 14",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mhasla",
+        "parent_municipality_local": "Mhasla",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 3.6155,
+        "perimeter_km": 8.982,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900282",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Mhasla",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.106378,
+              18.129283
+            ],
+            [
+              73.108611,
+              18.123888
+            ],
+            [
+              73.110014,
+              18.121549
+            ],
+            [
+              73.11243,
+              18.118202
+            ],
+            [
+              73.112372,
+              18.113999
+            ],
+            [
+              73.112507,
+              18.113809
+            ],
+            [
+              73.114462,
+              18.109703
+            ],
+            [
+              73.114714,
+              18.107874
+            ],
+            [
+              73.119044,
+              18.107531
+            ],
+            [
+              73.119151,
+              18.107395
+            ],
+            [
+              73.119917,
+              18.105127
+            ],
+            [
+              73.122634,
+              18.105752
+            ],
+            [
+              73.124067,
+              18.106197
+            ],
+            [
+              73.125417,
+              18.106669
+            ],
+            [
+              73.126565,
+              18.107785
+            ],
+            [
+              73.126103,
+              18.109978
+            ],
+            [
+              73.125735,
+              18.111166
+            ],
+            [
+              73.125519,
+              18.112133
+            ],
+            [
+              73.125524,
+              18.114217
+            ],
+            [
+              73.125962,
+              18.114506
+            ],
+            [
+              73.126707,
+              18.117307
+            ],
+            [
+              73.126203,
+              18.118665
+            ],
+            [
+              73.125701,
+              18.120275
+            ],
+            [
+              73.125619,
+              18.120755
+            ],
+            [
+              73.124208,
+              18.123192
+            ],
+            [
+              73.122349,
+              18.125939
+            ],
+            [
+              73.120126,
+              18.128631
+            ],
+            [
+              73.117307,
+              18.127362
+            ],
+            [
+              73.111874,
+              18.127803
+            ],
+            [
+              73.111808,
+              18.128081
+            ],
+            [
+              73.111866,
+              18.129422
+            ],
+            [
+              73.111506,
+              18.129945
+            ],
+            [
+              73.111226,
+              18.130649
+            ],
+            [
+              73.111442,
+              18.131149
+            ],
+            [
+              73.111552,
+              18.131802
+            ],
+            [
+              73.111199,
+              18.132915
+            ],
+            [
+              73.109625,
+              18.132056
+            ],
+            [
+              73.10881,
+              18.132449
+            ],
+            [
+              73.107643,
+              18.131967
+            ],
+            [
+              73.107652,
+              18.131755
+            ],
+            [
+              73.107662,
+              18.13103
+            ],
+            [
+              73.10749,
+              18.13075
+            ],
+            [
+              73.106892,
+              18.130685
+            ],
+            [
+              73.106659,
+              18.13026
+            ],
+            [
+              73.10612,
+              18.129892
+            ],
+            [
+              73.106378,
+              18.129283
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Ward 15",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mhasla",
+        "parent_municipality_local": "Mhasla",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0971,
+        "perimeter_km": 1.54,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900282",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Mhasla",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.111359,
+              18.132739
+            ],
+            [
+              73.11162,
+              18.131776
+            ],
+            [
+              73.111567,
+              18.131291
+            ],
+            [
+              73.111318,
+              18.130654
+            ],
+            [
+              73.111578,
+              18.130014
+            ],
+            [
+              73.111941,
+              18.129503
+            ],
+            [
+              73.111895,
+              18.128757
+            ],
+            [
+              73.111931,
+              18.127854
+            ],
+            [
+              73.112958,
+              18.127804
+            ],
+            [
+              73.113244,
+              18.128285
+            ],
+            [
+              73.113351,
+              18.129278
+            ],
+            [
+              73.113043,
+              18.131172
+            ],
+            [
+              73.113042,
+              18.13128
+            ],
+            [
+              73.11309,
+              18.131461
+            ],
+            [
+              73.112947,
+              18.132338
+            ],
+            [
+              73.112765,
+              18.132953
+            ],
+            [
+              73.112346,
+              18.133557
+            ],
+            [
+              73.112138,
+              18.133545
+            ],
+            [
+              73.111113,
+              18.133269
+            ],
+            [
+              73.111359,
+              18.132739
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Ward 16",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mhasla",
+        "parent_municipality_local": "Mhasla",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.381,
+        "perimeter_km": 2.6311,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900282",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Mhasla",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.113246,
+              18.128067
+            ],
+            [
+              73.116202,
+              18.127723
+            ],
+            [
+              73.117095,
+              18.127506
+            ],
+            [
+              73.120023,
+              18.12879
+            ],
+            [
+              73.119946,
+              18.129273
+            ],
+            [
+              73.120187,
+              18.130425
+            ],
+            [
+              73.119062,
+              18.132932
+            ],
+            [
+              73.118483,
+              18.13254
+            ],
+            [
+              73.117962,
+              18.132527
+            ],
+            [
+              73.116872,
+              18.132654
+            ],
+            [
+              73.116185,
+              18.132812
+            ],
+            [
+              73.115931,
+              18.132712
+            ],
+            [
+              73.115022,
+              18.132567
+            ],
+            [
+              73.114317,
+              18.133481
+            ],
+            [
+              73.113748,
+              18.133241
+            ],
+            [
+              73.113476,
+              18.133557
+            ],
+            [
+              73.11258,
+              18.133428
+            ],
+            [
+              73.112864,
+              18.133045
+            ],
+            [
+              73.112999,
+              18.132411
+            ],
+            [
+              73.113161,
+              18.131383
+            ],
+            [
+              73.113119,
+              18.131243
+            ],
+            [
+              73.113457,
+              18.129209
+            ],
+            [
+              73.113246,
+              18.128067
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "Ward 17",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mhasla",
+        "parent_municipality_local": "Mhasla",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.6913,
+        "perimeter_km": 6.234,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900282",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Mhasla",
+        "district_mr": "रायगड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.121542,
+              18.137868
+            ],
+            [
+              73.12174,
+              18.137156
+            ],
+            [
+              73.122167,
+              18.136869
+            ],
+            [
+              73.121996,
+              18.136687
+            ],
+            [
+              73.12221,
+              18.136543
+            ],
+            [
+              73.121974,
+              18.136421
+            ],
+            [
+              73.122401,
+              18.135932
+            ],
+            [
+              73.122788,
+              18.136015
+            ],
+            [
+              73.122616,
+              18.13581
+            ],
+            [
+              73.122873,
+              18.13575
+            ],
+            [
+              73.122972,
+              18.135232
+            ],
+            [
+              73.121856,
+              18.134472
+            ],
+            [
+              73.121712,
+              18.134079
+            ],
+            [
+              73.121433,
+              18.133691
+            ],
+            [
+              73.120627,
+              18.133162
+            ],
+            [
+              73.119695,
+              18.133004
+            ],
+            [
+              73.119116,
+              18.13307
+            ],
+            [
+              73.120422,
+              18.130479
+            ],
+            [
+              73.120154,
+              18.129711
+            ],
+            [
+              73.12022,
+              18.128753
+            ],
+            [
+              73.122763,
+              18.125717
+            ],
+            [
+              73.125723,
+              18.12086
+            ],
+            [
+              73.125677,
+              18.122104
+            ],
+            [
+              73.126253,
+              18.123883
+            ],
+            [
+              73.12905,
+              18.124817
+            ],
+            [
+              73.131475,
+              18.123349
+            ],
+            [
+              73.13159,
+              18.12717
+            ],
+            [
+              73.131625,
+              18.128993
+            ],
+            [
+              73.131253,
+              18.130197
+            ],
+            [
+              73.131054,
+              18.130962
+            ],
+            [
+              73.130465,
+              18.133115
+            ],
+            [
+              73.130126,
+              18.133703
+            ],
+            [
+              73.130028,
+              18.134492
+            ],
+            [
+              73.129326,
+              18.137943
+            ],
+            [
+              73.128899,
+              18.139409
+            ],
+            [
+              73.128674,
+              18.140283
+            ],
+            [
+              73.124297,
+              18.139201
+            ],
+            [
+              73.122973,
+              18.1389
+            ],
+            [
+              73.121853,
+              18.13859
+            ],
+            [
+              73.121542,
+              18.137868
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

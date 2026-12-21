@@ -1,0 +1,2309 @@
+{
+  "type": "FeatureCollection",
+  "name": "Chikhli Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Ward 1",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chikhli",
+        "parent_municipality_local": "Chikhli",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.6578,
+        "perimeter_km": 3.3842,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802668",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Chikhli",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.240994,
+              20.357908
+            ],
+            [
+              76.240989,
+              20.356661
+            ],
+            [
+              76.241013,
+              20.355493
+            ],
+            [
+              76.240839,
+              20.354436
+            ],
+            [
+              76.240586,
+              20.353487
+            ],
+            [
+              76.240575,
+              20.352906
+            ],
+            [
+              76.240449,
+              20.35158
+            ],
+            [
+              76.241183,
+              20.351345
+            ],
+            [
+              76.241879,
+              20.351153
+            ],
+            [
+              76.242509,
+              20.350901
+            ],
+            [
+              76.244282,
+              20.350195
+            ],
+            [
+              76.244959,
+              20.34997
+            ],
+            [
+              76.246505,
+              20.349344
+            ],
+            [
+              76.247806,
+              20.349
+            ],
+            [
+              76.248244,
+              20.348821
+            ],
+            [
+              76.249568,
+              20.348714
+            ],
+            [
+              76.2495,
+              20.349418
+            ],
+            [
+              76.249432,
+              20.350356
+            ],
+            [
+              76.248425,
+              20.353168
+            ],
+            [
+              76.248084,
+              20.353907
+            ],
+            [
+              76.248492,
+              20.356026
+            ],
+            [
+              76.245231,
+              20.356949
+            ],
+            [
+              76.24298,
+              20.358027
+            ],
+            [
+              76.242395,
+              20.358083
+            ],
+            [
+              76.241439,
+              20.357852
+            ],
+            [
+              76.240994,
+              20.357908
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Ward 2",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chikhli",
+        "parent_municipality_local": "Chikhli",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2153,
+        "perimeter_km": 2.0351,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802668",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Chikhli",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.251433,
+              20.348685
+            ],
+            [
+              76.251956,
+              20.34897
+            ],
+            [
+              76.253688,
+              20.350442
+            ],
+            [
+              76.253474,
+              20.35118
+            ],
+            [
+              76.253644,
+              20.351528
+            ],
+            [
+              76.253313,
+              20.351731
+            ],
+            [
+              76.25212,
+              20.352869
+            ],
+            [
+              76.250001,
+              20.35455
+            ],
+            [
+              76.249921,
+              20.3542
+            ],
+            [
+              76.249894,
+              20.353843
+            ],
+            [
+              76.249648,
+              20.353362
+            ],
+            [
+              76.248154,
+              20.353902
+            ],
+            [
+              76.249465,
+              20.350371
+            ],
+            [
+              76.249541,
+              20.349339
+            ],
+            [
+              76.249602,
+              20.348723
+            ],
+            [
+              76.251433,
+              20.348685
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Ward 3",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chikhli",
+        "parent_municipality_local": "Chikhli",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2136,
+        "perimeter_km": 2.2492,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802668",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Chikhli",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.253728,
+              20.350466
+            ],
+            [
+              76.254574,
+              20.350943
+            ],
+            [
+              76.25458,
+              20.350943
+            ],
+            [
+              76.255018,
+              20.351229
+            ],
+            [
+              76.254891,
+              20.351569
+            ],
+            [
+              76.255407,
+              20.352632
+            ],
+            [
+              76.255988,
+              20.352535
+            ],
+            [
+              76.256846,
+              20.35447
+            ],
+            [
+              76.256179,
+              20.35475
+            ],
+            [
+              76.255156,
+              20.355357
+            ],
+            [
+              76.254609,
+              20.355633
+            ],
+            [
+              76.254195,
+              20.356189
+            ],
+            [
+              76.254089,
+              20.356396
+            ],
+            [
+              76.253288,
+              20.35604
+            ],
+            [
+              76.252425,
+              20.355235
+            ],
+            [
+              76.25155,
+              20.354615
+            ],
+            [
+              76.250478,
+              20.355621
+            ],
+            [
+              76.250212,
+              20.355042
+            ],
+            [
+              76.250023,
+              20.354757
+            ],
+            [
+              76.250014,
+              20.354614
+            ],
+            [
+              76.251058,
+              20.353774
+            ],
+            [
+              76.25163,
+              20.353366
+            ],
+            [
+              76.252355,
+              20.352742
+            ],
+            [
+              76.253353,
+              20.351778
+            ],
+            [
+              76.253743,
+              20.35156
+            ],
+            [
+              76.253548,
+              20.351148
+            ],
+            [
+              76.253728,
+              20.350466
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Ward 4",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chikhli",
+        "parent_municipality_local": "Chikhli",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2886,
+        "perimeter_km": 2.7192,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802668",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Chikhli",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.255065,
+              20.351263
+            ],
+            [
+              76.256231,
+              20.352019
+            ],
+            [
+              76.257179,
+              20.352605
+            ],
+            [
+              76.25919,
+              20.353978
+            ],
+            [
+              76.26132,
+              20.355322
+            ],
+            [
+              76.259127,
+              20.359232
+            ],
+            [
+              76.25852,
+              20.358996
+            ],
+            [
+              76.255615,
+              20.357139
+            ],
+            [
+              76.254164,
+              20.356495
+            ],
+            [
+              76.254646,
+              20.355682
+            ],
+            [
+              76.256955,
+              20.354511
+            ],
+            [
+              76.256053,
+              20.352474
+            ],
+            [
+              76.255485,
+              20.352531
+            ],
+            [
+              76.254989,
+              20.351584
+            ],
+            [
+              76.255065,
+              20.351263
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Ward 5",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chikhli",
+        "parent_municipality_local": "Chikhli",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.7562,
+        "perimeter_km": 3.6104,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802668",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Chikhli",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.259271,
+              20.359223
+            ],
+            [
+              76.261376,
+              20.35535
+            ],
+            [
+              76.261697,
+              20.354636
+            ],
+            [
+              76.263722,
+              20.353073
+            ],
+            [
+              76.26517,
+              20.351975
+            ],
+            [
+              76.266925,
+              20.352974
+            ],
+            [
+              76.269831,
+              20.353876
+            ],
+            [
+              76.271132,
+              20.354257
+            ],
+            [
+              76.270698,
+              20.354882
+            ],
+            [
+              76.268579,
+              20.359549
+            ],
+            [
+              76.267203,
+              20.358838
+            ],
+            [
+              76.266763,
+              20.360138
+            ],
+            [
+              76.26606,
+              20.360657
+            ],
+            [
+              76.265409,
+              20.360872
+            ],
+            [
+              76.264606,
+              20.361244
+            ],
+            [
+              76.263624,
+              20.360991
+            ],
+            [
+              76.262985,
+              20.360522
+            ],
+            [
+              76.262323,
+              20.360881
+            ],
+            [
+              76.261868,
+              20.360691
+            ],
+            [
+              76.26179,
+              20.360867
+            ],
+            [
+              76.261165,
+              20.360778
+            ],
+            [
+              76.260509,
+              20.360229
+            ],
+            [
+              76.25982,
+              20.359345
+            ],
+            [
+              76.259271,
+              20.359223
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Ward 6",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chikhli",
+        "parent_municipality_local": "Chikhli",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.5919,
+        "perimeter_km": 3.563,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802668",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Chikhli",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.261106,
+              20.347672
+            ],
+            [
+              76.264046,
+              20.346989
+            ],
+            [
+              76.263933,
+              20.346426
+            ],
+            [
+              76.265923,
+              20.345832
+            ],
+            [
+              76.267568,
+              20.34531
+            ],
+            [
+              76.26968,
+              20.345117
+            ],
+            [
+              76.269751,
+              20.345985
+            ],
+            [
+              76.269972,
+              20.346661
+            ],
+            [
+              76.270437,
+              20.347008
+            ],
+            [
+              76.270417,
+              20.347358
+            ],
+            [
+              76.270404,
+              20.347661
+            ],
+            [
+              76.269438,
+              20.349307
+            ],
+            [
+              76.269387,
+              20.351286
+            ],
+            [
+              76.271796,
+              20.352076
+            ],
+            [
+              76.271829,
+              20.352567
+            ],
+            [
+              76.271542,
+              20.353534
+            ],
+            [
+              76.271166,
+              20.354167
+            ],
+            [
+              76.269263,
+              20.35363
+            ],
+            [
+              76.267054,
+              20.352889
+            ],
+            [
+              76.265224,
+              20.35191
+            ],
+            [
+              76.263677,
+              20.350823
+            ],
+            [
+              76.262265,
+              20.349236
+            ],
+            [
+              76.261106,
+              20.347672
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Ward 7",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chikhli",
+        "parent_municipality_local": "Chikhli",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.5352,
+        "perimeter_km": 4.1163,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802668",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Chikhli",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.269883,
+              20.341793
+            ],
+            [
+              76.269537,
+              20.3435
+            ],
+            [
+              76.269627,
+              20.345005
+            ],
+            [
+              76.267544,
+              20.345221
+            ],
+            [
+              76.263812,
+              20.346372
+            ],
+            [
+              76.263901,
+              20.346879
+            ],
+            [
+              76.260977,
+              20.347616
+            ],
+            [
+              76.261603,
+              20.348578
+            ],
+            [
+              76.258927,
+              20.349489
+            ],
+            [
+              76.257536,
+              20.349806
+            ],
+            [
+              76.257224,
+              20.347729
+            ],
+            [
+              76.25873,
+              20.347539
+            ],
+            [
+              76.259896,
+              20.346669
+            ],
+            [
+              76.259732,
+              20.346341
+            ],
+            [
+              76.25926,
+              20.345883
+            ],
+            [
+              76.258735,
+              20.345687
+            ],
+            [
+              76.258866,
+              20.345416
+            ],
+            [
+              76.26177,
+              20.34401
+            ],
+            [
+              76.262895,
+              20.34308
+            ],
+            [
+              76.269456,
+              20.340199
+            ],
+            [
+              76.269883,
+              20.341793
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Ward 8",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chikhli",
+        "parent_municipality_local": "Chikhli",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.4659,
+        "perimeter_km": 3.9887,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802668",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Chikhli",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.262845,
+              20.343034
+            ],
+            [
+              76.262581,
+              20.341018
+            ],
+            [
+              76.262367,
+              20.338714
+            ],
+            [
+              76.262165,
+              20.336913
+            ],
+            [
+              76.260749,
+              20.334779
+            ],
+            [
+              76.258719,
+              20.331952
+            ],
+            [
+              76.258682,
+              20.331468
+            ],
+            [
+              76.26072,
+              20.330792
+            ],
+            [
+              76.260871,
+              20.333003
+            ],
+            [
+              76.263165,
+              20.335005
+            ],
+            [
+              76.266555,
+              20.336752
+            ],
+            [
+              76.266768,
+              20.337141
+            ],
+            [
+              76.2668,
+              20.337765
+            ],
+            [
+              76.266916,
+              20.338464
+            ],
+            [
+              76.266685,
+              20.339153
+            ],
+            [
+              76.267733,
+              20.339242
+            ],
+            [
+              76.268193,
+              20.339442
+            ],
+            [
+              76.268835,
+              20.339112
+            ],
+            [
+              76.26938,
+              20.340142
+            ],
+            [
+              76.262845,
+              20.343034
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Ward 9",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chikhli",
+        "parent_municipality_local": "Chikhli",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3209,
+        "perimeter_km": 2.2051,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802668",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Chikhli",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.262733,
+              20.343071
+            ],
+            [
+              76.26166,
+              20.343943
+            ],
+            [
+              76.258779,
+              20.345309
+            ],
+            [
+              76.257468,
+              20.34275
+            ],
+            [
+              76.257427,
+              20.338837
+            ],
+            [
+              76.259771,
+              20.338742
+            ],
+            [
+              76.262268,
+              20.33888
+            ],
+            [
+              76.262733,
+              20.343071
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Ward 10",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chikhli",
+        "parent_municipality_local": "Chikhli",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.7447,
+        "perimeter_km": 4.8248,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802668",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Chikhli",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.258645,
+              20.332051
+            ],
+            [
+              76.25908,
+              20.332617
+            ],
+            [
+              76.259535,
+              20.33325
+            ],
+            [
+              76.260262,
+              20.334278
+            ],
+            [
+              76.262041,
+              20.336955
+            ],
+            [
+              76.262241,
+              20.33877
+            ],
+            [
+              76.259631,
+              20.338638
+            ],
+            [
+              76.257424,
+              20.338746
+            ],
+            [
+              76.25197,
+              20.339259
+            ],
+            [
+              76.248966,
+              20.339576
+            ],
+            [
+              76.247401,
+              20.339696
+            ],
+            [
+              76.244638,
+              20.338619
+            ],
+            [
+              76.244445,
+              20.33846
+            ],
+            [
+              76.244438,
+              20.337074
+            ],
+            [
+              76.244649,
+              20.337
+            ],
+            [
+              76.245004,
+              20.337086
+            ],
+            [
+              76.246631,
+              20.337068
+            ],
+            [
+              76.246763,
+              20.337298
+            ],
+            [
+              76.249526,
+              20.335916
+            ],
+            [
+              76.251823,
+              20.33638
+            ],
+            [
+              76.252718,
+              20.335924
+            ],
+            [
+              76.253947,
+              20.335627
+            ],
+            [
+              76.256261,
+              20.334026
+            ],
+            [
+              76.258098,
+              20.333653
+            ],
+            [
+              76.257905,
+              20.331683
+            ],
+            [
+              76.25859,
+              20.33147
+            ],
+            [
+              76.258645,
+              20.332051
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Ward 11",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chikhli",
+        "parent_municipality_local": "Chikhli",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0999,
+        "perimeter_km": 1.6079,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802668",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Chikhli",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.249768,
+              20.347573
+            ],
+            [
+              76.249538,
+              20.347908
+            ],
+            [
+              76.249438,
+              20.348682
+            ],
+            [
+              76.248903,
+              20.348724
+            ],
+            [
+              76.248261,
+              20.348772
+            ],
+            [
+              76.247783,
+              20.348966
+            ],
+            [
+              76.246499,
+              20.349295
+            ],
+            [
+              76.244861,
+              20.349947
+            ],
+            [
+              76.244252,
+              20.350112
+            ],
+            [
+              76.243296,
+              20.34883
+            ],
+            [
+              76.245877,
+              20.348196
+            ],
+            [
+              76.245905,
+              20.347942
+            ],
+            [
+              76.247809,
+              20.347234
+            ],
+            [
+              76.248414,
+              20.347239
+            ],
+            [
+              76.248658,
+              20.347449
+            ],
+            [
+              76.248941,
+              20.347436
+            ],
+            [
+              76.249768,
+              20.347573
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Ward 12",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chikhli",
+        "parent_municipality_local": "Chikhli",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.4977,
+        "perimeter_km": 3.5898,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802668",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Chikhli",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.245847,
+              20.343589
+            ],
+            [
+              76.245882,
+              20.34266
+            ],
+            [
+              76.245273,
+              20.342448
+            ],
+            [
+              76.244933,
+              20.342222
+            ],
+            [
+              76.244402,
+              20.341695
+            ],
+            [
+              76.24437,
+              20.341492
+            ],
+            [
+              76.244508,
+              20.339652
+            ],
+            [
+              76.245571,
+              20.339964
+            ],
+            [
+              76.246554,
+              20.340176
+            ],
+            [
+              76.246783,
+              20.340875
+            ],
+            [
+              76.247068,
+              20.341749
+            ],
+            [
+              76.247384,
+              20.34239
+            ],
+            [
+              76.247834,
+              20.343244
+            ],
+            [
+              76.247946,
+              20.343507
+            ],
+            [
+              76.248054,
+              20.343653
+            ],
+            [
+              76.249172,
+              20.345106
+            ],
+            [
+              76.249838,
+              20.346146
+            ],
+            [
+              76.249907,
+              20.347045
+            ],
+            [
+              76.249772,
+              20.34751
+            ],
+            [
+              76.248797,
+              20.347402
+            ],
+            [
+              76.248683,
+              20.347393
+            ],
+            [
+              76.248441,
+              20.347203
+            ],
+            [
+              76.247824,
+              20.347197
+            ],
+            [
+              76.245867,
+              20.347886
+            ],
+            [
+              76.245826,
+              20.34816
+            ],
+            [
+              76.244783,
+              20.348394
+            ],
+            [
+              76.244424,
+              20.348478
+            ],
+            [
+              76.243279,
+              20.348781
+            ],
+            [
+              76.242523,
+              20.347709
+            ],
+            [
+              76.241827,
+              20.347476
+            ],
+            [
+              76.241295,
+              20.346745
+            ],
+            [
+              76.241238,
+              20.346507
+            ],
+            [
+              76.24086,
+              20.345777
+            ],
+            [
+              76.240148,
+              20.344883
+            ],
+            [
+              76.240954,
+              20.344518
+            ],
+            [
+              76.240959,
+              20.344298
+            ],
+            [
+              76.241502,
+              20.344037
+            ],
+            [
+              76.242402,
+              20.343552
+            ],
+            [
+              76.243807,
+              20.343562
+            ],
+            [
+              76.245847,
+              20.343589
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Ward 13",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chikhli",
+        "parent_municipality_local": "Chikhli",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1912,
+        "perimeter_km": 2.3631,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802668",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Chikhli",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.249948,
+              20.346115
+            ],
+            [
+              76.249233,
+              20.34496
+            ],
+            [
+              76.248798,
+              20.344444
+            ],
+            [
+              76.248119,
+              20.343613
+            ],
+            [
+              76.247163,
+              20.341711
+            ],
+            [
+              76.246614,
+              20.34008
+            ],
+            [
+              76.246619,
+              20.339503
+            ],
+            [
+              76.247385,
+              20.339801
+            ],
+            [
+              76.249546,
+              20.339595
+            ],
+            [
+              76.249579,
+              20.340645
+            ],
+            [
+              76.249883,
+              20.343513
+            ],
+            [
+              76.250963,
+              20.343515
+            ],
+            [
+              76.251537,
+              20.347016
+            ],
+            [
+              76.250002,
+              20.347233
+            ],
+            [
+              76.249948,
+              20.346115
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Ward 14",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chikhli",
+        "parent_municipality_local": "Chikhli",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0571,
+        "perimeter_km": 1.2619,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802668",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Chikhli",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.251524,
+              20.347084
+            ],
+            [
+              76.251607,
+              20.347657
+            ],
+            [
+              76.251495,
+              20.34817
+            ],
+            [
+              76.251771,
+              20.34819
+            ],
+            [
+              76.252507,
+              20.347898
+            ],
+            [
+              76.253443,
+              20.347617
+            ],
+            [
+              76.253679,
+              20.348581
+            ],
+            [
+              76.253732,
+              20.348915
+            ],
+            [
+              76.253614,
+              20.348949
+            ],
+            [
+              76.252426,
+              20.34928
+            ],
+            [
+              76.251999,
+              20.348912
+            ],
+            [
+              76.251486,
+              20.34861
+            ],
+            [
+              76.249596,
+              20.348599
+            ],
+            [
+              76.249613,
+              20.347963
+            ],
+            [
+              76.249824,
+              20.347566
+            ],
+            [
+              76.250004,
+              20.347298
+            ],
+            [
+              76.251524,
+              20.347084
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Ward 15",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chikhli",
+        "parent_municipality_local": "Chikhli",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0845,
+        "perimeter_km": 1.4152,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802668",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Chikhli",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.252727,
+              20.349521
+            ],
+            [
+              76.254142,
+              20.349441
+            ],
+            [
+              76.254627,
+              20.348783
+            ],
+            [
+              76.255054,
+              20.348546
+            ],
+            [
+              76.255217,
+              20.348869
+            ],
+            [
+              76.256378,
+              20.348561
+            ],
+            [
+              76.256897,
+              20.348439
+            ],
+            [
+              76.257113,
+              20.348394
+            ],
+            [
+              76.257244,
+              20.348374
+            ],
+            [
+              76.257445,
+              20.350688
+            ],
+            [
+              76.255096,
+              20.350654
+            ],
+            [
+              76.255064,
+              20.351194
+            ],
+            [
+              76.252727,
+              20.349521
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Ward 16",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chikhli",
+        "parent_municipality_local": "Chikhli",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1064,
+        "perimeter_km": 1.4898,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802668",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Chikhli",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.255165,
+              20.35124
+            ],
+            [
+              76.25518,
+              20.350757
+            ],
+            [
+              76.257495,
+              20.350762
+            ],
+            [
+              76.259077,
+              20.350955
+            ],
+            [
+              76.26039,
+              20.35113
+            ],
+            [
+              76.259816,
+              20.352824
+            ],
+            [
+              76.259493,
+              20.354074
+            ],
+            [
+              76.257176,
+              20.352554
+            ],
+            [
+              76.255977,
+              20.351732
+            ],
+            [
+              76.255165,
+              20.35124
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "Ward 17",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chikhli",
+        "parent_municipality_local": "Chikhli",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1316,
+        "perimeter_km": 1.6319,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802668",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Chikhli",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.260418,
+              20.3546
+            ],
+            [
+              76.261501,
+              20.351322
+            ],
+            [
+              76.261183,
+              20.350446
+            ],
+            [
+              76.262677,
+              20.349901
+            ],
+            [
+              76.263632,
+              20.35094
+            ],
+            [
+              76.265,
+              20.351956
+            ],
+            [
+              76.26397,
+              20.35276
+            ],
+            [
+              76.261652,
+              20.354561
+            ],
+            [
+              76.261336,
+              20.355201
+            ],
+            [
+              76.260418,
+              20.3546
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 18,
+        "ward_name_en": "Ward 18",
+        "ward_name_mr": "प्रभाग १८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chikhli",
+        "parent_municipality_local": "Chikhli",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1142,
+        "perimeter_km": 2.0712,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802668",
+        "sbm_ward_code": "18",
+        "name": "Ward18",
+        "parent_municipality_mr": "Chikhli",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.257528,
+              20.350672
+            ],
+            [
+              76.257451,
+              20.349982
+            ],
+            [
+              76.258826,
+              20.34965
+            ],
+            [
+              76.261697,
+              20.348645
+            ],
+            [
+              76.262562,
+              20.349818
+            ],
+            [
+              76.261146,
+              20.350416
+            ],
+            [
+              76.261415,
+              20.351328
+            ],
+            [
+              76.26032,
+              20.354475
+            ],
+            [
+              76.259647,
+              20.354117
+            ],
+            [
+              76.260456,
+              20.351097
+            ],
+            [
+              76.257883,
+              20.350731
+            ],
+            [
+              76.257528,
+              20.350672
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 19,
+        "ward_name_en": "Ward 19",
+        "ward_name_mr": "प्रभाग १९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chikhli",
+        "parent_municipality_local": "Chikhli",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1471,
+        "perimeter_km": 2.3198,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802668",
+        "sbm_ward_code": "19",
+        "name": "Ward19",
+        "parent_municipality_mr": "Chikhli",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.251644,
+              20.3471
+            ],
+            [
+              76.252668,
+              20.346844
+            ],
+            [
+              76.253059,
+              20.347214
+            ],
+            [
+              76.253585,
+              20.347258
+            ],
+            [
+              76.254356,
+              20.346915
+            ],
+            [
+              76.256095,
+              20.346043
+            ],
+            [
+              76.256818,
+              20.345603
+            ],
+            [
+              76.258012,
+              20.344685
+            ],
+            [
+              76.258313,
+              20.344557
+            ],
+            [
+              76.258669,
+              20.345344
+            ],
+            [
+              76.258658,
+              20.34566
+            ],
+            [
+              76.259382,
+              20.346251
+            ],
+            [
+              76.259722,
+              20.346595
+            ],
+            [
+              76.258667,
+              20.347388
+            ],
+            [
+              76.257137,
+              20.347588
+            ],
+            [
+              76.257225,
+              20.348335
+            ],
+            [
+              76.255256,
+              20.348803
+            ],
+            [
+              76.25512,
+              20.348513
+            ],
+            [
+              76.255024,
+              20.348516
+            ],
+            [
+              76.254638,
+              20.347267
+            ],
+            [
+              76.253139,
+              20.347662
+            ],
+            [
+              76.251799,
+              20.348111
+            ],
+            [
+              76.25159,
+              20.348107
+            ],
+            [
+              76.251637,
+              20.347677
+            ],
+            [
+              76.251583,
+              20.347141
+            ],
+            [
+              76.251644,
+              20.3471
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 20,
+        "ward_name_en": "Ward 20",
+        "ward_name_mr": "प्रभाग २०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chikhli",
+        "parent_municipality_local": "Chikhli",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2908,
+        "perimeter_km": 2.2324,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802668",
+        "sbm_ward_code": "20",
+        "name": "Ward20",
+        "parent_municipality_mr": "Chikhli",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.255374,
+              20.346315
+            ],
+            [
+              76.254821,
+              20.345895
+            ],
+            [
+              76.254244,
+              20.345119
+            ],
+            [
+              76.253678,
+              20.344258
+            ],
+            [
+              76.253649,
+              20.339232
+            ],
+            [
+              76.255111,
+              20.339078
+            ],
+            [
+              76.257324,
+              20.338904
+            ],
+            [
+              76.257356,
+              20.340673
+            ],
+            [
+              76.25736,
+              20.342787
+            ],
+            [
+              76.25823,
+              20.344465
+            ],
+            [
+              76.256679,
+              20.345599
+            ],
+            [
+              76.255374,
+              20.346315
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 21,
+        "ward_name_en": "Ward 21",
+        "ward_name_mr": "प्रभाग २१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Chikhli",
+        "parent_municipality_local": "Chikhli",
+        "district": "Buldhana",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2849,
+        "perimeter_km": 2.5985,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802668",
+        "sbm_ward_code": "21",
+        "name": "Ward21",
+        "parent_municipality_mr": "Chikhli",
+        "district_mr": "बुलढाणा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.255309,
+              20.346354
+            ],
+            [
+              76.253619,
+              20.347157
+            ],
+            [
+              76.25312,
+              20.347136
+            ],
+            [
+              76.2527,
+              20.346794
+            ],
+            [
+              76.251649,
+              20.347024
+            ],
+            [
+              76.251073,
+              20.343468
+            ],
+            [
+              76.250029,
+              20.343402
+            ],
+            [
+              76.249644,
+              20.339688
+            ],
+            [
+              76.251396,
+              20.339445
+            ],
+            [
+              76.253484,
+              20.339281
+            ],
+            [
+              76.253539,
+              20.344313
+            ],
+            [
+              76.254758,
+              20.346033
+            ],
+            [
+              76.255309,
+              20.346354
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

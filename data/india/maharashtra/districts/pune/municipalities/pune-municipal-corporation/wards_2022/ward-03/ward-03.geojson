@@ -22,7 +22,8 @@
         "added_by": "mahanvyakti",
         "source_url": "http://www.pmc.gov.in/sites/default/files/final_ward_maps/3_F_Ward.pdf",
         "created_date": "2025-11-02",
-        "data_year": 2022
+        "data_year": 2022,
+        "name": "Ward03"
       },
       "geometry": {
         "type": "Polygon",

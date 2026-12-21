@@ -1,0 +1,1509 @@
+{
+  "type": "FeatureCollection",
+  "name": "Kurkheda Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "PRABHAG 1",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kurkheda",
+        "parent_municipality_local": "Kurkheda",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1491,
+        "perimeter_km": 1.9154,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900300",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Kurkheda",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.204864,
+              20.62597
+            ],
+            [
+              80.204051,
+              20.626129
+            ],
+            [
+              80.203367,
+              20.626219
+            ],
+            [
+              80.20302,
+              20.625827
+            ],
+            [
+              80.203104,
+              20.625306
+            ],
+            [
+              80.203533,
+              20.624715
+            ],
+            [
+              80.203001,
+              20.622663
+            ],
+            [
+              80.207085,
+              20.620493
+            ],
+            [
+              80.207146,
+              20.620645
+            ],
+            [
+              80.206543,
+              20.621245
+            ],
+            [
+              80.206204,
+              20.622868
+            ],
+            [
+              80.205812,
+              20.623737
+            ],
+            [
+              80.206063,
+              20.624172
+            ],
+            [
+              80.205923,
+              20.62442
+            ],
+            [
+              80.206328,
+              20.625209
+            ],
+            [
+              80.205845,
+              20.625377
+            ],
+            [
+              80.206037,
+              20.625947
+            ],
+            [
+              80.205861,
+              20.626198
+            ],
+            [
+              80.204864,
+              20.62597
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Prabhag 2",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kurkheda",
+        "parent_municipality_local": "Kurkheda",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2052,
+        "perimeter_km": 2.6148,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900300",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Kurkheda",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.20677,
+              20.621222
+            ],
+            [
+              80.207378,
+              20.620547
+            ],
+            [
+              80.208118,
+              20.620757
+            ],
+            [
+              80.208741,
+              20.621343
+            ],
+            [
+              80.208642,
+              20.621849
+            ],
+            [
+              80.207711,
+              20.622319
+            ],
+            [
+              80.20731,
+              20.623624
+            ],
+            [
+              80.207536,
+              20.624824
+            ],
+            [
+              80.207819,
+              20.625453
+            ],
+            [
+              80.208006,
+              20.626612
+            ],
+            [
+              80.208622,
+              20.627257
+            ],
+            [
+              80.208369,
+              20.627638
+            ],
+            [
+              80.207674,
+              20.628438
+            ],
+            [
+              80.207399,
+              20.628772
+            ],
+            [
+              80.207073,
+              20.628985
+            ],
+            [
+              80.206803,
+              20.629358
+            ],
+            [
+              80.206421,
+              20.62968
+            ],
+            [
+              80.205907,
+              20.629755
+            ],
+            [
+              80.205541,
+              20.629625
+            ],
+            [
+              80.20535,
+              20.628879
+            ],
+            [
+              80.204951,
+              20.628031
+            ],
+            [
+              80.204619,
+              20.627464
+            ],
+            [
+              80.204436,
+              20.626878
+            ],
+            [
+              80.204887,
+              20.626125
+            ],
+            [
+              80.205883,
+              20.626325
+            ],
+            [
+              80.206167,
+              20.625845
+            ],
+            [
+              80.206071,
+              20.625514
+            ],
+            [
+              80.206523,
+              20.625165
+            ],
+            [
+              80.206235,
+              20.624325
+            ],
+            [
+              80.206104,
+              20.62354
+            ],
+            [
+              80.20677,
+              20.621222
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Prabhag 3",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kurkheda",
+        "parent_municipality_local": "Kurkheda",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.9942,
+        "perimeter_km": 4.8875,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900300",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Kurkheda",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.214057,
+              20.61646
+            ],
+            [
+              80.216114,
+              20.62488
+            ],
+            [
+              80.214524,
+              20.62769
+            ],
+            [
+              80.212346,
+              20.630354
+            ],
+            [
+              80.211371,
+              20.631543
+            ],
+            [
+              80.210765,
+              20.632139
+            ],
+            [
+              80.210404,
+              20.63202
+            ],
+            [
+              80.209725,
+              20.631964
+            ],
+            [
+              80.208878,
+              20.631854
+            ],
+            [
+              80.207545,
+              20.631537
+            ],
+            [
+              80.205696,
+              20.631053
+            ],
+            [
+              80.208865,
+              20.627731
+            ],
+            [
+              80.208817,
+              20.627111
+            ],
+            [
+              80.208198,
+              20.626187
+            ],
+            [
+              80.20803,
+              20.625274
+            ],
+            [
+              80.20781,
+              20.62465
+            ],
+            [
+              80.207551,
+              20.624077
+            ],
+            [
+              80.2076,
+              20.623282
+            ],
+            [
+              80.207959,
+              20.622548
+            ],
+            [
+              80.208748,
+              20.622309
+            ],
+            [
+              80.208962,
+              20.621831
+            ],
+            [
+              80.209246,
+              20.621377
+            ],
+            [
+              80.208702,
+              20.620848
+            ],
+            [
+              80.210672,
+              20.621171
+            ],
+            [
+              80.211106,
+              20.620716
+            ],
+            [
+              80.21215,
+              20.615993
+            ],
+            [
+              80.214057,
+              20.61646
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Prabhag 4",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kurkheda",
+        "parent_municipality_local": "Kurkheda",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.028,
+        "perimeter_km": 0.6917,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900300",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Kurkheda",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.209897,
+              20.619633
+            ],
+            [
+              80.210315,
+              20.619488
+            ],
+            [
+              80.210441,
+              20.6194
+            ],
+            [
+              80.211109,
+              20.619768
+            ],
+            [
+              80.210903,
+              20.620631
+            ],
+            [
+              80.210723,
+              20.620803
+            ],
+            [
+              80.210285,
+              20.620752
+            ],
+            [
+              80.209831,
+              20.620723
+            ],
+            [
+              80.20933,
+              20.62069
+            ],
+            [
+              80.20907,
+              20.620691
+            ],
+            [
+              80.208775,
+              20.620645
+            ],
+            [
+              80.208616,
+              20.619918
+            ],
+            [
+              80.209444,
+              20.619758
+            ],
+            [
+              80.209897,
+              20.619633
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Prabhag 5",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kurkheda",
+        "parent_municipality_local": "Kurkheda",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0153,
+        "perimeter_km": 0.5642,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900300",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Kurkheda",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.211512,
+              20.617983
+            ],
+            [
+              80.21113,
+              20.619732
+            ],
+            [
+              80.209848,
+              20.619054
+            ],
+            [
+              80.209892,
+              20.618926
+            ],
+            [
+              80.210364,
+              20.618657
+            ],
+            [
+              80.211512,
+              20.617983
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Prabhag 6",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kurkheda",
+        "parent_municipality_local": "Kurkheda",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0136,
+        "perimeter_km": 0.5052,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900300",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Kurkheda",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.208596,
+              20.619899
+            ],
+            [
+              80.208411,
+              20.619118
+            ],
+            [
+              80.208952,
+              20.618962
+            ],
+            [
+              80.209499,
+              20.618907
+            ],
+            [
+              80.210372,
+              20.619341
+            ],
+            [
+              80.210231,
+              20.619469
+            ],
+            [
+              80.208596,
+              20.619899
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Prabhag 7",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kurkheda",
+        "parent_municipality_local": "Kurkheda",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0283,
+        "perimeter_km": 0.7091,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900300",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Kurkheda",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.208038,
+              20.61824
+            ],
+            [
+              80.208278,
+              20.618759
+            ],
+            [
+              80.208724,
+              20.620495
+            ],
+            [
+              80.207261,
+              20.620397
+            ],
+            [
+              80.207159,
+              20.619129
+            ],
+            [
+              80.207528,
+              20.61861
+            ],
+            [
+              80.207604,
+              20.618252
+            ],
+            [
+              80.208038,
+              20.61824
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Prabhag 8",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kurkheda",
+        "parent_municipality_local": "Kurkheda",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0213,
+        "perimeter_km": 0.6908,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900300",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Kurkheda",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.207467,
+              20.618626
+            ],
+            [
+              80.207134,
+              20.619119
+            ],
+            [
+              80.207165,
+              20.620383
+            ],
+            [
+              80.206726,
+              20.620528
+            ],
+            [
+              80.206415,
+              20.61973
+            ],
+            [
+              80.206152,
+              20.618766
+            ],
+            [
+              80.206135,
+              20.618273
+            ],
+            [
+              80.206506,
+              20.618288
+            ],
+            [
+              80.206869,
+              20.61844
+            ],
+            [
+              80.207516,
+              20.618355
+            ],
+            [
+              80.207467,
+              20.618626
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Prabhag 9",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kurkheda",
+        "parent_municipality_local": "Kurkheda",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1393,
+        "perimeter_km": 1.6779,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900300",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Kurkheda",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.201651,
+              20.621701
+            ],
+            [
+              80.202037,
+              20.621119
+            ],
+            [
+              80.202558,
+              20.620445
+            ],
+            [
+              80.203129,
+              20.619681
+            ],
+            [
+              80.203567,
+              20.61905
+            ],
+            [
+              80.204275,
+              20.618124
+            ],
+            [
+              80.205403,
+              20.618106
+            ],
+            [
+              80.205433,
+              20.618284
+            ],
+            [
+              80.206013,
+              20.618249
+            ],
+            [
+              80.206527,
+              20.620508
+            ],
+            [
+              80.201506,
+              20.622817
+            ],
+            [
+              80.201094,
+              20.622442
+            ],
+            [
+              80.201651,
+              20.621701
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Prabhag 10",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kurkheda",
+        "parent_municipality_local": "Kurkheda",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0592,
+        "perimeter_km": 1.0304,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900300",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Kurkheda",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.206615,
+              20.614945
+            ],
+            [
+              80.206866,
+              20.615245
+            ],
+            [
+              80.207487,
+              20.618208
+            ],
+            [
+              80.207003,
+              20.618333
+            ],
+            [
+              80.205535,
+              20.61821
+            ],
+            [
+              80.205515,
+              20.618078
+            ],
+            [
+              80.20495,
+              20.617135
+            ],
+            [
+              80.205265,
+              20.616324
+            ],
+            [
+              80.206084,
+              20.615918
+            ],
+            [
+              80.206615,
+              20.614945
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Prabhag 11",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kurkheda",
+        "parent_municipality_local": "Kurkheda",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0212,
+        "perimeter_km": 0.5622,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900300",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Kurkheda",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.207232,
+              20.616846
+            ],
+            [
+              80.208308,
+              20.616514
+            ],
+            [
+              80.208702,
+              20.617082
+            ],
+            [
+              80.208662,
+              20.617428
+            ],
+            [
+              80.208601,
+              20.61781
+            ],
+            [
+              80.208426,
+              20.618082
+            ],
+            [
+              80.207551,
+              20.618254
+            ],
+            [
+              80.207232,
+              20.616846
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Prabhag 12",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kurkheda",
+        "parent_municipality_local": "Kurkheda",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0095,
+        "perimeter_km": 0.3938,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900300",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Kurkheda",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.207544,
+              20.615739
+            ],
+            [
+              80.207998,
+              20.615971
+            ],
+            [
+              80.208262,
+              20.616474
+            ],
+            [
+              80.207209,
+              20.616827
+            ],
+            [
+              80.207123,
+              20.615769
+            ],
+            [
+              80.207544,
+              20.615739
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Prabhag 13",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kurkheda",
+        "parent_municipality_local": "Kurkheda",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.012,
+        "perimeter_km": 0.491,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900300",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Kurkheda",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.209158,
+              20.617766
+            ],
+            [
+              80.209384,
+              20.618155
+            ],
+            [
+              80.209051,
+              20.618568
+            ],
+            [
+              80.209438,
+              20.618873
+            ],
+            [
+              80.208414,
+              20.619075
+            ],
+            [
+              80.208293,
+              20.618685
+            ],
+            [
+              80.208061,
+              20.618299
+            ],
+            [
+              80.208382,
+              20.618128
+            ],
+            [
+              80.209158,
+              20.617766
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Prabhag 14",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kurkheda",
+        "parent_municipality_local": "Kurkheda",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.025,
+        "perimeter_km": 0.656,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900300",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Kurkheda",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.210657,
+              20.616788
+            ],
+            [
+              80.211181,
+              20.616748
+            ],
+            [
+              80.211837,
+              20.616793
+            ],
+            [
+              80.211523,
+              20.617951
+            ],
+            [
+              80.21075,
+              20.618332
+            ],
+            [
+              80.210591,
+              20.618477
+            ],
+            [
+              80.210298,
+              20.618683
+            ],
+            [
+              80.210146,
+              20.618346
+            ],
+            [
+              80.210115,
+              20.617836
+            ],
+            [
+              80.209996,
+              20.617407
+            ],
+            [
+              80.210508,
+              20.617121
+            ],
+            [
+              80.210657,
+              20.616788
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Prabhag 15",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kurkheda",
+        "parent_municipality_local": "Kurkheda",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0128,
+        "perimeter_km": 0.4996,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900300",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Kurkheda",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.209063,
+              20.618609
+            ],
+            [
+              80.209121,
+              20.618467
+            ],
+            [
+              80.209353,
+              20.618316
+            ],
+            [
+              80.209439,
+              20.618164
+            ],
+            [
+              80.209383,
+              20.617953
+            ],
+            [
+              80.20921,
+              20.617744
+            ],
+            [
+              80.209963,
+              20.617386
+            ],
+            [
+              80.210132,
+              20.61834
+            ],
+            [
+              80.210254,
+              20.618696
+            ],
+            [
+              80.209809,
+              20.618975
+            ],
+            [
+              80.20953,
+              20.6189
+            ],
+            [
+              80.209063,
+              20.618609
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Prabhag 16",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kurkheda",
+        "parent_municipality_local": "Kurkheda",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0222,
+        "perimeter_km": 0.6815,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900300",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Kurkheda",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.209084,
+              20.616449
+            ],
+            [
+              80.209452,
+              20.616477
+            ],
+            [
+              80.209917,
+              20.616642
+            ],
+            [
+              80.210336,
+              20.616749
+            ],
+            [
+              80.210609,
+              20.616779
+            ],
+            [
+              80.210403,
+              20.617144
+            ],
+            [
+              80.209869,
+              20.617406
+            ],
+            [
+              80.209487,
+              20.61758
+            ],
+            [
+              80.209273,
+              20.617682
+            ],
+            [
+              80.20909,
+              20.617786
+            ],
+            [
+              80.208661,
+              20.617999
+            ],
+            [
+              80.208674,
+              20.617757
+            ],
+            [
+              80.20873,
+              20.617239
+            ],
+            [
+              80.208654,
+              20.617013
+            ],
+            [
+              80.20831,
+              20.616458
+            ],
+            [
+              80.208686,
+              20.616335
+            ],
+            [
+              80.209084,
+              20.616449
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "Prabhag 17",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Kurkheda",
+        "parent_municipality_local": "Kurkheda",
+        "district": "Gadchiroli",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0667,
+        "perimeter_km": 1.222,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900300",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Kurkheda",
+        "district_mr": "गडचिरोली",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.207109,
+              20.615708
+            ],
+            [
+              80.20701,
+              20.615374
+            ],
+            [
+              80.208485,
+              20.61475
+            ],
+            [
+              80.209032,
+              20.614906
+            ],
+            [
+              80.209327,
+              20.614989
+            ],
+            [
+              80.210035,
+              20.615193
+            ],
+            [
+              80.211598,
+              20.615727
+            ],
+            [
+              80.21198,
+              20.615889
+            ],
+            [
+              80.211743,
+              20.616747
+            ],
+            [
+              80.210214,
+              20.616709
+            ],
+            [
+              80.209515,
+              20.616474
+            ],
+            [
+              80.208991,
+              20.616417
+            ],
+            [
+              80.208696,
+              20.616301
+            ],
+            [
+              80.208326,
+              20.616426
+            ],
+            [
+              80.207831,
+              20.615769
+            ],
+            [
+              80.207378,
+              20.615711
+            ],
+            [
+              80.207109,
+              20.615708
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

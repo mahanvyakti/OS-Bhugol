@@ -1,0 +1,2243 @@
+{
+  "type": "FeatureCollection",
+  "name": "Sakri Nagar Panchayat Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Ward 1",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sakri Nagar Panchayat",
+        "parent_municipality_local": "Sakri Nagar Panchayat",
+        "district": "Dhule",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.564,
+        "perimeter_km": 3.6217,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900328",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Sakri Nagar Panchayat",
+        "district_mr": "धुळे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.308679,
+              21.001805
+            ],
+            [
+              74.308453,
+              20.995982
+            ],
+            [
+              74.308883,
+              20.995909
+            ],
+            [
+              74.310116,
+              20.995646
+            ],
+            [
+              74.311114,
+              20.995371
+            ],
+            [
+              74.311187,
+              20.995937
+            ],
+            [
+              74.311076,
+              20.996271
+            ],
+            [
+              74.311066,
+              20.996857
+            ],
+            [
+              74.312557,
+              21.00107
+            ],
+            [
+              74.315016,
+              21.007338
+            ],
+            [
+              74.309804,
+              21.008398
+            ],
+            [
+              74.308679,
+              21.001805
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Ward 2",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sakri Nagar Panchayat",
+        "parent_municipality_local": "Sakri Nagar Panchayat",
+        "district": "Dhule",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.5946,
+        "perimeter_km": 4.41,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900328",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Sakri Nagar Panchayat",
+        "district_mr": "धुळे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.315528,
+              21.006974
+            ],
+            [
+              74.314394,
+              21.004349
+            ],
+            [
+              74.313282,
+              21.001544
+            ],
+            [
+              74.312057,
+              20.998535
+            ],
+            [
+              74.311421,
+              20.997262
+            ],
+            [
+              74.311373,
+              20.995538
+            ],
+            [
+              74.311531,
+              20.995372
+            ],
+            [
+              74.311213,
+              20.995206
+            ],
+            [
+              74.308413,
+              20.995818
+            ],
+            [
+              74.308517,
+              20.995024
+            ],
+            [
+              74.309173,
+              20.994858
+            ],
+            [
+              74.310146,
+              20.994686
+            ],
+            [
+              74.311033,
+              20.994467
+            ],
+            [
+              74.310956,
+              20.994095
+            ],
+            [
+              74.310869,
+              20.993906
+            ],
+            [
+              74.310695,
+              20.993501
+            ],
+            [
+              74.310567,
+              20.993306
+            ],
+            [
+              74.311355,
+              20.993368
+            ],
+            [
+              74.312246,
+              20.993475
+            ],
+            [
+              74.312961,
+              20.993555
+            ],
+            [
+              74.313841,
+              20.993663
+            ],
+            [
+              74.314094,
+              20.993727
+            ],
+            [
+              74.314276,
+              20.993748
+            ],
+            [
+              74.314739,
+              20.993779
+            ],
+            [
+              74.315107,
+              20.99378
+            ],
+            [
+              74.315778,
+              20.993871
+            ],
+            [
+              74.315994,
+              20.993891
+            ],
+            [
+              74.316112,
+              20.994294
+            ],
+            [
+              74.316149,
+              20.994758
+            ],
+            [
+              74.316171,
+              20.995213
+            ],
+            [
+              74.31629,
+              20.995927
+            ],
+            [
+              74.316034,
+              20.99812
+            ],
+            [
+              74.316819,
+              21.002341
+            ],
+            [
+              74.317365,
+              21.004897
+            ],
+            [
+              74.317604,
+              21.006487
+            ],
+            [
+              74.315528,
+              21.006974
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Ward 3",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sakri Nagar Panchayat",
+        "parent_municipality_local": "Sakri Nagar Panchayat",
+        "district": "Dhule",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.4101,
+        "perimeter_km": 3.6901,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900328",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Sakri Nagar Panchayat",
+        "district_mr": "धुळे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.317157,
+              21.001336
+            ],
+            [
+              74.316256,
+              20.997958
+            ],
+            [
+              74.316488,
+              20.996296
+            ],
+            [
+              74.318467,
+              20.995768
+            ],
+            [
+              74.319295,
+              20.995342
+            ],
+            [
+              74.318716,
+              20.993787
+            ],
+            [
+              74.321152,
+              20.993975
+            ],
+            [
+              74.321352,
+              20.997318
+            ],
+            [
+              74.321139,
+              20.998889
+            ],
+            [
+              74.319168,
+              20.999124
+            ],
+            [
+              74.319313,
+              21.002972
+            ],
+            [
+              74.32037,
+              21.005783
+            ],
+            [
+              74.317896,
+              21.006606
+            ],
+            [
+              74.317157,
+              21.001336
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Ward 4",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sakri Nagar Panchayat",
+        "parent_municipality_local": "Sakri Nagar Panchayat",
+        "district": "Dhule",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.1965,
+        "perimeter_km": 4.6376,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900328",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Sakri Nagar Panchayat",
+        "district_mr": "धुळे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.319619,
+              21.002575
+            ],
+            [
+              74.319552,
+              20.999495
+            ],
+            [
+              74.321369,
+              20.999293
+            ],
+            [
+              74.32156,
+              20.997451
+            ],
+            [
+              74.321462,
+              20.993946
+            ],
+            [
+              74.324609,
+              20.99424
+            ],
+            [
+              74.328254,
+              20.994892
+            ],
+            [
+              74.331115,
+              20.995742
+            ],
+            [
+              74.333871,
+              20.996115
+            ],
+            [
+              74.3326,
+              20.998669
+            ],
+            [
+              74.331718,
+              21.001689
+            ],
+            [
+              74.320745,
+              21.005341
+            ],
+            [
+              74.319619,
+              21.002575
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Ward 5",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sakri Nagar Panchayat",
+        "parent_municipality_local": "Sakri Nagar Panchayat",
+        "district": "Dhule",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.8037,
+        "perimeter_km": 4.6971,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900328",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Sakri Nagar Panchayat",
+        "district_mr": "धुळे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.323329,
+              20.993514
+            ],
+            [
+              74.323346,
+              20.993874
+            ],
+            [
+              74.31939,
+              20.993594
+            ],
+            [
+              74.319482,
+              20.993138
+            ],
+            [
+              74.319634,
+              20.992278
+            ],
+            [
+              74.319908,
+              20.99183
+            ],
+            [
+              74.319377,
+              20.991629
+            ],
+            [
+              74.319469,
+              20.991198
+            ],
+            [
+              74.319542,
+              20.990599
+            ],
+            [
+              74.319745,
+              20.990407
+            ],
+            [
+              74.319828,
+              20.990132
+            ],
+            [
+              74.32196,
+              20.991071
+            ],
+            [
+              74.32156,
+              20.987479
+            ],
+            [
+              74.321002,
+              20.986275
+            ],
+            [
+              74.323353,
+              20.986218
+            ],
+            [
+              74.324888,
+              20.986387
+            ],
+            [
+              74.326937,
+              20.986815
+            ],
+            [
+              74.327256,
+              20.987609
+            ],
+            [
+              74.328401,
+              20.988988
+            ],
+            [
+              74.329409,
+              20.990316
+            ],
+            [
+              74.330199,
+              20.991525
+            ],
+            [
+              74.331011,
+              20.992964
+            ],
+            [
+              74.33407,
+              20.994612
+            ],
+            [
+              74.333841,
+              20.99551
+            ],
+            [
+              74.323329,
+              20.993514
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Ward 6",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sakri Nagar Panchayat",
+        "parent_municipality_local": "Sakri Nagar Panchayat",
+        "district": "Dhule",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1649,
+        "perimeter_km": 1.8932,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900328",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Sakri Nagar Panchayat",
+        "district_mr": "धुळे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.317531,
+              20.990602
+            ],
+            [
+              74.317579,
+              20.990207
+            ],
+            [
+              74.317363,
+              20.989926
+            ],
+            [
+              74.317733,
+              20.988833
+            ],
+            [
+              74.317727,
+              20.987843
+            ],
+            [
+              74.31757,
+              20.987499
+            ],
+            [
+              74.318391,
+              20.987372
+            ],
+            [
+              74.319518,
+              20.986863
+            ],
+            [
+              74.320551,
+              20.986334
+            ],
+            [
+              74.321312,
+              20.987697
+            ],
+            [
+              74.321654,
+              20.99071
+            ],
+            [
+              74.31965,
+              20.989834
+            ],
+            [
+              74.319529,
+              20.990122
+            ],
+            [
+              74.319364,
+              20.990176
+            ],
+            [
+              74.319257,
+              20.990766
+            ],
+            [
+              74.319213,
+              20.991622
+            ],
+            [
+              74.317633,
+              20.991282
+            ],
+            [
+              74.317531,
+              20.990602
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Ward 7",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sakri Nagar Panchayat",
+        "parent_municipality_local": "Sakri Nagar Panchayat",
+        "district": "Dhule",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1774,
+        "perimeter_km": 3.0513,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900328",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Sakri Nagar Panchayat",
+        "district_mr": "धुळे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                74.315408,
+                20.990912
+              ],
+              [
+                74.315467,
+                20.990881
+              ],
+              [
+                74.31581,
+                20.991019
+              ],
+              [
+                74.316119,
+                20.991543
+              ],
+              [
+                74.316841,
+                20.991565
+              ],
+              [
+                74.316454,
+                20.995896
+              ],
+              [
+                74.31614,
+                20.993751
+              ],
+              [
+                74.314125,
+                20.99364
+              ],
+              [
+                74.314129,
+                20.993426
+              ],
+              [
+                74.314625,
+                20.993279
+              ],
+              [
+                74.314666,
+                20.991007
+              ],
+              [
+                74.315408,
+                20.990912
+              ]
+            ],
+            [
+              [
+                74.315408,
+                20.990912
+              ],
+              [
+                74.31501,
+                20.991122
+              ],
+              [
+                74.31544,
+                20.990908
+              ],
+              [
+                74.315408,
+                20.990912
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                74.316841,
+                20.991565
+              ],
+              [
+                74.317759,
+                20.991593
+              ],
+              [
+                74.319523,
+                20.991989
+              ],
+              [
+                74.319338,
+                20.992635
+              ],
+              [
+                74.319271,
+                20.993481
+              ],
+              [
+                74.318387,
+                20.993475
+              ],
+              [
+                74.319047,
+                20.995365
+              ],
+              [
+                74.316451,
+                20.995929
+              ],
+              [
+                74.316454,
+                20.995896
+              ],
+              [
+                74.316454,
+                20.995897
+              ],
+              [
+                74.316841,
+                20.991565
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Ward 8",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sakri Nagar Panchayat",
+        "parent_municipality_local": "Sakri Nagar Panchayat",
+        "district": "Dhule",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0392,
+        "perimeter_km": 1.3716,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900328",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Sakri Nagar Panchayat",
+        "district_mr": "धुळे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                74.315771,
+                20.990188
+              ],
+              [
+                74.315774,
+                20.990187
+              ],
+              [
+                74.315569,
+                20.990172
+              ],
+              [
+                74.315558,
+                20.989921
+              ],
+              [
+                74.315492,
+                20.989727
+              ],
+              [
+                74.315571,
+                20.98967
+              ],
+              [
+                74.315549,
+                20.989542
+              ],
+              [
+                74.316185,
+                20.989387
+              ],
+              [
+                74.31622,
+                20.989498
+              ],
+              [
+                74.316834,
+                20.989335
+              ],
+              [
+                74.317444,
+                20.989221
+              ],
+              [
+                74.317211,
+                20.98995
+              ],
+              [
+                74.317334,
+                20.990089
+              ],
+              [
+                74.317384,
+                20.990142
+              ],
+              [
+                74.317303,
+                20.990679
+              ],
+              [
+                74.317518,
+                20.991357
+              ],
+              [
+                74.315771,
+                20.990188
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                74.315771,
+                20.990188
+              ],
+              [
+                74.317525,
+                20.99137
+              ],
+              [
+                74.31692,
+                20.991332
+              ],
+              [
+                74.316158,
+                20.991374
+              ],
+              [
+                74.316126,
+                20.99129
+              ],
+              [
+                74.316047,
+                20.991252
+              ],
+              [
+                74.315917,
+                20.990907
+              ],
+              [
+                74.315643,
+                20.990873
+              ],
+              [
+                74.315464,
+                20.990784
+              ],
+              [
+                74.315362,
+                20.99076
+              ],
+              [
+                74.315224,
+                20.990432
+              ],
+              [
+                74.315771,
+                20.990188
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Ward 9",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sakri Nagar Panchayat",
+        "parent_municipality_local": "Sakri Nagar Panchayat",
+        "district": "Dhule",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0821,
+        "perimeter_km": 1.6635,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900328",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Sakri Nagar Panchayat",
+        "district_mr": "धुळे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.310407,
+              20.993163
+            ],
+            [
+              74.310417,
+              20.992832
+            ],
+            [
+              74.311691,
+              20.992996
+            ],
+            [
+              74.312207,
+              20.992194
+            ],
+            [
+              74.312325,
+              20.991577
+            ],
+            [
+              74.312227,
+              20.991253
+            ],
+            [
+              74.313963,
+              20.990794
+            ],
+            [
+              74.313886,
+              20.990452
+            ],
+            [
+              74.31494,
+              20.990043
+            ],
+            [
+              74.315263,
+              20.990062
+            ],
+            [
+              74.315299,
+              20.990301
+            ],
+            [
+              74.315109,
+              20.990393
+            ],
+            [
+              74.315276,
+              20.990813
+            ],
+            [
+              74.31453,
+              20.990875
+            ],
+            [
+              74.314466,
+              20.991695
+            ],
+            [
+              74.314461,
+              20.992537
+            ],
+            [
+              74.314425,
+              20.993235
+            ],
+            [
+              74.314017,
+              20.993175
+            ],
+            [
+              74.313985,
+              20.993607
+            ],
+            [
+              74.313334,
+              20.993523
+            ],
+            [
+              74.310407,
+              20.993163
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Ward 10",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sakri Nagar Panchayat",
+        "parent_municipality_local": "Sakri Nagar Panchayat",
+        "district": "Dhule",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1209,
+        "perimeter_km": 2.0602,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900328",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Sakri Nagar Panchayat",
+        "district_mr": "धुळे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.308465,
+              20.994859
+            ],
+            [
+              74.308414,
+              20.994267
+            ],
+            [
+              74.308365,
+              20.993752
+            ],
+            [
+              74.307285,
+              20.994039
+            ],
+            [
+              74.306264,
+              20.994357
+            ],
+            [
+              74.306264,
+              20.994005
+            ],
+            [
+              74.306239,
+              20.993452
+            ],
+            [
+              74.30761,
+              20.993032
+            ],
+            [
+              74.308821,
+              20.992662
+            ],
+            [
+              74.30929,
+              20.992552
+            ],
+            [
+              74.309507,
+              20.992354
+            ],
+            [
+              74.309478,
+              20.991986
+            ],
+            [
+              74.309636,
+              20.991512
+            ],
+            [
+              74.309969,
+              20.99154
+            ],
+            [
+              74.310496,
+              20.991149
+            ],
+            [
+              74.310783,
+              20.990923
+            ],
+            [
+              74.311163,
+              20.990798
+            ],
+            [
+              74.311564,
+              20.990686
+            ],
+            [
+              74.311819,
+              20.990606
+            ],
+            [
+              74.311955,
+              20.990569
+            ],
+            [
+              74.312027,
+              20.990841
+            ],
+            [
+              74.312147,
+              20.991322
+            ],
+            [
+              74.312189,
+              20.99151
+            ],
+            [
+              74.312215,
+              20.991877
+            ],
+            [
+              74.312069,
+              20.992197
+            ],
+            [
+              74.311882,
+              20.992558
+            ],
+            [
+              74.311689,
+              20.992877
+            ],
+            [
+              74.310312,
+              20.992721
+            ],
+            [
+              74.310229,
+              20.992862
+            ],
+            [
+              74.310186,
+              20.993274
+            ],
+            [
+              74.310415,
+              20.993598
+            ],
+            [
+              74.310704,
+              20.993904
+            ],
+            [
+              74.31087,
+              20.994359
+            ],
+            [
+              74.308465,
+              20.994859
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Ward 11",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sakri Nagar Panchayat",
+        "parent_municipality_local": "Sakri Nagar Panchayat",
+        "district": "Dhule",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0686,
+        "perimeter_km": 1.7262,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900328",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Sakri Nagar Panchayat",
+        "district_mr": "धुळे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.310869,
+              20.98831
+            ],
+            [
+              74.310724,
+              20.988559
+            ],
+            [
+              74.31081,
+              20.988756
+            ],
+            [
+              74.311036,
+              20.988685
+            ],
+            [
+              74.311439,
+              20.988936
+            ],
+            [
+              74.311691,
+              20.989643
+            ],
+            [
+              74.311719,
+              20.989778
+            ],
+            [
+              74.311902,
+              20.989887
+            ],
+            [
+              74.311955,
+              20.990055
+            ],
+            [
+              74.312119,
+              20.990539
+            ],
+            [
+              74.31312,
+              20.990291
+            ],
+            [
+              74.313271,
+              20.99054
+            ],
+            [
+              74.313781,
+              20.990476
+            ],
+            [
+              74.313861,
+              20.9907
+            ],
+            [
+              74.312201,
+              20.991194
+            ],
+            [
+              74.31203,
+              20.990496
+            ],
+            [
+              74.310999,
+              20.990754
+            ],
+            [
+              74.30989,
+              20.991446
+            ],
+            [
+              74.309658,
+              20.991368
+            ],
+            [
+              74.309998,
+              20.990255
+            ],
+            [
+              74.310586,
+              20.99019
+            ],
+            [
+              74.309775,
+              20.989438
+            ],
+            [
+              74.309455,
+              20.988856
+            ],
+            [
+              74.309723,
+              20.987952
+            ],
+            [
+              74.31039,
+              20.987682
+            ],
+            [
+              74.310869,
+              20.98831
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Ward 12",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sakri Nagar Panchayat",
+        "parent_municipality_local": "Sakri Nagar Panchayat",
+        "district": "Dhule",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0271,
+        "perimeter_km": 1.0061,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900328",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Sakri Nagar Panchayat",
+        "district_mr": "धुळे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.310682,
+              20.987475
+            ],
+            [
+              74.311361,
+              20.987654
+            ],
+            [
+              74.312049,
+              20.987416
+            ],
+            [
+              74.312459,
+              20.987507
+            ],
+            [
+              74.31303,
+              20.987373
+            ],
+            [
+              74.313315,
+              20.987358
+            ],
+            [
+              74.313599,
+              20.987358
+            ],
+            [
+              74.313642,
+              20.987741
+            ],
+            [
+              74.313404,
+              20.987878
+            ],
+            [
+              74.313153,
+              20.987984
+            ],
+            [
+              74.313121,
+              20.988149
+            ],
+            [
+              74.312996,
+              20.988244
+            ],
+            [
+              74.313167,
+              20.989082
+            ],
+            [
+              74.312875,
+              20.988307
+            ],
+            [
+              74.312698,
+              20.988318
+            ],
+            [
+              74.312485,
+              20.988347
+            ],
+            [
+              74.312127,
+              20.98828
+            ],
+            [
+              74.31088,
+              20.988602
+            ],
+            [
+              74.311073,
+              20.988323
+            ],
+            [
+              74.310513,
+              20.987622
+            ],
+            [
+              74.310682,
+              20.987475
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Ward 13",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sakri Nagar Panchayat",
+        "parent_municipality_local": "Sakri Nagar Panchayat",
+        "district": "Dhule",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0302,
+        "perimeter_km": 0.9292,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900328",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Sakri Nagar Panchayat",
+        "district_mr": "धुळे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.312059,
+              20.988446
+            ],
+            [
+              74.312573,
+              20.988429
+            ],
+            [
+              74.312784,
+              20.988395
+            ],
+            [
+              74.31294,
+              20.988734
+            ],
+            [
+              74.313003,
+              20.989111
+            ],
+            [
+              74.312947,
+              20.989817
+            ],
+            [
+              74.313403,
+              20.989768
+            ],
+            [
+              74.313849,
+              20.989641
+            ],
+            [
+              74.313881,
+              20.989685
+            ],
+            [
+              74.314008,
+              20.989642
+            ],
+            [
+              74.314078,
+              20.989895
+            ],
+            [
+              74.312162,
+              20.990422
+            ],
+            [
+              74.312087,
+              20.990033
+            ],
+            [
+              74.311835,
+              20.989693
+            ],
+            [
+              74.311515,
+              20.988839
+            ],
+            [
+              74.311106,
+              20.988636
+            ],
+            [
+              74.312059,
+              20.988446
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Ward 14",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sakri Nagar Panchayat",
+        "parent_municipality_local": "Sakri Nagar Panchayat",
+        "district": "Dhule",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0266,
+        "perimeter_km": 1.105,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900328",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Sakri Nagar Panchayat",
+        "district_mr": "धुळे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.315176,
+              20.989972
+            ],
+            [
+              74.314869,
+              20.989988
+            ],
+            [
+              74.314562,
+              20.990097
+            ],
+            [
+              74.313793,
+              20.990394
+            ],
+            [
+              74.313286,
+              20.990492
+            ],
+            [
+              74.313181,
+              20.990241
+            ],
+            [
+              74.314146,
+              20.989916
+            ],
+            [
+              74.314046,
+              20.989592
+            ],
+            [
+              74.313894,
+              20.989624
+            ],
+            [
+              74.313847,
+              20.989557
+            ],
+            [
+              74.313377,
+              20.989702
+            ],
+            [
+              74.312989,
+              20.989734
+            ],
+            [
+              74.313041,
+              20.989228
+            ],
+            [
+              74.313208,
+              20.989181
+            ],
+            [
+              74.313205,
+              20.989126
+            ],
+            [
+              74.313083,
+              20.988275
+            ],
+            [
+              74.313188,
+              20.988215
+            ],
+            [
+              74.313282,
+              20.988157
+            ],
+            [
+              74.313327,
+              20.988309
+            ],
+            [
+              74.313429,
+              20.988286
+            ],
+            [
+              74.313606,
+              20.988372
+            ],
+            [
+              74.313609,
+              20.988457
+            ],
+            [
+              74.313651,
+              20.98844
+            ],
+            [
+              74.31386,
+              20.988384
+            ],
+            [
+              74.313976,
+              20.988489
+            ],
+            [
+              74.314106,
+              20.988967
+            ],
+            [
+              74.314202,
+              20.989055
+            ],
+            [
+              74.314544,
+              20.989004
+            ],
+            [
+              74.314552,
+              20.989422
+            ],
+            [
+              74.314727,
+              20.989785
+            ],
+            [
+              74.31522,
+              20.989643
+            ],
+            [
+              74.31529,
+              20.989805
+            ],
+            [
+              74.315293,
+              20.990022
+            ],
+            [
+              74.315176,
+              20.989972
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Ward 15",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sakri Nagar Panchayat",
+        "parent_municipality_local": "Sakri Nagar Panchayat",
+        "district": "Dhule",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0139,
+        "perimeter_km": 0.5858,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900328",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Sakri Nagar Panchayat",
+        "district_mr": "धुळे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.315342,
+              20.990025
+            ],
+            [
+              74.315325,
+              20.989817
+            ],
+            [
+              74.315233,
+              20.989593
+            ],
+            [
+              74.314746,
+              20.989739
+            ],
+            [
+              74.314597,
+              20.989425
+            ],
+            [
+              74.314601,
+              20.989324
+            ],
+            [
+              74.31459,
+              20.989031
+            ],
+            [
+              74.314574,
+              20.988792
+            ],
+            [
+              74.315634,
+              20.988465
+            ],
+            [
+              74.315718,
+              20.989062
+            ],
+            [
+              74.31577,
+              20.98939
+            ],
+            [
+              74.315497,
+              20.989541
+            ],
+            [
+              74.315506,
+              20.989641
+            ],
+            [
+              74.315438,
+              20.989707
+            ],
+            [
+              74.315505,
+              20.989911
+            ],
+            [
+              74.315517,
+              20.990202
+            ],
+            [
+              74.31538,
+              20.990281
+            ],
+            [
+              74.315342,
+              20.990025
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Ward 16",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sakri Nagar Panchayat",
+        "parent_municipality_local": "Sakri Nagar Panchayat",
+        "district": "Dhule",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0311,
+        "perimeter_km": 0.7835,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900328",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Sakri Nagar Panchayat",
+        "district_mr": "धुळे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.314228,
+              20.988997
+            ],
+            [
+              74.314149,
+              20.988929
+            ],
+            [
+              74.314027,
+              20.98848
+            ],
+            [
+              74.313884,
+              20.988355
+            ],
+            [
+              74.313657,
+              20.988387
+            ],
+            [
+              74.313623,
+              20.98834
+            ],
+            [
+              74.313444,
+              20.988249
+            ],
+            [
+              74.313345,
+              20.988269
+            ],
+            [
+              74.313316,
+              20.988117
+            ],
+            [
+              74.31321,
+              20.988166
+            ],
+            [
+              74.313207,
+              20.987987
+            ],
+            [
+              74.313327,
+              20.987957
+            ],
+            [
+              74.313451,
+              20.987926
+            ],
+            [
+              74.313705,
+              20.987796
+            ],
+            [
+              74.313695,
+              20.987612
+            ],
+            [
+              74.313687,
+              20.98749
+            ],
+            [
+              74.313673,
+              20.987335
+            ],
+            [
+              74.314216,
+              20.987311
+            ],
+            [
+              74.314279,
+              20.987302
+            ],
+            [
+              74.314347,
+              20.987343
+            ],
+            [
+              74.314658,
+              20.987251
+            ],
+            [
+              74.314982,
+              20.9873
+            ],
+            [
+              74.315245,
+              20.987336
+            ],
+            [
+              74.315528,
+              20.987416
+            ],
+            [
+              74.315604,
+              20.987803
+            ],
+            [
+              74.31566,
+              20.988077
+            ],
+            [
+              74.315687,
+              20.988196
+            ],
+            [
+              74.315634,
+              20.9884
+            ],
+            [
+              74.315256,
+              20.988527
+            ],
+            [
+              74.314826,
+              20.988678
+            ],
+            [
+              74.314612,
+              20.988738
+            ],
+            [
+              74.314547,
+              20.988757
+            ],
+            [
+              74.314528,
+              20.988821
+            ],
+            [
+              74.314536,
+              20.988945
+            ],
+            [
+              74.314228,
+              20.988997
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "Ward 17",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Sakri Nagar Panchayat",
+        "parent_municipality_local": "Sakri Nagar Panchayat",
+        "district": "Dhule",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0395,
+        "perimeter_km": 0.7941,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900328",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Sakri Nagar Panchayat",
+        "district_mr": "धुळे",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.315825,
+              20.98943
+            ],
+            [
+              74.315762,
+              20.989125
+            ],
+            [
+              74.315678,
+              20.988422
+            ],
+            [
+              74.315723,
+              20.988169
+            ],
+            [
+              74.315658,
+              20.987865
+            ],
+            [
+              74.315609,
+              20.987649
+            ],
+            [
+              74.315572,
+              20.987503
+            ],
+            [
+              74.315557,
+              20.987424
+            ],
+            [
+              74.315887,
+              20.987425
+            ],
+            [
+              74.316039,
+              20.987421
+            ],
+            [
+              74.316193,
+              20.987419
+            ],
+            [
+              74.3164,
+              20.987418
+            ],
+            [
+              74.316543,
+              20.987427
+            ],
+            [
+              74.316745,
+              20.987441
+            ],
+            [
+              74.316913,
+              20.987454
+            ],
+            [
+              74.317322,
+              20.987475
+            ],
+            [
+              74.317616,
+              20.987861
+            ],
+            [
+              74.317615,
+              20.988018
+            ],
+            [
+              74.317585,
+              20.988269
+            ],
+            [
+              74.317551,
+              20.988617
+            ],
+            [
+              74.317537,
+              20.988669
+            ],
+            [
+              74.31745,
+              20.989159
+            ],
+            [
+              74.316833,
+              20.989288
+            ],
+            [
+              74.316551,
+              20.989359
+            ],
+            [
+              74.316252,
+              20.989457
+            ],
+            [
+              74.316218,
+              20.989318
+            ],
+            [
+              74.315825,
+              20.98943
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

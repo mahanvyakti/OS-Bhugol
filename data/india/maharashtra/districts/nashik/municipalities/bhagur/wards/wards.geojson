@@ -1,0 +1,1146 @@
+{
+  "type": "FeatureCollection",
+  "name": "Bhagur Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Ward 1",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Bhagur",
+        "parent_municipality_local": "Bhagur",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0991,
+        "perimeter_km": 1.9254,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802778",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Bhagur",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.832728,
+              19.878067
+            ],
+            [
+              73.832783,
+              19.877976
+            ],
+            [
+              73.832961,
+              19.877677
+            ],
+            [
+              73.833557,
+              19.877656
+            ],
+            [
+              73.833573,
+              19.878375
+            ],
+            [
+              73.833841,
+              19.878386
+            ],
+            [
+              73.833892,
+              19.877882
+            ],
+            [
+              73.833943,
+              19.87781
+            ],
+            [
+              73.83425,
+              19.877844
+            ],
+            [
+              73.834218,
+              19.878205
+            ],
+            [
+              73.834217,
+              19.878263
+            ],
+            [
+              73.833923,
+              19.878706
+            ],
+            [
+              73.834212,
+              19.878724
+            ],
+            [
+              73.834383,
+              19.878538
+            ],
+            [
+              73.834401,
+              19.878609
+            ],
+            [
+              73.834844,
+              19.87867
+            ],
+            [
+              73.835535,
+              19.878728
+            ],
+            [
+              73.835773,
+              19.878772
+            ],
+            [
+              73.835775,
+              19.878989
+            ],
+            [
+              73.837295,
+              19.879392
+            ],
+            [
+              73.837035,
+              19.88006
+            ],
+            [
+              73.836763,
+              19.881089
+            ],
+            [
+              73.836246,
+              19.883097
+            ],
+            [
+              73.835663,
+              19.882087
+            ],
+            [
+              73.834519,
+              19.880306
+            ],
+            [
+              73.833896,
+              19.879273
+            ],
+            [
+              73.833282,
+              19.878314
+            ],
+            [
+              73.832728,
+              19.878067
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Ward 2",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Bhagur",
+        "parent_municipality_local": "Bhagur",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0445,
+        "perimeter_km": 1.3224,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802778",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Bhagur",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.835789,
+              19.878983
+            ],
+            [
+              73.835786,
+              19.878764
+            ],
+            [
+              73.835556,
+              19.878719
+            ],
+            [
+              73.834947,
+              19.878663
+            ],
+            [
+              73.834411,
+              19.878601
+            ],
+            [
+              73.834395,
+              19.878536
+            ],
+            [
+              73.834797,
+              19.878148
+            ],
+            [
+              73.83515,
+              19.877279
+            ],
+            [
+              73.834255,
+              19.87715
+            ],
+            [
+              73.834542,
+              19.876858
+            ],
+            [
+              73.834692,
+              19.87593
+            ],
+            [
+              73.835316,
+              19.875874
+            ],
+            [
+              73.835342,
+              19.876284
+            ],
+            [
+              73.836054,
+              19.876341
+            ],
+            [
+              73.836273,
+              19.876486
+            ],
+            [
+              73.836184,
+              19.876663
+            ],
+            [
+              73.835811,
+              19.877789
+            ],
+            [
+              73.835972,
+              19.87807
+            ],
+            [
+              73.8364,
+              19.878768
+            ],
+            [
+              73.837159,
+              19.879319
+            ],
+            [
+              73.836295,
+              19.879105
+            ],
+            [
+              73.835789,
+              19.878983
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Ward 3",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Bhagur",
+        "parent_municipality_local": "Bhagur",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0308,
+        "perimeter_km": 1.175,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802778",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Bhagur",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.834227,
+              19.878265
+            ],
+            [
+              73.834255,
+              19.877836
+            ],
+            [
+              73.833933,
+              19.8778
+            ],
+            [
+              73.833882,
+              19.87788
+            ],
+            [
+              73.833828,
+              19.878377
+            ],
+            [
+              73.833595,
+              19.878354
+            ],
+            [
+              73.83357,
+              19.877646
+            ],
+            [
+              73.832949,
+              19.877654
+            ],
+            [
+              73.832719,
+              19.878054
+            ],
+            [
+              73.832617,
+              19.877852
+            ],
+            [
+              73.832485,
+              19.877007
+            ],
+            [
+              73.832946,
+              19.876971
+            ],
+            [
+              73.832934,
+              19.876416
+            ],
+            [
+              73.833223,
+              19.876429
+            ],
+            [
+              73.833227,
+              19.8765
+            ],
+            [
+              73.833709,
+              19.876501
+            ],
+            [
+              73.833639,
+              19.877034
+            ],
+            [
+              73.834255,
+              19.877166
+            ],
+            [
+              73.83513,
+              19.877287
+            ],
+            [
+              73.83479,
+              19.878117
+            ],
+            [
+              73.834392,
+              19.878504
+            ],
+            [
+              73.83421,
+              19.878716
+            ],
+            [
+              73.833939,
+              19.878698
+            ],
+            [
+              73.834227,
+              19.878265
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Ward 4",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Bhagur",
+        "parent_municipality_local": "Bhagur",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0279,
+        "perimeter_km": 0.8962,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802778",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Bhagur",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.831189,
+              19.876602
+            ],
+            [
+              73.830508,
+              19.8763
+            ],
+            [
+              73.830508,
+              19.876196
+            ],
+            [
+              73.830819,
+              19.876135
+            ],
+            [
+              73.830784,
+              19.875912
+            ],
+            [
+              73.831488,
+              19.875727
+            ],
+            [
+              73.831945,
+              19.875606
+            ],
+            [
+              73.832072,
+              19.876584
+            ],
+            [
+              73.831967,
+              19.876613
+            ],
+            [
+              73.832012,
+              19.877004
+            ],
+            [
+              73.832472,
+              19.877012
+            ],
+            [
+              73.832599,
+              19.877853
+            ],
+            [
+              73.832711,
+              19.878054
+            ],
+            [
+              73.832325,
+              19.877879
+            ],
+            [
+              73.831911,
+              19.877696
+            ],
+            [
+              73.830865,
+              19.877209
+            ],
+            [
+              73.831189,
+              19.876602
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Ward 5",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Bhagur",
+        "parent_municipality_local": "Bhagur",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3156,
+        "perimeter_km": 2.3995,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802778",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Bhagur",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.829625,
+              19.876638
+            ],
+            [
+              73.829247,
+              19.876466
+            ],
+            [
+              73.828736,
+              19.876232
+            ],
+            [
+              73.827468,
+              19.875644
+            ],
+            [
+              73.826577,
+              19.874894
+            ],
+            [
+              73.825572,
+              19.873297
+            ],
+            [
+              73.826285,
+              19.872863
+            ],
+            [
+              73.826432,
+              19.872642
+            ],
+            [
+              73.826768,
+              19.872105
+            ],
+            [
+              73.827148,
+              19.871516
+            ],
+            [
+              73.827581,
+              19.8708
+            ],
+            [
+              73.827998,
+              19.870496
+            ],
+            [
+              73.829028,
+              19.869749
+            ],
+            [
+              73.831239,
+              19.871692
+            ],
+            [
+              73.831258,
+              19.872375
+            ],
+            [
+              73.831258,
+              19.872804
+            ],
+            [
+              73.831214,
+              19.8736
+            ],
+            [
+              73.831299,
+              19.873987
+            ],
+            [
+              73.83159,
+              19.87422
+            ],
+            [
+              73.831725,
+              19.874645
+            ],
+            [
+              73.832,
+              19.875229
+            ],
+            [
+              73.832056,
+              19.87555
+            ],
+            [
+              73.831938,
+              19.8756
+            ],
+            [
+              73.831652,
+              19.875672
+            ],
+            [
+              73.831453,
+              19.875727
+            ],
+            [
+              73.830777,
+              19.875908
+            ],
+            [
+              73.830804,
+              19.876123
+            ],
+            [
+              73.8305,
+              19.87619
+            ],
+            [
+              73.830499,
+              19.876306
+            ],
+            [
+              73.831169,
+              19.876604
+            ],
+            [
+              73.83086,
+              19.877208
+            ],
+            [
+              73.829625,
+              19.876638
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Ward 6",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Bhagur",
+        "parent_municipality_local": "Bhagur",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0248,
+        "perimeter_km": 0.9803,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802778",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Bhagur",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.831973,
+              19.876615
+            ],
+            [
+              73.832078,
+              19.876589
+            ],
+            [
+              73.831949,
+              19.875605
+            ],
+            [
+              73.832065,
+              19.875555
+            ],
+            [
+              73.832012,
+              19.875219
+            ],
+            [
+              73.831738,
+              19.874641
+            ],
+            [
+              73.831602,
+              19.874216
+            ],
+            [
+              73.831924,
+              19.874261
+            ],
+            [
+              73.832225,
+              19.874334
+            ],
+            [
+              73.832598,
+              19.874403
+            ],
+            [
+              73.833067,
+              19.87454
+            ],
+            [
+              73.833051,
+              19.875125
+            ],
+            [
+              73.832975,
+              19.875162
+            ],
+            [
+              73.832986,
+              19.875402
+            ],
+            [
+              73.832482,
+              19.875342
+            ],
+            [
+              73.832369,
+              19.875396
+            ],
+            [
+              73.832372,
+              19.875548
+            ],
+            [
+              73.832443,
+              19.876421
+            ],
+            [
+              73.832928,
+              19.876417
+            ],
+            [
+              73.832938,
+              19.876965
+            ],
+            [
+              73.832476,
+              19.877
+            ],
+            [
+              73.832018,
+              19.876998
+            ],
+            [
+              73.831973,
+              19.876615
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Ward 7",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Bhagur",
+        "parent_municipality_local": "Bhagur",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0666,
+        "perimeter_km": 1.7512,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802778",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Bhagur",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.833705,
+              19.876497
+            ],
+            [
+              73.833233,
+              19.876496
+            ],
+            [
+              73.833227,
+              19.876424
+            ],
+            [
+              73.832931,
+              19.876412
+            ],
+            [
+              73.832446,
+              19.876417
+            ],
+            [
+              73.832376,
+              19.875556
+            ],
+            [
+              73.832377,
+              19.875401
+            ],
+            [
+              73.832483,
+              19.875349
+            ],
+            [
+              73.832993,
+              19.875408
+            ],
+            [
+              73.832984,
+              19.875169
+            ],
+            [
+              73.833061,
+              19.87513
+            ],
+            [
+              73.833075,
+              19.874537
+            ],
+            [
+              73.8326,
+              19.874396
+            ],
+            [
+              73.832219,
+              19.874324
+            ],
+            [
+              73.831928,
+              19.874252
+            ],
+            [
+              73.831592,
+              19.874208
+            ],
+            [
+              73.831309,
+              19.873983
+            ],
+            [
+              73.831228,
+              19.873593
+            ],
+            [
+              73.831271,
+              19.872798
+            ],
+            [
+              73.831269,
+              19.871719
+            ],
+            [
+              73.832647,
+              19.872961
+            ],
+            [
+              73.833021,
+              19.872949
+            ],
+            [
+              73.833513,
+              19.874667
+            ],
+            [
+              73.834187,
+              19.874707
+            ],
+            [
+              73.834158,
+              19.875743
+            ],
+            [
+              73.833646,
+              19.875727
+            ],
+            [
+              73.833543,
+              19.875534
+            ],
+            [
+              73.833262,
+              19.875435
+            ],
+            [
+              73.833255,
+              19.875996
+            ],
+            [
+              73.833634,
+              19.876086
+            ],
+            [
+              73.833709,
+              19.876177
+            ],
+            [
+              73.833705,
+              19.876497
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Ward 8",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Bhagur",
+        "parent_municipality_local": "Bhagur",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1011,
+        "perimeter_km": 1.7988,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802778",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Bhagur",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.835391,
+              19.872786
+            ],
+            [
+              73.835589,
+              19.873309
+            ],
+            [
+              73.835804,
+              19.873838
+            ],
+            [
+              73.835941,
+              19.874193
+            ],
+            [
+              73.83603,
+              19.874445
+            ],
+            [
+              73.836092,
+              19.874596
+            ],
+            [
+              73.836148,
+              19.874756
+            ],
+            [
+              73.836185,
+              19.875125
+            ],
+            [
+              73.836216,
+              19.875411
+            ],
+            [
+              73.83625,
+              19.875793
+            ],
+            [
+              73.836278,
+              19.876118
+            ],
+            [
+              73.836307,
+              19.876391
+            ],
+            [
+              73.836268,
+              19.876479
+            ],
+            [
+              73.836054,
+              19.87633
+            ],
+            [
+              73.835349,
+              19.87627
+            ],
+            [
+              73.835326,
+              19.875866
+            ],
+            [
+              73.834684,
+              19.875923
+            ],
+            [
+              73.834658,
+              19.876078
+            ],
+            [
+              73.834628,
+              19.876277
+            ],
+            [
+              73.834538,
+              19.876847
+            ],
+            [
+              73.834248,
+              19.877156
+            ],
+            [
+              73.833651,
+              19.877024
+            ],
+            [
+              73.83372,
+              19.876508
+            ],
+            [
+              73.83372,
+              19.876172
+            ],
+            [
+              73.833639,
+              19.876074
+            ],
+            [
+              73.833263,
+              19.875989
+            ],
+            [
+              73.833271,
+              19.875449
+            ],
+            [
+              73.833536,
+              19.875542
+            ],
+            [
+              73.833576,
+              19.875617
+            ],
+            [
+              73.833633,
+              19.875729
+            ],
+            [
+              73.833904,
+              19.87574
+            ],
+            [
+              73.834164,
+              19.875749
+            ],
+            [
+              73.8342,
+              19.87469
+            ],
+            [
+              73.833524,
+              19.87464
+            ],
+            [
+              73.833145,
+              19.873331
+            ],
+            [
+              73.833039,
+              19.872945
+            ],
+            [
+              73.835391,
+              19.872786
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

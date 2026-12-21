@@ -1,0 +1,50 @@
+{
+  "name": "Cbkamptee",
+  "name_local": "Cbkamptee",
+  "type": "nagar_panchayat",
+  "parent": {
+    "district": "Nagpur",
+    "state": "Maharashtra",
+    "country": "India"
+  },
+  "location": {
+    "lat": 21.2256,
+    "lng": 79.19277
+  },
+  "units": {
+    "wards": 7
+  },
+  "sources": [
+    {
+      "title": "Swachh Bharat Mission (Urban) Official ULB Wards GIS",
+      "type": "official_gis_archive",
+      "url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+      "accessed": "2026-12-22",
+      "department": "Ministry of Housing and Urban Affairs (MoHUA), Govt. of India"
+    }
+  ],
+  "data_files": {
+    "wards": {
+      "geojson": "wards/wards.geojson"
+    }
+  },
+  "contributors": [
+    "@mahanvyakti",
+    "BhugolForge"
+  ],
+  "created": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "ulb_code": "802709",
+  "quality_metrics": {
+    "wards": {
+      "ward_count": 7,
+      "area_sq_km": 14.3111,
+      "overlap_ratio_pct": 0.0,
+      "invalid_geometries": 0,
+      "ward_system": "electoral",
+      "data_year": 2022
+    }
+  },
+  "notes": "Official geographic ward & municipal boundary data for Cbkamptee, topology-validated for OS-Bhugol.",
+  "known_issues": []
+}

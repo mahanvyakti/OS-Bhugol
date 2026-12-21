@@ -1,0 +1,34 @@
+{
+  "MH_SEC_2025_GoogleEarth_SingleWard": {
+    "archetype": "A3_SAT_RASTER",
+    "target_color": "auto_red_sat",
+    "tile_provider": "esri_sat",
+    "conflate_max_snap_m": 15.0,
+    "success_count": 0,
+    "avg_trust_score": 0.0
+  },
+  "MH_PMC_2025_RoadMap_PDF": {
+    "archetype": "A4_ROAD_OR_CARTO_RASTER",
+    "target_color": "auto_red",
+    "tile_provider": "carto_voyager",
+    "conflate_max_snap_m": 15.0,
+    "success_count": 0,
+    "avg_trust_score": 0.0
+  },
+  "GeoPDF_Exact": {
+    "archetype": "A1_GEOPDF",
+    "target_color": "auto_red",
+    "tile_provider": "none",
+    "conflate_max_snap_m": 10.0,
+    "success_count": 0,
+    "avg_trust_score": 0.0
+  },
+  "Maharashtra_A4_ROAD_OR_CARTO_RASTER_auto_red": {
+    "archetype": "A4_ROAD_OR_CARTO_RASTER",
+    "success_count": 1,
+    "avg_trust_score": 83.17,
+    "target_color": "auto_red",
+    "georef_method": "road_water_hwy_ecc_z13",
+    "last_updated": "2026-12-22"
+  }
+}

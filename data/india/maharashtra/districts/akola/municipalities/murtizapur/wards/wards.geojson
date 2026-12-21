@@ -1,0 +1,2293 @@
+{
+  "type": "FeatureCollection",
+  "name": "Murtizapur Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Pt. Jawaharlal Nehru",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Murtizapur",
+        "parent_municipality_local": "Murtizapur",
+        "district": "Akola",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.9537,
+        "perimeter_km": 4.467,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802677",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Murtizapur",
+        "district_mr": "अकोला",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.368246,
+              20.738808
+            ],
+            [
+              77.368452,
+              20.737021
+            ],
+            [
+              77.368511,
+              20.736583
+            ],
+            [
+              77.368508,
+              20.736294
+            ],
+            [
+              77.368933,
+              20.736242
+            ],
+            [
+              77.369459,
+              20.736205
+            ],
+            [
+              77.369938,
+              20.736204
+            ],
+            [
+              77.370321,
+              20.736329
+            ],
+            [
+              77.371496,
+              20.736472
+            ],
+            [
+              77.372324,
+              20.736852
+            ],
+            [
+              77.372767,
+              20.736798
+            ],
+            [
+              77.373346,
+              20.736695
+            ],
+            [
+              77.37359,
+              20.736633
+            ],
+            [
+              77.373985,
+              20.736523
+            ],
+            [
+              77.374039,
+              20.736082
+            ],
+            [
+              77.375273,
+              20.735721
+            ],
+            [
+              77.375915,
+              20.736272
+            ],
+            [
+              77.375919,
+              20.737031
+            ],
+            [
+              77.377816,
+              20.735968
+            ],
+            [
+              77.379676,
+              20.737658
+            ],
+            [
+              77.379896,
+              20.737782
+            ],
+            [
+              77.380495,
+              20.739469
+            ],
+            [
+              77.381567,
+              20.742584
+            ],
+            [
+              77.38166,
+              20.742801
+            ],
+            [
+              77.381643,
+              20.743438
+            ],
+            [
+              77.374876,
+              20.743957
+            ],
+            [
+              77.372246,
+              20.744202
+            ],
+            [
+              77.372805,
+              20.742029
+            ],
+            [
+              77.371268,
+              20.741959
+            ],
+            [
+              77.370988,
+              20.742045
+            ],
+            [
+              77.36864,
+              20.741848
+            ],
+            [
+              77.368722,
+              20.74062
+            ],
+            [
+              77.368272,
+              20.740693
+            ],
+            [
+              77.368246,
+              20.738808
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Ravidas Baba",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Murtizapur",
+        "parent_municipality_local": "Murtizapur",
+        "district": "Akola",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1352,
+        "perimeter_km": 1.5956,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802677",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Murtizapur",
+        "district_mr": "अकोला",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.364719,
+              20.738884
+            ],
+            [
+              77.364985,
+              20.738518
+            ],
+            [
+              77.365502,
+              20.738649
+            ],
+            [
+              77.365643,
+              20.737372
+            ],
+            [
+              77.367867,
+              20.737992
+            ],
+            [
+              77.367859,
+              20.738795
+            ],
+            [
+              77.368233,
+              20.738805
+            ],
+            [
+              77.368227,
+              20.739362
+            ],
+            [
+              77.368227,
+              20.739735
+            ],
+            [
+              77.368233,
+              20.740676
+            ],
+            [
+              77.363878,
+              20.741548
+            ],
+            [
+              77.364374,
+              20.73969
+            ],
+            [
+              77.364719,
+              20.738884
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Sant Gadge Baba",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Murtizapur",
+        "parent_municipality_local": "Murtizapur",
+        "district": "Akola",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.5508,
+        "perimeter_km": 3.6425,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802677",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Murtizapur",
+        "district_mr": "अकोला",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.355492,
+              20.740075
+            ],
+            [
+              77.355355,
+              20.739233
+            ],
+            [
+              77.353158,
+              20.738324
+            ],
+            [
+              77.351695,
+              20.738743
+            ],
+            [
+              77.351703,
+              20.738222
+            ],
+            [
+              77.351729,
+              20.736392
+            ],
+            [
+              77.352433,
+              20.73613
+            ],
+            [
+              77.352578,
+              20.735869
+            ],
+            [
+              77.352622,
+              20.735728
+            ],
+            [
+              77.352736,
+              20.735361
+            ],
+            [
+              77.353032,
+              20.735424
+            ],
+            [
+              77.353761,
+              20.73558
+            ],
+            [
+              77.355196,
+              20.735826
+            ],
+            [
+              77.359352,
+              20.736836
+            ],
+            [
+              77.359252,
+              20.737348
+            ],
+            [
+              77.364719,
+              20.738884
+            ],
+            [
+              77.364351,
+              20.739665
+            ],
+            [
+              77.362727,
+              20.740233
+            ],
+            [
+              77.362002,
+              20.740695
+            ],
+            [
+              77.360702,
+              20.741509
+            ],
+            [
+              77.359609,
+              20.742082
+            ],
+            [
+              77.35762,
+              20.743438
+            ],
+            [
+              77.356137,
+              20.741072
+            ],
+            [
+              77.355492,
+              20.740075
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Dr. Babasaheb Ambedkar",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Murtizapur",
+        "parent_municipality_local": "Murtizapur",
+        "district": "Akola",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.5706,
+        "perimeter_km": 4.9618,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802677",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Murtizapur",
+        "district_mr": "अकोला",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.348014,
+              20.731106
+            ],
+            [
+              77.348723,
+              20.733774
+            ],
+            [
+              77.3483,
+              20.73487
+            ],
+            [
+              77.349521,
+              20.735062
+            ],
+            [
+              77.349516,
+              20.734693
+            ],
+            [
+              77.352736,
+              20.735361
+            ],
+            [
+              77.352578,
+              20.735869
+            ],
+            [
+              77.352433,
+              20.73613
+            ],
+            [
+              77.351729,
+              20.736392
+            ],
+            [
+              77.351695,
+              20.738743
+            ],
+            [
+              77.353158,
+              20.738324
+            ],
+            [
+              77.355355,
+              20.739233
+            ],
+            [
+              77.355492,
+              20.740075
+            ],
+            [
+              77.35607,
+              20.74105
+            ],
+            [
+              77.355747,
+              20.741083
+            ],
+            [
+              77.354434,
+              20.741614
+            ],
+            [
+              77.353909,
+              20.741075
+            ],
+            [
+              77.3527,
+              20.741305
+            ],
+            [
+              77.352828,
+              20.741905
+            ],
+            [
+              77.35148,
+              20.741532
+            ],
+            [
+              77.350791,
+              20.741675
+            ],
+            [
+              77.350703,
+              20.741396
+            ],
+            [
+              77.35052,
+              20.740513
+            ],
+            [
+              77.350567,
+              20.7391
+            ],
+            [
+              77.34951,
+              20.739472
+            ],
+            [
+              77.348873,
+              20.739671
+            ],
+            [
+              77.34726,
+              20.740138
+            ],
+            [
+              77.346808,
+              20.73742
+            ],
+            [
+              77.346439,
+              20.735504
+            ],
+            [
+              77.347141,
+              20.735239
+            ],
+            [
+              77.347193,
+              20.734765
+            ],
+            [
+              77.345153,
+              20.734855
+            ],
+            [
+              77.34509,
+              20.73447
+            ],
+            [
+              77.344801,
+              20.733741
+            ],
+            [
+              77.344514,
+              20.733161
+            ],
+            [
+              77.344065,
+              20.731972
+            ],
+            [
+              77.348014,
+              20.731106
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Agrasen",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Murtizapur",
+        "parent_municipality_local": "Murtizapur",
+        "district": "Akola",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0544,
+        "perimeter_km": 1.2007,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802677",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Murtizapur",
+        "district_mr": "अकोला",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.349516,
+              20.734693
+            ],
+            [
+              77.349582,
+              20.734223
+            ],
+            [
+              77.354264,
+              20.733998
+            ],
+            [
+              77.354297,
+              20.734389
+            ],
+            [
+              77.3542,
+              20.734603
+            ],
+            [
+              77.353942,
+              20.734594
+            ],
+            [
+              77.353761,
+              20.73558
+            ],
+            [
+              77.352736,
+              20.735361
+            ],
+            [
+              77.352425,
+              20.735332
+            ],
+            [
+              77.349516,
+              20.734693
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Civil Line",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Murtizapur",
+        "parent_municipality_local": "Murtizapur",
+        "district": "Akola",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2806,
+        "perimeter_km": 3.0251,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802677",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Murtizapur",
+        "district_mr": "अकोला",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.354845,
+              20.733894
+            ],
+            [
+              77.354934,
+              20.734362
+            ],
+            [
+              77.35498,
+              20.734714
+            ],
+            [
+              77.355524,
+              20.734641
+            ],
+            [
+              77.356359,
+              20.734542
+            ],
+            [
+              77.356522,
+              20.734299
+            ],
+            [
+              77.356801,
+              20.734319
+            ],
+            [
+              77.358086,
+              20.731983
+            ],
+            [
+              77.359058,
+              20.730823
+            ],
+            [
+              77.359633,
+              20.730808
+            ],
+            [
+              77.359651,
+              20.734593
+            ],
+            [
+              77.362499,
+              20.734783
+            ],
+            [
+              77.362399,
+              20.737517
+            ],
+            [
+              77.359352,
+              20.736836
+            ],
+            [
+              77.353761,
+              20.73558
+            ],
+            [
+              77.353942,
+              20.734594
+            ],
+            [
+              77.3542,
+              20.734603
+            ],
+            [
+              77.354297,
+              20.734389
+            ],
+            [
+              77.354264,
+              20.733998
+            ],
+            [
+              77.354845,
+              20.733894
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Gurunanak",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Murtizapur",
+        "parent_municipality_local": "Murtizapur",
+        "district": "Akola",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1155,
+        "perimeter_km": 1.9691,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802677",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Murtizapur",
+        "district_mr": "अकोला",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.365542,
+              20.735095
+            ],
+            [
+              77.36435,
+              20.737167
+            ],
+            [
+              77.364124,
+              20.738717
+            ],
+            [
+              77.359252,
+              20.737348
+            ],
+            [
+              77.359352,
+              20.736836
+            ],
+            [
+              77.362399,
+              20.737517
+            ],
+            [
+              77.362499,
+              20.734783
+            ],
+            [
+              77.365542,
+              20.735095
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Ganapati Mandir",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Murtizapur",
+        "parent_municipality_local": "Murtizapur",
+        "district": "Akola",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1983,
+        "perimeter_km": 3.1082,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802677",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Murtizapur",
+        "district_mr": "अकोला",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.364124,
+              20.738717
+            ],
+            [
+              77.36435,
+              20.737167
+            ],
+            [
+              77.365542,
+              20.735095
+            ],
+            [
+              77.368249,
+              20.735404
+            ],
+            [
+              77.368379,
+              20.733317
+            ],
+            [
+              77.369641,
+              20.733452
+            ],
+            [
+              77.369381,
+              20.735158
+            ],
+            [
+              77.371513,
+              20.735091
+            ],
+            [
+              77.371707,
+              20.735795
+            ],
+            [
+              77.372279,
+              20.735978
+            ],
+            [
+              77.372324,
+              20.736852
+            ],
+            [
+              77.371496,
+              20.736472
+            ],
+            [
+              77.370321,
+              20.736329
+            ],
+            [
+              77.369938,
+              20.736204
+            ],
+            [
+              77.369459,
+              20.736205
+            ],
+            [
+              77.368933,
+              20.736242
+            ],
+            [
+              77.368508,
+              20.736294
+            ],
+            [
+              77.368246,
+              20.738808
+            ],
+            [
+              77.367859,
+              20.738795
+            ],
+            [
+              77.367867,
+              20.737992
+            ],
+            [
+              77.365643,
+              20.737372
+            ],
+            [
+              77.365502,
+              20.738649
+            ],
+            [
+              77.364985,
+              20.738518
+            ],
+            [
+              77.364719,
+              20.738884
+            ],
+            [
+              77.364124,
+              20.738717
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Vitthal Mandir",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Murtizapur",
+        "parent_municipality_local": "Murtizapur",
+        "district": "Akola",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0533,
+        "perimeter_km": 0.9748,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802677",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Murtizapur",
+        "district_mr": "अकोला",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.372324,
+              20.736852
+            ],
+            [
+              77.372279,
+              20.735978
+            ],
+            [
+              77.372343,
+              20.733994
+            ],
+            [
+              77.372918,
+              20.733777
+            ],
+            [
+              77.373366,
+              20.733689
+            ],
+            [
+              77.373368,
+              20.734231
+            ],
+            [
+              77.373978,
+              20.734318
+            ],
+            [
+              77.374039,
+              20.736082
+            ],
+            [
+              77.373985,
+              20.736523
+            ],
+            [
+              77.373346,
+              20.736695
+            ],
+            [
+              77.372324,
+              20.736852
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Santaji",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Murtizapur",
+        "parent_municipality_local": "Murtizapur",
+        "district": "Akola",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0425,
+        "perimeter_km": 1.1086,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802677",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Murtizapur",
+        "district_mr": "अकोला",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.3738,
+              20.73302
+            ],
+            [
+              77.374207,
+              20.733364
+            ],
+            [
+              77.374911,
+              20.733512
+            ],
+            [
+              77.374952,
+              20.734199
+            ],
+            [
+              77.37523,
+              20.734453
+            ],
+            [
+              77.376113,
+              20.734427
+            ],
+            [
+              77.376102,
+              20.734685
+            ],
+            [
+              77.375253,
+              20.734955
+            ],
+            [
+              77.375273,
+              20.735721
+            ],
+            [
+              77.374039,
+              20.736082
+            ],
+            [
+              77.373978,
+              20.734318
+            ],
+            [
+              77.373368,
+              20.734231
+            ],
+            [
+              77.373366,
+              20.733689
+            ],
+            [
+              77.373748,
+              20.733613
+            ],
+            [
+              77.3738,
+              20.73302
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Shahid Abdul Hamid",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Murtizapur",
+        "parent_municipality_local": "Murtizapur",
+        "district": "Akola",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0404,
+        "perimeter_km": 1.2365,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802677",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Murtizapur",
+        "district_mr": "अकोला",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.374911,
+              20.733512
+            ],
+            [
+              77.375261,
+              20.733507
+            ],
+            [
+              77.375875,
+              20.733785
+            ],
+            [
+              77.37593,
+              20.73344
+            ],
+            [
+              77.375817,
+              20.732983
+            ],
+            [
+              77.375921,
+              20.732853
+            ],
+            [
+              77.376714,
+              20.732856
+            ],
+            [
+              77.37673,
+              20.733864
+            ],
+            [
+              77.3768,
+              20.735004
+            ],
+            [
+              77.375962,
+              20.735409
+            ],
+            [
+              77.375915,
+              20.736272
+            ],
+            [
+              77.375273,
+              20.735721
+            ],
+            [
+              77.375253,
+              20.734955
+            ],
+            [
+              77.376102,
+              20.734685
+            ],
+            [
+              77.376113,
+              20.734427
+            ],
+            [
+              77.37523,
+              20.734453
+            ],
+            [
+              77.374952,
+              20.734199
+            ],
+            [
+              77.374911,
+              20.733512
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Tipu Sultan",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Murtizapur",
+        "parent_municipality_local": "Murtizapur",
+        "district": "Akola",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0838,
+        "perimeter_km": 1.4946,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802677",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Murtizapur",
+        "district_mr": "अकोला",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.375962,
+              20.735409
+            ],
+            [
+              77.3768,
+              20.735004
+            ],
+            [
+              77.37675,
+              20.734182
+            ],
+            [
+              77.378108,
+              20.734318
+            ],
+            [
+              77.379036,
+              20.734176
+            ],
+            [
+              77.379389,
+              20.735799
+            ],
+            [
+              77.379602,
+              20.736386
+            ],
+            [
+              77.379729,
+              20.737596
+            ],
+            [
+              77.377816,
+              20.735968
+            ],
+            [
+              77.375919,
+              20.737031
+            ],
+            [
+              77.375915,
+              20.736272
+            ],
+            [
+              77.375962,
+              20.735409
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Maulana Abul Kalam Azad",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Murtizapur",
+        "parent_municipality_local": "Murtizapur",
+        "district": "Akola",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.15,
+        "perimeter_km": 2.1596,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802677",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Murtizapur",
+        "district_mr": "अकोला",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.374932,
+              20.732312
+            ],
+            [
+              77.374867,
+              20.732007
+            ],
+            [
+              77.375817,
+              20.731688
+            ],
+            [
+              77.377737,
+              20.726796
+            ],
+            [
+              77.378195,
+              20.728834
+            ],
+            [
+              77.378173,
+              20.731843
+            ],
+            [
+              77.37866,
+              20.733201
+            ],
+            [
+              77.378953,
+              20.733811
+            ],
+            [
+              77.379031,
+              20.734169
+            ],
+            [
+              77.378108,
+              20.734318
+            ],
+            [
+              77.37675,
+              20.734182
+            ],
+            [
+              77.376714,
+              20.732856
+            ],
+            [
+              77.375921,
+              20.732853
+            ],
+            [
+              77.375817,
+              20.732983
+            ],
+            [
+              77.374932,
+              20.732312
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Indira Gandhi",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Murtizapur",
+        "parent_municipality_local": "Murtizapur",
+        "district": "Akola",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2754,
+        "perimeter_km": 2.5489,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802677",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Murtizapur",
+        "district_mr": "अकोला",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.376147,
+              20.726673
+            ],
+            [
+              77.37773,
+              20.726788
+            ],
+            [
+              77.375817,
+              20.731688
+            ],
+            [
+              77.374867,
+              20.732007
+            ],
+            [
+              77.374932,
+              20.732312
+            ],
+            [
+              77.375817,
+              20.732983
+            ],
+            [
+              77.37593,
+              20.73344
+            ],
+            [
+              77.375875,
+              20.733785
+            ],
+            [
+              77.375261,
+              20.733507
+            ],
+            [
+              77.374911,
+              20.733512
+            ],
+            [
+              77.374207,
+              20.733364
+            ],
+            [
+              77.3738,
+              20.73302
+            ],
+            [
+              77.373724,
+              20.732065
+            ],
+            [
+              77.371894,
+              20.731995
+            ],
+            [
+              77.371915,
+              20.729414
+            ],
+            [
+              77.372687,
+              20.729442
+            ],
+            [
+              77.373137,
+              20.728308
+            ],
+            [
+              77.373994,
+              20.727245
+            ],
+            [
+              77.374181,
+              20.726654
+            ],
+            [
+              77.376147,
+              20.726673
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Roshan Jameer Baba",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Murtizapur",
+        "parent_municipality_local": "Murtizapur",
+        "district": "Akola",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0769,
+        "perimeter_km": 1.3582,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802677",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Murtizapur",
+        "district_mr": "अकोला",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.369641,
+              20.733452
+            ],
+            [
+              77.369689,
+              20.732969
+            ],
+            [
+              77.370478,
+              20.732916
+            ],
+            [
+              77.370635,
+              20.733331
+            ],
+            [
+              77.371304,
+              20.733265
+            ],
+            [
+              77.372515,
+              20.732732
+            ],
+            [
+              77.372918,
+              20.733777
+            ],
+            [
+              77.372343,
+              20.733994
+            ],
+            [
+              77.372279,
+              20.735978
+            ],
+            [
+              77.371707,
+              20.735795
+            ],
+            [
+              77.371513,
+              20.735091
+            ],
+            [
+              77.369381,
+              20.735158
+            ],
+            [
+              77.369641,
+              20.733452
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Panchashil",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Murtizapur",
+        "parent_municipality_local": "Murtizapur",
+        "district": "Akola",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2205,
+        "perimeter_km": 2.7429,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802677",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Murtizapur",
+        "district_mr": "अकोला",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.374161,
+              20.726649
+            ],
+            [
+              77.373994,
+              20.727245
+            ],
+            [
+              77.373137,
+              20.728308
+            ],
+            [
+              77.372687,
+              20.729442
+            ],
+            [
+              77.371915,
+              20.729414
+            ],
+            [
+              77.371894,
+              20.731995
+            ],
+            [
+              77.373724,
+              20.732065
+            ],
+            [
+              77.3738,
+              20.73302
+            ],
+            [
+              77.373748,
+              20.733613
+            ],
+            [
+              77.372918,
+              20.733777
+            ],
+            [
+              77.372515,
+              20.732732
+            ],
+            [
+              77.371304,
+              20.733265
+            ],
+            [
+              77.370635,
+              20.733331
+            ],
+            [
+              77.370478,
+              20.732916
+            ],
+            [
+              77.369759,
+              20.732977
+            ],
+            [
+              77.369689,
+              20.732969
+            ],
+            [
+              77.370326,
+              20.726563
+            ],
+            [
+              77.374161,
+              20.726649
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "Chhatrapati Shivaji Maharaj",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Murtizapur",
+        "parent_municipality_local": "Murtizapur",
+        "district": "Akola",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.333,
+        "perimeter_km": 2.7158,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802677",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Murtizapur",
+        "district_mr": "अकोला",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.365482,
+              20.733906
+            ],
+            [
+              77.365805,
+              20.733776
+            ],
+            [
+              77.366427,
+              20.730709
+            ],
+            [
+              77.366457,
+              20.728721
+            ],
+            [
+              77.367588,
+              20.726547
+            ],
+            [
+              77.370308,
+              20.726574
+            ],
+            [
+              77.369641,
+              20.733452
+            ],
+            [
+              77.368379,
+              20.733317
+            ],
+            [
+              77.368249,
+              20.735404
+            ],
+            [
+              77.365542,
+              20.735095
+            ],
+            [
+              77.365295,
+              20.734987
+            ],
+            [
+              77.365482,
+              20.733906
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 18,
+        "ward_name_en": "Bhaktidham Mandir",
+        "ward_name_mr": "प्रभाग १८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Murtizapur",
+        "parent_municipality_local": "Murtizapur",
+        "district": "Akola",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.6289,
+        "perimeter_km": 3.3448,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802677",
+        "sbm_ward_code": "18",
+        "name": "Ward18",
+        "parent_municipality_mr": "Murtizapur",
+        "district_mr": "अकोला",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.363716,
+              20.72648
+            ],
+            [
+              77.367579,
+              20.726537
+            ],
+            [
+              77.366457,
+              20.728721
+            ],
+            [
+              77.366427,
+              20.730709
+            ],
+            [
+              77.36601,
+              20.732588
+            ],
+            [
+              77.365936,
+              20.733106
+            ],
+            [
+              77.365805,
+              20.733776
+            ],
+            [
+              77.365482,
+              20.733906
+            ],
+            [
+              77.365295,
+              20.734987
+            ],
+            [
+              77.362499,
+              20.734783
+            ],
+            [
+              77.359651,
+              20.734593
+            ],
+            [
+              77.359633,
+              20.730808
+            ],
+            [
+              77.359058,
+              20.730823
+            ],
+            [
+              77.358747,
+              20.730421
+            ],
+            [
+              77.359046,
+              20.730059
+            ],
+            [
+              77.358396,
+              20.72904
+            ],
+            [
+              77.35844,
+              20.728633
+            ],
+            [
+              77.363716,
+              20.72648
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 19,
+        "ward_name_en": "Mahatma Gandhi",
+        "ward_name_mr": "प्रभाग १९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Murtizapur",
+        "parent_municipality_local": "Murtizapur",
+        "district": "Akola",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3394,
+        "perimeter_km": 2.8854,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802677",
+        "sbm_ward_code": "19",
+        "name": "Ward19",
+        "parent_municipality_mr": "Murtizapur",
+        "district_mr": "अकोला",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.352781,
+              20.728712
+            ],
+            [
+              77.354462,
+              20.728466
+            ],
+            [
+              77.355746,
+              20.728277
+            ],
+            [
+              77.35671,
+              20.728215
+            ],
+            [
+              77.356962,
+              20.729229
+            ],
+            [
+              77.35843,
+              20.728632
+            ],
+            [
+              77.358396,
+              20.72904
+            ],
+            [
+              77.359046,
+              20.730059
+            ],
+            [
+              77.358747,
+              20.730421
+            ],
+            [
+              77.359058,
+              20.730823
+            ],
+            [
+              77.358086,
+              20.731983
+            ],
+            [
+              77.356801,
+              20.734319
+            ],
+            [
+              77.356522,
+              20.734299
+            ],
+            [
+              77.357186,
+              20.732928
+            ],
+            [
+              77.356322,
+              20.732916
+            ],
+            [
+              77.356024,
+              20.733302
+            ],
+            [
+              77.354703,
+              20.733296
+            ],
+            [
+              77.354568,
+              20.732796
+            ],
+            [
+              77.352636,
+              20.732679
+            ],
+            [
+              77.352659,
+              20.731348
+            ],
+            [
+              77.351985,
+              20.731683
+            ],
+            [
+              77.351321,
+              20.730455
+            ],
+            [
+              77.351077,
+              20.729056
+            ],
+            [
+              77.352781,
+              20.728712
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 20,
+        "ward_name_en": "Mahatma Phule",
+        "ward_name_mr": "प्रभाग २०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Murtizapur",
+        "parent_municipality_local": "Murtizapur",
+        "district": "Akola",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1086,
+        "perimeter_km": 2.614,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802677",
+        "sbm_ward_code": "20",
+        "name": "Ward20",
+        "parent_municipality_mr": "Murtizapur",
+        "district_mr": "अकोला",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.3483,
+              20.73487
+            ],
+            [
+              77.3485,
+              20.734352
+            ],
+            [
+              77.348723,
+              20.733774
+            ],
+            [
+              77.348596,
+              20.733292
+            ],
+            [
+              77.351399,
+              20.73315
+            ],
+            [
+              77.351512,
+              20.733569
+            ],
+            [
+              77.353234,
+              20.733531
+            ],
+            [
+              77.35312,
+              20.733023
+            ],
+            [
+              77.352661,
+              20.733179
+            ],
+            [
+              77.352636,
+              20.732679
+            ],
+            [
+              77.354568,
+              20.732796
+            ],
+            [
+              77.354703,
+              20.733296
+            ],
+            [
+              77.356024,
+              20.733302
+            ],
+            [
+              77.356322,
+              20.732916
+            ],
+            [
+              77.357186,
+              20.732928
+            ],
+            [
+              77.356522,
+              20.734299
+            ],
+            [
+              77.356359,
+              20.734542
+            ],
+            [
+              77.35498,
+              20.734714
+            ],
+            [
+              77.354845,
+              20.733894
+            ],
+            [
+              77.354264,
+              20.733998
+            ],
+            [
+              77.349582,
+              20.734223
+            ],
+            [
+              77.349516,
+              20.734693
+            ],
+            [
+              77.349521,
+              20.735062
+            ],
+            [
+              77.3483,
+              20.73487
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 21,
+        "ward_name_en": "Masjid",
+        "ward_name_mr": "प्रभाग २१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Murtizapur",
+        "parent_municipality_local": "Murtizapur",
+        "district": "Akola",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2007,
+        "perimeter_km": 2.1843,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802677",
+        "sbm_ward_code": "21",
+        "name": "Ward21",
+        "parent_municipality_mr": "Murtizapur",
+        "district_mr": "अकोला",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.347221,
+              20.729003
+            ],
+            [
+              77.34926,
+              20.72849
+            ],
+            [
+              77.349583,
+              20.72928
+            ],
+            [
+              77.350774,
+              20.729116
+            ],
+            [
+              77.351052,
+              20.729064
+            ],
+            [
+              77.351321,
+              20.730455
+            ],
+            [
+              77.351985,
+              20.731683
+            ],
+            [
+              77.352659,
+              20.731348
+            ],
+            [
+              77.352636,
+              20.732679
+            ],
+            [
+              77.352661,
+              20.733179
+            ],
+            [
+              77.35312,
+              20.733023
+            ],
+            [
+              77.353234,
+              20.733531
+            ],
+            [
+              77.351512,
+              20.733569
+            ],
+            [
+              77.351399,
+              20.73315
+            ],
+            [
+              77.348596,
+              20.733292
+            ],
+            [
+              77.348043,
+              20.731088
+            ],
+            [
+              77.347221,
+              20.729003
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,2055 @@
+{
+  "type": "FeatureCollection",
+  "name": "Mantha Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Sant Tukaram Nagar",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mantha",
+        "parent_municipality_local": "Mantha",
+        "district": "Jalna",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.0536,
+        "perimeter_km": 6.3138,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900333",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Mantha",
+        "district_mr": "जालना",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                76.386667,
+                19.652816
+              ],
+              [
+                76.387258,
+                19.652806
+              ],
+              [
+                76.387391,
+                19.65344
+              ],
+              [
+                76.387687,
+                19.653638
+              ],
+              [
+                76.387886,
+                19.654539
+              ],
+              [
+                76.387501,
+                19.654664
+              ],
+              [
+                76.386667,
+                19.652816
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                76.387501,
+                19.654664
+              ],
+              [
+                76.388839,
+                19.657629
+              ],
+              [
+                76.393289,
+                19.656916
+              ],
+              [
+                76.393983,
+                19.657447
+              ],
+              [
+                76.394181,
+                19.657294
+              ],
+              [
+                76.39476,
+                19.65701
+              ],
+              [
+                76.395589,
+                19.657207
+              ],
+              [
+                76.396154,
+                19.657211
+              ],
+              [
+                76.398889,
+                19.658105
+              ],
+              [
+                76.39623,
+                19.665829
+              ],
+              [
+                76.395132,
+                19.66492
+              ],
+              [
+                76.394018,
+                19.665128
+              ],
+              [
+                76.393194,
+                19.663138
+              ],
+              [
+                76.39281,
+                19.661644
+              ],
+              [
+                76.390776,
+                19.660188
+              ],
+              [
+                76.384635,
+                19.660611
+              ],
+              [
+                76.382562,
+                19.660329
+              ],
+              [
+                76.379963,
+                19.660542
+              ],
+              [
+                76.379672,
+                19.659789
+              ],
+              [
+                76.380065,
+                19.657759
+              ],
+              [
+                76.380808,
+                19.656854
+              ],
+              [
+                76.382933,
+                19.65678
+              ],
+              [
+                76.382763,
+                19.655734
+              ],
+              [
+                76.385069,
+                19.655713
+              ],
+              [
+                76.385159,
+                19.655421
+              ],
+              [
+                76.387501,
+                19.654664
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Fail Parisar",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mantha",
+        "parent_municipality_local": "Mantha",
+        "district": "Jalna",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3533,
+        "perimeter_km": 3.6949,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900333",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Mantha",
+        "district_mr": "जालना",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.38777,
+              19.651891
+            ],
+            [
+              76.38822,
+              19.65178
+            ],
+            [
+              76.388264,
+              19.652466
+            ],
+            [
+              76.388429,
+              19.652783
+            ],
+            [
+              76.389687,
+              19.653632
+            ],
+            [
+              76.389847,
+              19.653647
+            ],
+            [
+              76.389956,
+              19.652283
+            ],
+            [
+              76.392133,
+              19.652913
+            ],
+            [
+              76.39267,
+              19.653712
+            ],
+            [
+              76.39354,
+              19.6546
+            ],
+            [
+              76.393948,
+              19.655021
+            ],
+            [
+              76.395775,
+              19.655872
+            ],
+            [
+              76.400087,
+              19.656327
+            ],
+            [
+              76.399787,
+              19.657947
+            ],
+            [
+              76.396114,
+              19.657014
+            ],
+            [
+              76.395377,
+              19.657105
+            ],
+            [
+              76.394709,
+              19.656871
+            ],
+            [
+              76.394082,
+              19.657185
+            ],
+            [
+              76.39325,
+              19.656824
+            ],
+            [
+              76.388968,
+              19.65749
+            ],
+            [
+              76.38777,
+              19.651891
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Ahmad Pura",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mantha",
+        "parent_municipality_local": "Mantha",
+        "district": "Jalna",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.5002,
+        "perimeter_km": 3.7102,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900333",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Mantha",
+        "district_mr": "जालना",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.392121,
+              19.651238
+            ],
+            [
+              76.392459,
+              19.651193
+            ],
+            [
+              76.393119,
+              19.651231
+            ],
+            [
+              76.393258,
+              19.651782
+            ],
+            [
+              76.400822,
+              19.650398
+            ],
+            [
+              76.401432,
+              19.653005
+            ],
+            [
+              76.400183,
+              19.656265
+            ],
+            [
+              76.39579,
+              19.655779
+            ],
+            [
+              76.393994,
+              19.654926
+            ],
+            [
+              76.392739,
+              19.653695
+            ],
+            [
+              76.392201,
+              19.65284
+            ],
+            [
+              76.390879,
+              19.652332
+            ],
+            [
+              76.389876,
+              19.65221
+            ],
+            [
+              76.389745,
+              19.65352
+            ],
+            [
+              76.389265,
+              19.653165
+            ],
+            [
+              76.388504,
+              19.652711
+            ],
+            [
+              76.388312,
+              19.652428
+            ],
+            [
+              76.388269,
+              19.651738
+            ],
+            [
+              76.392121,
+              19.651238
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Sarkari Dawakhana Parisar",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mantha",
+        "parent_municipality_local": "Mantha",
+        "district": "Jalna",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.5018,
+        "perimeter_km": 3.2772,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900333",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Mantha",
+        "district_mr": "जालना",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.38987,
+              19.649719
+            ],
+            [
+              76.391187,
+              19.649121
+            ],
+            [
+              76.390731,
+              19.647453
+            ],
+            [
+              76.392254,
+              19.646945
+            ],
+            [
+              76.392362,
+              19.647343
+            ],
+            [
+              76.395815,
+              19.646323
+            ],
+            [
+              76.395977,
+              19.646851
+            ],
+            [
+              76.39952,
+              19.645956
+            ],
+            [
+              76.400823,
+              19.650353
+            ],
+            [
+              76.393315,
+              19.651742
+            ],
+            [
+              76.39312,
+              19.65117
+            ],
+            [
+              76.392463,
+              19.651078
+            ],
+            [
+              76.389978,
+              19.6514
+            ],
+            [
+              76.38987,
+              19.649719
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Bazar Parisar",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mantha",
+        "parent_municipality_local": "Mantha",
+        "district": "Jalna",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1355,
+        "perimeter_km": 3.1656,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900333",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Mantha",
+        "district_mr": "जालना",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.389868,
+              19.647713
+            ],
+            [
+              76.389306,
+              19.647902
+            ],
+            [
+              76.389383,
+              19.64851
+            ],
+            [
+              76.388728,
+              19.648564
+            ],
+            [
+              76.388638,
+              19.647593
+            ],
+            [
+              76.389179,
+              19.647515
+            ],
+            [
+              76.38903,
+              19.646781
+            ],
+            [
+              76.390469,
+              19.646679
+            ],
+            [
+              76.390517,
+              19.646871
+            ],
+            [
+              76.392215,
+              19.646375
+            ],
+            [
+              76.394036,
+              19.645853
+            ],
+            [
+              76.395761,
+              19.645518
+            ],
+            [
+              76.399083,
+              19.644732
+            ],
+            [
+              76.399455,
+              19.645826
+            ],
+            [
+              76.396006,
+              19.646758
+            ],
+            [
+              76.395847,
+              19.646262
+            ],
+            [
+              76.392425,
+              19.647228
+            ],
+            [
+              76.392285,
+              19.646897
+            ],
+            [
+              76.390646,
+              19.647401
+            ],
+            [
+              76.391096,
+              19.649022
+            ],
+            [
+              76.390329,
+              19.649341
+            ],
+            [
+              76.389868,
+              19.647713
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Jawahar Colony",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mantha",
+        "parent_municipality_local": "Mantha",
+        "district": "Jalna",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0931,
+        "perimeter_km": 1.5506,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900333",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Mantha",
+        "district_mr": "जालना",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.387523,
+              19.647719
+            ],
+            [
+              76.388532,
+              19.64765
+            ],
+            [
+              76.388631,
+              19.648639
+            ],
+            [
+              76.38949,
+              19.648542
+            ],
+            [
+              76.389393,
+              19.647917
+            ],
+            [
+              76.38985,
+              19.647754
+            ],
+            [
+              76.390225,
+              19.649357
+            ],
+            [
+              76.389732,
+              19.649668
+            ],
+            [
+              76.389856,
+              19.651577
+            ],
+            [
+              76.388364,
+              19.651555
+            ],
+            [
+              76.388239,
+              19.651623
+            ],
+            [
+              76.387774,
+              19.651733
+            ],
+            [
+              76.387523,
+              19.647719
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Indira Nagar",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mantha",
+        "parent_municipality_local": "Mantha",
+        "district": "Jalna",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0336,
+        "perimeter_km": 0.9787,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900333",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Mantha",
+        "district_mr": "जालना",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.387218,
+              19.650011
+            ],
+            [
+              76.386641,
+              19.649947
+            ],
+            [
+              76.386627,
+              19.649627
+            ],
+            [
+              76.386383,
+              19.649587
+            ],
+            [
+              76.385649,
+              19.649725
+            ],
+            [
+              76.385567,
+              19.64948
+            ],
+            [
+              76.384566,
+              19.649589
+            ],
+            [
+              76.384569,
+              19.648872
+            ],
+            [
+              76.387512,
+              19.648651
+            ],
+            [
+              76.387542,
+              19.650368
+            ],
+            [
+              76.387371,
+              19.650402
+            ],
+            [
+              76.387218,
+              19.650011
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Khatik Galli",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mantha",
+        "parent_municipality_local": "Mantha",
+        "district": "Jalna",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0261,
+        "perimeter_km": 0.8264,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900333",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Mantha",
+        "district_mr": "जालना",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.387642,
+              19.651802
+            ],
+            [
+              76.386634,
+              19.65193
+            ],
+            [
+              76.386472,
+              19.650516
+            ],
+            [
+              76.385721,
+              19.650483
+            ],
+            [
+              76.385644,
+              19.649843
+            ],
+            [
+              76.386442,
+              19.649721
+            ],
+            [
+              76.386474,
+              19.650127
+            ],
+            [
+              76.387202,
+              19.650193
+            ],
+            [
+              76.387242,
+              19.650488
+            ],
+            [
+              76.387556,
+              19.650549
+            ],
+            [
+              76.387642,
+              19.651802
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Samrat Ashok Nagar",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mantha",
+        "parent_municipality_local": "Mantha",
+        "district": "Jalna",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0298,
+        "perimeter_km": 0.8756,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900333",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Mantha",
+        "district_mr": "जालना",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.385705,
+              19.651699
+            ],
+            [
+              76.385723,
+              19.651204
+            ],
+            [
+              76.385475,
+              19.651312
+            ],
+            [
+              76.385099,
+              19.651382
+            ],
+            [
+              76.384736,
+              19.651214
+            ],
+            [
+              76.384696,
+              19.65101
+            ],
+            [
+              76.384531,
+              19.650772
+            ],
+            [
+              76.384613,
+              19.650581
+            ],
+            [
+              76.38457,
+              19.649761
+            ],
+            [
+              76.385484,
+              19.64964
+            ],
+            [
+              76.385549,
+              19.650518
+            ],
+            [
+              76.385729,
+              19.650666
+            ],
+            [
+              76.386418,
+              19.650678
+            ],
+            [
+              76.386498,
+              19.651862
+            ],
+            [
+              76.385881,
+              19.652105
+            ],
+            [
+              76.385705,
+              19.651699
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Balaji Galli",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mantha",
+        "parent_municipality_local": "Mantha",
+        "district": "Jalna",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0181,
+        "perimeter_km": 0.7701,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900333",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Mantha",
+        "district_mr": "जालना",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.38396,
+              19.651604
+            ],
+            [
+              76.384143,
+              19.651692
+            ],
+            [
+              76.384356,
+              19.651794
+            ],
+            [
+              76.384429,
+              19.652049
+            ],
+            [
+              76.384526,
+              19.652141
+            ],
+            [
+              76.38462,
+              19.652139
+            ],
+            [
+              76.384685,
+              19.652075
+            ],
+            [
+              76.384645,
+              19.651799
+            ],
+            [
+              76.385172,
+              19.651477
+            ],
+            [
+              76.385396,
+              19.651383
+            ],
+            [
+              76.38564,
+              19.651272
+            ],
+            [
+              76.385638,
+              19.651728
+            ],
+            [
+              76.385904,
+              19.652179
+            ],
+            [
+              76.385994,
+              19.652256
+            ],
+            [
+              76.38604,
+              19.652512
+            ],
+            [
+              76.384431,
+              19.652561
+            ],
+            [
+              76.384336,
+              19.652066
+            ],
+            [
+              76.38372,
+              19.651965
+            ],
+            [
+              76.383673,
+              19.651604
+            ],
+            [
+              76.38396,
+              19.651604
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Bagwan Galli Mominpura",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mantha",
+        "parent_municipality_local": "Mantha",
+        "district": "Jalna",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.23,
+        "perimeter_km": 2.7232,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900333",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Mantha",
+        "district_mr": "जालना",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.379435,
+              19.657214
+            ],
+            [
+              76.379232,
+              19.6568
+            ],
+            [
+              76.379147,
+              19.656592
+            ],
+            [
+              76.379013,
+              19.656159
+            ],
+            [
+              76.379129,
+              19.655811
+            ],
+            [
+              76.378846,
+              19.655541
+            ],
+            [
+              76.37872,
+              19.654834
+            ],
+            [
+              76.378893,
+              19.654492
+            ],
+            [
+              76.379097,
+              19.654451
+            ],
+            [
+              76.379578,
+              19.654513
+            ],
+            [
+              76.38019,
+              19.65443
+            ],
+            [
+              76.38067,
+              19.654463
+            ],
+            [
+              76.381362,
+              19.654304
+            ],
+            [
+              76.382117,
+              19.654162
+            ],
+            [
+              76.382566,
+              19.653987
+            ],
+            [
+              76.384461,
+              19.653538
+            ],
+            [
+              76.384988,
+              19.653471
+            ],
+            [
+              76.384854,
+              19.653101
+            ],
+            [
+              76.38517,
+              19.65304
+            ],
+            [
+              76.385236,
+              19.652783
+            ],
+            [
+              76.385656,
+              19.652795
+            ],
+            [
+              76.385612,
+              19.652592
+            ],
+            [
+              76.386116,
+              19.652584
+            ],
+            [
+              76.386022,
+              19.652157
+            ],
+            [
+              76.386456,
+              19.651984
+            ],
+            [
+              76.386654,
+              19.652845
+            ],
+            [
+              76.387177,
+              19.6529
+            ],
+            [
+              76.387347,
+              19.653486
+            ],
+            [
+              76.387584,
+              19.653719
+            ],
+            [
+              76.387748,
+              19.654406
+            ],
+            [
+              76.385114,
+              19.655316
+            ],
+            [
+              76.384931,
+              19.655641
+            ],
+            [
+              76.382669,
+              19.65572
+            ],
+            [
+              76.382792,
+              19.656674
+            ],
+            [
+              76.380847,
+              19.656682
+            ],
+            [
+              76.379659,
+              19.657532
+            ],
+            [
+              76.379435,
+              19.657214
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Borade Galli",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mantha",
+        "parent_municipality_local": "Mantha",
+        "district": "Jalna",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.247,
+        "perimeter_km": 2.7538,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900333",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Mantha",
+        "district_mr": "जालना",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.379117,
+              19.650329
+            ],
+            [
+              76.379082,
+              19.650278
+            ],
+            [
+              76.378936,
+              19.649736
+            ],
+            [
+              76.378786,
+              19.649399
+            ],
+            [
+              76.378465,
+              19.649044
+            ],
+            [
+              76.378745,
+              19.649017
+            ],
+            [
+              76.379312,
+              19.649269
+            ],
+            [
+              76.379788,
+              19.649461
+            ],
+            [
+              76.380094,
+              19.649631
+            ],
+            [
+              76.380641,
+              19.649871
+            ],
+            [
+              76.381114,
+              19.650156
+            ],
+            [
+              76.381207,
+              19.650399
+            ],
+            [
+              76.381595,
+              19.650384
+            ],
+            [
+              76.382076,
+              19.650421
+            ],
+            [
+              76.383545,
+              19.650703
+            ],
+            [
+              76.384349,
+              19.650816
+            ],
+            [
+              76.384586,
+              19.651039
+            ],
+            [
+              76.38467,
+              19.651265
+            ],
+            [
+              76.385092,
+              19.651458
+            ],
+            [
+              76.384564,
+              19.65175
+            ],
+            [
+              76.38464,
+              19.652081
+            ],
+            [
+              76.384511,
+              19.652074
+            ],
+            [
+              76.384421,
+              19.651746
+            ],
+            [
+              76.384131,
+              19.651646
+            ],
+            [
+              76.384,
+              19.651547
+            ],
+            [
+              76.383591,
+              19.65153
+            ],
+            [
+              76.383659,
+              19.652018
+            ],
+            [
+              76.384299,
+              19.652052
+            ],
+            [
+              76.384376,
+              19.652618
+            ],
+            [
+              76.385532,
+              19.652643
+            ],
+            [
+              76.385136,
+              19.652755
+            ],
+            [
+              76.385109,
+              19.652981
+            ],
+            [
+              76.384776,
+              19.653028
+            ],
+            [
+              76.384857,
+              19.653386
+            ],
+            [
+              76.378678,
+              19.654364
+            ],
+            [
+              76.378689,
+              19.6523
+            ],
+            [
+              76.378679,
+              19.651944
+            ],
+            [
+              76.378879,
+              19.651605
+            ],
+            [
+              76.37903,
+              19.651366
+            ],
+            [
+              76.379132,
+              19.650997
+            ],
+            [
+              76.379129,
+              19.650442
+            ],
+            [
+              76.379117,
+              19.650329
+            ]
+          ],
+          [
+            [
+              76.379129,
+              19.650442
+            ],
+            [
+              76.379143,
+              19.650579
+            ],
+            [
+              76.379139,
+              19.650527
+            ],
+            [
+              76.379129,
+              19.650442
+            ]
+          ],
+          [
+            [
+              76.379143,
+              19.650579
+            ],
+            [
+              76.379152,
+              19.650674
+            ],
+            [
+              76.379147,
+              19.650615
+            ],
+            [
+              76.379143,
+              19.650579
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Sambhaji Nagar",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mantha",
+        "parent_municipality_local": "Mantha",
+        "district": "Jalna",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1525,
+        "perimeter_km": 1.9298,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900333",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Mantha",
+        "district_mr": "जालना",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.378386,
+              19.648028
+            ],
+            [
+              76.379174,
+              19.648121
+            ],
+            [
+              76.379968,
+              19.648213
+            ],
+            [
+              76.380077,
+              19.648411
+            ],
+            [
+              76.380878,
+              19.648318
+            ],
+            [
+              76.380848,
+              19.648106
+            ],
+            [
+              76.382077,
+              19.647876
+            ],
+            [
+              76.381931,
+              19.647152
+            ],
+            [
+              76.3842,
+              19.647018
+            ],
+            [
+              76.384431,
+              19.648757
+            ],
+            [
+              76.384408,
+              19.649678
+            ],
+            [
+              76.384406,
+              19.650736
+            ],
+            [
+              76.381299,
+              19.650236
+            ],
+            [
+              76.38121,
+              19.650022
+            ],
+            [
+              76.380642,
+              19.649672
+            ],
+            [
+              76.379948,
+              19.649375
+            ],
+            [
+              76.37946,
+              19.649105
+            ],
+            [
+              76.378785,
+              19.648873
+            ],
+            [
+              76.37873,
+              19.648883
+            ],
+            [
+              76.378565,
+              19.648913
+            ],
+            [
+              76.378386,
+              19.648028
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Shanti Nagar",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mantha",
+        "parent_municipality_local": "Mantha",
+        "district": "Jalna",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0568,
+        "perimeter_km": 0.9651,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900333",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Mantha",
+        "district_mr": "जालना",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.387214,
+              19.648506
+            ],
+            [
+              76.384575,
+              19.648758
+            ],
+            [
+              76.384314,
+              19.647023
+            ],
+            [
+              76.38692,
+              19.64658
+            ],
+            [
+              76.387214,
+              19.648506
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Sugandha Nagar",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mantha",
+        "parent_municipality_local": "Mantha",
+        "district": "Jalna",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 5.4328,
+        "perimeter_km": 11.5043,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900333",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Mantha",
+        "district_mr": "जालना",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.387128,
+              19.646357
+            ],
+            [
+              76.3867,
+              19.646274
+            ],
+            [
+              76.385455,
+              19.646291
+            ],
+            [
+              76.384016,
+              19.646701
+            ],
+            [
+              76.381816,
+              19.646895
+            ],
+            [
+              76.381732,
+              19.647503
+            ],
+            [
+              76.380734,
+              19.647892
+            ],
+            [
+              76.377962,
+              19.647681
+            ],
+            [
+              76.378698,
+              19.650754
+            ],
+            [
+              76.378301,
+              19.652554
+            ],
+            [
+              76.378437,
+              19.654654
+            ],
+            [
+              76.378595,
+              19.656099
+            ],
+            [
+              76.379293,
+              19.657671
+            ],
+            [
+              76.379149,
+              19.659678
+            ],
+            [
+              76.379638,
+              19.660703
+            ],
+            [
+              76.376383,
+              19.660917
+            ],
+            [
+              76.376187,
+              19.660433
+            ],
+            [
+              76.366881,
+              19.659892
+            ],
+            [
+              76.357767,
+              19.660887
+            ],
+            [
+              76.35635,
+              19.653971
+            ],
+            [
+              76.356752,
+              19.650913
+            ],
+            [
+              76.356673,
+              19.647712
+            ],
+            [
+              76.359011,
+              19.647035
+            ],
+            [
+              76.361476,
+              19.645456
+            ],
+            [
+              76.36285,
+              19.643424
+            ],
+            [
+              76.364909,
+              19.641362
+            ],
+            [
+              76.365814,
+              19.640099
+            ],
+            [
+              76.366682,
+              19.639237
+            ],
+            [
+              76.367973,
+              19.63836
+            ],
+            [
+              76.37117,
+              19.636976
+            ],
+            [
+              76.371907,
+              19.638492
+            ],
+            [
+              76.37262,
+              19.638653
+            ],
+            [
+              76.373839,
+              19.639768
+            ],
+            [
+              76.38199,
+              19.637924
+            ],
+            [
+              76.383819,
+              19.644506
+            ],
+            [
+              76.38679,
+              19.64375
+            ],
+            [
+              76.387419,
+              19.645645
+            ],
+            [
+              76.387513,
+              19.648458
+            ],
+            [
+              76.387327,
+              19.64849
+            ],
+            [
+              76.387128,
+              19.646357
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Ghare Colony",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mantha",
+        "parent_municipality_local": "Mantha",
+        "district": "Jalna",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1363,
+        "perimeter_km": 2.4421,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900333",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Mantha",
+        "district_mr": "जालना",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.387549,
+              19.645785
+            ],
+            [
+              76.389512,
+              19.645377
+            ],
+            [
+              76.391577,
+              19.645026
+            ],
+            [
+              76.393677,
+              19.644799
+            ],
+            [
+              76.39711,
+              19.644578
+            ],
+            [
+              76.39726,
+              19.645043
+            ],
+            [
+              76.394098,
+              19.64574
+            ],
+            [
+              76.390559,
+              19.6468
+            ],
+            [
+              76.390545,
+              19.646583
+            ],
+            [
+              76.388979,
+              19.646663
+            ],
+            [
+              76.389048,
+              19.647446
+            ],
+            [
+              76.387514,
+              19.647655
+            ],
+            [
+              76.387549,
+              19.645785
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "Sartaj Colony",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Mantha",
+        "parent_municipality_local": "Mantha",
+        "district": "Jalna",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.6596,
+        "perimeter_km": 4.0625,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "900333",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Mantha",
+        "district_mr": "जालना",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.386246,
+              19.637894
+            ],
+            [
+              76.395126,
+              19.637205
+            ],
+            [
+              76.395364,
+              19.63842
+            ],
+            [
+              76.395706,
+              19.639656
+            ],
+            [
+              76.396093,
+              19.64035
+            ],
+            [
+              76.394625,
+              19.641685
+            ],
+            [
+              76.39298,
+              19.642156
+            ],
+            [
+              76.392901,
+              19.642526
+            ],
+            [
+              76.389943,
+              19.643245
+            ],
+            [
+              76.390063,
+              19.643371
+            ],
+            [
+              76.393077,
+              19.643069
+            ],
+            [
+              76.393504,
+              19.64466
+            ],
+            [
+              76.387555,
+              19.64554
+            ],
+            [
+              76.386246,
+              19.637894
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

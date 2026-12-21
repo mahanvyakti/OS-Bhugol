@@ -1,0 +1,1233 @@
+{
+  "type": "FeatureCollection",
+  "name": "Igatpuri Municipal Council Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Tin Lakdi Bridge-Siddharthnagar-Ambedkarnagar-Neharu Chawk-Indulkar Complex",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Igatpuri Municipal Council",
+        "parent_municipality_local": "Igatpuri Municipal Council",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0001,
+        "perimeter_km": 0.0229,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802779",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Igatpuri Municipal Council",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.554177,
+              19.693912
+            ],
+            [
+              73.554125,
+              19.693851
+            ],
+            [
+              73.554149,
+              19.693834
+            ],
+            [
+              73.554196,
+              19.693895
+            ],
+            [
+              73.554177,
+              19.693912
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Gandhinagar",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Igatpuri Municipal Council",
+        "parent_municipality_local": "Igatpuri Municipal Council",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0016,
+        "perimeter_km": 0.166,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802779",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Igatpuri Municipal Council",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.558307,
+              19.701815
+            ],
+            [
+              73.558274,
+              19.702239
+            ],
+            [
+              73.557947,
+              19.702324
+            ],
+            [
+              73.557969,
+              19.701909
+            ],
+            [
+              73.558149,
+              19.701833
+            ],
+            [
+              73.558307,
+              19.701815
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Bajrangwada",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Igatpuri Municipal Council",
+        "parent_municipality_local": "Igatpuri Municipal Council",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.85,
+        "perimeter_km": 3.5554,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802779",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Igatpuri Municipal Council",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.561223,
+              19.696454
+            ],
+            [
+              73.563223,
+              19.696264
+            ],
+            [
+              73.565228,
+              19.696133
+            ],
+            [
+              73.566313,
+              19.69595
+            ],
+            [
+              73.567582,
+              19.696
+            ],
+            [
+              73.568726,
+              19.695844
+            ],
+            [
+              73.569064,
+              19.696887
+            ],
+            [
+              73.569233,
+              19.69821
+            ],
+            [
+              73.569467,
+              19.699928
+            ],
+            [
+              73.569184,
+              19.701252
+            ],
+            [
+              73.569801,
+              19.702976
+            ],
+            [
+              73.568448,
+              19.703686
+            ],
+            [
+              73.567126,
+              19.705613
+            ],
+            [
+              73.564671,
+              19.705685
+            ],
+            [
+              73.563623,
+              19.705642
+            ],
+            [
+              73.562629,
+              19.705409
+            ],
+            [
+              73.561399,
+              19.704608
+            ],
+            [
+              73.561043,
+              19.701104
+            ],
+            [
+              73.561052,
+              19.699514
+            ],
+            [
+              73.561086,
+              19.698041
+            ],
+            [
+              73.561223,
+              19.696454
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Varchi Peth",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Igatpuri Municipal Council",
+        "parent_municipality_local": "Igatpuri Municipal Council",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1779,
+        "perimeter_km": 1.9479,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802779",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Igatpuri Municipal Council",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.561194,
+              19.696134
+            ],
+            [
+              73.561211,
+              19.695721
+            ],
+            [
+              73.561345,
+              19.694253
+            ],
+            [
+              73.563217,
+              19.69406
+            ],
+            [
+              73.56377,
+              19.694013
+            ],
+            [
+              73.564387,
+              19.693919
+            ],
+            [
+              73.564957,
+              19.693837
+            ],
+            [
+              73.566039,
+              19.693639
+            ],
+            [
+              73.566935,
+              19.693537
+            ],
+            [
+              73.567617,
+              19.693463
+            ],
+            [
+              73.568619,
+              19.695752
+            ],
+            [
+              73.566939,
+              19.695917
+            ],
+            [
+              73.56482,
+              19.696096
+            ],
+            [
+              73.563084,
+              19.696178
+            ],
+            [
+              73.561259,
+              19.696363
+            ],
+            [
+              73.561194,
+              19.696134
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Mahadevnagar, Tikapuri, Lower Peth",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Igatpuri Municipal Council",
+        "parent_municipality_local": "Igatpuri Municipal Council",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.2888,
+        "perimeter_km": 4.6057,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802779",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Igatpuri Municipal Council",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.567945,
+              19.693736
+            ],
+            [
+              73.572045,
+              19.693089
+            ],
+            [
+              73.574763,
+              19.69281
+            ],
+            [
+              73.575684,
+              19.692713
+            ],
+            [
+              73.576043,
+              19.694265
+            ],
+            [
+              73.576731,
+              19.696123
+            ],
+            [
+              73.577716,
+              19.698667
+            ],
+            [
+              73.578483,
+              19.700667
+            ],
+            [
+              73.579151,
+              19.703648
+            ],
+            [
+              73.578973,
+              19.705252
+            ],
+            [
+              73.578006,
+              19.706069
+            ],
+            [
+              73.576015,
+              19.706947
+            ],
+            [
+              73.574221,
+              19.706732
+            ],
+            [
+              73.572356,
+              19.706547
+            ],
+            [
+              73.570988,
+              19.706244
+            ],
+            [
+              73.569468,
+              19.7012
+            ],
+            [
+              73.569609,
+              19.697628
+            ],
+            [
+              73.567945,
+              19.693736
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Gaotha, Ramnagar, Pimpriroad",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Igatpuri Municipal Council",
+        "parent_municipality_local": "Igatpuri Municipal Council",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.9594,
+        "perimeter_km": 4.3823,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802779",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Igatpuri Municipal Council",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.567862,
+              19.693362
+            ],
+            [
+              73.567413,
+              19.689188
+            ],
+            [
+              73.567475,
+              19.686683
+            ],
+            [
+              73.567443,
+              19.686189
+            ],
+            [
+              73.570111,
+              19.685766
+            ],
+            [
+              73.572999,
+              19.685902
+            ],
+            [
+              73.574375,
+              19.686079
+            ],
+            [
+              73.574624,
+              19.684922
+            ],
+            [
+              73.576037,
+              19.684245
+            ],
+            [
+              73.576438,
+              19.683692
+            ],
+            [
+              73.577421,
+              19.683372
+            ],
+            [
+              73.577955,
+              19.683259
+            ],
+            [
+              73.578542,
+              19.683417
+            ],
+            [
+              73.578415,
+              19.684154
+            ],
+            [
+              73.577691,
+              19.685509
+            ],
+            [
+              73.577235,
+              19.68672
+            ],
+            [
+              73.578333,
+              19.687264
+            ],
+            [
+              73.578415,
+              19.688289
+            ],
+            [
+              73.578744,
+              19.689317
+            ],
+            [
+              73.579072,
+              19.690385
+            ],
+            [
+              73.579283,
+              19.691055
+            ],
+            [
+              73.579235,
+              19.691871
+            ],
+            [
+              73.574479,
+              19.69275
+            ],
+            [
+              73.567862,
+              19.693362
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Shivajinagar,Milindnagar",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Igatpuri Municipal Council",
+        "parent_municipality_local": "Igatpuri Municipal Council",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.8167,
+        "perimeter_km": 3.7895,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802779",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Igatpuri Municipal Council",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.557488,
+              19.695278
+            ],
+            [
+              73.557539,
+              19.689146
+            ],
+            [
+              73.557577,
+              19.688471
+            ],
+            [
+              73.561153,
+              19.687477
+            ],
+            [
+              73.564683,
+              19.686469
+            ],
+            [
+              73.567294,
+              19.685886
+            ],
+            [
+              73.567376,
+              19.686759
+            ],
+            [
+              73.567343,
+              19.688632
+            ],
+            [
+              73.567445,
+              19.690253
+            ],
+            [
+              73.567611,
+              19.69322
+            ],
+            [
+              73.566976,
+              19.693448
+            ],
+            [
+              73.561457,
+              19.694105
+            ],
+            [
+              73.560713,
+              19.694197
+            ],
+            [
+              73.56082,
+              19.694907
+            ],
+            [
+              73.557488,
+              19.695278
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Talegaon Jogeshwari",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Igatpuri Municipal Council",
+        "parent_municipality_local": "Igatpuri Municipal Council",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 2.8106,
+        "perimeter_km": 11.7419,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802779",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Igatpuri Municipal Council",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.527723,
+              19.699278
+            ],
+            [
+              73.52544,
+              19.699415
+            ],
+            [
+              73.528071,
+              19.698699
+            ],
+            [
+              73.528398,
+              19.698604
+            ],
+            [
+              73.529009,
+              19.698501
+            ],
+            [
+              73.529421,
+              19.698436
+            ],
+            [
+              73.530205,
+              19.69834
+            ],
+            [
+              73.530666,
+              19.698179
+            ],
+            [
+              73.531337,
+              19.698132
+            ],
+            [
+              73.531775,
+              19.697834
+            ],
+            [
+              73.532088,
+              19.697434
+            ],
+            [
+              73.531993,
+              19.697048
+            ],
+            [
+              73.532137,
+              19.696512
+            ],
+            [
+              73.532007,
+              19.69595
+            ],
+            [
+              73.531874,
+              19.69557
+            ],
+            [
+              73.531381,
+              19.695197
+            ],
+            [
+              73.531303,
+              19.694303
+            ],
+            [
+              73.531498,
+              19.694034
+            ],
+            [
+              73.53185,
+              19.694022
+            ],
+            [
+              73.532171,
+              19.694283
+            ],
+            [
+              73.532432,
+              19.694496
+            ],
+            [
+              73.532753,
+              19.694605
+            ],
+            [
+              73.532955,
+              19.6949
+            ],
+            [
+              73.533055,
+              19.695421
+            ],
+            [
+              73.533277,
+              19.695657
+            ],
+            [
+              73.533417,
+              19.695991
+            ],
+            [
+              73.533572,
+              19.696025
+            ],
+            [
+              73.533914,
+              19.695994
+            ],
+            [
+              73.535349,
+              19.69613
+            ],
+            [
+              73.536559,
+              19.695597
+            ],
+            [
+              73.538002,
+              19.695344
+            ],
+            [
+              73.539508,
+              19.694648
+            ],
+            [
+              73.540585,
+              19.693656
+            ],
+            [
+              73.541311,
+              19.692329
+            ],
+            [
+              73.539471,
+              19.686651
+            ],
+            [
+              73.540055,
+              19.683498
+            ],
+            [
+              73.541118,
+              19.679856
+            ],
+            [
+              73.541523,
+              19.677734
+            ],
+            [
+              73.541625,
+              19.676669
+            ],
+            [
+              73.542143,
+              19.675862
+            ],
+            [
+              73.542765,
+              19.675959
+            ],
+            [
+              73.543426,
+              19.676399
+            ],
+            [
+              73.544334,
+              19.67679
+            ],
+            [
+              73.545112,
+              19.67684
+            ],
+            [
+              73.545607,
+              19.676939
+            ],
+            [
+              73.545991,
+              19.677593
+            ],
+            [
+              73.546335,
+              19.677847
+            ],
+            [
+              73.546281,
+              19.678312
+            ],
+            [
+              73.546267,
+              19.67884
+            ],
+            [
+              73.545568,
+              19.679457
+            ],
+            [
+              73.545687,
+              19.680053
+            ],
+            [
+              73.545909,
+              19.681487
+            ],
+            [
+              73.546594,
+              19.682453
+            ],
+            [
+              73.546874,
+              19.683262
+            ],
+            [
+              73.548045,
+              19.683435
+            ],
+            [
+              73.548941,
+              19.68387
+            ],
+            [
+              73.549455,
+              19.684016
+            ],
+            [
+              73.54984,
+              19.683959
+            ],
+            [
+              73.550173,
+              19.683789
+            ],
+            [
+              73.550603,
+              19.684254
+            ],
+            [
+              73.550682,
+              19.684631
+            ],
+            [
+              73.550702,
+              19.685487
+            ],
+            [
+              73.550633,
+              19.686615
+            ],
+            [
+              73.55065,
+              19.687807
+            ],
+            [
+              73.551187,
+              19.6887
+            ],
+            [
+              73.550941,
+              19.689484
+            ],
+            [
+              73.551656,
+              19.689959
+            ],
+            [
+              73.552557,
+              19.68985
+            ],
+            [
+              73.554735,
+              19.689446
+            ],
+            [
+              73.555986,
+              19.689628
+            ],
+            [
+              73.556913,
+              19.689343
+            ],
+            [
+              73.55714,
+              19.6897
+            ],
+            [
+              73.557233,
+              19.690474
+            ],
+            [
+              73.55722,
+              19.69116
+            ],
+            [
+              73.557232,
+              19.692095
+            ],
+            [
+              73.557113,
+              19.693363
+            ],
+            [
+              73.557233,
+              19.693829
+            ],
+            [
+              73.55685,
+              19.693702
+            ],
+            [
+              73.556387,
+              19.693409
+            ],
+            [
+              73.556071,
+              19.69324
+            ],
+            [
+              73.555582,
+              19.692946
+            ],
+            [
+              73.554901,
+              19.692632
+            ],
+            [
+              73.554315,
+              19.692714
+            ],
+            [
+              73.553758,
+              19.692753
+            ],
+            [
+              73.553311,
+              19.693083
+            ],
+            [
+              73.553372,
+              19.693758
+            ],
+            [
+              73.553364,
+              19.694397
+            ],
+            [
+              73.553202,
+              19.694584
+            ],
+            [
+              73.553176,
+              19.694805
+            ],
+            [
+              73.553174,
+              19.69567
+            ],
+            [
+              73.552991,
+              19.696425
+            ],
+            [
+              73.552907,
+              19.69707
+            ],
+            [
+              73.552383,
+              19.697539
+            ],
+            [
+              73.551269,
+              19.697753
+            ],
+            [
+              73.549999,
+              19.698137
+            ],
+            [
+              73.549239,
+              19.699226
+            ],
+            [
+              73.545404,
+              19.69673
+            ],
+            [
+              73.527723,
+              19.699278
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Girnare, Dattnagar",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Igatpuri Municipal Council",
+        "parent_municipality_local": "Igatpuri Municipal Council",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2015,
+        "perimeter_km": 1.8264,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802779",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Igatpuri Municipal Council",
+        "district_mr": "नाशिक",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.57758,
+              19.693621
+            ],
+            [
+              73.579082,
+              19.693498
+            ],
+            [
+              73.580534,
+              19.693584
+            ],
+            [
+              73.580964,
+              19.693881
+            ],
+            [
+              73.581157,
+              19.694131
+            ],
+            [
+              73.581011,
+              19.694207
+            ],
+            [
+              73.580927,
+              19.694441
+            ],
+            [
+              73.58064,
+              19.694522
+            ],
+            [
+              73.58022,
+              19.694727
+            ],
+            [
+              73.580233,
+              19.69501
+            ],
+            [
+              73.580568,
+              19.695377
+            ],
+            [
+              73.580897,
+              19.695677
+            ],
+            [
+              73.580812,
+              19.696128
+            ],
+            [
+              73.580715,
+              19.696411
+            ],
+            [
+              73.580564,
+              19.696893
+            ],
+            [
+              73.580443,
+              19.697357
+            ],
+            [
+              73.580196,
+              19.697934
+            ],
+            [
+              73.579961,
+              19.698491
+            ],
+            [
+              73.579367,
+              19.698647
+            ],
+            [
+              73.578759,
+              19.698533
+            ],
+            [
+              73.578066,
+              19.698178
+            ],
+            [
+              73.577156,
+              19.69711
+            ],
+            [
+              73.576582,
+              19.695163
+            ],
+            [
+              73.576504,
+              19.693969
+            ],
+            [
+              73.57758,
+              19.693621
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

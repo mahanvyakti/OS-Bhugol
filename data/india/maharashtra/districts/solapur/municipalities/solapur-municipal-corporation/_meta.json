@@ -1,0 +1,73 @@
+{
+  "name": "Solapur Municipal Corporation",
+  "name_local": "सोलापूर महानगरपालिका",
+  "type": "municipal_corporation",
+  "parent": {
+    "district": "Solapur",
+    "state": "Maharashtra",
+    "country": "India"
+  },
+  "location": {
+    "lat": 17.65692,
+    "lng": 75.89651
+  },
+  "units": {
+    "wards": 38,
+    "living_atlas_historical": 38
+  },
+  "sources": [
+    {
+      "title": "Swachh Bharat Mission (Urban) Official ULB Wards GIS",
+      "type": "official_gis_archive",
+      "url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+      "accessed": "2026-12-22",
+      "department": "Ministry of Housing and Urban Affairs (MoHUA), Govt. of India"
+    },
+    {
+      "title": "Esri India Living Atlas — Solapur Ward Boundary",
+      "type": "official_gis_archive",
+      "url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+      "accessed": "2026-12-22",
+      "department": "Esri India Living Atlas / Municipal Corporation"
+    }
+  ],
+  "data_files": {
+    "wards": {
+      "geojson": "wards/wards.geojson",
+      "kml": "wards/wards.kml",
+      "topojson": "wards/wards.topojson"
+    },
+    "living_atlas_historical": {
+      "geojson": "history/living_atlas_historical/wards.geojson",
+      "kml": "history/living_atlas_historical/wards.kml",
+      "topojson": "history/living_atlas_historical/wards.topojson"
+    }
+  },
+  "contributors": [
+    "@mahanvyakti",
+    "BhugolForge"
+  ],
+  "created": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "ulb_code": "802856",
+  "quality_metrics": {
+    "wards": {
+      "ward_count": 26,
+      "area_sq_km": 180.8921,
+      "overlap_ratio_pct": 0.0062,
+      "invalid_geometries": 0,
+      "ward_system": "electoral",
+      "data_year": 2022
+    },
+    "living_atlas_historical": {
+      "ward_count": 38,
+      "area_sq_km": 180.563,
+      "overlap_ratio_pct": 0.0,
+      "invalid_geometries": 0,
+      "ward_system": "electoral",
+      "data_year": 2017
+    }
+  },
+  "notes": "Official geographic ward & municipal boundary data for Solapur Municipal Corporation, topology-validated for OS-Bhugol.",
+  "known_issues": []
+}

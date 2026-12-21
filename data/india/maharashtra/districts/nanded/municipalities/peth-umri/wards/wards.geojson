@@ -1,0 +1,1709 @@
+{
+  "type": "FeatureCollection",
+  "name": "Peth Umri Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Ward 1",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Peth Umri",
+        "parent_municipality_local": "Peth Umri",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 1.4983,
+        "perimeter_km": 7.1234,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802740",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Peth Umri",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.64185,
+              19.041418
+            ],
+            [
+              77.643578,
+              19.042565
+            ],
+            [
+              77.645214,
+              19.043524
+            ],
+            [
+              77.646385,
+              19.043975
+            ],
+            [
+              77.647197,
+              19.044136
+            ],
+            [
+              77.648696,
+              19.044154
+            ],
+            [
+              77.650564,
+              19.043712
+            ],
+            [
+              77.650628,
+              19.043655
+            ],
+            [
+              77.651067,
+              19.043482
+            ],
+            [
+              77.651967,
+              19.043098
+            ],
+            [
+              77.652408,
+              19.042939
+            ],
+            [
+              77.652979,
+              19.04271
+            ],
+            [
+              77.653688,
+              19.042445
+            ],
+            [
+              77.659844,
+              19.039699
+            ],
+            [
+              77.660459,
+              19.04079
+            ],
+            [
+              77.658987,
+              19.041448
+            ],
+            [
+              77.659397,
+              19.042293
+            ],
+            [
+              77.65841,
+              19.043367
+            ],
+            [
+              77.660313,
+              19.045389
+            ],
+            [
+              77.658834,
+              19.046685
+            ],
+            [
+              77.659968,
+              19.049033
+            ],
+            [
+              77.657285,
+              19.049968
+            ],
+            [
+              77.654022,
+              19.050591
+            ],
+            [
+              77.651742,
+              19.052056
+            ],
+            [
+              77.649828,
+              19.051382
+            ],
+            [
+              77.649831,
+              19.047933
+            ],
+            [
+              77.647708,
+              19.04834
+            ],
+            [
+              77.644599,
+              19.048957
+            ],
+            [
+              77.643249,
+              19.049197
+            ],
+            [
+              77.642801,
+              19.046702
+            ],
+            [
+              77.641955,
+              19.046844
+            ],
+            [
+              77.641393,
+              19.045254
+            ],
+            [
+              77.641056,
+              19.044291
+            ],
+            [
+              77.640867,
+              19.043338
+            ],
+            [
+              77.6407,
+              19.042919
+            ],
+            [
+              77.639506,
+              19.040198
+            ],
+            [
+              77.64185,
+              19.041418
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Ward 2",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Peth Umri",
+        "parent_municipality_local": "Peth Umri",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1049,
+        "perimeter_km": 1.8192,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802740",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Peth Umri",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.648616,
+              19.044036
+            ],
+            [
+              77.648811,
+              19.038677
+            ],
+            [
+              77.6489,
+              19.03885
+            ],
+            [
+              77.648923,
+              19.039522
+            ],
+            [
+              77.649292,
+              19.040355
+            ],
+            [
+              77.650067,
+              19.040957
+            ],
+            [
+              77.65068,
+              19.041316
+            ],
+            [
+              77.651281,
+              19.041686
+            ],
+            [
+              77.651944,
+              19.042109
+            ],
+            [
+              77.652553,
+              19.042345
+            ],
+            [
+              77.652828,
+              19.042334
+            ],
+            [
+              77.65314,
+              19.042336
+            ],
+            [
+              77.653283,
+              19.042326
+            ],
+            [
+              77.65334,
+              19.042447
+            ],
+            [
+              77.650397,
+              19.043592
+            ],
+            [
+              77.648616,
+              19.044036
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Ward 3",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Peth Umri",
+        "parent_municipality_local": "Peth Umri",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.267,
+        "perimeter_km": 2.7425,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802740",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Peth Umri",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.652529,
+              19.042261
+            ],
+            [
+              77.652044,
+              19.042062
+            ],
+            [
+              77.651427,
+              19.041702
+            ],
+            [
+              77.650993,
+              19.041358
+            ],
+            [
+              77.650266,
+              19.040932
+            ],
+            [
+              77.64962,
+              19.040505
+            ],
+            [
+              77.649398,
+              19.040262
+            ],
+            [
+              77.64918,
+              19.039916
+            ],
+            [
+              77.649049,
+              19.039356
+            ],
+            [
+              77.649011,
+              19.038813
+            ],
+            [
+              77.648836,
+              19.038506
+            ],
+            [
+              77.64946,
+              19.038352
+            ],
+            [
+              77.650047,
+              19.038314
+            ],
+            [
+              77.650418,
+              19.038234
+            ],
+            [
+              77.650801,
+              19.038013
+            ],
+            [
+              77.651221,
+              19.037868
+            ],
+            [
+              77.65148,
+              19.038421
+            ],
+            [
+              77.652175,
+              19.039513
+            ],
+            [
+              77.659227,
+              19.039056
+            ],
+            [
+              77.659832,
+              19.039597
+            ],
+            [
+              77.653427,
+              19.042299
+            ],
+            [
+              77.652529,
+              19.042261
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Ward 4",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Peth Umri",
+        "parent_municipality_local": "Peth Umri",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0106,
+        "perimeter_km": 0.5156,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802740",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Peth Umri",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.648879,
+              19.038082
+            ],
+            [
+              77.649316,
+              19.037759
+            ],
+            [
+              77.649636,
+              19.037702
+            ],
+            [
+              77.649786,
+              19.037743
+            ],
+            [
+              77.650028,
+              19.037787
+            ],
+            [
+              77.650297,
+              19.037825
+            ],
+            [
+              77.650561,
+              19.037785
+            ],
+            [
+              77.650828,
+              19.037772
+            ],
+            [
+              77.650825,
+              19.037977
+            ],
+            [
+              77.650633,
+              19.038072
+            ],
+            [
+              77.650323,
+              19.038206
+            ],
+            [
+              77.650077,
+              19.038264
+            ],
+            [
+              77.649889,
+              19.038292
+            ],
+            [
+              77.649672,
+              19.038304
+            ],
+            [
+              77.649364,
+              19.038337
+            ],
+            [
+              77.649143,
+              19.038378
+            ],
+            [
+              77.648748,
+              19.038475
+            ],
+            [
+              77.648879,
+              19.038082
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Ward 5",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Peth Umri",
+        "parent_municipality_local": "Peth Umri",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2076,
+        "perimeter_km": 2.0261,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802740",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Peth Umri",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.646575,
+              19.031899
+            ],
+            [
+              77.647118,
+              19.031626
+            ],
+            [
+              77.647746,
+              19.031373
+            ],
+            [
+              77.64848,
+              19.030563
+            ],
+            [
+              77.648499,
+              19.030527
+            ],
+            [
+              77.649156,
+              19.031408
+            ],
+            [
+              77.649349,
+              19.031707
+            ],
+            [
+              77.649607,
+              19.032185
+            ],
+            [
+              77.649924,
+              19.032807
+            ],
+            [
+              77.652222,
+              19.033779
+            ],
+            [
+              77.651451,
+              19.035702
+            ],
+            [
+              77.650875,
+              19.035942
+            ],
+            [
+              77.650149,
+              19.035821
+            ],
+            [
+              77.649966,
+              19.035705
+            ],
+            [
+              77.649832,
+              19.035919
+            ],
+            [
+              77.649866,
+              19.036444
+            ],
+            [
+              77.649718,
+              19.036399
+            ],
+            [
+              77.64934,
+              19.036457
+            ],
+            [
+              77.649145,
+              19.036193
+            ],
+            [
+              77.648221,
+              19.036454
+            ],
+            [
+              77.646575,
+              19.031899
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Ward 6",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Peth Umri",
+        "parent_municipality_local": "Peth Umri",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0137,
+        "perimeter_km": 0.6142,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802740",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Peth Umri",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.649952,
+              19.03751
+            ],
+            [
+              77.649957,
+              19.037516
+            ],
+            [
+              77.649951,
+              19.03733
+            ],
+            [
+              77.650149,
+              19.037168
+            ],
+            [
+              77.650055,
+              19.036492
+            ],
+            [
+              77.649915,
+              19.036456
+            ],
+            [
+              77.649884,
+              19.035921
+            ],
+            [
+              77.64998,
+              19.035788
+            ],
+            [
+              77.650165,
+              19.035903
+            ],
+            [
+              77.650837,
+              19.036021
+            ],
+            [
+              77.650569,
+              19.036352
+            ],
+            [
+              77.650587,
+              19.036725
+            ],
+            [
+              77.65062,
+              19.037187
+            ],
+            [
+              77.650755,
+              19.037713
+            ],
+            [
+              77.650251,
+              19.037771
+            ],
+            [
+              77.649988,
+              19.037696
+            ],
+            [
+              77.649952,
+              19.03751
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Ward 7",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Peth Umri",
+        "parent_municipality_local": "Peth Umri",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1572,
+        "perimeter_km": 1.9002,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802740",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Peth Umri",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.648113,
+              19.038144
+            ],
+            [
+              77.647486,
+              19.038123
+            ],
+            [
+              77.646878,
+              19.038231
+            ],
+            [
+              77.64625,
+              19.03836
+            ],
+            [
+              77.64583,
+              19.036516
+            ],
+            [
+              77.64475,
+              19.033064
+            ],
+            [
+              77.646457,
+              19.032039
+            ],
+            [
+              77.647518,
+              19.034879
+            ],
+            [
+              77.648216,
+              19.036507
+            ],
+            [
+              77.648663,
+              19.036419
+            ],
+            [
+              77.648722,
+              19.036924
+            ],
+            [
+              77.648782,
+              19.037341
+            ],
+            [
+              77.648904,
+              19.037672
+            ],
+            [
+              77.649004,
+              19.03786
+            ],
+            [
+              77.648816,
+              19.038069
+            ],
+            [
+              77.648723,
+              19.03841
+            ],
+            [
+              77.648113,
+              19.038144
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Ward 8",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Peth Umri",
+        "parent_municipality_local": "Peth Umri",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2072,
+        "perimeter_km": 2.6769,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802740",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Peth Umri",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.651266,
+              19.037761
+            ],
+            [
+              77.650881,
+              19.037939
+            ],
+            [
+              77.650903,
+              19.03771
+            ],
+            [
+              77.650795,
+              19.0377
+            ],
+            [
+              77.650676,
+              19.037176
+            ],
+            [
+              77.650631,
+              19.036644
+            ],
+            [
+              77.650657,
+              19.036378
+            ],
+            [
+              77.650883,
+              19.036021
+            ],
+            [
+              77.651482,
+              19.035811
+            ],
+            [
+              77.652335,
+              19.033802
+            ],
+            [
+              77.654326,
+              19.034702
+            ],
+            [
+              77.653883,
+              19.036317
+            ],
+            [
+              77.65457,
+              19.037174
+            ],
+            [
+              77.654145,
+              19.037534
+            ],
+            [
+              77.654647,
+              19.038133
+            ],
+            [
+              77.659092,
+              19.038998
+            ],
+            [
+              77.656032,
+              19.039208
+            ],
+            [
+              77.652941,
+              19.03939
+            ],
+            [
+              77.652734,
+              19.039426
+            ],
+            [
+              77.652226,
+              19.039433
+            ],
+            [
+              77.651626,
+              19.038507
+            ],
+            [
+              77.651358,
+              19.037999
+            ],
+            [
+              77.651266,
+              19.037761
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Ward 9",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Peth Umri",
+        "parent_municipality_local": "Peth Umri",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0169,
+        "perimeter_km": 0.551,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802740",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Peth Umri",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.648934,
+              19.037596
+            ],
+            [
+              77.648826,
+              19.037288
+            ],
+            [
+              77.648764,
+              19.03683
+            ],
+            [
+              77.648728,
+              19.036395
+            ],
+            [
+              77.649112,
+              19.03628
+            ],
+            [
+              77.649282,
+              19.036564
+            ],
+            [
+              77.649717,
+              19.036487
+            ],
+            [
+              77.649999,
+              19.036538
+            ],
+            [
+              77.650067,
+              19.037163
+            ],
+            [
+              77.649877,
+              19.037294
+            ],
+            [
+              77.649917,
+              19.037692
+            ],
+            [
+              77.649648,
+              19.03764
+            ],
+            [
+              77.649331,
+              19.037701
+            ],
+            [
+              77.649073,
+              19.037819
+            ],
+            [
+              77.648934,
+              19.037596
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Ward 10",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Peth Umri",
+        "parent_municipality_local": "Peth Umri",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1575,
+        "perimeter_km": 1.7461,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802740",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Peth Umri",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.644624,
+              19.033178
+            ],
+            [
+              77.645689,
+              19.036644
+            ],
+            [
+              77.64607,
+              19.038432
+            ],
+            [
+              77.64414,
+              19.039247
+            ],
+            [
+              77.643637,
+              19.038138
+            ],
+            [
+              77.643081,
+              19.036458
+            ],
+            [
+              77.64247,
+              19.036596
+            ],
+            [
+              77.64211,
+              19.034696
+            ],
+            [
+              77.644624,
+              19.033178
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Ward 11",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Peth Umri",
+        "parent_municipality_local": "Peth Umri",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0099,
+        "perimeter_km": 0.653,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802740",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Peth Umri",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.643341,
+              19.038262
+            ],
+            [
+              77.64284,
+              19.037092
+            ],
+            [
+              77.642591,
+              19.036594
+            ],
+            [
+              77.643047,
+              19.0365
+            ],
+            [
+              77.643113,
+              19.036682
+            ],
+            [
+              77.643223,
+              19.036989
+            ],
+            [
+              77.643335,
+              19.037382
+            ],
+            [
+              77.643469,
+              19.037847
+            ],
+            [
+              77.643602,
+              19.038192
+            ],
+            [
+              77.643902,
+              19.038924
+            ],
+            [
+              77.643657,
+              19.039031
+            ],
+            [
+              77.643341,
+              19.038262
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Ward 12",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Peth Umri",
+        "parent_municipality_local": "Peth Umri",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0118,
+        "perimeter_km": 0.4466,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802740",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Peth Umri",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.64254,
+              19.038594
+            ],
+            [
+              77.643315,
+              19.038293
+            ],
+            [
+              77.643778,
+              19.039433
+            ],
+            [
+              77.643043,
+              19.039749
+            ],
+            [
+              77.64254,
+              19.038594
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Ward 13",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Peth Umri",
+        "parent_municipality_local": "Peth Umri",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0062,
+        "perimeter_km": 0.4141,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802740",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Peth Umri",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.643843,
+              19.039458
+            ],
+            [
+              77.643699,
+              19.039072
+            ],
+            [
+              77.643948,
+              19.038991
+            ],
+            [
+              77.644119,
+              19.039358
+            ],
+            [
+              77.643986,
+              19.039575
+            ],
+            [
+              77.643879,
+              19.039753
+            ],
+            [
+              77.643715,
+              19.039977
+            ],
+            [
+              77.643569,
+              19.040226
+            ],
+            [
+              77.643474,
+              19.040336
+            ],
+            [
+              77.643386,
+              19.040323
+            ],
+            [
+              77.643061,
+              19.039771
+            ],
+            [
+              77.643843,
+              19.039458
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Ward 14",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Peth Umri",
+        "parent_municipality_local": "Peth Umri",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.323,
+        "perimeter_km": 2.7991,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802740",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Peth Umri",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.640872,
+              19.039746
+            ],
+            [
+              77.642044,
+              19.040363
+            ],
+            [
+              77.642227,
+              19.040401
+            ],
+            [
+              77.643199,
+              19.040166
+            ],
+            [
+              77.643464,
+              19.040433
+            ],
+            [
+              77.644177,
+              19.039384
+            ],
+            [
+              77.644966,
+              19.039029
+            ],
+            [
+              77.645631,
+              19.038788
+            ],
+            [
+              77.647132,
+              19.038315
+            ],
+            [
+              77.647799,
+              19.038328
+            ],
+            [
+              77.648394,
+              19.038386
+            ],
+            [
+              77.648715,
+              19.038563
+            ],
+            [
+              77.648521,
+              19.043979
+            ],
+            [
+              77.646713,
+              19.043849
+            ],
+            [
+              77.645073,
+              19.043226
+            ],
+            [
+              77.644027,
+              19.042613
+            ],
+            [
+              77.642969,
+              19.041968
+            ],
+            [
+              77.641943,
+              19.041286
+            ],
+            [
+              77.64076,
+              19.040605
+            ],
+            [
+              77.639802,
+              19.040178
+            ],
+            [
+              77.639319,
+              19.039966
+            ],
+            [
+              77.640872,
+              19.039746
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Ward 15",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Peth Umri",
+        "parent_municipality_local": "Peth Umri",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3715,
+        "perimeter_km": 2.4728,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802740",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Peth Umri",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.635485,
+              19.044194
+            ],
+            [
+              77.637876,
+              19.039933
+            ],
+            [
+              77.639384,
+              19.040284
+            ],
+            [
+              77.640304,
+              19.042383
+            ],
+            [
+              77.64086,
+              19.043897
+            ],
+            [
+              77.641053,
+              19.045141
+            ],
+            [
+              77.641751,
+              19.046765
+            ],
+            [
+              77.639977,
+              19.047128
+            ],
+            [
+              77.636045,
+              19.047777
+            ],
+            [
+              77.635485,
+              19.044194
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Ward 16",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Peth Umri",
+        "parent_municipality_local": "Peth Umri",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0148,
+        "perimeter_km": 0.5193,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802740",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Peth Umri",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.642045,
+              19.039637
+            ],
+            [
+              77.641766,
+              19.038913
+            ],
+            [
+              77.642486,
+              19.038615
+            ],
+            [
+              77.642802,
+              19.039376
+            ],
+            [
+              77.643125,
+              19.04011
+            ],
+            [
+              77.642227,
+              19.040301
+            ],
+            [
+              77.642045,
+              19.039637
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "Ward 17",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Peth Umri",
+        "parent_municipality_local": "Peth Umri",
+        "district": "Nanded",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2298,
+        "perimeter_km": 2.0957,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802740",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Peth Umri",
+        "district_mr": "नांदेड",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.641653,
+              19.038912
+            ],
+            [
+              77.642143,
+              19.040297
+            ],
+            [
+              77.640875,
+              19.039646
+            ],
+            [
+              77.639257,
+              19.039949
+            ],
+            [
+              77.637859,
+              19.039787
+            ],
+            [
+              77.638598,
+              19.03685
+            ],
+            [
+              77.639361,
+              19.034646
+            ],
+            [
+              77.641965,
+              19.034764
+            ],
+            [
+              77.642384,
+              19.036613
+            ],
+            [
+              77.642509,
+              19.036658
+            ],
+            [
+              77.642938,
+              19.037556
+            ],
+            [
+              77.643208,
+              19.038265
+            ],
+            [
+              77.642412,
+              19.038543
+            ],
+            [
+              77.641653,
+              19.038912
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,2123 @@
+{
+  "type": "FeatureCollection",
+  "name": "Municipal Council Pulgaon Wards (2022)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 1,
+        "ward_name_en": "Ghubadtoli",
+        "ward_name_mr": "प्रभाग ०१",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Pulgaon",
+        "parent_municipality_local": "Municipal Council Pulgaon",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2968,
+        "perimeter_km": 2.6319,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802697",
+        "sbm_ward_code": "1",
+        "name": "Ward01",
+        "parent_municipality_mr": "Municipal Council Pulgaon",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.316599,
+              20.730881
+            ],
+            [
+              78.316863,
+              20.730524
+            ],
+            [
+              78.317284,
+              20.730147
+            ],
+            [
+              78.317785,
+              20.729714
+            ],
+            [
+              78.317928,
+              20.729582
+            ],
+            [
+              78.318264,
+              20.729633
+            ],
+            [
+              78.318518,
+              20.729573
+            ],
+            [
+              78.318182,
+              20.728774
+            ],
+            [
+              78.317982,
+              20.727816
+            ],
+            [
+              78.31758,
+              20.725995
+            ],
+            [
+              78.318295,
+              20.726064
+            ],
+            [
+              78.319547,
+              20.726168
+            ],
+            [
+              78.320002,
+              20.727654
+            ],
+            [
+              78.320566,
+              20.729506
+            ],
+            [
+              78.32132,
+              20.72981
+            ],
+            [
+              78.321846,
+              20.730227
+            ],
+            [
+              78.322879,
+              20.731018
+            ],
+            [
+              78.322151,
+              20.731458
+            ],
+            [
+              78.321787,
+              20.731632
+            ],
+            [
+              78.319425,
+              20.73432
+            ],
+            [
+              78.318667,
+              20.734408
+            ],
+            [
+              78.318138,
+              20.733773
+            ],
+            [
+              78.317681,
+              20.733081
+            ],
+            [
+              78.31716,
+              20.732345
+            ],
+            [
+              78.31678,
+              20.731797
+            ],
+            [
+              78.316455,
+              20.731227
+            ],
+            [
+              78.316355,
+              20.731048
+            ],
+            [
+              78.316599,
+              20.730881
+            ]
+          ],
+          [
+            [
+              78.31657,
+              20.73092
+            ],
+            [
+              78.316657,
+              20.730842
+            ],
+            [
+              78.316599,
+              20.730881
+            ],
+            [
+              78.31657,
+              20.73092
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 2,
+        "ward_name_en": "Tar Fail",
+        "ward_name_mr": "प्रभाग ०२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Pulgaon",
+        "parent_municipality_local": "Municipal Council Pulgaon",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.2818,
+        "perimeter_km": 2.451,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802697",
+        "sbm_ward_code": "2",
+        "name": "Ward02",
+        "parent_municipality_mr": "Municipal Council Pulgaon",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.322958,
+              20.73099
+            ],
+            [
+              78.321629,
+              20.729909
+            ],
+            [
+              78.320621,
+              20.72946
+            ],
+            [
+              78.319635,
+              20.726136
+            ],
+            [
+              78.317575,
+              20.725957
+            ],
+            [
+              78.317632,
+              20.7258
+            ],
+            [
+              78.318447,
+              20.72562
+            ],
+            [
+              78.319731,
+              20.725416
+            ],
+            [
+              78.321113,
+              20.725036
+            ],
+            [
+              78.322994,
+              20.724507
+            ],
+            [
+              78.323147,
+              20.725022
+            ],
+            [
+              78.323377,
+              20.725679
+            ],
+            [
+              78.323451,
+              20.725873
+            ],
+            [
+              78.323546,
+              20.7259
+            ],
+            [
+              78.323966,
+              20.726189
+            ],
+            [
+              78.325605,
+              20.729709
+            ],
+            [
+              78.324159,
+              20.730432
+            ],
+            [
+              78.322958,
+              20.73099
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 3,
+        "ward_name_en": "Sindhi Colony",
+        "ward_name_mr": "प्रभाग ०३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Pulgaon",
+        "parent_municipality_local": "Municipal Council Pulgaon",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0647,
+        "perimeter_km": 1.5666,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802697",
+        "sbm_ward_code": "3",
+        "name": "Ward03",
+        "parent_municipality_mr": "Municipal Council Pulgaon",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.323998,
+              20.726139
+            ],
+            [
+              78.323478,
+              20.725781
+            ],
+            [
+              78.323101,
+              20.724532
+            ],
+            [
+              78.324604,
+              20.723986
+            ],
+            [
+              78.324889,
+              20.724706
+            ],
+            [
+              78.324662,
+              20.724835
+            ],
+            [
+              78.324338,
+              20.724927
+            ],
+            [
+              78.324419,
+              20.725132
+            ],
+            [
+              78.324569,
+              20.725312
+            ],
+            [
+              78.324738,
+              20.725794
+            ],
+            [
+              78.326419,
+              20.729153
+            ],
+            [
+              78.32567,
+              20.72966
+            ],
+            [
+              78.324945,
+              20.728168
+            ],
+            [
+              78.324531,
+              20.727184
+            ],
+            [
+              78.323998,
+              20.726139
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 4,
+        "ward_name_en": "Baranda",
+        "ward_name_mr": "प्रभाग ०४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Pulgaon",
+        "parent_municipality_local": "Municipal Council Pulgaon",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1055,
+        "perimeter_km": 1.5685,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802697",
+        "sbm_ward_code": "4",
+        "name": "Ward04",
+        "parent_municipality_mr": "Municipal Council Pulgaon",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.32487,
+              20.726
+            ],
+            [
+              78.324757,
+              20.725741
+            ],
+            [
+              78.324594,
+              20.725263
+            ],
+            [
+              78.324463,
+              20.725115
+            ],
+            [
+              78.324377,
+              20.72495
+            ],
+            [
+              78.324673,
+              20.724868
+            ],
+            [
+              78.324922,
+              20.724714
+            ],
+            [
+              78.32465,
+              20.723986
+            ],
+            [
+              78.32685,
+              20.723325
+            ],
+            [
+              78.327169,
+              20.724827
+            ],
+            [
+              78.327112,
+              20.725402
+            ],
+            [
+              78.327033,
+              20.726074
+            ],
+            [
+              78.326864,
+              20.726822
+            ],
+            [
+              78.326794,
+              20.727699
+            ],
+            [
+              78.326742,
+              20.728483
+            ],
+            [
+              78.3265,
+              20.729188
+            ],
+            [
+              78.32487,
+              20.726
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 5,
+        "ward_name_en": "Hinganghat Fail",
+        "ward_name_mr": "प्रभाग ०५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Pulgaon",
+        "parent_municipality_local": "Municipal Council Pulgaon",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0361,
+        "perimeter_km": 0.8394,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802697",
+        "sbm_ward_code": "5",
+        "name": "Ward05",
+        "parent_municipality_mr": "Municipal Council Pulgaon",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.323783,
+              20.722794
+            ],
+            [
+              78.325115,
+              20.722638
+            ],
+            [
+              78.326588,
+              20.722438
+            ],
+            [
+              78.326824,
+              20.723285
+            ],
+            [
+              78.325388,
+              20.723714
+            ],
+            [
+              78.324109,
+              20.724115
+            ],
+            [
+              78.323783,
+              20.722794
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 6,
+        "ward_name_en": "Athwadi Bazar Parisar",
+        "ward_name_mr": "प्रभाग ०६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Pulgaon",
+        "parent_municipality_local": "Municipal Council Pulgaon",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0957,
+        "perimeter_km": 1.3846,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802697",
+        "sbm_ward_code": "6",
+        "name": "Ward06",
+        "parent_municipality_mr": "Municipal Council Pulgaon",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.321189,
+              20.724971
+            ],
+            [
+              78.320882,
+              20.723871
+            ],
+            [
+              78.319849,
+              20.724059
+            ],
+            [
+              78.319743,
+              20.723425
+            ],
+            [
+              78.320809,
+              20.723183
+            ],
+            [
+              78.320723,
+              20.722736
+            ],
+            [
+              78.320681,
+              20.722491
+            ],
+            [
+              78.320642,
+              20.722274
+            ],
+            [
+              78.320826,
+              20.722285
+            ],
+            [
+              78.322395,
+              20.72193
+            ],
+            [
+              78.322689,
+              20.721972
+            ],
+            [
+              78.323202,
+              20.721985
+            ],
+            [
+              78.323651,
+              20.722134
+            ],
+            [
+              78.323734,
+              20.722774
+            ],
+            [
+              78.324069,
+              20.724139
+            ],
+            [
+              78.321189,
+              20.724971
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 7,
+        "ward_name_en": "Gandhi Chowk",
+        "ward_name_mr": "प्रभाग ०७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Pulgaon",
+        "parent_municipality_local": "Municipal Council Pulgaon",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0759,
+        "perimeter_km": 1.4418,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802697",
+        "sbm_ward_code": "7",
+        "name": "Ward07",
+        "parent_municipality_mr": "Municipal Council Pulgaon",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.317607,
+              20.725766
+            ],
+            [
+              78.318448,
+              20.723644
+            ],
+            [
+              78.318847,
+              20.722824
+            ],
+            [
+              78.31959,
+              20.722598
+            ],
+            [
+              78.320609,
+              20.722287
+            ],
+            [
+              78.320764,
+              20.723159
+            ],
+            [
+              78.319707,
+              20.723401
+            ],
+            [
+              78.319838,
+              20.724085
+            ],
+            [
+              78.320865,
+              20.723915
+            ],
+            [
+              78.321152,
+              20.724978
+            ],
+            [
+              78.319441,
+              20.725441
+            ],
+            [
+              78.318857,
+              20.725517
+            ],
+            [
+              78.317607,
+              20.725766
+            ]
+          ],
+          [
+            [
+              78.318857,
+              20.725517
+            ],
+            [
+              78.319071,
+              20.725475
+            ],
+            [
+              78.318809,
+              20.7255
+            ],
+            [
+              78.318431,
+              20.725572
+            ],
+            [
+              78.318857,
+              20.725517
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 8,
+        "ward_name_en": "Dakhni Fail",
+        "ward_name_mr": "प्रभाग ०८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Pulgaon",
+        "parent_municipality_local": "Municipal Council Pulgaon",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1453,
+        "perimeter_km": 1.5803,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802697",
+        "sbm_ward_code": "8",
+        "name": "Ward08",
+        "parent_municipality_mr": "Municipal Council Pulgaon",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.315662,
+              20.730053
+            ],
+            [
+              78.315048,
+              20.728975
+            ],
+            [
+              78.315136,
+              20.728892
+            ],
+            [
+              78.314501,
+              20.726726
+            ],
+            [
+              78.31464,
+              20.726456
+            ],
+            [
+              78.315162,
+              20.726219
+            ],
+            [
+              78.316876,
+              20.725969
+            ],
+            [
+              78.317565,
+              20.72585
+            ],
+            [
+              78.317553,
+              20.725982
+            ],
+            [
+              78.317572,
+              20.726105
+            ],
+            [
+              78.317609,
+              20.726229
+            ],
+            [
+              78.31793,
+              20.727764
+            ],
+            [
+              78.318159,
+              20.72882
+            ],
+            [
+              78.318442,
+              20.729538
+            ],
+            [
+              78.318181,
+              20.72959
+            ],
+            [
+              78.317959,
+              20.729515
+            ],
+            [
+              78.31775,
+              20.729677
+            ],
+            [
+              78.316639,
+              20.730693
+            ],
+            [
+              78.316552,
+              20.730854
+            ],
+            [
+              78.316318,
+              20.730997
+            ],
+            [
+              78.315662,
+              20.730053
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 9,
+        "ward_name_en": "Dakhni Fail",
+        "ward_name_mr": "प्रभाग ०९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Pulgaon",
+        "parent_municipality_local": "Municipal Council Pulgaon",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.4711,
+        "perimeter_km": 2.9674,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802697",
+        "sbm_ward_code": "9",
+        "name": "Ward09",
+        "parent_municipality_mr": "Municipal Council Pulgaon",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.310013,
+              20.731723
+            ],
+            [
+              78.30982,
+              20.729446
+            ],
+            [
+              78.309482,
+              20.728097
+            ],
+            [
+              78.313373,
+              20.727122
+            ],
+            [
+              78.313352,
+              20.726939
+            ],
+            [
+              78.314393,
+              20.726767
+            ],
+            [
+              78.314589,
+              20.727416
+            ],
+            [
+              78.314822,
+              20.72813
+            ],
+            [
+              78.315026,
+              20.728868
+            ],
+            [
+              78.315,
+              20.729008
+            ],
+            [
+              78.315362,
+              20.729769
+            ],
+            [
+              78.315846,
+              20.7304
+            ],
+            [
+              78.318521,
+              20.734376
+            ],
+            [
+              78.317614,
+              20.734349
+            ],
+            [
+              78.316709,
+              20.734237
+            ],
+            [
+              78.315846,
+              20.734125
+            ],
+            [
+              78.315396,
+              20.734086
+            ],
+            [
+              78.314143,
+              20.733959
+            ],
+            [
+              78.312969,
+              20.733909
+            ],
+            [
+              78.312067,
+              20.733831
+            ],
+            [
+              78.310802,
+              20.733829
+            ],
+            [
+              78.310013,
+              20.731723
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 10,
+        "ward_name_en": "Tilak Chowk",
+        "ward_name_mr": "प्रभाग १०",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Pulgaon",
+        "parent_municipality_local": "Municipal Council Pulgaon",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.3539,
+        "perimeter_km": 2.8435,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802697",
+        "sbm_ward_code": "10",
+        "name": "Ward10",
+        "parent_municipality_mr": "Municipal Council Pulgaon",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.311,
+              20.724102
+            ],
+            [
+              78.313104,
+              20.72376
+            ],
+            [
+              78.314593,
+              20.723598
+            ],
+            [
+              78.315337,
+              20.72342
+            ],
+            [
+              78.315869,
+              20.723257
+            ],
+            [
+              78.316024,
+              20.723194
+            ],
+            [
+              78.315988,
+              20.722788
+            ],
+            [
+              78.317033,
+              20.722678
+            ],
+            [
+              78.317657,
+              20.722708
+            ],
+            [
+              78.318254,
+              20.72263
+            ],
+            [
+              78.318786,
+              20.722821
+            ],
+            [
+              78.318137,
+              20.724251
+            ],
+            [
+              78.31743,
+              20.725831
+            ],
+            [
+              78.315692,
+              20.726073
+            ],
+            [
+              78.314809,
+              20.726284
+            ],
+            [
+              78.31435,
+              20.72666
+            ],
+            [
+              78.313325,
+              20.726891
+            ],
+            [
+              78.313253,
+              20.72711
+            ],
+            [
+              78.309457,
+              20.72804
+            ],
+            [
+              78.308694,
+              20.72582
+            ],
+            [
+              78.308219,
+              20.724338
+            ],
+            [
+              78.311,
+              20.724102
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 11,
+        "ward_name_en": "Hariram Nagar",
+        "ward_name_mr": "प्रभाग ११",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Pulgaon",
+        "parent_municipality_local": "Municipal Council Pulgaon",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.4321,
+        "perimeter_km": 2.8721,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802697",
+        "sbm_ward_code": "11",
+        "name": "Ward11",
+        "parent_municipality_mr": "Municipal Council Pulgaon",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.314337,
+              20.718992
+            ],
+            [
+              78.314348,
+              20.721145
+            ],
+            [
+              78.315712,
+              20.721126
+            ],
+            [
+              78.315753,
+              20.722391
+            ],
+            [
+              78.315867,
+              20.723205
+            ],
+            [
+              78.315186,
+              20.723421
+            ],
+            [
+              78.311398,
+              20.724
+            ],
+            [
+              78.308226,
+              20.72429
+            ],
+            [
+              78.307989,
+              20.722908
+            ],
+            [
+              78.307723,
+              20.72124
+            ],
+            [
+              78.307399,
+              20.719674
+            ],
+            [
+              78.306789,
+              20.718478
+            ],
+            [
+              78.310555,
+              20.718865
+            ],
+            [
+              78.311827,
+              20.718959
+            ],
+            [
+              78.314337,
+              20.718992
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 12,
+        "ward_name_en": "Tilak Nagar",
+        "ward_name_mr": "प्रभाग १२",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Pulgaon",
+        "parent_municipality_local": "Municipal Council Pulgaon",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0808,
+        "perimeter_km": 1.4978,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802697",
+        "sbm_ward_code": "12",
+        "name": "Ward12",
+        "parent_municipality_mr": "Municipal Council Pulgaon",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.31702,
+              20.721152
+            ],
+            [
+              78.317044,
+              20.721304
+            ],
+            [
+              78.317332,
+              20.721288
+            ],
+            [
+              78.317658,
+              20.721257
+            ],
+            [
+              78.317727,
+              20.721204
+            ],
+            [
+              78.317886,
+              20.720849
+            ],
+            [
+              78.317626,
+              20.72041
+            ],
+            [
+              78.317524,
+              20.719928
+            ],
+            [
+              78.319862,
+              20.721232
+            ],
+            [
+              78.319447,
+              20.721846
+            ],
+            [
+              78.319544,
+              20.721995
+            ],
+            [
+              78.319535,
+              20.722344
+            ],
+            [
+              78.319561,
+              20.722577
+            ],
+            [
+              78.31885,
+              20.722808
+            ],
+            [
+              78.318236,
+              20.722599
+            ],
+            [
+              78.317712,
+              20.722689
+            ],
+            [
+              78.317003,
+              20.722652
+            ],
+            [
+              78.315952,
+              20.722764
+            ],
+            [
+              78.315989,
+              20.723178
+            ],
+            [
+              78.315893,
+              20.72319
+            ],
+            [
+              78.315774,
+              20.722372
+            ],
+            [
+              78.315749,
+              20.721759
+            ],
+            [
+              78.315733,
+              20.721114
+            ],
+            [
+              78.31702,
+              20.721152
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 13,
+        "ward_name_en": "Nagpur Fail",
+        "ward_name_mr": "प्रभाग १३",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Pulgaon",
+        "parent_municipality_local": "Municipal Council Pulgaon",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0324,
+        "perimeter_km": 0.9598,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802697",
+        "sbm_ward_code": "13",
+        "name": "Ward13",
+        "parent_municipality_mr": "Municipal Council Pulgaon",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.31949,
+              20.721845
+            ],
+            [
+              78.319737,
+              20.721455
+            ],
+            [
+              78.320132,
+              20.720865
+            ],
+            [
+              78.320573,
+              20.720163
+            ],
+            [
+              78.320653,
+              20.720255
+            ],
+            [
+              78.320676,
+              20.720654
+            ],
+            [
+              78.320654,
+              20.721219
+            ],
+            [
+              78.321448,
+              20.721537
+            ],
+            [
+              78.321659,
+              20.72146
+            ],
+            [
+              78.322414,
+              20.721459
+            ],
+            [
+              78.322363,
+              20.721905
+            ],
+            [
+              78.321816,
+              20.722029
+            ],
+            [
+              78.321432,
+              20.722116
+            ],
+            [
+              78.320828,
+              20.722241
+            ],
+            [
+              78.320575,
+              20.722253
+            ],
+            [
+              78.319592,
+              20.72256
+            ],
+            [
+              78.31955,
+              20.722303
+            ],
+            [
+              78.319582,
+              20.722025
+            ],
+            [
+              78.31949,
+              20.721845
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 14,
+        "ward_name_en": "Ram Nagar",
+        "ward_name_mr": "प्रभाग १४",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Pulgaon",
+        "parent_municipality_local": "Municipal Council Pulgaon",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0389,
+        "perimeter_km": 0.9212,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802697",
+        "sbm_ward_code": "14",
+        "name": "Ward14",
+        "parent_municipality_mr": "Municipal Council Pulgaon",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.322442,
+              20.721171
+            ],
+            [
+              78.322309,
+              20.72068
+            ],
+            [
+              78.322357,
+              20.720209
+            ],
+            [
+              78.322417,
+              20.719391
+            ],
+            [
+              78.322916,
+              20.719372
+            ],
+            [
+              78.323265,
+              20.719338
+            ],
+            [
+              78.323248,
+              20.720207
+            ],
+            [
+              78.323752,
+              20.720216
+            ],
+            [
+              78.323748,
+              20.721056
+            ],
+            [
+              78.324009,
+              20.721023
+            ],
+            [
+              78.323993,
+              20.721319
+            ],
+            [
+              78.323957,
+              20.722084
+            ],
+            [
+              78.323662,
+              20.7221
+            ],
+            [
+              78.323209,
+              20.721938
+            ],
+            [
+              78.322859,
+              20.721941
+            ],
+            [
+              78.322395,
+              20.721895
+            ],
+            [
+              78.322442,
+              20.721171
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 15,
+        "ward_name_en": "Buddha Vihar,Hinganghat Fail",
+        "ward_name_mr": "प्रभाग १५",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Pulgaon",
+        "parent_municipality_local": "Municipal Council Pulgaon",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0468,
+        "perimeter_km": 1.245,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802697",
+        "sbm_ward_code": "15",
+        "name": "Ward15",
+        "parent_municipality_mr": "Municipal Council Pulgaon",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.323679,
+              20.722136
+            ],
+            [
+              78.323982,
+              20.722119
+            ],
+            [
+              78.324957,
+              20.722015
+            ],
+            [
+              78.325108,
+              20.721988
+            ],
+            [
+              78.325288,
+              20.721908
+            ],
+            [
+              78.325312,
+              20.721639
+            ],
+            [
+              78.325265,
+              20.72084
+            ],
+            [
+              78.325265,
+              20.720226
+            ],
+            [
+              78.325264,
+              20.719556
+            ],
+            [
+              78.325371,
+              20.719248
+            ],
+            [
+              78.325907,
+              20.719261
+            ],
+            [
+              78.32609,
+              20.720092
+            ],
+            [
+              78.326167,
+              20.720823
+            ],
+            [
+              78.32642,
+              20.721752
+            ],
+            [
+              78.326592,
+              20.72241
+            ],
+            [
+              78.325112,
+              20.722619
+            ],
+            [
+              78.323787,
+              20.722767
+            ],
+            [
+              78.323679,
+              20.722136
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 16,
+        "ward_name_en": "Subhash Nagar",
+        "ward_name_mr": "प्रभाग १६",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Pulgaon",
+        "parent_municipality_local": "Municipal Council Pulgaon",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0487,
+        "perimeter_km": 1.027,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802697",
+        "sbm_ward_code": "16",
+        "name": "Ward16",
+        "parent_municipality_mr": "Municipal Council Pulgaon",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.324031,
+              20.720994
+            ],
+            [
+              78.323776,
+              20.721015
+            ],
+            [
+              78.323788,
+              20.720191
+            ],
+            [
+              78.323284,
+              20.720184
+            ],
+            [
+              78.323285,
+              20.719332
+            ],
+            [
+              78.324021,
+              20.719297
+            ],
+            [
+              78.324769,
+              20.719269
+            ],
+            [
+              78.324964,
+              20.719263
+            ],
+            [
+              78.325167,
+              20.719242
+            ],
+            [
+              78.32534,
+              20.719244
+            ],
+            [
+              78.32524,
+              20.71953
+            ],
+            [
+              78.325247,
+              20.720218
+            ],
+            [
+              78.325243,
+              20.721006
+            ],
+            [
+              78.325272,
+              20.72143
+            ],
+            [
+              78.325274,
+              20.721708
+            ],
+            [
+              78.325255,
+              20.721875
+            ],
+            [
+              78.325097,
+              20.721967
+            ],
+            [
+              78.32399,
+              20.722074
+            ],
+            [
+              78.324011,
+              20.721391
+            ],
+            [
+              78.324031,
+              20.720994
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 17,
+        "ward_name_en": "Shastri Nagar",
+        "ward_name_mr": "प्रभाग १७",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Pulgaon",
+        "parent_municipality_local": "Municipal Council Pulgaon",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.1239,
+        "perimeter_km": 1.8007,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802697",
+        "sbm_ward_code": "17",
+        "name": "Ward17",
+        "parent_municipality_mr": "Municipal Council Pulgaon",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.320606,
+              20.720151
+            ],
+            [
+              78.32067,
+              20.720025
+            ],
+            [
+              78.320965,
+              20.719583
+            ],
+            [
+              78.321274,
+              20.719105
+            ],
+            [
+              78.32167,
+              20.718497
+            ],
+            [
+              78.322354,
+              20.717546
+            ],
+            [
+              78.323242,
+              20.717542
+            ],
+            [
+              78.324487,
+              20.71734
+            ],
+            [
+              78.325652,
+              20.717239
+            ],
+            [
+              78.325887,
+              20.719212
+            ],
+            [
+              78.325383,
+              20.719208
+            ],
+            [
+              78.324025,
+              20.719271
+            ],
+            [
+              78.323249,
+              20.719313
+            ],
+            [
+              78.3224,
+              20.719365
+            ],
+            [
+              78.322319,
+              20.720185
+            ],
+            [
+              78.322259,
+              20.720632
+            ],
+            [
+              78.322402,
+              20.721183
+            ],
+            [
+              78.322372,
+              20.721409
+            ],
+            [
+              78.321638,
+              20.721436
+            ],
+            [
+              78.321438,
+              20.721484
+            ],
+            [
+              78.32068,
+              20.721186
+            ],
+            [
+              78.320706,
+              20.720674
+            ],
+            [
+              78.320687,
+              20.720254
+            ],
+            [
+              78.320606,
+              20.720151
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 18,
+        "ward_name_en": "Kurla, Purpidi",
+        "ward_name_mr": "प्रभाग १८",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Pulgaon",
+        "parent_municipality_local": "Municipal Council Pulgaon",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0986,
+        "perimeter_km": 1.4429,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802697",
+        "sbm_ward_code": "18",
+        "name": "Ward18",
+        "parent_municipality_mr": "Municipal Council Pulgaon",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.318467,
+              20.719278
+            ],
+            [
+              78.318606,
+              20.718841
+            ],
+            [
+              78.318574,
+              20.718404
+            ],
+            [
+              78.319145,
+              20.71829
+            ],
+            [
+              78.319513,
+              20.718118
+            ],
+            [
+              78.319625,
+              20.718065
+            ],
+            [
+              78.320066,
+              20.717617
+            ],
+            [
+              78.321376,
+              20.717622
+            ],
+            [
+              78.321972,
+              20.717578
+            ],
+            [
+              78.322292,
+              20.717548
+            ],
+            [
+              78.321064,
+              20.719373
+            ],
+            [
+              78.31987,
+              20.721166
+            ],
+            [
+              78.317529,
+              20.719887
+            ],
+            [
+              78.317485,
+              20.719258
+            ],
+            [
+              78.318467,
+              20.719278
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_number": 19,
+        "ward_name_en": "Gandhi Nagar",
+        "ward_name_mr": "प्रभाग १९",
+        "entity_type": "ward",
+        "ward_system": "electoral",
+        "parent_municipality": "Municipal Council Pulgaon",
+        "parent_municipality_local": "Municipal Council Pulgaon",
+        "district": "Wardha",
+        "state": "Maharashtra",
+        "country": "India",
+        "area_sq_km": 0.0971,
+        "perimeter_km": 1.4679,
+        "data_year": 2022,
+        "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/urban",
+        "created_date": "2026-12-22",
+        "ulb_code": "802697",
+        "sbm_ward_code": "19",
+        "name": "Ward19",
+        "parent_municipality_mr": "Municipal Council Pulgaon",
+        "district_mr": "वर्धा",
+        "state_mr": "महाराष्ट्र",
+        "country_mr": "भारत",
+        "author": "OS-Bhugol / BhugolForge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.314361,
+              20.719192
+            ],
+            [
+              78.314362,
+              20.718982
+            ],
+            [
+              78.315664,
+              20.718834
+            ],
+            [
+              78.316574,
+              20.718724
+            ],
+            [
+              78.317421,
+              20.718454
+            ],
+            [
+              78.31796,
+              20.718449
+            ],
+            [
+              78.318551,
+              20.718389
+            ],
+            [
+              78.318581,
+              20.718835
+            ],
+            [
+              78.318449,
+              20.719251
+            ],
+            [
+              78.317456,
+              20.719233
+            ],
+            [
+              78.317559,
+              20.720333
+            ],
+            [
+              78.317826,
+              20.720879
+            ],
+            [
+              78.317699,
+              20.721183
+            ],
+            [
+              78.31761,
+              20.721228
+            ],
+            [
+              78.317067,
+              20.721257
+            ],
+            [
+              78.317058,
+              20.721111
+            ],
+            [
+              78.315738,
+              20.721096
+            ],
+            [
+              78.315465,
+              20.7211
+            ],
+            [
+              78.314373,
+              20.721107
+            ],
+            [
+              78.314356,
+              20.720205
+            ],
+            [
+              78.314358,
+              20.719463
+            ],
+            [
+              78.314361,
+              20.719192
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

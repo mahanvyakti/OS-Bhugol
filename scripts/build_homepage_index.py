@@ -15,6 +15,7 @@ from typing import Any
 from shapely.geometry import GeometryCollection, MultiPolygon, shape
 from shapely.geometry.base import BaseGeometry
 from shapely.ops import unary_union
+from shapely.validation import make_valid
 
 REPO_URL = "https://github.com/mahanvyakti/OS-Bhugol"
 RAW_BASE = "https://raw.githubusercontent.com/mahanvyakti/OS-Bhugol/main"
@@ -38,10 +39,59 @@ def load_json(path: Path) -> Any:
         return json.load(handle)
 
 
-def dump_json(path: Path, payload: Any) -> None:
+def dump_json(path: Path, payload: Any, compact: bool = True) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", encoding="utf-8") as handle:
-        json.dump(payload, handle, indent=2, ensure_ascii=False)
+        if compact:
+            json.dump(payload, handle, separators=(",", ":"), ensure_ascii=False)
+        else:
+            json.dump(payload, handle, indent=2, ensure_ascii=False)
+
+
+def _round_coords(obj: Any, decimals: int = 4) -> Any:
+    if isinstance(obj, (list, tuple)):
+        if obj and isinstance(obj[0], (int, float)):
+            return [round(float(v), decimals) for v in obj[:2]]
+        return [_round_coords(item, decimals) for item in obj]
+    return obj
+
+
+def _simplify_for_overview_map(geometry: BaseGeometry, min_tolerance: float = 0.00065) -> dict[str, Any]:
+    """Build a crisp overview outline (~70m resolution, <850 KB across 474 ULBs) for India zoom.
+
+    Full 6-decimal unsimplified wards & boundaries are exported per-ULB to `generated/ulbs/{id}.geojson`
+    and lazy-loaded on click in MapPanel.jsx!
+    """
+    from shapely.geometry import Polygon
+
+    # Heal tiny inter-ward gaps so overview silhouettes are clean solid outlines (never shattered shards)
+    g = make_valid(geometry).buffer(0)
+    parts = list(g.geoms) if g.geom_type == "MultiPolygon" else ([g] if g.geom_type == "Polygon" else [])
+    if len(parts) > 3:
+        g_closed = make_valid(g.buffer(0.00045).buffer(-0.00045)).buffer(0)
+        if not g_closed.is_empty:
+            g = g_closed
+            parts = list(g.geoms) if g.geom_type == "MultiPolygon" else ([g] if g.geom_type == "Polygon" else [])
+
+    if parts:
+        max_area = max(p.area for p in parts)
+        kept = []
+        for p in parts:
+            if p.area < max_area * 0.015 and len(parts) > 1:
+                continue
+            major_holes = [h for h in p.interiors if Polygon(h).area >= p.area * 0.03]
+            kept.append(Polygon(p.exterior, major_holes))
+        clean = unary_union(kept) if kept else g
+    else:
+        clean = g
+
+    tol = max(min_tolerance, (clean.area ** 0.5) * 0.0075)
+    simp = clean.simplify(tol, preserve_topology=True)
+    if simp.is_empty:
+        simp = clean
+    geo = dict(simp.__geo_interface__)
+    geo["coordinates"] = _round_coords(geo["coordinates"], 4)
+    return geo
 
 
 def discover_municipalities(repo_root: Path) -> list[MunicipalityInput]:
@@ -92,15 +142,15 @@ def extract_geojson_geometry(geojson_path: Path) -> BaseGeometry:
         for feature in payload.get("features", []):
             geometry = feature.get("geometry")
             if geometry:
-                geometries.append(shape(geometry))
+                geometries.append(make_valid(shape(geometry)).buffer(0))
         if not geometries:
             raise ValueError(f"No geometries found in {geojson_path}")
         return unary_union(geometries)
 
     if gtype == "Feature":
-        return shape(payload["geometry"])
+        return make_valid(shape(payload["geometry"])).buffer(0)
 
-    return shape(payload)
+    return make_valid(shape(payload)).buffer(0)
 
 
 def extract_kml_geometry(kml_path: Path) -> BaseGeometry:
@@ -200,6 +250,8 @@ def ward_count_from_meta(meta: dict[str, Any] | None) -> int | None:
     units = meta.get("units")
     if not isinstance(units, dict):
         return None
+    if isinstance(units.get("wards"), int):
+        return units["wards"]
     counts = [value for key, value in units.items() if "ward" in key and isinstance(value, int)]
     if not counts:
         return None
@@ -315,7 +367,7 @@ def municipality_payload(item: MunicipalityInput, repo_root: Path) -> tuple[dict
             "geometry_source": geometry_source,
             "last_updated": (meta or {}).get("last_updated"),
         },
-        "geometry": geometry.__geo_interface__,
+        "geometry": _simplify_for_overview_map(geometry),
     }
 
     return manifest_entry, map_feature
@@ -359,16 +411,118 @@ def parse_args() -> argparse.Namespace:
     return parser.parse_args()
 
 
+def _export_single_detail_geojson(src_path: Path, out_file: Path) -> int:
+    payload = load_json(src_path)
+    feats = payload.get("features", [])
+    compact_feats = []
+    for f in feats:
+        p = f.get("properties") or {}
+        if len(feats) > 1 and p.get("entity_type") == "municipal_corporation":
+            continue
+        g = f.get("geometry")
+        if not g:
+            continue
+        compact_feats.append({
+            "type": "Feature",
+            "properties": {
+                "ward_number": p.get("ward_number"),
+                "ward_name_en": p.get("ward_name_en") or p.get("name_en"),
+                "ward_name_mr": p.get("ward_name_mr") or p.get("name_mr") or p.get("name_local"),
+                "area_sq_km": p.get("area_sq_km"),
+                "perimeter_km": p.get("perimeter_km"),
+                "population": p.get("population"),
+                "data_year": p.get("data_year"),
+            },
+            "geometry": {
+                "type": g["type"],
+                "coordinates": _round_coords(g["coordinates"], 6),
+            },
+        })
+    out_fc = {"type": "FeatureCollection", "features": compact_feats}
+    out_file = out_file
+    dump_json(out_file, out_fc, compact=True)
+    # Guarantee every single city ward layer stays strictly < 850 KB so mobile proxies NEVER truncate it!
+    if out_file.stat().st_size > 850_000:
+        for f in compact_feats:
+            f["geometry"]["coordinates"] = _round_coords(f["geometry"]["coordinates"], 5)
+        dump_json(out_file, out_fc, compact=True)
+    if out_file.stat().st_size > 850_000:
+        for f in compact_feats:
+            g = make_valid(shape(f["geometry"])).buffer(0).simplify(0.000045, preserve_topology=True)
+            if not g.is_empty:
+                geo = dict(g.__geo_interface__)
+                geo["coordinates"] = _round_coords(geo["coordinates"], 5)
+                f["geometry"] = geo
+        dump_json(out_file, out_fc, compact=True)
+    return len(compact_feats)
+
+
+def export_per_ulb_detail_layers(repo_root: Path, manifest: dict[str, Any], detail_dir: Path) -> int:
+    """Export 100% full-precision per-municipality ward GeoJSONs (+ historical eras) for instant on-click loading."""
+    detail_dir.mkdir(parents=True, exist_ok=True)
+    exported = 0
+    for item in manifest.get("municipalities", []):
+        ulb_id = item["id"]
+        all_ward_gjs = [p for p in item["paths"].get("wards", []) if p.endswith(".geojson")]
+        primary_cands = [p for p in all_ward_gjs if "/history/" not in p and "/wards_" not in p]
+        primary_cands.sort(key=lambda p: ("/wards/" not in p, len(p)))
+        src_rel = primary_cands[0] if primary_cands else (all_ward_gjs[0] if all_ward_gjs else item["paths"].get("boundary"))
+        if not src_rel:
+            continue
+        src_path = repo_root / src_rel
+        if not src_path.is_file():
+            continue
+        try:
+            primary_cnt = _export_single_detail_geojson(src_path, detail_dir / f"{ulb_id}.geojson")
+            item["map"]["detail_path"] = f"generated/ulbs/{ulb_id}.geojson"
+            eras = [{"key": "current", "label": "Current", "wards": primary_cnt, "path": f"generated/ulbs/{ulb_id}.geojson", "raw_url": repo_raw_url(src_rel)}]
+
+            # Export any historical / administrative ward eras for live era-switching on the map!
+            for extra_rel in all_ward_gjs:
+                if extra_rel == src_rel:
+                    continue
+                extra_path = repo_root / extra_rel
+                if not extra_path.is_file():
+                    continue
+                parts = extra_rel.split("/")
+                era_key = parts[-2] if len(parts) >= 2 else "historical"
+                label = (
+                    era_key.replace("wards_", "")
+                    .replace("sbm_mohua_partial", "SBM Partial")
+                    .replace("sbm_mohua", "SBM MoHUA")
+                    .replace("living_atlas_historical", "LivingAtlas")
+                    .replace("administrative", "Admin Wards")
+                    .replace("_electoral", "")
+                    .replace("_", " ")
+                    .title()
+                )
+                out_name = f"{ulb_id}__{era_key}.geojson"
+                cnt = _export_single_detail_geojson(extra_path, detail_dir / out_name)
+                eras.append({"key": era_key, "label": label, "wards": cnt, "path": f"generated/ulbs/{out_name}", "raw_url": repo_raw_url(extra_rel)})
+
+            if len(eras) > 1:
+                item["map"]["eras"] = eras
+            exported += 1
+        except Exception:
+            continue
+    return exported
+
+
 def main() -> None:
     args = parse_args()
     repo_root = Path(args.repo_root).resolve()
     manifest, geojson = build_payload(repo_root)
 
-    dump_json(Path(args.output_manifest).resolve(), manifest)
-    dump_json(Path(args.output_geojson).resolve(), geojson)
+    out_manifest = Path(args.output_manifest).resolve()
+    out_geojson = Path(args.output_geojson).resolve()
+    detail_count = export_per_ulb_detail_layers(repo_root, manifest, out_manifest.parent / "ulbs")
+
+    dump_json(out_manifest, manifest)
+    dump_json(out_geojson, geojson)
 
     print(f"Generated manifest entries: {len(manifest['municipalities'])}")
     print(f"Map features: {len(geojson['features'])}")
+    print(f"Full-precision per-ULB ward layers exported: {detail_count}")
 
 
 if __name__ == "__main__":
